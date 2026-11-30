@@ -39,6 +39,11 @@ python3 ferramentas/gerar_site.py
 - `_fontes/blog/<slug>.html`: cada artigo (o nome do arquivo vira o endereço `/blog/<slug>/`). Metadados: `titulo`, `titulo_curto`,
   `descricao`, `resumo`, `data` (AAAA-MM-DD), `categoria`, `imagem`, `imagem_alt` (descrição curta da foto de capa; obrigatório). O corpo é HTML simples (`h2`, `p`, `ul`, `ol`, `table`,
   `blockquote`, `<div class="conta">` para destacar uma conta, `<p class="aviso">` para a nota final).
+- `cta:` no artigo escolhe a chamada final pela jornada do leitor: `b2b` (quem trabalha com milhas), `b2c` (quem viaja) ou
+  `iniciante`; sem ele, entram as duas portas de `_fontes/cta-final.html`. Perguntas no fim do artigo: `<h2>Perguntas frequentes</h2>`
+  com `<div class="faq">` e `<details class="gx-faq">` (sem FAQPage no JSON-LD).
+- Trilha de navegação: o gerador põe `Início › página` no topo de toda página com `page-hero` (nome do `migalha:`) e
+  `Início › Blog › artigo` nos artigos, com os mesmos itens do BreadcrumbList.
 - `leia:` no artigo monta o quadro "Leia também" no fim do texto: páginas do site (`/para-viajantes/`, `/para-milheiros/`,
   `/para-agencias/`, `/calculadora-custo-do-milheiro/`, `/planilha-de-milhas/`, `/seguranca/`) e/ou `manager`, `balcao`.
 - Links para o Manager, o Balcão e o GO Educação: todo `<a>` para `manager.`, `balcao.` ou `educacao.gonorte.com.br` leva

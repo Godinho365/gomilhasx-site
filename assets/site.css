@@ -53,7 +53,7 @@ section { position: relative; scroll-margin-top: 88px; }
 
 /* Cabeçalho flutuante */
 header { position: fixed; top: 14px; left: 0; right: 0; z-index: 40; padding: 0 12px; }
-header .bar { position: relative; max-width: 760px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 54px; padding: 0 7px 0 16px; border-radius: 999px; background: rgba(255,255,255,.88); border: 1px solid rgba(0,0,0,.06); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: 0 10px 30px -18px rgba(0,0,0,.35); }
+header .bar { position: relative; max-width: 880px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 54px; padding: 0 7px 0 16px; border-radius: 999px; background: rgba(255,255,255,.88); border: 1px solid rgba(0,0,0,.06); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: 0 10px 30px -18px rgba(0,0,0,.35); }
 .brand { display: flex; align-items: center; gap: 9px; text-decoration: none; }
 .brand img.mark { width: 32px; height: 32px; flex: none; }
 .wm { display: inline-flex; align-items: baseline; font-size: 20px; font-weight: 800; letter-spacing: -.035em; line-height: 1; white-space: nowrap; }
@@ -66,18 +66,18 @@ header .bar { position: relative; max-width: 760px; margin: 0 auto; display: fle
 .nav a { white-space: nowrap; padding: 8px 12px; border-radius: 999px; color: var(--muted); text-decoration: none; transition: color .2s, background .2s; }
 .nav a:hover { color: var(--text); }
 .nav a.on { color: var(--text); background: var(--off); }
-@media (min-width: 900px) { .nav { display: flex; } }
+@media (min-width: 1024px) { .nav { display: flex; } }
 .head-cta { display: flex; align-items: center; gap: 8px; }
 .head-cta .btn { height: 40px; padding: 0 16px; }
 .menu-btn { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--text); cursor: pointer; }
 .menu-btn svg { width: 19px; height: 19px; }
-@media (min-width: 900px) { .menu-btn { display: none; } }
+@media (min-width: 1024px) { .menu-btn { display: none; } }
 @media (max-width: 479px) { .head-cta .btn-primary { display: none; } }
 .menu-panel { position: absolute; left: 0; right: 0; top: calc(100% + 8px); background: #fff; border: 1px solid var(--line); border-radius: 22px; box-shadow: 0 24px 48px -20px rgba(0,0,0,.35); padding: 10px; }
 .menu-panel a { display: block; padding: 12px 14px; border-radius: 14px; color: var(--text); text-decoration: none; font-weight: 500; }
 .menu-panel a:hover, .menu-panel a.on { background: var(--off); }
 .menu-panel .btn { display: flex; margin-top: 8px; color: #fff; }
-@media (min-width: 900px) { .menu-panel { display: none !important; } }
+@media (min-width: 1024px) { .menu-panel { display: none !important; } }
 
 /* 1. Abertura: foto de fundo inteira, título, botão, destaques rolando e celular saindo da foto */
 .hero { position: relative; overflow: hidden; min-height: 100svh; display: flex; flex-direction: column; align-items: center; text-align: center; padding-top: 128px; }
@@ -586,8 +586,13 @@ header .head-cta { animation: sm-right .8s .15s cubic-bezier(.22,.61,.36,1) both
 .post-head { max-width: 800px; padding-top: 136px; text-align: left; }
 .post-head h1 { margin-top: 14px; font-size: clamp(32px, 4.8vw, 50px); line-height: 1.06; letter-spacing: -.045em; font-weight: 500; }
 .post-head .lead-p { max-width: none; font-size: 18px; }
-.post-back { display: flex; width: fit-content; align-items: center; gap: 6px; margin-bottom: 18px; font-size: 14px; color: var(--muted); text-decoration: none; }
-.post-back svg { width: 15px; height: 15px; }
+.trilha { display: flex; justify-content: center; align-items: center; gap: 8px; margin-bottom: 16px; font-size: 13.5px; color: var(--muted); min-width: 0; }
+.trilha a { color: var(--muted); text-decoration: none; flex: none; }
+.trilha a:hover { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+.trilha [aria-current] { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.trilha .sep { flex: none; opacity: .6; }
+.post-head .trilha { justify-content: flex-start; margin-bottom: 18px; }
+.channels .calc-cta { justify-self: start; }
 .post-autor { margin-top: 22px; display: flex; align-items: center; gap: 12px; }
 .post-autor img { width: 40px; height: 40px; border-radius: 999px; object-fit: cover; }
 .post-autor b { display: block; font-size: 14.5px; font-weight: 500; } .post-autor small { color: var(--muted); font-size: 13px; }
@@ -620,6 +625,8 @@ header .head-cta { animation: sm-right .8s .15s cubic-bezier(.22,.61,.36,1) both
 .post-corpo table { width: 100%; border-collapse: collapse; margin: 0 0 20px; font-size: 15.5px; }
 .post-corpo th, .post-corpo td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; }
 .post-corpo th { font-weight: 600; color: var(--text); background: var(--off); }
+.post-corpo tbody th { background: none; }
+.post-corpo caption { caption-side: top; padding: 0 0 8px; text-align: left; font-size: 14px; color: var(--muted); }
 
 /* Topo de cada página: entrada animada curta (sem atraso, 0,35 s), para a primeira tela ficar completa logo (Speed Index do
    PageSpeed). As seções de baixo continuam com a animação normal. No celular o topo continua parado (regra mais acima). */
