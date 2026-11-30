@@ -39,6 +39,13 @@ python3 ferramentas/gerar_site.py
 - `_fontes/blog/<slug>.html`: cada artigo (o nome do arquivo vira o endereço `/blog/<slug>/`). Metadados: `titulo`, `titulo_curto`,
   `descricao`, `resumo`, `data` (AAAA-MM-DD), `categoria`, `imagem`, `imagem_alt` (descrição curta da foto de capa; obrigatório). O corpo é HTML simples (`h2`, `p`, `ul`, `ol`, `table`,
   `blockquote`, `<div class="conta">` para destacar uma conta, `<p class="aviso">` para a nota final).
+- Imagem de prévia do link (og:image): `ferramentas/gerar_og.py` grava `assets/og/<página>.jpg` (e `blog.jpg`) a partir
+  de `ferramentas/og-image.html`, com o título e a descrição de cada página; o gerador usa a imagem quando ela existe e a
+  página não tem `imagem:`. Mudou o título ou a descrição? Rode `/home/deploy/balcao_gomilhasx-app/.venv/bin/python
+  ferramentas/gerar_og.py` (Pillow + Chromium sem cabeça, variável `CHROME`) e depois o `gerar_site.py`. A home fica com a
+  `og-image.png`.
+- FAQPage no JSON-LD só em `/duvidas/` (`jsonld: faq-pagina`) e na home; nas outras páginas as perguntas ficam visíveis,
+  sem o dado estruturado. `jsonld: produtos` repete o GO Manager e o GO Balcão do `jsonld-organizacao.json`.
 - `cta:` no artigo escolhe a chamada final pela jornada do leitor: `b2b` (quem trabalha com milhas), `b2c` (quem viaja) ou
   `iniciante`; sem ele, entram as duas portas de `_fontes/cta-final.html`. Perguntas no fim do artigo: `<h2>Perguntas frequentes</h2>`
   com `<div class="faq">` e `<details class="gx-faq">` (sem FAQPage no JSON-LD).

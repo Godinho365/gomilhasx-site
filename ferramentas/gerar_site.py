@@ -210,6 +210,8 @@ def imagens_responsivas(saida: str) -> str:
         src = ms.group(1)
         info = IMAGENS.get(src.split("?")[0])
         novo = f' src="{com_versao(src)}"'
+        if info and " width=" not in tag:
+            novo += dimensoes(src)
         if info and info["versoes"] and " srcset=" not in tag:
             srcset = ", ".join(f"{com_versao(u)} {w}w" for u, w in info["versoes"]) + f", {com_versao(src)} {info['w']}w"
             novo += f' srcset="{srcset}"'
@@ -336,6 +338,10 @@ def montar(meta: dict[str, str], conteudo: str, extra_jsonld: list[dict] | None 
             ld.append(ofertas_da_pagina(conteudo))
         elif n == "aplicativo":
             ld.append(aplicativo_da_pagina(meta))
+        elif n == "produtos":
+            # os SoftwareApplication do jsonld-organizacao.json (GO Manager e GO Balcão), para a página de recursos
+            grafo = json.loads(JSONLD_ARQ["organizacao"])["@graph"]
+            ld.append({"@context": "https://schema.org", "@graph": [x for x in grafo if x.get("@type") == "SoftwareApplication"]})
         elif n in JSONLD_ARQ:
             ld.append(JSONLD_ARQ[n])
         else:
@@ -572,6 +578,8 @@ def principal() -> None:
     # Páginas
     for f in sorted((FONTES / "paginas").glob("*.html")):
         meta, corpo = meta_e_corpo(ler(f))
+        if not meta.get("imagem") and (RAIZ / "assets" / "og" / f"{f.stem}.jpg").exists():
+            meta["imagem"] = com_versao(f"/assets/og/{f.stem}.jpg")
         for marca, bloco in CTAS.items():
             corpo = corpo.replace(marca, bloco)
         if "{{blog_recentes}}" in corpo:
@@ -620,6 +628,8 @@ def principal() -> None:
                  "blogPost": [{"@type": "BlogPosting", "headline": p["titulo_curto"], "url": f"{SITE}/blog/{p['slug']}/", "datePublished": data_iso(p["data"])} for p in posts]}
         meta = {"titulo": "Blog de milhas: custo do milheiro e transferências | GONORTE", "descricao": "Guias práticos sobre milhas, custo do milheiro, transferências bonificadas e como comprar e vender milhas com segurança.",
                 "caminho": "/blog/", "menu": "blog", "migalha": "Blog"}
+        if (RAIZ / "assets" / "og" / "blog.jpg").exists():
+            meta["imagem"] = com_versao("/assets/og/blog.jpg")
         gravar("/blog/", montar(meta, corpo, [lista]), gerados)
         urls.append(("/blog/", max(p["modificado"] for p in posts)))
         paginas_llms["/blog/"] = (meta["titulo"], meta["descricao"], "")
