@@ -416,6 +416,13 @@ LEIA = {
 }
 
 
+def atualizado_em(p: dict) -> str:
+    """ · Atualizado em <data>, quando o artigo mudou depois da publicação (a mesma data do dateModified)."""
+    if p["modificado"] <= p["data"]:
+        return ""
+    return f' · Atualizado em <time datetime="{p["modificado"]}">{data_br(p["modificado"])}</time>'
+
+
 def cta_do_post(p: dict) -> str:
     """Chamada final do artigo: metadado "cta:" (b2b, b2c ou iniciante) escolhe a jornada; sem ele, as duas portas."""
     qual = p.get("cta", "").strip()
@@ -641,7 +648,7 @@ def principal() -> None:
         corpo = f'''<article class="post">
   <div class="post-head wrap">
     {trilha([("Início", "/"), ("Blog", "/blog/"), (p["titulo_curto"], f"/blog/{p['slug']}/")])}
-    <span class="pc-meta"><b>{html.escape(p["categoria"])}</b> · <time datetime="{p["data"]}">{data_br(p["data"])}</time> · {p["leitura"]} min de leitura</span>
+    <span class="pc-meta"><b>{html.escape(p["categoria"])}</b> · <time datetime="{p["data"]}">{data_br(p["data"])}</time>{atualizado_em(p)} · {p["leitura"]} min de leitura</span>
     <h1 data-split="80">{html.escape(p["titulo_curto"])}</h1>
     <p class="lead-p">{html.escape(p["resumo"])}</p>
     <div class="post-autor"><img src="/assets/r/fundador-96.webp" alt="" width="40" height="40"><span><b>Raphael Godinho</b><small>Sócio fundador da GONORTE · vende milhas há mais de 3 anos</small></span></div>

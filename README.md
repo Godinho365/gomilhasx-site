@@ -49,6 +49,8 @@ python3 ferramentas/gerar_site.py
 - `cta:` no artigo escolhe a chamada final pela jornada do leitor: `b2b` (quem trabalha com milhas), `b2c` (quem viaja) ou
   `iniciante`; sem ele, entram as duas portas de `_fontes/cta-final.html`. Perguntas no fim do artigo: `<h2>Perguntas frequentes</h2>`
   com `<div class="faq">` e `<details class="gx-faq">` (sem FAQPage no JSON-LD).
+- Artigos alterados depois da publicação mostram "Atualizado em" ao lado da data (a mesma do `dateModified`).
+- Tabelas fora do texto corrido (páginas com cartões): `<div class="tabela">` com `<table>`, `<caption>` e `<th scope>`.
 - Trilha de navegação: o gerador põe `Início › página` no topo de toda página com `page-hero` (nome do `migalha:`) e
   `Início › Blog › artigo` nos artigos, com os mesmos itens do BreadcrumbList.
 - `leia:` no artigo monta o quadro "Leia também" no fim do texto: páginas do site (`/para-viajantes/`, `/para-milheiros/`,
@@ -122,6 +124,8 @@ A página mostra só um resumo (os planos completos ficam nos sites de cada prod
 copiados dos apps; ao mudar um preço lá, confira a seção "Planos" de `_fontes/paginas/inicio.html` e a página `_fontes/paginas/planos.html`:
 
 - **Manager**: `src/domain/plans.ts` no repositório do Manager (PRO, Gestor e o teste grátis).
+- Também citam preços: `_fontes/paginas/para-milheiros.html` (tabela e perguntas do Módulo Milheiro) e
+  `_fontes/paginas/para-viajantes.html` (tabela dos planos).
 - **Balcão**: `DEFAULT_PRICES` em `bot/config.py` no repositório do Balcão (o "a partir de" é o Viajante mensal).
 
 ## Contato
