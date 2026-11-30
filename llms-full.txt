@@ -12,7 +12,7 @@ Carteira por CPF, custo do milheiro, lucro por venda, CRM e equipe no GO Manager
 
 Recursos
 
-## Tudo para organizar e negociar milhas, sem complicação
+## Recursos do GO Manager e do GO Balcão
 
 Dos saldos de cada titular ao lucro de cada venda, e da oferta no Telegram à emissão com intermediação: dois produtos que conversam entre si.
 
@@ -252,6 +252,8 @@ Incluído
 
 ### O que vem em cada produto
 
+A lista completa está em recursos do GO Manager e do GO Balcão.
+
 15 dias de teste grátis no Manager com os recursos do plano Gestor, sem cartão de crédito
 
 #### Identidade conferida
@@ -289,6 +291,8 @@ Pelo Mercado Pago: PIX (confirmação na hora), cartão em até 12x ou boleto. O
 Posso cancelar a assinatura do Balcão?
 
 Sim. Não existe cobrança automática: o plano vale pelo período pago e você renova só se quiser. E você tem 7 dias para desistir da assinatura: se desistir em até 7 dias depois do pagamento, o valor pago é devolvido. É só falar com o suporte pelo bot.
+
+Outras respostas sobre a GONORTE, o GO Manager e o GO Balcão estão nas perguntas frequentes.
 
 ---
 
@@ -426,7 +430,7 @@ Para quem viaja com milhas: controle os pontos da família de graça no GO Manag
 
 Para viajantes
 
-## Viaje mais com os pontos que você já tem
+## Milhas para viajantes: organize os pontos e compre quando faltar
 
 Junte os pontos da família num lugar só, saiba quanto custou cada milha e, quando faltar, compre de vendedores com identidade conferida e PIX intermediado até a emissão.
 
@@ -480,7 +484,7 @@ Para quem compra e vende milhas: custo médio e CPFs livres de cada titular no G
 
 Para milheiros
 
-## Saiba o custo de cada milha e venda para quem tem identidade conferida
+## Sistema para milheiros: o custo de cada milha e venda com identidade conferida
 
 Controle saldo, custo médio e CPFs livres de cada titular no GO Manager. Venda no GO Balcão com contrapropostas, alertas por programa e recebimento por PIX.
 
@@ -748,6 +752,8 @@ Custo do milheiro (R$ por 1.000 milhas) –
 
 Quer esse número atualizado sozinho a cada compra, transferência e venda, por titular e por programa? O GO Manager faz essa conta para você, com plano grátis.
 
+Acompanhar meu custo no GO Manager, grátis
+
 ### Como a conta é feita
 
 O que é o custo do milheiro?
@@ -789,6 +795,8 @@ Informe o preço da passagem em dinheiro e quantas milhas ela custa. A calculado
 Cada milheiro rende nesta emissão –
 
 Quer saber o custo real do seu milheiro, por titular e por programa, atualizado a cada compra e transferência? O GO Manager faz essa conta para você, com plano grátis.
+
+Ver o custo das minhas milhas, grátis
 
 ### Como a conta é feita
 
@@ -833,6 +841,8 @@ Custo da emissão (milhas + taxas) –
 Preço com a sua margem –
 
 Não sabe o seu custo do milheiro? Calcule na calculadora do custo do milheiro. No GO Manager, o custo de cada conta se atualiza sozinho a cada compra, transferência e venda, e cada venda registrada mostra o lucro. Toda conta nova tem 15 dias com os recursos do Gestor, sem cartão.
+
+Testar o Gestor grátis por 15 dias
 
 ### Como a conta é feita
 
@@ -882,7 +892,9 @@ Milhas que chegam no destino –
 
 Custo do milheiro depois do bônus –
 
-Faz transferências toda promoção? O GO Manager registra cada compra e transferência e recalcula o custo do milheiro de cada conta sozinho, com plano grátis. Criar conta grátis.
+Faz transferências toda promoção? O GO Manager registra cada compra e transferência e recalcula o custo do milheiro de cada conta sozinho, com plano grátis.
+
+Registrar minhas transferências, grátis
 
 ### Como a simulação é feita
 
@@ -1092,7 +1104,7 @@ Pontos a receber Compras no cartão e clubes com os pontos que ainda vão cair, 
 
 ### Planilha ou aplicativo de controle de milhas?
 
-Para uma ou duas contas, uma planilha resolve. A planilha de milhas grátis da GONORTE já vem com o custo do milheiro calculado e uma aba para o lucro das vendas.
+Para uma ou duas contas, uma planilha resolve. A planilha de milhas grátis da GONORTE já vem com o custo do milheiro calculado e uma aba para o lucro das vendas. Para comparar planilha e aplicativos, veja o comparativo de apps para controlar milhas.
 
 O problema aparece com o volume. Na planilha, cada compra, transferência ou venda pede que você atualize o saldo e o total pago à mão. Com vários titulares e programas, um esquecimento muda o custo médio e, com ele, o lucro que você acha que teve.
 
@@ -1172,6 +1184,18 @@ O preço é combinado por milheiro (cada 1.000 milhas). Para saber se a compra c
 
 Total da compra = milhas da passagem ÷ 1.000 × preço do milheiro + taxas de embarque
 
+O que entra no preço de uma compra de milhas
+
+Parte da conta | O que é | Onde conferir |
+
+Milhas da passagem | Quantas milhas o programa pede pelo voo, na data e classe escolhidas | No site ou app do programa de fidelidade |
+
+Preço do milheiro | O valor combinado por cada 1.000 milhas | Na oferta do vendedor |
+
+Taxas de embarque | Valor em dinheiro cobrado mesmo na emissão com milhas | Na tela de emissão do programa |
+
+Tarifa em dinheiro | O preço do mesmo voo pago em reais, para comparar | No site da companhia aérea |
+
 ### Onde estão os riscos
 
 - Pagar antes, a desconhecidos. Em grupos e conversas diretas, o comprador costuma pagar primeiro e só depois descobre se a emissão acontece.
@@ -1241,6 +1265,8 @@ Guia
 ## Vender milhas com segurança
 
 Como a venda de milhas funciona, como saber se ela dá lucro e o que fazer para não levar calote nem cair em golpe.
+
+Vender no GO Balcão Calcular o lucro da venda
 
 ### Como a venda de milhas funciona
 
@@ -1430,7 +1456,7 @@ Quem junta milhas em mais de uma conta logo perde o controle: quanto tem em cada
 
 Quem só junta pontos para viajar precisa dos dois primeiros. Quem vende milhas ou emite para clientes precisa dos quatro.
 
-### As seis opções
+### Quais são os apps para controlar milhas?
 
 Opção | O que se destaca | Preço |
 
@@ -1460,7 +1486,7 @@ Para: do viajante a quem vende emissões | Custo do milheiro calculado sozinho e
 
 * Preços conferidos nos sites de cada empresa em 25/11/2026 (Oktoplus em 17/11/2026). Eles mudam: confira antes de assinar.
 
-### Qual escolher
+### Qual app de milhas escolher?
 
 - Junta pontos só para viajar, com poucas contas: uma planilha ou um app de celular gratuito costuma bastar.
 
@@ -1478,6 +1504,20 @@ A planilha funciona enquanto você lembra de atualizar tudo. Com vários titular
 
 O GO Manager nasceu da operação do fundador, que vende milhas há mais de 3 anos e precisava saber o custo de cada conta antes de responder um cliente. O plano Pessoal é grátis, sem cartão, para 1 titular e até 5 contas. Se ele não for o melhor para o seu caso, qualquer uma das opções acima já é melhor do que não controlar.
 
+### Perguntas frequentes
+
+O que um app de controle de milhas precisa mostrar?
+
+Saldo e validade de cada conta, por titular e por programa; o custo do milheiro de cada conta, recalculado a cada compra, transferência ou bônus; o histórico do que entrou e saiu; e, para quem vende ou emite para clientes, as vendas e o lucro.
+
+Existe app para controlar milhas grátis?
+
+Sim. A planilha é grátis, o Oktoplus tem o plano Basic grátis, o AwardWallet tem a versão Free, o Meu Milheiro tem um plano de R$ 0 e o GO Manager tem o plano Pessoal grátis, para 1 titular e até 5 contas. Preços conferidos em novembro de 2026: confira antes de assinar.
+
+Planilha ou app: qual é melhor para controlar milhas?
+
+A planilha funciona para uma ou duas contas, enquanto você lembra de atualizar tudo. Com vários titulares e programas, um gerenciador refaz o custo médio a cada lançamento. Na dúvida, comece pela planilha e troque quando ela começar a dar trabalho.
+
 ---
 
 # Como trabalhar com milhas: guia sem promessa
@@ -1490,7 +1530,7 @@ O que faz quem trabalha com milhas, as três formas de atuar, quanto tempo e din
 
 Trabalhar com milhas é comprar, transferir, emitir e vender com controle de custo. Veja as três formas de atuar, o que a rotina exige e os riscos antes de começar.
 
-Quem pesquisa "como trabalhar com milhas" encontra muita promessa de dinheiro rápido. Este guia não faz nenhuma. Ele explica o que a pessoa que trabalha com milhas faz no dia a dia, o que essa rotina exige e onde estão os riscos, para você decidir com os pés no chão.
+Quem pesquisa "como trabalhar com milhas" encontra muita promessa de dinheiro rápido. Este guia não faz nenhuma. Ele explica o que a pessoa que trabalha com milhas faz no dia a dia, o que essa rotina exige e onde estão os riscos, para você decidir com os pés no chão. Se você ainda está no primeiro contato com milhas, comece por como começar com milhas.
 
 ### O que é trabalhar com milhas
 
@@ -1506,7 +1546,7 @@ Trabalhar com milhas é transformar pontos e milhas em dinheiro ou em passagens 
 
 Quem pula a segunda parte costuma descobrir tarde que vendeu abaixo do que pagou.
 
-### As três formas de atuar
+### Quais são as formas de trabalhar com milhas?
 
 Forma | O que faz | O que exige |
 
@@ -1518,7 +1558,7 @@ Agência que emite com milhas | Inclui a emissão com milhas no que a agência j
 
 As formas se misturam: muita gente começa vendendo milhas próprias e depois passa a emitir para clientes.
 
-### Quanto tempo e dinheiro a operação exige
+### Quanto tempo e dinheiro é preciso para trabalhar com milhas?
 
 Não existe um número certo, e desconfie de quem promete renda por mês. O que dá para dizer com segurança:
 
@@ -1530,7 +1570,7 @@ Não existe um número certo, e desconfie de quem promete renda por mês. O que 
 
 Comece com um volume que você aguentaria perder sem apertar as contas da casa.
 
-### Os riscos reais
+### Quais são os riscos de trabalhar com milhas?
 
 - Regras do programa: cada programa tem regulamento próprio, e vários limitam ou proíbem a venda de milhas e a emissão para terceiros. Leia o regulamento do programa que você usa antes de começar.
 
@@ -1556,7 +1596,21 @@ Comece com um volume que você aguentaria perder sem apertar as contas da casa.
 
 ### Onde aprender e organizar
 
-Para controlar as contas, o GO Manager calcula o custo do milheiro de cada conta a partir do que você lança, e o plano Pessoal é grátis. Para aprender do começo, com emissão, custo, preço e compra e venda com segurança, o Método Norte, da GO Educação. Pré-venda: R$ 297 até 31/12/2026 (depois, R$ 497). Aulas a partir de 15/01/2027.
+Para controlar as contas, o GO Manager calcula o custo do milheiro de cada conta a partir do que você lança, e o plano Pessoal é grátis. Para aprender do começo, com emissão, custo, preço e compra e venda com segurança, o Método Norte, da GO Educação. Pré-venda: R$ 297 até 31/12/2026 (depois, R$ 497). Aulas a partir de 15/01/2027. Antes de pagar qualquer curso, passe ele pelo checklist do guia curso de milhas vale a pena?
+
+### Perguntas frequentes
+
+Dá para viver de milhas?
+
+Não existe um número certo de renda. O valor do milheiro sobe e desce de semana para semana, e uma operação que dava lucro pode deixar de dar. Desconfie de quem promete renda por mês.
+
+Quanto dinheiro é preciso para começar a trabalhar com milhas?
+
+Não há um valor certo. Milhas compradas são dinheiro parado até você emitir ou vender. Comece com um volume que você aguentaria perder sem apertar as contas da casa.
+
+Os programas de fidelidade permitem trabalhar com milhas?
+
+Cada programa tem regulamento próprio, e vários limitam ou proíbem a venda de milhas e a emissão para terceiros. Movimento fora do padrão pode levar ao bloqueio da conta. Leia o regulamento do programa antes de começar.
 
 ---
 
@@ -1570,7 +1624,7 @@ Como saber se um curso de milhas vale a pena: o que ele precisa ensinar, os sina
 
 Tem curso de milhas bom e tem curso que vende promessa. Veja o que um curso sério ensina, os sinais de alerta e um checklist de 8 itens para usar antes de pagar qualquer um.
 
-Quem pesquisa "curso de milhas" encontra de tudo: aulas sérias sobre emissão e custo, e páginas que prometem renda alta com pouco esforço. Um curso de milhas vale a pena quando ensina algo que você vai usar e é honesto sobre os riscos. Este guia mostra como separar uma coisa da outra antes de pagar. No fim, falamos do nosso curso, o Método Norte, e de como ele se sai no mesmo checklist.
+Quem pesquisa "curso de milhas" encontra de tudo: aulas sérias sobre emissão e custo, e páginas que prometem renda alta com pouco esforço. Um curso de milhas vale a pena quando ensina algo que você vai usar e é honesto sobre os riscos. Este guia mostra como separar uma coisa da outra antes de pagar. No fim, falamos do nosso curso, o Método Norte, e de como ele se sai no mesmo checklist. Se você ainda está no começo, o guia como começar com milhas mostra os primeiros passos, os riscos e o que os programas proíbem.
 
 ### O que um curso de milhas sério ensina
 
@@ -1584,7 +1638,7 @@ Quem pesquisa "curso de milhas" encontra de tudo: aulas sérias sobre emissão e
 
 - Atendimento e organização: como cotar, fechar e controlar contas e vendas.
 
-### Sinais de alerta
+### Quais são os sinais de alerta num curso de milhas?
 
 - Promessa de renda. "Ganhe R$ X por mês" não combina com um mercado em que o preço do milheiro muda toda semana e cada programa tem regras próprias.
 
@@ -1598,7 +1652,7 @@ Quem pesquisa "curso de milhas" encontra de tudo: aulas sérias sobre emissão e
 
 - Pressa artificial: contagem regressiva que reinicia, "últimas vagas" que nunca acabam.
 
-### Checklist antes de pagar
+### O que conferir antes de pagar um curso de milhas?
 
 Pergunta | Onde conferir |
 
@@ -1638,6 +1692,20 @@ O Método Norte é o curso de milhas da GO Educação, da GONORTE. No checklist:
 
 Se ele não for o curso certo para você, use o checklist com qualquer outro antes de pagar.
 
+### Perguntas frequentes
+
+Curso de milhas vale a pena?
+
+Vale quando ensina algo que você vai usar (como os programas funcionam, emissão na prática, custo do milheiro e preço, riscos e atendimento) e é honesto sobre os riscos. Promessa de renda é sinal de alerta.
+
+Como saber se um curso de milhas é confiável?
+
+Confira se o instrutor tem nome e histórico, se a ementa diz o que cada módulo ensina, se o curso fala de riscos e das regras dos programas, se não promete ganho, como funciona a garantia e o que as pessoas dizem da empresa no Reclame Aqui.
+
+Dá para aprender sobre milhas de graça?
+
+O básico, sim: os guias deste blog cobrem como começar, o custo do milheiro, quanto cobrar numa emissão e os golpes mais comuns. Um curso pago vale a pena quando junta tudo numa ordem, com prática, exercícios e alguém para tirar dúvidas.
+
 ---
 
 # Custo médio das milhas: venda, bônus e vencimento
@@ -1650,9 +1718,9 @@ Como o custo médio ponderado das milhas muda depois de uma venda, de uma compra
 
 Vender não muda o custo médio, comprar barato derruba, transferir leva o custo junto e milha vencida encarece o que sobra. Veja cada caso numa conta que vai do começo ao fim.
 
-O custo do milheiro de uma conta é uma média ponderada: o total que você pagou dividido pelo total de milhas, vezes mil. A fórmula é simples. O que confunde é o que acontece com essa média depois de cada movimento. Abaixo, uma mesma conta passa por uma venda, uma compra nova, um vencimento e uma transferência, e você vê o custo mudar (ou não) em cada passo.
+O custo do milheiro de uma conta é uma média ponderada: o total que você pagou dividido pelo total de milhas, vezes mil. A fórmula é simples. O que confunde é o que acontece com essa média depois de cada movimento. Abaixo, uma mesma conta passa por uma venda, uma compra nova, um vencimento e uma transferência, e você vê o custo mudar (ou não) em cada passo. Para fazer a conta com os seus números, use a calculadora de custo do milheiro.
 
-### O ponto de partida
+### Como se calcula o custo médio das milhas?
 
 Uma conta com 80.000 milhas, pelas quais você pagou R$ 1.900,00 no total.
 
@@ -1714,6 +1782,20 @@ Daria para tratar cada lote separado e vender primeiro as milhas mais antigas. N
 
 Na planilha de milhas grátis, a média já vem pronta, mas cada movimento precisa ser lançado à mão. No GO Manager, o gerenciador de milhas da GONORTE, o custo médio de cada conta é recalculado sozinho a cada compra, transferência, bônus e venda que você lança, por titular e por programa.
 
+### Perguntas frequentes
+
+Vender milhas muda o custo médio da conta?
+
+Não. Milhas e dinheiro saem na mesma proporção, e a média das que ficam continua igual. O que muda é o lucro daquela venda: o preço recebido menos o custo das milhas vendidas.
+
+Milhas vencidas mudam o custo médio?
+
+Sim, se o prejuízo ficar na conta: as milhas saem, mas o dinheiro pago por elas não volta, e o custo das que sobram sobe. Também dá para lançar o vencimento como prejuízo à parte, desde que sempre do mesmo jeito.
+
+Milhas transferidas entram com custo zero?
+
+Não. Elas carregam o custo dos pontos de origem, dividido pelo bônus. No exemplo do artigo, R$ 700,00 de pontos viraram 25.000 milhas, a R$ 28,00 o milheiro.
+
 Os valores deste artigo são exemplos para mostrar as contas. Preços de pontos, bônus e regras mudam conforme cada programa e campanha.
 
 ---
@@ -1752,7 +1834,7 @@ preço mínimo para valer mais que vender = (50 × R$ 30,00) + R$ 120,00 = R$ 1.
 
 Emitir só vale mais a pena que vender as milhas quando o preço ao cliente passa desse valor.
 
-### Montando o preço
+### Como montar o preço da passagem com milhas?
 
 Preço ao cliente | Lucro sobre o que você pagou | Ganho sobre vender as milhas |
 
@@ -1766,7 +1848,7 @@ Com R$ 1.900, o cliente economiza R$ 500 em relação à tarifa e você ganha R$
 
 Os valores são de exemplo. O custo do milheiro muda de conta para conta, e o valor de mercado muda de semana para semana. Quem emite para clientes todo dia pode guardar o custo de cada conta e o lucro de cada emissão no GO Manager para agências e agentes.
 
-### Três cuidados
+### Que cuidados tomar ao cobrar uma emissão?
 
 - Confira a tarifa em dinheiro no dia da cotação. Ela muda rápido, e o teto muda junto.
 
@@ -1781,6 +1863,20 @@ O passo a passo da emissão em si, do pedido ao localizador, está em como emiti
 Para a conta da cotação, use a calculadora de preço de passagem com milhas: ela mostra o piso, o preço com a sua margem, a comparação com vender as milhas e a economia do cliente sobre a tarifa.
 
 No GO Manager, o custo do milheiro de cada conta é calculado sozinho a partir do que você lança, e cada venda registrada mostra o lucro. Antes de responder o cliente, você já sabe o piso da conta que vai emitir. O teste do plano Gestor é grátis por 15 dias, sem cartão.
+
+### Perguntas frequentes
+
+Qual é o preço mínimo de uma passagem emitida com milhas?
+
+É o piso: milhas ÷ 1.000 × custo do milheiro, mais as taxas. No exemplo do artigo, 50.000 milhas a R$ 22,00 o milheiro mais R$ 120,00 de taxas dão R$ 1.220,00. Abaixo disso, você paga para trabalhar.
+
+Qual é o preço máximo que dá para cobrar?
+
+A tarifa em dinheiro do mesmo voo, na mesma data e classe, com as mesmas regras de bagagem. Acima dela, o cliente compra direto na companhia.
+
+Quando emitir vale mais do que vender as milhas?
+
+Quando o preço ao cliente passa do valor de mercado das milhas mais as taxas. No exemplo, com o milheiro a R$ 30,00, esse valor é R$ 1.620,00.
 
 Quer aprender isso do zero, com exercícios e aulas ao vivo? O Método Norte é a formação da GO Educação em emissão de passagens com milhas, custo do milheiro e preço de venda. Pré-venda: R$ 297 até 31/12/2026 (depois, R$ 497). Aulas a partir de 15/01/2027.
 
@@ -1800,7 +1896,7 @@ Um balcão de milhas é o lugar onde quem tem milhas sobrando encontra quem quer
 
 Este artigo explica como uma negociação funciona e o que avaliar antes de confiar num balcão. Para o passo a passo de cada lado, veja os guias comprar milhas e vender milhas.
 
-### Como uma negociação acontece
+### Como acontece uma negociação de milhas?
 
 - A oferta. O comprador diz o programa, quantas milhas precisa e quanto paga por milheiro. Em alguns balcões, é o vendedor que anuncia.
 
@@ -1814,7 +1910,7 @@ Este artigo explica como uma negociação funciona e o que avaliar antes de conf
 
 As milhas não mudam de conta: o que se negocia é a emissão. Por isso a passagem fica ligada à conta do vendedor, e problemas nessa conta podem afetar a viagem.
 
-### Grupo aberto ou balcão com regras
+### Qual a diferença entre um grupo aberto e um balcão com regras?
 
 | Grupo aberto | Balcão com regras |
 
@@ -1849,6 +1945,20 @@ Custo | Em geral grátis | Assinatura e/ou taxa |
 O GO Balcão é um balcão de milhas no Telegram, da GONORTE. Quem quer comprar publica a oferta pelo bot; vendedores aceitam ou fazem contraproposta. Todos os membros passam por uma verificação única (documento, selfie, vídeo curto e termo assinado com a conta GOV.BR, conferidos pela equipe). Com intermediação, o PIX é recebido pela GONORTE e repassado ao vendedor depois da emissão. Cada membro tem reputação pública.
 
 Os detalhes, incluindo o que acontece se a emissão for cancelada, estão em segurança no GO Balcão.
+
+### Perguntas frequentes
+
+O que é um balcão de milhas?
+
+É o lugar onde quem tem milhas sobrando encontra quem quer viajar pagando menos. Vai de grupos abertos no Telegram e no WhatsApp a plataformas com verificação de identidade e pagamento intermediado.
+
+As milhas passam para a conta de quem compra?
+
+Não. O que se negocia é a emissão: o vendedor emite a passagem com as milhas da conta dele, em nome dos passageiros do comprador. Por isso a passagem fica ligada à conta do vendedor.
+
+Como saber se um balcão é confiável?
+
+Veja se há empresa com CNPJ e termos publicados, se a identidade é conferida por uma equipe, para onde vai o dinheiro, se existe reputação pública, se as regras de desistência e de cancelamento estão escritas e se há suporte durante a negociação.
 
 Este artigo descreve como funcionam as negociações de milhas entre pessoas e não substitui a leitura dos regulamentos dos programas de fidelidade nem dos termos de cada balcão.
 
@@ -1952,6 +2062,20 @@ O guia golpes com milhas mostra os sinais de alerta mais comuns.
 
 No GO Manager, cada emissão fica registrada no CRM de passagens com cliente, passageiros, fornecedor e lucro, e o custo do milheiro de cada conta é recalculado a cada compra e transferência. No GO Balcão, o Módulo Agentes permite comprar milhas para emitir para vários CPFs, com vendedores de identidade conferida e intermediação opcional.
 
+### Perguntas frequentes
+
+Para quantas pessoas posso emitir passagens com as minhas milhas?
+
+Depende do programa. Nos regulamentos lidos em novembro de 2026: Smiles, até 25 pessoas distintas por ano civil; LATAM Pass, 25 terceiros distintos a cada 12 meses; Azul Fidelidade, lista de beneficiários com limite por categoria e prazo de espera para nomes novos. Confira o regulamento atual.
+
+Como calcular o lucro de uma emissão para cliente?
+
+Lucro = valor cobrado − (milhas ÷ 1.000 × custo do milheiro) − taxas. No exemplo do artigo, R$ 1.400,00 − (40 × R$ 18,00) − R$ 120,00 = R$ 560,00.
+
+Quando é melhor vender a tarifa em dinheiro em vez de emitir com milhas?
+
+Quando o valor que cada milheiro rende naquela passagem, (preço em dinheiro − taxas) ÷ milhas × 1.000, fica abaixo do custo do milheiro da conta. Nesse caso, emitir com milhas dá prejuízo.
+
 Quer aprender isso do zero, com exercícios e aulas ao vivo? O Método Norte é a formação da GO Educação em emissão de passagens com milhas e mercado de milhas. Pré-venda: R$ 297 até 31/12/2026 (depois, R$ 497). Aulas a partir de 15/01/2027.
 
 Cada programa de fidelidade tem o próprio regulamento, e as regras mudam. Leia o regulamento do programa antes de emitir: a responsabilidade pelo uso da conta é do titular.
@@ -1970,7 +2094,7 @@ A validade em cada programa, como descobrir o que vence primeiro e as saídas pa
 
 Milha vencida é dinheiro que some da conta. E vence mais do que parece: as milhas costumam expirar por lote, cada um com a sua data, e o aviso do programa nem sempre chega a tempo. Este guia mostra a validade nos três maiores programas e o que fazer quando o prazo está perto. Ele faz parte do guia de gestão de milhas.
 
-### Quanto tempo valem as milhas
+### Quanto tempo valem as milhas em cada programa?
 
 Programa | Validade | Fonte |
 
@@ -1990,7 +2114,7 @@ Milhas de promoções podem ter prazo diferente. Na dúvida, o extrato do progra
 
 - Anote, por titular, o saldo e a data de cada lote que vence nos próximos 6 meses.
 
-- Junte tudo num lugar só: a planilha de milhas grátis tem uma coluna de vencimento, e o controle de milhas do GO Manager mostra os vencimentos de cada conta.
+- Junte tudo num lugar só: a planilha de milhas grátis tem uma coluna de vencimento, e o controle de milhas do GO Manager mostra os vencimentos de cada conta. Outras opções estão no comparativo de apps para controlar milhas.
 
 ### O que fazer quando as milhas estão para vencer
 
@@ -2010,6 +2134,20 @@ Na LATAM, um voo pago renova a validade de todas as milhas por mais 36 meses. Mu
 
 Transferir pontos do cartão só quando houver uma emissão em vista evita que as milhas comecem a contar o prazo cedo demais. Veja quando a transferência bonificada vale a pena.
 
+### Perguntas frequentes
+
+Quanto tempo valem as milhas da Smiles?
+
+Pelo regulamento (cl. 8.1), 36 meses nas categorias Smiles e Prata, 48 na Ouro e 120 na Diamante e Diamante Magno. Milhas de promoções podem ter prazo diferente: o extrato mostra a data de cada lote.
+
+Como renovar a validade das milhas LATAM Pass?
+
+Na LATAM, cada voo pago renova a validade de todas as milhas por mais 36 meses.
+
+O que fazer com milhas perto de vencer?
+
+Emitir uma passagem, mesmo para uma viagem daqui a meses; emitir para alguém da família, dentro do limite de terceiros do programa; ou renovar a validade, quando o programa permite.
+
 Regras conferidas em 18 de novembro de 2026 nas fontes indicadas. Os programas mudam as regras: confira sempre o regulamento em vigor.
 
 ---
@@ -2025,6 +2163,22 @@ Milheiro, custo médio, transferência bonificada, paridade, CPFs livres, balcã
 Os termos que aparecem em toda conversa sobre milhas, explicados de forma direta: do milheiro ao balcão, passando por bônus, paridade e CPFs.
 
 Quem entra no mundo das milhas descobre rápido que ele tem vocabulário próprio. Este glossário reúne os termos mais usados, em ordem alfabética, com links para os guias que explicam cada um em detalhe. Ele faz parte do guia de gestão de milhas.
+
+Os termos que entram nas contas, em uma linha
+
+Termo | O que é | Como se calcula |
+
+Milheiro | Cada 1.000 milhas ou pontos | Unidade de preço: "R$ 20,00 o milheiro" |
+
+Custo do milheiro | Quanto você pagou por 1.000 milhas | valor pago ÷ milhas recebidas × 1.000 |
+
+Custo médio | O custo do milheiro da conta inteira | tudo o que foi pago ÷ todas as milhas × 1.000 |
+
+Paridade | A proporção da transferência entre programas | 1:1 = 1 ponto vira 1 milha; 2:1 = 2 pontos viram 1 milha |
+
+Bônus de transferência | Milhas a mais numa transferência em promoção | com 100% de bônus, 10.000 pontos viram 20.000 milhas |
+
+Valor de resgate | Quanto cada milheiro economiza numa passagem | comparação com o preço da passagem em dinheiro, sem as taxas |
 
 ### Milheiro
 
@@ -2052,7 +2206,7 @@ Quanto você pagou por cada 1.000 milhas: valor pago ÷ milhas recebidas × 1.00
 
 ### Custo médio
 
-O custo do milheiro de uma conta inteira, quando as milhas vieram de compras diferentes: tudo o que foi pago ÷ todas as milhas recebidas × 1.000. É o número certo para calcular o lucro de uma venda. Exemplos no guia como calcular o custo do milheiro.
+O custo do milheiro de uma conta inteira, quando as milhas vieram de compras diferentes: tudo o que foi pago ÷ todas as milhas recebidas × 1.000. É o número certo para calcular o lucro de uma venda. Exemplos no guia como calcular o custo do milheiro, e o que muda a cada movimento em custo médio das milhas.
 
 ### Emissão
 
@@ -2158,6 +2312,20 @@ Sites e cursos costumam citar um valor médio por programa. Esse número serve d
 
 Para ter o custo de cada conta sempre atualizado, use a planilha de milhas grátis ou o controle de milhas do GO Manager.
 
+### Perguntas frequentes
+
+Quanto vale uma milha em reais?
+
+Depende do que você mede: o custo (quanto você pagou), o valor de resgate (quanto ela economiza numa passagem) e o preço de venda (quanto alguém paga). Os três são medidos por milheiro, e não existe tabela oficial de preço de venda.
+
+Como calcular o valor de resgate de uma milha?
+
+Valor de resgate = (preço em dinheiro − taxas da emissão) ÷ milhas × 1.000. Uma passagem de R$ 1.250,00 ou 40.000 milhas mais R$ 50,00 de taxas dá R$ 30,00 por milheiro.
+
+Quando vale a pena emitir com milhas?
+
+Quando o valor de resgate é maior que o custo das suas milhas. Se for menor, costuma fazer mais sentido pagar em dinheiro e guardar as milhas para uma emissão melhor, de olho no vencimento.
+
 Os valores deste artigo são exemplos para mostrar as contas, não preços de mercado. Confira sempre o regulamento do seu programa de fidelidade.
 
 ---
@@ -2174,7 +2342,7 @@ A fórmula, o custo médio quando as milhas vêm de lugares diferentes e como us
 
 O custo do milheiro é quanto você pagou, em média, por cada mil milhas ou pontos de uma conta. É o número que separa uma boa compra de pontos de um prejuízo disfarçado, e é a base para saber se uma venda de milhas deu lucro de verdade.
 
-### A fórmula
+### Qual é a fórmula do custo do milheiro?
 
 Divida o total que você pagou pela quantidade de pontos ou milhas que recebeu e multiplique por mil:
 
@@ -2186,7 +2354,7 @@ Exemplo ilustrativo: você comprou 20.000 pontos por R$ 700,00.
 
 R$ 700,00 ÷ 20.000 × 1.000 = R$ 35,00 por milheiro
 
-### Quando entra um bônus de transferência
+### Como fica o custo com bônus de transferência?
 
 Se você transfere esses 20.000 pontos para um programa aéreo com 80% de bônus, recebe 36.000 milhas. O dinheiro gasto continua o mesmo, mas agora ele está dividido por mais milhas, então o custo cai:
 
@@ -2208,13 +2376,13 @@ Total | 80.000 | R$ 23,75 | R$ 1.900,00 |
 
 R$ 1.900,00 ÷ 80.000 × 1.000 = R$ 23,75 por milheiro
 
-Repare que a média não é simplesmente (20 + 30) ÷ 2 = 25: ela pesa mais a origem que trouxe mais milhas. A planilha de milhas grátis já traz essa conta de custo médio pronta, por programa.
+Repare que a média não é simplesmente (20 + 30) ÷ 2 = 25: ela pesa mais a origem que trouxe mais milhas. A planilha de milhas grátis já traz essa conta de custo médio pronta, por programa. O que acontece com essa média depois de uma venda, de uma compra nova ou de milhas que vencem está em custo médio das milhas.
 
 ### E os pontos que vieram do cartão?
 
 Pontos ganhos no cartão de crédito não têm um preço tão claro. Uma forma comum é considerar o que você pagou para tê-los, como a anuidade ou um clube de pontos. O importante é escolher um critério e mantê-lo, para que os números da sua operação continuem comparáveis ao longo do tempo.
 
-### Do custo ao lucro de uma venda
+### Como calcular o lucro de uma venda de milhas?
 
 Com o custo do milheiro em mãos, o lucro de uma venda fica simples. Exemplo ilustrativo: vender 50.000 milhas a R$ 25,00 o milheiro, numa conta com custo de R$ 19,44.
 
@@ -2229,6 +2397,20 @@ Se o custo da conta estivesse em R$ 26,00, a mesma venda daria prejuízo. Por is
 ### Deixe o sistema fazer a conta
 
 Em planilha, cada compra, transferência e bônus exige refazer as contas. No GO Manager, o custo do milheiro é recalculado sozinho a cada movimento lançado, por titular e por programa, e usado para mostrar o lucro de cada venda.
+
+### Perguntas frequentes
+
+Como calcular o custo do milheiro?
+
+Divida o valor pago pela quantidade de pontos ou milhas recebidos e multiplique por 1.000. Exemplo: 20.000 pontos comprados por R$ 700,00 custam R$ 35,00 por milheiro.
+
+O bônus de transferência baixa o custo do milheiro?
+
+Sim. O dinheiro gasto é o mesmo, mas fica dividido por mais milhas. Os mesmos 20.000 pontos transferidos com 80% de bônus viram 36.000 milhas, e o custo cai de R$ 35,00 para R$ 19,44 por milheiro.
+
+Como calcular o custo dos pontos do cartão de crédito?
+
+Uma forma comum é considerar o que você pagou para ter os pontos, como a anuidade ou um clube de pontos. O importante é escolher um critério e mantê-lo, para que os números continuem comparáveis ao longo do tempo.
 
 Quer aprender isso do zero, com exercícios e aulas ao vivo? O Método Norte é a formação da GO Educação em custo do milheiro, preço de venda e emissão de passagens com milhas. Pré-venda: R$ 297 até 31/12/2026 (depois, R$ 497). Aulas a partir de 15/01/2027.
 
@@ -2248,7 +2430,7 @@ Uma conta rápida para saber quanto o bônus reduz o custo do milheiro, uma tabe
 
 Transferir pontos de um programa de banco para um programa aéreo durante uma promoção com bônus é uma das formas mais usadas de baixar o custo das milhas. Mas nem todo bônus compensa: depende de quanto os pontos custaram e do que você vai fazer com as milhas depois.
 
-### A conta do novo custo
+### Como calcular o novo custo do milheiro na transferência?
 
 Numa transferência na proporção de 1 para 1, o custo do milheiro de destino é o custo de origem dividido por (1 + bônus):
 
@@ -2276,7 +2458,7 @@ Bônus | Milhas para cada 10.000 pontos | Novo custo do milheiro |
 
 100% | 20.000 | R$ 17,50 |
 
-### Antes de transferir, confira
+### O que conferir antes de transferir pontos?
 
 - O destino das milhas. Se a ideia é vender, compare o novo custo com o preço que você consegue receber pelo milheiro daquele programa (a planilha de milhas ajuda a acompanhar o custo de cada conta). Se é para viajar, compare com o preço da passagem em dinheiro.
 
@@ -2292,11 +2474,25 @@ Uma promoção de bônus alto sobre pontos caros pode render um custo final pior
 
 O GO Manager tem um simulador de transferências: você informa os pontos, o custo e o bônus, e vê quantas milhas recebe e qual será o novo custo do milheiro antes de transferir. Depois de lançada, a transferência já atualiza o custo da conta de destino.
 
+### Perguntas frequentes
+
+Como calcular o custo do milheiro depois de uma transferência bonificada?
+
+Numa transferência de 1 para 1, novo custo = custo de origem ÷ (1 + bônus). Pontos de R$ 35,00 o milheiro transferidos com 80% de bônus ficam em R$ 19,44.
+
+Bônus maior é sempre melhor?
+
+Não. Um bônus alto sobre pontos caros pode render um custo final pior do que um bônus menor sobre pontos baratos. O que importa é o custo que sobra no fim da conta.
+
+Dá para desfazer uma transferência de pontos?
+
+Normalmente não: depois de enviados, os pontos não retornam para o programa de origem. Por isso vale simular antes e conferir as regras da promoção.
+
 Os valores deste artigo são exemplos ilustrativos. Bônus, proporções e regras variam conforme cada programa e campanha; confira sempre o regulamento da promoção.
 
 ---
 
-# Comprar milhas em grupos de WhatsApp e Telegram: riscos
+# Comprar milhas em grupos de WhatsApp: riscos
 
 Endereço: https://gonorte.com.br/blog/como-comprar-milhas-com-seguranca/
 
@@ -2308,13 +2504,13 @@ Em grupos abertos, qualquer pessoa pode se apresentar como vendedor. Veja onde e
 
 Muita gente compra milhas em grupos de WhatsApp e Telegram, direto com quem anuncia. Pode deixar uma viagem bem mais barata. Mas, como o dinheiro e a passagem passam por pessoas que muitas vezes não se conhecem, vale entender onde estão os riscos antes de pagar. O guia completo, com o que você recebe e quanto custa, está em comprar milhas.
 
-### Como funciona, na prática
+### Como funciona a compra de milhas em grupos?
 
 Os programas de fidelidade não permitem transferir milhas entre contas de terceiros. Por isso, quando você "compra milhas", quem vende emite a passagem com as milhas da conta dele, em nome dos passageiros que você informar. Você paga pelo milheiro combinado e recebe a passagem emitida.
 
 Isso significa que os dados dos passageiros precisam estar exatamente iguais aos documentos, e que você depende de o vendedor emitir o que foi combinado.
 
-### Onde estão os riscos
+### Quais são os riscos de comprar milhas em grupos?
 
 - Pagamento direto a desconhecidos. Em negociações informais, você paga antes e só depois descobre se a emissão vai acontecer.
 
@@ -2324,7 +2520,7 @@ Isso significa que os dados dos passageiros precisam estar exatamente iguais aos
 
 - Regras pouco claras. O que acontece se o voo mudar, se você desistir ou se a emissão atrasar?
 
-### Checklist antes de pagar
+### O que conferir antes de pagar pelas milhas?
 
 - Quem vende tem a identidade verificada? Documento e selfie conferidos por alguém além de você.
 
@@ -2336,7 +2532,7 @@ Isso significa que os dados dos passageiros precisam estar exatamente iguais aos
 
 - Os dados dos passageiros estão corretos? Nome completo e documento, como no documento oficial.
 
-### Como o GO Balcão faz
+### Como o GO Balcão reduz esses riscos
 
 O GO Balcão foi criado para resolver esses pontos:
 
@@ -2351,6 +2547,20 @@ O GO Balcão foi criado para resolver esses pontos:
 Veja em detalhes como funciona a segurança no GO Balcão.
 
 Está começando com milhas? Veja por onde começar, com as regras dos programas e os riscos.
+
+### Perguntas frequentes
+
+É seguro comprar milhas em grupos de WhatsApp e Telegram?
+
+O risco está em pagar antes a desconhecidos, sem identidade confirmada, sem reputação pública e sem regras escritas. Ele cai quando a identidade do vendedor é conferida, o pagamento é intermediado até a emissão e há histórico de negociações concluídas.
+
+As milhas compradas vão para a minha conta?
+
+Não. Os programas não permitem transferir milhas entre contas de terceiros. Quem vende emite a passagem com as milhas da conta dele, em nome dos passageiros que você informar.
+
+O que conferir antes de pagar por milhas?
+
+Se a identidade do vendedor foi verificada, se o pagamento é intermediado, se existe reputação pública, se as regras de cancelamento estão escritas e se os dados dos passageiros estão iguais aos documentos.
 
 Quer aprender isso do zero, com exercícios e aulas ao vivo? O Método Norte é a formação da GO Educação em compra e venda de milhas com segurança e emissão de passagens. Pré-venda: R$ 297 até 31/12/2026 (depois, R$ 497). Aulas a partir de 15/01/2027.
 

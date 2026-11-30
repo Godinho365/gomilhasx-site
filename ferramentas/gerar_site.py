@@ -275,6 +275,12 @@ CTAS = {"{{cta_b2b}}": ler(FONTES / "cta-final-b2b.html").strip(), "{{cta_b2c}}"
 JSONLD_ARQ = {f.stem.removeprefix("jsonld-"): ler(f) for f in sorted(FONTES.glob("jsonld-*.json"))}
 
 
+def trilha(itens: list[tuple[str, str]]) -> str:
+    """Trilha de navegação visível, com os mesmos itens do BreadcrumbList: [(nome, caminho), ...]; o último é a página atual."""
+    partes = [f'<a href="{c}">{html.escape(n)}</a>' for n, c in itens[:-1]] + [f'<span aria-current="page">{html.escape(itens[-1][0])}</span>']
+    return '<nav class="trilha" aria-label="Trilha de navegação">' + '<span class="sep" aria-hidden="true">›</span>'.join(partes) + "</nav>"
+
+
 def faq_da_pagina(conteudo: str) -> dict:
     """FAQPage montado com as perguntas que aparecem na própria página (<details><summary>pergunta</summary><p>resposta</p>)."""
     itens = []
@@ -341,6 +347,10 @@ def montar(meta: dict[str, str], conteudo: str, extra_jsonld: list[dict] | None 
         ld.append({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Início", "item": SITE + "/"},
             {"@type": "ListItem", "position": 2, "name": meta.get("migalha", meta["titulo"].split(" | ")[0]), "item": SITE + caminho}]})
+    # trilha visível no topo das páginas com page-hero (os artigos montam a deles)
+    if indexavel and caminho != "/" and '<section class="page-hero"' in conteudo:
+        nome = meta.get("migalha", meta["titulo"].split(" | ")[0])
+        conteudo = re.sub(r'(<section class="page-hero"[^>]*>\s*<div class="wrap center">)', lambda m: m.group(1) + trilha([("Início", "/"), (nome, caminho)]), conteudo, count=1)
     conteudo = imagens_responsivas(conteudo)
     imagem = meta.get("imagem", "/og-image.png?v=5")
     valores = {
@@ -398,6 +408,16 @@ LEIA = {
     "balcao": ("https://balcao.gonorte.com.br/", "GO Balcão", "Compre e venda milhas com quem tem identidade conferida e PIX intermediado."),
     "educacao": ("https://educacao.gonorte.com.br/cursos/metodo-norte/", "Método Norte, da GO Educação", "Formação em emissão com milhas, custo, preço e compra e venda com segurança."),
 }
+
+
+def cta_do_post(p: dict) -> str:
+    """Chamada final do artigo: metadado "cta:" (b2b, b2c ou iniciante) escolhe a jornada; sem ele, as duas portas."""
+    qual = p.get("cta", "").strip()
+    if not qual:
+        return CTA
+    if "{{cta_" + qual + "}}" not in CTAS:
+        raise SystemExit(f"blog/{p['slug']}: cta desconhecido: {qual} (use b2b, b2c ou iniciante)")
+    return CTAS["{{cta_" + qual + "}}"]
 
 
 def leia_tambem(slug: str, itens: str) -> str:
@@ -572,7 +592,7 @@ def principal() -> None:
             cartao_post(p).replace('class="post-card', f'data-cat="{html.escape(p["categoria"])}" class="post-card') for p in posts[1:])
         cartoes = cartoes.replace('<a class="post-card destaque', f'<a data-cat="{html.escape(posts[0]["categoria"])}" class="post-card destaque', 1)
         corpo = f'''<section class="page-hero" aria-labelledby="titulo">
-  <div class="wrap center"><span class="kicker">Blog</span><h1 id="titulo" data-split="100">Blog e artigos</h1>
+  <div class="wrap center"><span class="kicker">Blog</span><h1 id="titulo" data-split="100">Blog de milhas: guias de custo, compra e venda</h1>
   <p class="lead-p gx-reveal">Guias práticos sobre milhas, custo do milheiro, transferências e negociação com segurança.</p></div>
 </section>
 <section class="sec" style="padding-top:24px" aria-label="Artigos">
@@ -610,7 +630,7 @@ def principal() -> None:
         relacionados = "\n".join(cartao_post(q) for q in outros)
         corpo = f'''<article class="post">
   <div class="post-head wrap">
-    <a class="post-back" href="/blog/"><svg style="transform:rotate(180deg)"><use href="#i-arrow"/></svg>Blog</a>
+    {trilha([("Início", "/"), ("Blog", "/blog/"), (p["titulo_curto"], f"/blog/{p['slug']}/")])}
     <span class="pc-meta"><b>{html.escape(p["categoria"])}</b> · <time datetime="{p["data"]}">{data_br(p["data"])}</time> · {p["leitura"]} min de leitura</span>
     <h1 data-split="80">{html.escape(p["titulo_curto"])}</h1>
     <p class="lead-p">{html.escape(p["resumo"])}</p>
@@ -624,7 +644,7 @@ def principal() -> None:
 <section class="sec off" aria-labelledby="mais-titulo">
   <div class="wrap"><h2 id="mais-titulo" class="h2" data-split>Continue lendo</h2><div class="post-grid tres">{relacionados}</div></div>
 </section>
-{CTA}'''
+{cta_do_post(p)}'''
         artigo = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["titulo_curto"], "description": p["resumo"],
                   "datePublished": data_iso(p["data"]), "dateModified": data_iso(p["modificado"]), "inLanguage": "pt-BR",
                   "image": SITE + p["imagem"], "mainEntityOfPage": f"{SITE}/blog/{p['slug']}/",
