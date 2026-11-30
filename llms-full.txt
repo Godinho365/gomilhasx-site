@@ -326,7 +326,7 @@ Golpe em milhas costuma ter duas causas: o dinheiro vai antes da passagem e ning
 
 8. Assinatura sem armadilha Planos pagos pelo Mercado Pago, sem renovação automática e com 7 dias para desistir da assinatura.
 
-Conhecer o GO Balcão
+Negociar no GO Balcão
 
 ### Nos seus dados, no GO Manager
 
@@ -554,7 +554,7 @@ Administre as contas dos clientes e fornecedores, registre cada emissão com o l
 
 Testar o plano Gestor grátis
 
-Conhecer o GO Balcão
+Comprar milhas no GO Balcão
 
 ### O plano Gestor do GO Manager
 
@@ -828,7 +828,7 @@ Ler o guia: quanto vale uma milha em reais
 
 Endereço: https://gonorte.com.br/calculadora-preco-passagem-milhas/
 
-Calcule o preço de uma passagem emitida com milhas: custo da emissão, preço com a sua margem, lucro e se vale mais emitir ou vender as milhas. Grátis, sem cadastro.
+Calcule o preço de uma passagem emitida com milhas: custo da emissão, preço com a sua margem, lucro e se vale mais emitir ou vender as milhas. Grátis.
 
 Ferramenta grátis
 
@@ -1712,7 +1712,7 @@ O básico, sim: os guias deste blog cobrem como começar, o custo do milheiro, q
 
 Endereço: https://gonorte.com.br/blog/custo-medio-das-milhas/
 
-Como o custo médio ponderado das milhas muda depois de uma venda, de uma compra nova, de uma transferência e de milhas que vencem, com uma conta do começo ao fim.
+Como o custo médio das milhas muda depois de uma venda, de uma compra nova, de uma transferência e de milhas que vencem, com uma conta do começo ao fim.
 
 ## Custo médio das milhas: o que muda a cada venda, bônus e vencimento
 
@@ -2676,7 +2676,7 @@ A entrada no balcão exige conferência de identidade: documento (frente e verso
 
 Com intermediação, o comprador paga ao balcão por PIX e o vendedor recebe depois da emissão: quando o comprador confirma ou em até 3 dias, se não houver reclamação. Obrigatória no Viajante, opcional no Agentes e no Milheiro.
 
-Acessar o Balcão
+Comprar e vender no GO Balcão
 
 Ver os planos
 
@@ -2782,7 +2782,7 @@ A partir de R$ 9,90 /mês · sem cobrança automática · + R$ 0,75 por milheiro
 
 - Mensal, anual (economize 17%) ou vitalício; ativação direto no Telegram
 
-Acessar o Balcão Ver os planos
+Começar no GO Balcão Ver os planos
 
 [GO Educação]Método Norte, a formação da GO Educação em emissão de passagens com milhas e mercado de milhas. Pré-venda: R$ 297 até 31/12/2026 (depois, R$ 497). Aulas a partir de 15/01/2027. Ver a formação
 
