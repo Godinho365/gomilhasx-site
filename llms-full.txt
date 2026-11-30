@@ -376,7 +376,7 @@ Cada programa de fidelidade tem o próprio regulamento. Leia o regulamento do pr
 
 Algo estranho? Fale com o suporte
 
-Use Reportar problema no bot do GO Balcão ou fale com a gente pelo contato.
+Use Reportar problema no bot do GO Balcão ou fale com a gente pelo contato. Outras respostas estão nas perguntas frequentes.
 
 ---
 
@@ -2814,7 +2814,7 @@ Criei a GONORTE para levar a quem vive o mercado de milhas números confiáveis 
 
 A GONORTE desenvolve tecnologia para o mercado de viagens: pessoas que acumulam pontos e viajam, agentes e agências que emitem passagens para clientes e milheiros que vendem milhas.
 
-Cada produto resolve uma parte do dia a dia: o GO Manager organiza a operação, o GO Balcão conecta quem compra e quem vende, e a GO Educação ensina o ofício. Produto novo só aparece aqui quando estiver no ar.
+Cada produto resolve uma parte do dia a dia: o GO Manager organiza a operação, o GO Balcão conecta quem compra e quem vende, e a GO Educação ensina o ofício. Produto novo só aparece aqui quando estiver no ar. Conheça a história e o fundador da GONORTE.
 
 Conexões criptografadas, senhas guardadas com hash e dados tratados conforme a LGPD. Política de Privacidade · Termos de Serviço · CNPJ 70.001.231/0001-03.
 
@@ -3076,7 +3076,7 @@ Contato
 
 ## Contato da GONORTE: WhatsApp, Telegram e Instagram
 
-Dúvidas sobre os produtos, planos ou parcerias: escreva aqui e a mensagem abre pronta no WhatsApp, ou chame no canal que preferir.
+Dúvidas sobre os produtos, planos ou parcerias: escreva aqui e a mensagem abre pronta no WhatsApp, ou chame no canal que preferir. Muitas respostas já estão nas dúvidas sobre o GO Manager e o GO Balcão.
 
 WhatsApp (21) 99493-4776
 
