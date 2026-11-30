@@ -4,7 +4,7 @@
 
 Texto completo das páginas e artigos de https://gonorte.com.br/ (índice em https://gonorte.com.br/llms.txt).
 
-# Recursos da gestão e do balcão de milhas
+# Recursos do GO Manager e do GO Balcão
 
 Endereço: https://gonorte.com.br/recursos/
 
@@ -126,7 +126,7 @@ Planos
 
 Comece grátis no Manager e escolha no Balcão o módulo do seu objetivo. Cada produto tem a própria assinatura.
 
-Ver os recursos Dúvidas
+Testar o Gestor grátis por 15 dias Comparar os planos
 
 Manager: 15 dias de teste, sem cartão · Balcão: sem cobrança automática e 7 dias para desistir
 
@@ -184,6 +184,8 @@ cobrado por mês
 
 Começar teste grátis
 
+Para quem trabalha com milhas
+
 #### Gestor
 
 Para quem gerencia contas de terceiros e vende emissões
@@ -206,7 +208,7 @@ cobrado por mês
 
 - Página do titular
 
-Começar teste grátis
+Testar o Gestor grátis
 
 15 dias de teste com os recursos do Gestor, sem cartão de crédito
 
@@ -542,7 +544,7 @@ Para agências e agentes: clientes, fornecedores, lucro por emissão e equipe co
 
 Para agências e agentes
 
-## Emita com milhas, controle o lucro e organize a equipe
+## Sistema de milhas para agências e agentes de viagem
 
 Administre as contas dos clientes e fornecedores, registre cada emissão com o lucro e dê acesso à equipe no GO Manager. Compre milhas para vários CPFs no GO Balcão, com o CNPJ conferido no seu perfil.
 
@@ -626,7 +628,7 @@ Os programas não permitem transferir milhas entre contas de pessoas diferentes:
 
 ---
 
-# Como começar a trabalhar com milhas
+# Como começar com milhas: primeiros passos
 
 Endereço: https://gonorte.com.br/comecar-com-milhas/
 
@@ -634,7 +636,7 @@ Quer renda extra com milhas ou viajar pagando menos? Veja como funciona, o que o
 
 Para quem está começando
 
-## Como começar a trabalhar com milhas
+## Como começar com milhas
 
 Quer uma renda extra com milhas? Quer viajar pagando menos com os seus pontos? Veja como funciona, quanto custa, o que os programas proíbem e quais são os riscos, antes de gastar o primeiro real.
 
@@ -657,6 +659,8 @@ Milhas e pontos não passam de uma conta para outra. Quem "trabalha com milhas" 
 - Vender milhas. Na prática, você emite com as suas milhas para o passageiro indicado por um comprador e recebe um valor por milheiro (cada 1.000 milhas). Veja como a venda funciona.
 
 - Comprar milhas para emitir. Você compra de quem tem milhas para emitir passagens para os seus clientes. Veja como a compra funciona.
+
+A rotina de quem faz disso uma atividade, com tempo, dinheiro e riscos, está no guia como trabalhar com milhas.
 
 Se você só quer viajar com os seus próprios pontos, nada disso é necessário: basta organizar o que já tem e usar bem as transferências.
 
@@ -812,7 +816,7 @@ Ler o guia: quanto vale uma milha em reais
 
 ---
 
-# Calculadora: quanto cobrar por passagem com milhas
+# Calculadora de preço de passagem com milhas
 
 Endereço: https://gonorte.com.br/calculadora-preco-passagem-milhas/
 
@@ -820,7 +824,7 @@ Calcule o preço de uma passagem emitida com milhas: custo da emissão, preço c
 
 Ferramenta grátis
 
-## Quanto cobrar por uma passagem emitida com milhas
+## Calculadora de preço de passagem com milhas
 
 Informe as milhas da emissão, o seu custo do milheiro e as taxas. A calculadora mostra quanto a emissão custa para você, o preço com a sua margem e o lucro. Nada é enviado: o cálculo acontece no seu navegador.
 
@@ -1724,7 +1728,7 @@ Como montar o preço de uma emissão com milhas: custo do milheiro, taxas, o val
 
 O preço certo fica entre dois limites: o que a emissão custa para você e o que o cliente pagaria em dinheiro. Veja como calcular os dois e o custo que quase ninguém conta.
 
-Quem emite com milhas para clientes costuma errar o preço de dois jeitos: cobra pouco porque olha só o que pagou nas milhas, ou cobra muito e perde a venda para a tarifa em dinheiro. O preço certo fica entre dois limites, e dá para calcular os dois antes de responder o cliente.
+Quem emite com milhas para clientes costuma errar o preço de dois jeitos: cobra pouco porque olha só o que pagou nas milhas, ou cobra muito e perde a venda para a tarifa em dinheiro. O preço certo fica entre dois limites, e dá para calcular os dois antes de responder o cliente, à mão ou na calculadora de preço de passagem com milhas.
 
 ### O piso: quanto a emissão custa para você
 
@@ -1760,7 +1764,7 @@ R$ 2.200 | R$ 980 | R$ 580 |
 
 Com R$ 1.900, o cliente economiza R$ 500 em relação à tarifa e você ganha R$ 280 a mais do que ganharia vendendo as milhas. É um preço fácil de defender: o cliente vê a economia, e você sabe exatamente quanto ganhou.
 
-Os valores são de exemplo. O custo do milheiro muda de conta para conta, e o valor de mercado muda de semana para semana.
+Os valores são de exemplo. O custo do milheiro muda de conta para conta, e o valor de mercado muda de semana para semana. Quem emite para clientes todo dia pode guardar o custo de cada conta e o lucro de cada emissão no GO Manager para agências e agentes.
 
 ### Três cuidados
 
@@ -1782,7 +1786,7 @@ Quer aprender isso do zero, com exercícios e aulas ao vivo? O Método Norte é 
 
 ---
 
-# Como funciona um balcão de milhas e como avaliar
+# Negociação de milhas: como funciona e como avaliar
 
 Endereço: https://gonorte.com.br/blog/como-funciona-um-balcao-de-milhas/
 
@@ -1862,7 +1866,7 @@ Da cotação ao localizador: os passos de uma emissão com milhas para cliente, 
 
 Emitir passagens com milhas para clientes é o trabalho do dia a dia de muitos agentes de viagem. A conta parece simples: o cliente paga em dinheiro, o agente emite com milhas e fica com a diferença. Na prática, cada emissão tem regras do programa, prazos e números que precisam fechar.
 
-Este guia mostra os passos de uma emissão para cliente, do pedido ao localizador, e o que registrar para saber o lucro de verdade.
+Este guia mostra os passos de uma emissão para cliente, do pedido ao localizador, e o que registrar para saber o lucro de verdade. Se você emite com equipe ou para muitos clientes, veja também o sistema de milhas para agências e agentes.
 
 ### 1. Pegue os dados certos do pedido
 
@@ -2354,7 +2358,7 @@ Este artigo explica como funcionam as negociações de milhas entre pessoas e n�
 
 ---
 
-# Gestão de milhas, custo do milheiro e balcão
+# Sistema de gestão de milhas e compra e venda
 
 Endereço: https://gonorte.com.br/
 
@@ -2362,11 +2366,11 @@ Custo do milheiro e lucro de cada titular no GO Manager, compra e venda de milha
 
 [Praia em Fernando de Noronha com o Morro Dois Irmãos ao fundo]
 
-## Saiba quanto suas milhas custam, quanto rendem e com quem negociar.
+## Gestão de milhas: saiba quanto suas milhas custam e quanto rendem.
 
 O GO Manager calcula o custo do milheiro e o lucro de cada titular. O GO Balcão reúne quem compra e quem vende milhas, com identidade conferida e a opção de PIX intermediado até a emissão. E a GO Educação ensina a emitir passagens com milhas no curso Método Norte.
 
-Trabalho com milhas Agentes, agências, emissores e milheiros: custo de cada CPF, lucro de cada emissão, equipe e compra e venda no balcão. Ver para profissionais Sou milheiro
+Trabalho com milhas Agentes, agências, emissores e milheiros: custo de cada CPF, lucro de cada emissão, equipe e compra e venda no balcão. Testar o Gestor grátis por 15 dias Ver para agências Sou milheiro
 
 Estou começando Quer uma renda extra com milhas ou viajar pagando menos? Veja como funciona, quanto custa e quais são os riscos. Ver por onde começar
 

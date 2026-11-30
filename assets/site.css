@@ -63,7 +63,7 @@ header .bar { position: relative; max-width: 760px; margin: 0 auto; display: fle
 .wm .x { color: #A47520; font-weight: 900; } /* dourado mais fechado no texto do logo: contraste 4,1 no branco (o --gold dá 2,2) */
 @media (max-width: 380px) { .wm { font-size: 19px; } .brand img.mark { width: 28px; height: 28px; } }
 .nav { display: none; gap: 2px; font-size: 14px; font-weight: 500; }
-.nav a { padding: 8px 12px; border-radius: 999px; color: var(--muted); text-decoration: none; transition: color .2s, background .2s; }
+.nav a { white-space: nowrap; padding: 8px 12px; border-radius: 999px; color: var(--muted); text-decoration: none; transition: color .2s, background .2s; }
 .nav a:hover { color: var(--text); }
 .nav a.on { color: var(--text); background: var(--off); }
 @media (min-width: 900px) { .nav { display: flex; } }

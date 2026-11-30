@@ -15,7 +15,7 @@
 
 ## Páginas dos produtos
 
-- [Recursos da gestão e do balcão de milhas](https://gonorte.com.br/recursos/): Carteira por CPF, custo do milheiro, lucro por venda, CRM e equipe no GO Manager; ofertas de membros com identidade conferida e PIX intermediado no GO Balcão.
+- [Recursos do GO Manager e do GO Balcão](https://gonorte.com.br/recursos/): Carteira por CPF, custo do milheiro, lucro por venda, CRM e equipe no GO Manager; ofertas de membros com identidade conferida e PIX intermediado no GO Balcão.
 - [Planos e preços do GO Manager e do GO Balcão](https://gonorte.com.br/planos/): Planos do GO Manager (Pessoal grátis, PRO e Gestor) e do GO Balcão (módulos Viajante, Agentes e Milheiro), com preços mensais, anuais e vitalícios.
 - [Como o GO Balcão protege a compra de milhas](https://gonorte.com.br/seguranca/): Como o GO Balcão reduz o risco na negociação de milhas: identidade conferida, PIX intermediado até a emissão, reputação pública e LGPD.
 - [GO Manager no Claude: sua carteira de milhas](https://gonorte.com.br/claude/): Conecte o GO Manager ao Claude e pergunte sobre saldos, custo do milheiro, vendas, CRM Milhas e ofertas do GO Balcão. Cada pessoa entra com a própria conta.
@@ -25,13 +25,13 @@
 - [Milhas para viajantes: organize e compre milhas](https://gonorte.com.br/para-viajantes/): Para quem viaja com milhas: controle os pontos da família de graça no GO Manager e compre no GO Balcão de quem tem identidade conferida, com PIX intermediado.
 - [Sistema para milheiros: custo e venda de milhas](https://gonorte.com.br/para-milheiros/): Para quem compra e vende milhas: custo médio e CPFs livres de cada titular no GO Manager, e venda com contrapropostas e alertas por programa no GO Balcão.
 - [Sistema de milhas para agências de viagens](https://gonorte.com.br/para-agencias/): Para agências e agentes: clientes, fornecedores, lucro por emissão e equipe com permissões no GO Manager; compra de milhas com CNPJ conferido no GO Balcão.
-- [Como começar a trabalhar com milhas](https://gonorte.com.br/comecar-com-milhas/): Quer renda extra com milhas ou viajar pagando menos? Veja como funciona, o que os programas proíbem, os riscos e os primeiros passos, sem promessa.
+- [Como começar com milhas: primeiros passos](https://gonorte.com.br/comecar-com-milhas/): Quer renda extra com milhas ou viajar pagando menos? Veja como funciona, o que os programas proíbem, os riscos e os primeiros passos, sem promessa.
 
 ## Ferramentas grátis (sem cadastro)
 
 - [Calculadora de custo do milheiro grátis](https://gonorte.com.br/calculadora-custo-do-milheiro/): Calcule o custo do milheiro de uma compra de pontos ou milhas, com bônus de transferência, e veja o lucro se vender. Grátis, sem cadastro.
 - [Calculadora de valor da milha em reais, grátis](https://gonorte.com.br/calculadora-valor-da-milha/): Descubra quanto cada milheiro rende numa passagem, compare com o custo das suas milhas e com o preço de venda, e saiba se vale emitir com milhas.
-- [Calculadora: quanto cobrar por passagem com milhas](https://gonorte.com.br/calculadora-preco-passagem-milhas/): Calcule o preço de uma passagem emitida com milhas: custo da emissão, preço com a sua margem, lucro e se vale mais emitir ou vender as milhas. Grátis, sem cadastro.
+- [Calculadora de preço de passagem com milhas](https://gonorte.com.br/calculadora-preco-passagem-milhas/): Calcule o preço de uma passagem emitida com milhas: custo da emissão, preço com a sua margem, lucro e se vale mais emitir ou vender as milhas. Grátis, sem cadastro.
 - [Simulador de transferência bonificada grátis](https://gonorte.com.br/simulador-transferencia-bonificada/): Simule a transferência bonificada de pontos (Livelo, Esfera etc.) para LATAM Pass, Smiles ou Azul: milhas recebidas, novo custo do milheiro e lucro se vender.
 - [Planilha de controle de milhas grátis (Excel)](https://gonorte.com.br/planilha-de-milhas/): Baixe grátis a planilha de milhas da GONORTE: saldos por titular e programa, custo do milheiro, transferências com bônus e lucro das vendas.
 
@@ -51,7 +51,7 @@
 - [Curso de milhas vale a pena? O que conferir](https://gonorte.com.br/blog/curso-de-milhas-vale-a-pena/): Como saber se um curso de milhas vale a pena: o que ele precisa ensinar, os sinais de alerta e um checklist de 8 itens para conferir antes de pagar.
 - [Custo médio das milhas: venda, bônus e vencimento](https://gonorte.com.br/blog/custo-medio-das-milhas/): Como o custo médio ponderado das milhas muda depois de uma venda, de uma compra nova, de uma transferência e de milhas que vencem, com uma conta do começo ao fim.
 - [Quanto cobrar por uma passagem emitida com milhas](https://gonorte.com.br/blog/quanto-cobrar-passagem-emitida-com-milhas/): Como montar o preço de uma emissão com milhas: custo do milheiro, taxas, o valor de mercado das milhas e a margem, com um exemplo do começo ao fim.
-- [Como funciona um balcão de milhas e como avaliar](https://gonorte.com.br/blog/como-funciona-um-balcao-de-milhas/): O que é um balcão de milhas, como uma negociação acontece do anúncio à emissão e os pontos para avaliar um balcão antes de comprar ou vender milhas.
+- [Negociação de milhas: como funciona e como avaliar](https://gonorte.com.br/blog/como-funciona-um-balcao-de-milhas/): O que é um balcão de milhas, como uma negociação acontece do anúncio à emissão e os pontos para avaliar um balcão antes de comprar ou vender milhas.
 - [Emitir passagem com milhas para clientes](https://gonorte.com.br/blog/emitir-passagem-com-milhas-para-clientes/): Passo a passo para agentes e agências emitirem passagens com milhas para clientes: cotação, limites de terceiros dos programas, conferência e registro do lucro.
 - [Milhas vencendo: o que fazer em cada programa](https://gonorte.com.br/blog/milhas-vencendo-o-que-fazer/): A validade das milhas na Smiles, LATAM Pass e Azul Fidelidade, como ver o que vence primeiro e as saídas para não perder milhas, com as fontes de cada regra.
 - [O que é milheiro? Glossário de milhas simples](https://gonorte.com.br/blog/o-que-e-milheiro/): Milheiro, custo médio, transferência bonificada, paridade, CPFs livres, balcão de milhas e outros termos explicados de forma direta, para quem está começando.
@@ -62,7 +62,7 @@
 
 ## Institucional
 
-- [Gestão de milhas, custo do milheiro e balcão](https://gonorte.com.br/): Custo do milheiro e lucro de cada titular no GO Manager, compra e venda de milhas com identidade conferida no GO Balcão e o curso Método Norte na GO Educação.
+- [Sistema de gestão de milhas e compra e venda](https://gonorte.com.br/): Custo do milheiro e lucro de cada titular no GO Manager, compra e venda de milhas com identidade conferida no GO Balcão e o curso Método Norte na GO Educação.
 - [Sobre a GONORTE: tecnologia brasileira para viagens](https://gonorte.com.br/sobre/): A GONORTE é uma empresa brasileira de tecnologia para viagens, criadora do GO Manager e do GO Balcão. Conheça a missão, os valores e o fundador.
 - [Dúvidas sobre o GO Manager e o GO Balcão](https://gonorte.com.br/duvidas/): Respostas sobre a GONORTE, o GO Manager (custo do milheiro, teste grátis, titulares) e o GO Balcão (verificação, intermediação, cancelamento e planos).
 - [Contato: WhatsApp, Telegram e Instagram](https://gonorte.com.br/contato/): Fale com a equipe da GONORTE pelo WhatsApp, Telegram ou Instagram: dúvidas sobre o GO Manager, o GO Balcão, planos e parcerias.
