@@ -292,6 +292,52 @@ def faq_da_pagina(conteudo: str) -> dict:
     return {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": itens}
 
 
+def pricing_md(conteudo: str) -> str:
+    """pricing.md: os planos e preços de /planos/ em Markdown simples, para assistentes de IA e agentes lerem sem
+    interpretar a página. Lido da própria página de planos (mesma fonte do JSON-LD Offer), então nunca diverge dela."""
+    def txt(h: str) -> str:
+        return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", h))).strip()
+    def attr(tag: str, nome: str) -> str:
+        m = re.search(nome + r'="([^"]*)"', tag)
+        return html.unescape(m.group(1)) if m else ""
+    produtos = {"manager": ("GO Manager", "https://manager.gonorte.com.br/"), "balcao": ("GO Balcão", "https://balcao.gonorte.com.br/")}
+    saida = ["# Planos e preços da GONORTE", "",
+             f"Gerado a partir de {SITE}/planos/. Valores em reais (BRL). Cada produto tem a própria assinatura.", ""]
+    nota = re.search(r'class="pill2">(.*?)</', conteudo, re.S)
+    if nota:
+        saida += [txt(nota.group(1)) + ".", ""]
+    for chave, bloco in re.findall(r'<div class="pgroup" data-grupo="(\w+)"[^>]*>(.*?)(?=<div class="pgroup"|<div class="proof)', conteudo, re.S):
+        nome, url = produtos[chave]
+        saida += [f"## {nome}", "", f"Site: {url}", ""]
+        for cartao in re.split(r'<div class="pcard\b', bloco)[1:]:
+            plano = txt(re.search(r"<h3>(.*?)</h3>", cartao, re.S).group(1))
+            para = re.search(r'<p class="tag2">(.*?)</p>', cartao, re.S)
+            forte = re.search(r"<strong [^>]*>", cartao).group(0)
+            sufixo = re.search(r'<p class="amt">.*?<span ([^>]*)>', cartao, re.S).group(1)
+            sub = re.search(r'<p class="sub2" ([^>]*)>', cartao).group(1)
+            mensal, anual = attr(forte, "data-mensal"), attr(forte, "data-anual")
+            saida += [f"### {plano}", ""] + ([txt(para.group(1)) + ".", ""] if para else [])
+            if mensal == anual:
+                saida.append(f"- Preço: {mensal} ({attr(sub, 'data-mensal')})")
+            else:
+                saida.append(f"- Mensal: {mensal}{attr(sufixo, 'data-mensal')} ({attr(sub, 'data-mensal')})")
+                saida.append(f"- Anual: {anual}{attr(sufixo, 'data-anual')} ({attr(sub, 'data-anual')})")
+            vit = re.search(r'<p class="vit">(.*?)</p>', cartao, re.S)
+            if vit:
+                saida.append(f"- {txt(vit.group(1))}")
+            itens = [txt(li) for li in re.findall(r"<li>(.*?)</li>", cartao, re.S)]
+            if itens:
+                saida.append("- Inclui: " + "; ".join(itens))
+            saida.append("")
+    perguntas = re.findall(r"<summary>(.*?)</summary>\s*<p>(.*?)</p>", conteudo, re.S)
+    if perguntas:
+        saida += ["## Perguntas sobre os planos", ""]
+        for q, a in perguntas:
+            saida += [f"**{txt(q)}**", txt(a), ""]
+    saida += [f"Mais detalhes: {SITE}/planos/ e {SITE}/duvidas/. Contato: contato@gonorte.com.br."]
+    return "\n".join(saida).rstrip() + "\n"
+
+
 def preco_numero(texto: str) -> str:
     """"R$ 1.200,64" -> "1200.64"; "Grátis" -> "0"."""
     m = re.search(r"\d[\d.]*(?:,\d+)?", texto)
@@ -585,6 +631,9 @@ def principal() -> None:
     # Páginas
     for f in sorted((FONTES / "paginas").glob("*.html")):
         meta, corpo = meta_e_corpo(ler(f))
+        if f.stem == "planos":
+            (RAIZ / "pricing.md").write_text(pricing_md(corpo.replace("{{metodo_norte_oferta}}", metodo_norte_oferta())), encoding="utf-8")
+            gerados.append("pricing.md")
         if not meta.get("imagem") and (RAIZ / "assets" / "og" / f"{f.stem}.jpg").exists():
             meta["imagem"] = com_versao(f"/assets/og/{f.stem}.jpg")
         for marca, bloco in CTAS.items():

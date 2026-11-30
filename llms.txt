@@ -12,6 +12,7 @@
 
 - Manager: plano Pessoal grátis; PRO R$ 19,90/mês; Gestor R$ 59,90/mês; desconto no anual; 15 dias de teste com os recursos do Gestor, sem cartão de crédito. PRO: vendas com lucro, até 2 titulares, GO Balcão dentro do app e conector do Claude. Gestor: tudo do PRO, titulares ilimitados, fornecedores, financeiro, CRM de passagens e página do titular. Comparação: https://gonorte.com.br/planos/
 - Balcão: módulos Viajante (R$ 9,90/mês), Agentes (R$ 24,90/mês) e Milheiro (R$ 49,90/mês), também em planos anual (17% de desconto) ou vitalício, sem cobrança automática e com 7 dias para desistir da assinatura. Vender milhas só no Milheiro. Detalhes: https://balcao.gonorte.com.br/#planos
+- Todos os planos, preços e limites em Markdown: https://gonorte.com.br/pricing.md
 
 ## Páginas dos produtos
 

@@ -78,6 +78,9 @@ python3 ferramentas/gerar_site.py
   de novo, copie por cima.
 - `_fontes/paginas/404.html` gera o `404.html` da raiz (fora do sitemap, `noindex`, sem canonical). O Caddy só mostra essa
   página com um `handle_errors` no bloco `gomilhasx.com` (veja abaixo).
+- `pricing.md` (raiz): planos, preços, limites e as perguntas de `/planos/` em Markdown, para assistentes de IA e agentes.
+  O gerador lê da própria página de planos, então basta mudar `_fontes/paginas/planos.html`. O endereço precisa estar no
+  `@site` do Caddy do Manager (com `Content-Type: text/markdown`).
 - O gerador também refaz `sitemap.xml`, `llms.txt` (cabeçalho, produtos, planos e contatos de `_fontes/llms.txt` + as
   páginas do sitemap agrupadas por `LLMS_GRUPOS` em gerar_site.py; página nova precisa entrar num grupo) e `llms-full.txt`
   (texto limpo de cada página e artigo).
