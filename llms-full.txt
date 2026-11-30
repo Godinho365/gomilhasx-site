@@ -80,15 +80,15 @@ Fale com a gente
 
 #### Viajantes
 
-Organize os pontos da família, saiba quanto custou cada milha e compre milhas no Balcão com a intermediação em todas as compras. Saiba mais
+Organize os pontos da família, saiba quanto custou cada milha e compre milhas no Balcão com a intermediação em todas as compras. Veja o GO Manager e o GO Balcão para viajantes
 
 #### Agentes e agências
 
-Administre as contas dos clientes, registre emissões com o lucro de cada uma e compre de vendedores com identidade conferida, com o CNPJ conferido no perfil. Saiba mais
+Administre as contas dos clientes, registre emissões com o lucro de cada uma e compre de vendedores com identidade conferida, com o CNPJ conferido no perfil. Veja o sistema de milhas para agências
 
 #### Milheiros
 
-Acompanhe o custo médio e os CPFs livres de cada titular, controle as vendas e venda milhas com contrapropostas e alertas por programa. Saiba mais
+Acompanhe o custo médio e os CPFs livres de cada titular, controle as vendas e venda milhas com contrapropostas e alertas por programa. Veja o sistema para milheiros
 
 Como funciona
 
@@ -122,9 +122,9 @@ Planos do GO Manager (Pessoal grátis, PRO e Gestor) e do GO Balcão (módulos V
 
 Planos
 
-## GO Manager grátis para começar. GO Balcão a partir de R$ 9,90.
+## Planos e preços do GO Manager e do GO Balcão
 
-Comece grátis no Manager e escolha no Balcão o módulo do seu objetivo. Cada produto tem a própria assinatura.
+O GO Manager é grátis para começar e o GO Balcão sai a partir de R$ 9,90. Escolha no Balcão o módulo do seu objetivo: cada produto tem a própria assinatura.
 
 Testar o Gestor grátis por 15 dias Comparar os planos
 
@@ -308,6 +308,20 @@ Segurança
 
 Golpe em milhas costuma ter duas causas: o dinheiro vai antes da passagem e ninguém sabe quem está do outro lado. O GO Balcão trata as duas: confere a identidade de quem entra e oferece PIX intermediado até a emissão. Nenhum sistema elimina o risco; estas são as regras que valem aqui.
 
+O risco de cada negociação e o que o GO Balcão faz
+
+Risco | O que o GO Balcão faz |
+
+Não saber quem está do outro lado | Confere a identidade de todo membro: documento, selfie, vídeo curto e termo assinado com a conta GOV.BR |
+
+Pagar antes e não receber | Com intermediação, o PIX fica com o balcão e o vendedor recebe depois da emissão |
+
+Negociar com quem não tem histórico | Reputação, avaliações e histórico públicos de cada membro |
+
+Desistir da compra | Antes da emissão, a desistência tem estorno |
+
+Passagem cancelada depois | Se a emissão for cancelada, bloqueada ou perdida, o comprador é reembolsado integralmente |
+
 ### Na negociação, no GO Balcão
 
 1. Identidade conferida A entrada no balcão exige conferência de identidade: documento (frente e verso), selfie com o documento, um vídeo curto e um termo assinado com a conta GOV.BR. A equipe confere antes de liberar o acesso.
@@ -450,9 +464,15 @@ Comprar milhas com o pagamento intermediado No Módulo Viajante do GO Balcão, t
 
 ### Os planos que fazem sentido para você
 
-GO Manager · Pessoal Grátis para sempre: até 5 contas em programas, 1 titular, extrato, relatórios, simuladores básicos e alertas de saldo. Para os pontos de mais pessoas da família, o PRO tem contas ilimitadas e até 2 titulares.
+Os dois planos de quem viaja com milhas
 
-GO Balcão · Módulo Viajante A partir de R$ 9,90/mês: comprar milhas para as suas viagens, para um ou mais passageiros, com intermediação em todas as compras e a reputação de cada vendedor.
+Plano | Preço | Para que serve | O que vem |
+
+GO Manager · Pessoal | Grátis para sempre | Organizar os pontos da família | Até 5 contas em programas, 1 titular, extrato, relatórios, simuladores básicos e alertas de saldo |
+
+GO Balcão · Módulo Viajante | A partir de R$ 9,90/mês | Comprar milhas para as suas viagens | Compra para um ou mais passageiros, intermediação em todas as compras e a reputação de cada vendedor |
+
+Para os pontos de mais pessoas da família, o PRO do GO Manager tem contas ilimitadas e até 2 titulares.
 
 Ver todos os planos e preços
 
@@ -519,6 +539,20 @@ Reputação que vende Reputação, avaliações e histórico públicos: quem ent
 Ver planos e preços
 
 Vai transferir pontos do banco com bônus? Simule o novo custo do milheiro e o lucro no simulador de transferência bonificada.
+
+### Quanto custa vender milhas no GO Balcão
+
+O que você paga no Módulo Milheiro
+
+Item | Valor | Como funciona |
+
+Módulo Milheiro, mensal | R$ 49,90 por mês | Sem renovação automática, com 7 dias para desistir da assinatura |
+
+Módulo Milheiro, vitalício | R$ 749,00 em pagamento único | Também há a opção anual, em planos e preços |
+
+Taxa de intermediação | R$ 0,75 por milheiro | Só nas negociações intermediadas, somada ao valor que o comprador paga |
+
+GO Manager · Pessoal | Grátis para sempre | Saldos, vencimentos e o custo de cada milha; o lucro de cada venda vem no PRO e no Gestor |
 
 ### Dúvidas de quem vende milhas
 
@@ -676,17 +710,21 @@ Leia o regulamento do seu programa antes de negociar: a responsabilidade pelo us
 
 ### Os riscos reais
 
-- Bloqueio da conta. O programa pode suspender a conta, cancelar passagens emitidas e confiscar o saldo de quem descumpre o regulamento.
+Os riscos de quem negocia milhas
 
-- Limite de CPFs. Cada conta tem um limite de beneficiários. Quando acaba, você não consegue emitir para novas pessoas por um tempo.
+Risco | O que acontece |
 
-- Golpes. Pagamento antes da emissão sem garantia, reserva falsa e pedido do código de confirmação da sua conta. Veja os golpes mais comuns.
+Bloqueio da conta | O programa pode suspender a conta, cancelar passagens emitidas e confiscar o saldo de quem descumpre o regulamento. |
 
-- Calote e passagem cancelada. Quem emite antes de receber pode não receber; quem compra pode ver a passagem cair.
+Limite de CPFs | Cada conta tem um limite de beneficiários. Quando acaba, você não consegue emitir para novas pessoas por um tempo. |
 
-- Imposto. O ganho com a venda de milhas pode ser tributado. Se você pretende vender com frequência, fale com um contador.
+Golpes | Pagamento antes da emissão sem garantia, reserva falsa e pedido do código de confirmação da sua conta. Veja golpes mais comuns. |
 
-- Mudança de regras. Programas mudam tabelas, bônus e regulamentos sem aviso longo. Um custo que dava margem ontem pode não dar amanhã.
+Calote e passagem cancelada | Quem emite antes de receber pode não receber; quem compra pode ver a passagem cair. |
+
+Imposto | O ganho com a venda de milhas pode ser tributado. Se você pretende vender com frequência, fale com um contador. |
+
+Mudança de regras | Programas mudam tabelas, bônus e regulamentos sem aviso longo. Um custo que dava margem ontem pode não dar amanhã. |
 
 ### Quanto custa e quanto tempo leva para começar
 
@@ -704,7 +742,7 @@ Também conta o tempo: acompanhar promoções, controlar vencimentos e CPFs, ate
 
 - Leia os guias de entrada: o que é milheiro, como comprar milhas com segurança, golpes com milhas e quanto cobrar por uma passagem emitida com milhas.
 
-- Se quiser aprender o processo do zero, com exercícios e aulas ao vivo, o Método Norte, da GO Educação. Pré-venda: R$ 297 até 31/12/2026 (depois, R$ 497). Aulas a partir de 15/01/2027.
+- Se quiser aprender o processo do zero, com exercícios e aulas ao vivo, o Método Norte, da GO Educação. Pré-venda: R$ 297 até 31/12/2026 (depois, R$ 497). Aulas a partir de 15/01/2027. Antes de pagar qualquer curso, veja se um curso de milhas vale a pena.
 
 - Quando for negociar, use o GO Balcão: todos os membros têm identidade conferida e, com intermediação, o PIX fica retido até a emissão. Veja como funciona a segurança.
 
@@ -958,6 +996,10 @@ A planilha é grátis mesmo?
 
 Sim. Pode baixar, usar e adaptar à sua operação, sem cadastro.
 
+Planilha ou aplicativo?
+
+A planilha resolve para poucas contas, enquanto você lembra de atualizar tudo. O comparativo de apps para controlar milhas mostra as opções quando ela começa a dar trabalho.
+
 Funciona no Google Planilhas?
 
 Sim. Abra o Google Planilhas, vá em Arquivo › Importar e escolha o arquivo baixado. As fórmulas continuam funcionando.
@@ -1004,13 +1046,19 @@ Sem essa resposta, não dá para saber se uma transferência com bônus valeu a 
 
 ### Os 4 números que importam
 
-- Saldo por titular e programa. As milhas são da pessoa (CPF) e não passam livremente de uma conta para outra.
+O que acompanhar em cada conta
 
-- Custo do milheiro. Valor pago ÷ milhas recebidas × 1.000. Quando as milhas chegam de compras diferentes, vale o custo médio da conta. Veja como calcular o custo do milheiro.
+Número | O que é | Por que importa |
 
-- Vencimento. Milha vencida é dinheiro perdido. Cada programa tem regra própria de validade.
+Saldo por titular e programa | As milhas de cada pessoa (CPF) em cada programa | Elas não passam livremente de uma conta para outra |
 
-- Resultado de cada uso. Numa emissão, quanto a passagem custaria em dinheiro. Numa venda, o preço recebido menos o custo das milhas usadas.
+Custo do milheiro | Valor pago ÷ milhas recebidas × 1.000; com compras diferentes, o custo médio da conta | É a base para saber se uma emissão ou venda deu lucro |
+
+Vencimento | O prazo de validade de cada lote, pela regra de cada programa | Milha vencida é dinheiro perdido |
+
+Resultado de cada uso | Na emissão, quanto a passagem custaria em dinheiro; na venda, o preço menos o custo | Mostra se valeu a pena usar ou vender |
+
+Veja como calcular o custo do milheiro, com exemplos.
 
 Lucro da venda = (preço de venda do milheiro − custo do milheiro) × milhas ÷ 1.000
 
@@ -1348,6 +1396,20 @@ Segurança
 
 Quase todo golpe com milhas tem uma de duas causas: o dinheiro vai antes da passagem, ou alguém consegue acesso à sua conta. Veja os golpes que a polícia e os programas já noticiaram e como evitar cada um.
 
+Os 5 golpes mais comuns, em resumo
+
+Golpe | Como acontece | Como se proteger |
+
+Pagamento antecipado | Recebe o PIX e some, ou envia uma reserva falsa | Não pagar antes da emissão sem intermediação; conferir a reserva no site da companhia |
+
+Passagem cancelada antes do voo | A passagem é emitida e cancelada perto da viagem | Negociar com quem tem identidade conferida e regra escrita para cancelamento |
+
+Milhas de terceiros | O dono da conta usada na emissão cancela a passagem | Saber quem é o dono da conta e como o vendedor responde se cancelarem |
+
+Conta invadida e "desistência" | Passagens emitidas com dados vazados e revendidas | Senha única, verificação em duas etapas e desconfiança de "desistência" barata |
+
+Site falso e falso atendente | Pedem login, senha ou o código de confirmação | Entrar digitando o endereço e nunca passar senha ou código |
+
 ### 1. Pagamento antecipado por uma passagem que não existe
 
 O golpista anuncia passagens com milhas muito abaixo do preço, recebe o PIX e some, ou envia uma reserva falsa. A Polícia Civil do Piauí prendeu um suspeito desse golpe em 2023.
@@ -1586,7 +1648,7 @@ Comece com um volume que você aguentaria perder sem apertar as contas da casa.
 
 - Organize as contas que você já tem: saldo, validade e custo de cada uma. A planilha grátis resolve no começo.
 
-- Faça as contas de uma emissão de verdade antes de oferecer: piso, teto e o valor de mercado das milhas.
+- Faça as contas de uma emissão de verdade antes de oferecer: piso, teto e o valor de mercado das milhas. O passo a passo está em como emitir passagem com milhas para clientes.
 
 - Comece com conhecidos, com as regras de remarcação e cancelamento combinadas por escrito.
 
@@ -1944,7 +2006,7 @@ Custo | Em geral grátis | Assinatura e/ou taxa |
 
 O GO Balcão é um balcão de milhas no Telegram, da GONORTE. Quem quer comprar publica a oferta pelo bot; vendedores aceitam ou fazem contraproposta. Todos os membros passam por uma verificação única (documento, selfie, vídeo curto e termo assinado com a conta GOV.BR, conferidos pela equipe). Com intermediação, o PIX é recebido pela GONORTE e repassado ao vendedor depois da emissão. Cada membro tem reputação pública.
 
-Os detalhes, incluindo o que acontece se a emissão for cancelada, estão em segurança no GO Balcão.
+Os detalhes, incluindo o que acontece se a emissão for cancelada, estão em segurança no GO Balcão. Se você costuma comprar direto em grupos, leia antes os riscos de comprar milhas em grupos de WhatsApp.
 
 ### Perguntas frequentes
 
@@ -2056,7 +2118,7 @@ Se a conta não tem saldo, há agentes que compram a emissão de um fornecedor. 
 
 - confira o localizador no site da companhia antes de avisar o cliente.
 
-O guia golpes com milhas mostra os sinais de alerta mais comuns.
+O guia golpes com milhas mostra os sinais de alerta mais comuns, e o checklist antes de pagar por milhas vale também para fornecedores.
 
 ### Como a GONORTE ajuda
 
@@ -2182,7 +2244,7 @@ Valor de resgate | Quanto cada milheiro economiza numa passagem | comparação c
 
 ### Milheiro
 
-Cada 1.000 milhas ou pontos. É a unidade usada para falar de preço: "o milheiro está a R$ 20,00" quer dizer que 1.000 milhas custam R$ 20,00. A palavra também é usada para a pessoa que compra, acumula e vende milhas com frequência ("ele é milheiro").
+Cada 1.000 milhas ou pontos. É a unidade usada para falar de preço: "o milheiro está a R$ 20,00" quer dizer que 1.000 milhas custam R$ 20,00. A palavra também é usada para a pessoa que compra, acumula e vende milhas com frequência ("ele é milheiro"). Veja o que faz quem decide trabalhar com milhas.
 
 ### Balcão de milhas
 
@@ -2264,7 +2326,7 @@ Custo, valor de resgate e preço de venda não são a mesma coisa. Veja como cal
 
 "Quanto vale uma milha?" parece ter uma resposta só, mas tem três. Uma milha tem um custo (quanto você pagou), um valor de resgate (quanto ela economiza numa passagem) e um preço de venda (quanto alguém paga por ela). Misturar os três é o erro mais comum de quem começa na gestão de milhas.
 
-Por convenção, os três são medidos por milheiro: o valor de cada 1.000 milhas.
+Por convenção, os três são medidos por milheiro: o valor de cada 1.000 milhas. Os outros termos estão no glossário de milhas.
 
 ### 1. O custo: quanto você pagou
 
@@ -2442,7 +2504,7 @@ R$ 35,00 ÷ 1,80 = R$ 19,44 por milheiro
 
 Para conferir com os seus números, o simulador de transferência bonificada faz a conta com o bônus e compara com o preço de venda, grátis e sem cadastro.
 
-Se a proporção não for 1 para 1 (por exemplo, quando cada ponto vale menos de uma milha), ajuste a quantidade de milhas recebidas antes de fazer a conta, como mostramos no guia de custo do milheiro.
+Se a proporção não for 1 para 1 (por exemplo, quando cada ponto vale menos de uma milha), ajuste a quantidade de milhas recebidas antes de fazer a conta, como mostramos no guia de custo do milheiro. Depois de transferir, o custo das milhas que chegam entra na média da conta, como mostra o guia custo médio das milhas.
 
 ### Quanto cada faixa de bônus reduz o custo
 
@@ -2522,15 +2584,19 @@ Isso significa que os dados dos passageiros precisam estar exatamente iguais aos
 
 ### O que conferir antes de pagar pelas milhas?
 
-- Quem vende tem a identidade verificada? Documento e selfie conferidos por alguém além de você.
+Checklist antes de pagar
 
-- O pagamento é intermediado? O ideal é que o vendedor só receba depois da emissão.
+O que conferir | O que procurar |
 
-- Existe reputação pública? Avaliações e histórico de negociações concluídas.
+Identidade de quem vende | Documento e selfie conferidos por alguém além de você |
 
-- As regras de cancelamento estão escritas? Antes e depois da emissão.
+Pagamento | Intermediado, com o vendedor recebendo só depois da emissão |
 
-- Os dados dos passageiros estão corretos? Nome completo e documento, como no documento oficial.
+Reputação | Avaliações e histórico de negociações concluídas, públicos |
+
+Regras de cancelamento | Escritas, para antes e depois da emissão |
+
+Dados dos passageiros | Nome completo e documento, como no documento oficial |
 
 ### Como o GO Balcão reduz esses riscos
 
@@ -2544,7 +2610,7 @@ O GO Balcão foi criado para resolver esses pontos:
 
 - O cancelamento tem regra escrita: antes da emissão, a desistência tem estorno; até 24 horas depois da emissão, são descontados R$ 100,00 por passageiro e a taxa de intermediação.
 
-Veja em detalhes como funciona a segurança no GO Balcão.
+Veja em detalhes como funciona a segurança no GO Balcão e, para avaliar qualquer plataforma, como funciona um balcão de milhas.
 
 Está começando com milhas? Veja por onde começar, com as regras dos programas e os riscos.
 
@@ -2904,7 +2970,7 @@ Respostas sobre a GONORTE, o GO Manager (custo do milheiro, teste grátis, titul
 
 Dúvidas
 
-## Perguntas frequentes
+## Dúvidas sobre o GO Manager e o GO Balcão
 
 Não achou a resposta? Fale com a gente.
 
@@ -3008,7 +3074,7 @@ Fale com a equipe da GONORTE pelo WhatsApp, Telegram ou Instagram: dúvidas sobr
 
 Contato
 
-## Fale com a nossa equipe
+## Contato da GONORTE: WhatsApp, Telegram e Instagram
 
 Dúvidas sobre os produtos, planos ou parcerias: escreva aqui e a mensagem abre pronta no WhatsApp, ou chame no canal que preferir.
 

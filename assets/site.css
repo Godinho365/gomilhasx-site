@@ -626,6 +626,12 @@ header .head-cta { animation: sm-right .8s .15s cubic-bezier(.22,.61,.36,1) both
 .post-corpo th, .post-corpo td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; }
 .post-corpo th { font-weight: 600; color: var(--text); background: var(--off); }
 .post-corpo tbody th { background: none; }
+.tabela { max-width: 900px; margin: 28px auto 0; overflow-x: auto; }
+.tabela table { width: 100%; border-collapse: collapse; font-size: 15.5px; line-height: 1.5; color: #2a3346; background: #fff; }
+.tabela th, .tabela td { padding: 12px 14px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.tabela thead th { font-weight: 600; color: var(--text); background: var(--off); }
+.tabela tbody th { font-weight: 600; color: var(--text); }
+.tabela caption { caption-side: top; padding: 0 0 8px; text-align: left; font-size: 14px; color: var(--muted); }
 .post-corpo caption { caption-side: top; padding: 0 0 8px; text-align: left; font-size: 14px; color: var(--muted); }
 
 /* Topo de cada página: entrada animada curta (sem atraso, 0,35 s), para a primeira tela ficar completa logo (Speed Index do
