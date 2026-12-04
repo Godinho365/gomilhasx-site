@@ -2,7 +2,7 @@
 
 Gerado a partir de https://gonorte.com.br/planos/. Valores em reais (BRL). Cada produto tem a própria assinatura.
 
-Manager: 15 dias de teste, sem cartão · Balcão: sem cobrança automática e 7 dias para desistir.
+Manager: 7 dias de teste, sem cartão · Balcão: sem cobrança automática e 7 dias para desistir.
 
 ## GO Manager
 
@@ -65,7 +65,7 @@ Para quem tem milhas e quer vender.
 ## Perguntas sobre os planos
 
 **O que acontece quando o teste grátis do Manager acaba?**
-Depois dos 15 dias a conta continua funcionando no plano Pessoal, sem cobrança. Você só paga se escolher assinar o PRO ou o Gestor.
+Depois dos 7 dias a conta continua funcionando no plano Pessoal, sem cobrança. Você só paga se escolher assinar o PRO ou o Gestor.
 
 **Preciso assinar os dois produtos?**
 Não. Cada produto tem a própria conta e os próprios planos. Use só o que fizer sentido: o Manager para controle e gestão, o Balcão para negociar milhas, ou os dois juntos.
