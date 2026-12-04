@@ -1504,7 +1504,7 @@ Quantas transferências bonificadas saíram por mês em 2025 e 2026, o bônus t�
 
 O levantamento de quase dois anos de promoções de transferência: os meses com mais campanhas, o bônus típico de cada programa e como planejar o ano.
 
-Quem trabalha com milhas sabe que as transferências bonificadas não aparecem por acaso. Levantamos as campanhas de 2025 e de 2026 para responder a uma pergunta prática: em que época do ano elas se concentram, e quanto cada programa costuma pagar?
+Quem trabalha com milhas sabe que as transferências bonificadas não aparecem por acaso. Levantamos as campanhas de 2025 e de 2026 para responder a uma pergunta prática: em que época do ano elas se concentram, e quanto cada programa costuma pagar? Saber a época ajuda, mas a decisão de transferir depende do custo dos seus pontos: calcule-o na calculadora de custo do milheiro e aplique o bônus no simulador de transferência bonificada.
 
 ### Como fizemos o levantamento
 
@@ -1614,7 +1614,7 @@ As transferências bonificadas de novembro de 2026, mês da Black Friday: Azul a
 
 O levantamento das transferências bonificadas de novembro de 2026, programa por programa, com as fontes e o que olhar antes da próxima promoção.
 
-Novembro é o mês da Black Friday, e os programas de milhas entram na época com campanhas de bônus quase todos os dias. Juntamos as transferências bonificadas de novembro de 2026 que saíram nas notícias para mostrar o que se repetiu, quanto pagou cada programa e o que dá para aprender para a próxima rodada. Para o ano inteiro, veja o calendário de transferências bonificadas.
+Novembro é o mês da Black Friday, e os programas de milhas entram na época com campanhas de bônus quase todos os dias. Juntamos as transferências bonificadas de novembro de 2026 que saíram nas notícias para mostrar o que se repetiu, quanto pagou cada programa e o que dá para aprender para a próxima rodada. Para saber se um bônus compensa com os seus pontos, use o simulador de transferência bonificada. Para o ano inteiro, veja o calendário de transferências bonificadas.
 
 ### Como fizemos o levantamento
 
@@ -1678,7 +1678,7 @@ Com o mesmo critério, novembro de 2025 teve 30 campanhas de transferência boni
 
 ### O que levar para a próxima promoção
 
-- Bônus alto não é sinônimo de milheiro barato. O que importa é o custo dos pontos que você transfere. Pontos de R$ 35,00 o milheiro com 120% de bônus ficam em R$ 15,91 o milheiro; com 25%, ficam em R$ 28,00. Faça a sua conta no simulador de transferência bonificada.
+- Bônus alto não é sinônimo de milheiro barato. O que importa é o custo dos pontos que você transfere (a calculadora de custo do milheiro mostra o seu). Pontos de R$ 35,00 o milheiro com 120% de bônus ficam em R$ 15,91 o milheiro; com 25%, ficam em R$ 28,00. Faça a sua conta no simulador de transferência bonificada.
 
 - Confira o “até”. O percentual máximo quase sempre exige clube ativo e uma categoria específica. Veja no regulamento quanto você recebe na sua situação.
 
@@ -1812,7 +1812,7 @@ Quem pesquisa "como trabalhar com milhas" encontra muita promessa de dinheiro r�
 
 Trabalhar com milhas é transformar pontos e milhas em dinheiro ou em passagens para outras pessoas, sabendo quanto cada milha custou. Na prática, a rotina tem quatro partes:
 
-- Acumular ou comprar: pontos do cartão, compras de pontos com desconto e transferências bonificadas.
+- Acumular ou comprar: pontos do cartão, compras de pontos com desconto e transferências bonificadas (veja quando as bonificadas costumam aparecer).
 
 - Controlar: saldo, validade e custo do milheiro de cada conta, por titular.
 
@@ -2035,6 +2035,8 @@ Agora você transfere 20.000 pontos de um programa de pontos, com custo de R$ 35
 custo das milhas que chegam = R$ 700,00 ÷ 25.000 × 1.000 = R$ 28,00
 
 conta depois: (R$ 1.487,50 + R$ 700,00) ÷ 85.000 × 1.000 = R$ 25,74 por milheiro
+
+Quanto o bônus costuma ser em cada programa? O calendário de transferências bonificadas mostra o bônus típico da Azul, da Smiles e da LATAM Pass, mês a mês.
 
 O erro comum é tratar milhas transferidas como se fossem de graça. Elas carregam o custo dos pontos de origem, já dividido pelo bônus. Para simular antes de transferir, use o simulador de transferência bonificada.
 
@@ -2408,7 +2410,7 @@ Na LATAM, um voo pago renova a validade de todas as milhas por mais 36 meses. Mu
 
 #### 4. Planejar melhor da próxima vez
 
-Transferir pontos do cartão só quando houver uma emissão em vista evita que as milhas comecem a contar o prazo cedo demais. Veja quando a transferência bonificada vale a pena.
+Transferir pontos do cartão só quando houver uma emissão em vista evita que as milhas comecem a contar o prazo cedo demais. O calendário de transferências bonificadas mostra em que meses as campanhas costumam aparecer. Veja também quando a transferência bonificada vale a pena.
 
 ### Perguntas frequentes
 
@@ -2548,7 +2550,7 @@ Por convenção, os três são medidos por milheiro: o valor de cada 1.000 milha
 
 custo do milheiro = valor pago ÷ milhas recebidas × 1.000
 
-Exemplo: R$ 700,00 por 20.000 pontos, transferidos com 80% de bônus, viram 36.000 milhas. O custo fica em R$ 700,00 ÷ 36.000 × 1.000 = R$ 19,44 por milheiro.
+Exemplo: R$ 700,00 por 20.000 pontos, transferidos com 80% de bônus, viram 36.000 milhas. O custo fica em R$ 700,00 ÷ 36.000 × 1.000 = R$ 19,44 por milheiro. Para ter uma ideia dos bônus que saem de verdade, veja as transferências bonificadas de novembro de 2026.
 
 Milhas que vêm "de graça", como as do cartão de crédito, também têm custo, ainda que difícil de medir: a anuidade do cartão, o clube ou o gasto que você fez para ganhá-las. O guia como calcular o custo do milheiro mostra como juntar milhas de origens diferentes num custo médio.
 
