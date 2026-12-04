@@ -18,7 +18,7 @@ Dos saldos de cada titular ao lucro de cada venda, e da oferta no Telegram à em
 
 Ver os planos Sobre a GONORTE
 
-15 dias de teste grátis no Manager, com os recursos do plano Gestor
+7 dias de teste grátis no Manager, com os recursos do plano Gestor
 
 GO Manager
 
@@ -104,7 +104,7 @@ O Manager para organizar a operação, o Balcão para negociar milhas, ou os doi
 
 #### Crie o seu acesso
 
-No Manager, conta com e-mail ou Google e 15 dias de teste. No Balcão, assinatura e verificação única de identidade.
+No Manager, conta com e-mail ou Google e 7 dias de teste. No Balcão, assinatura e verificação única de identidade.
 
 3
 
@@ -126,9 +126,9 @@ Planos
 
 O GO Manager é grátis para começar e o GO Balcão sai a partir de R$ 9,90. Escolha no Balcão o módulo do seu objetivo: cada produto tem a própria assinatura.
 
-Testar o Gestor grátis por 15 dias Comparar os planos
+Testar o Gestor grátis por 7 dias Comparar os planos
 
-Manager: 15 dias de teste, sem cartão · Balcão: sem cobrança automática e 7 dias para desistir
+Manager: 7 dias de teste, sem cartão · Balcão: sem cobrança automática e 7 dias para desistir
 
 ### Escolha o plano que cabe no seu momento
 
@@ -210,7 +210,7 @@ cobrado por mês
 
 Testar o Gestor grátis
 
-15 dias de teste com os recursos do Gestor, sem cartão de crédito
+7 dias de teste com os recursos do Gestor, sem cartão de crédito
 
 ### Por que o Gestor custa R$ 59,90
 
@@ -218,7 +218,7 @@ O Gestor é o plano de quem trabalha para outras pessoas. Nele, a equipe, o fina
 
 E ele conversa com o mercado: você vê as ofertas do GO Balcão com o lucro calculado pelo seu custo do milheiro, propõe sem sair do app e, se quiser, pede ao Claude para preparar a proposta, que só sai com a sua confirmação.
 
-Se você controla só os seus pontos e vende de vez em quando, o PRO (R$ 19,90) resolve. Na dúvida, use os 15 dias com tudo do Gestor e decida com os seus números.
+Se você controla só os seus pontos e vende de vez em quando, o PRO (R$ 19,90) resolve. Na dúvida, use os 7 dias com tudo do Gestor e decida com os seus números.
 
 PRO × Gestor
 
@@ -254,7 +254,7 @@ Incluído
 
 A lista completa está em recursos do GO Manager e do GO Balcão.
 
-15 dias de teste grátis no Manager com os recursos do plano Gestor, sem cartão de crédito
+7 dias de teste grátis no Manager com os recursos do plano Gestor, sem cartão de crédito
 
 #### Identidade conferida
 
@@ -278,7 +278,7 @@ Dúvidas
 
 O que acontece quando o teste grátis do Manager acaba?
 
-Depois dos 15 dias a conta continua funcionando no plano Pessoal, sem cobrança. Você só paga se escolher assinar o PRO ou o Gestor.
+Depois dos 7 dias a conta continua funcionando no plano Pessoal, sem cobrança. Você só paga se escolher assinar o PRO ou o Gestor.
 
 Preciso assinar os dois produtos?
 
@@ -492,7 +492,7 @@ Membros com identidade conferida: documento (frente e verso), selfie com o docum
 
 Preciso pagar para organizar meus pontos?
 
-Não. O plano Pessoal do GO Manager é grátis para sempre, e toda conta nova começa com 15 dias de teste com os recursos do plano Gestor, sem cartão de crédito.
+Não. O plano Pessoal do GO Manager é grátis para sempre, e toda conta nova começa com 7 dias de teste com os recursos do plano Gestor, sem cartão de crédito.
 
 ---
 
@@ -620,7 +620,7 @@ Numa agência, a conta que importa é o lucro de cada emissão depois de pagar m
 
 E ele conversa com o mercado: você vê as ofertas do GO Balcão com o lucro calculado pelo seu custo do milheiro, propõe sem sair do app e, se quiser, pede ao Claude para preparar a proposta, que só sai com a sua confirmação.
 
-Se você controla só os seus pontos e vende de vez em quando, o PRO (R$ 19,90) resolve. Na dúvida, use os 15 dias com tudo do Gestor e decida com os seus números.
+Se você controla só os seus pontos e vende de vez em quando, o PRO (R$ 19,90) resolve. Na dúvida, use os 7 dias com tudo do Gestor e decida com os seus números.
 
 PRO × Gestor
 
@@ -646,7 +646,7 @@ CRM de passagens | Não | Incluído |
 
 Quanto custa o plano Gestor?
 
-R$ 59,90 por mês, ou R$ 50,32 por mês no plano anual. Inclui fornecedores, financeiro, CRM de passagens e a página do titular, além de tudo do PRO. Toda conta nova começa com 15 dias de teste com os recursos do Gestor, sem cartão de crédito: compare com o que você usa hoje.
+R$ 59,90 por mês, ou R$ 50,32 por mês no plano anual. Inclui fornecedores, financeiro, CRM de passagens e a página do titular, além de tudo do PRO. Toda conta nova começa com 7 dias de teste com os recursos do Gestor, sem cartão de crédito: compare com o que você usa hoje.
 
 Preciso do PRO ou do Gestor?
 
@@ -878,9 +878,9 @@ Custo da emissão (milhas + taxas) –
 
 Preço com a sua margem –
 
-Não sabe o seu custo do milheiro? Calcule na calculadora do custo do milheiro. No GO Manager, o custo de cada conta se atualiza sozinho a cada compra, transferência e venda, e cada venda registrada mostra o lucro. Toda conta nova tem 15 dias com os recursos do Gestor, sem cartão.
+Não sabe o seu custo do milheiro? Calcule na calculadora do custo do milheiro. No GO Manager, o custo de cada conta se atualiza sozinho a cada compra, transferência e venda, e cada venda registrada mostra o lucro. Toda conta nova tem 7 dias com os recursos do Gestor, sem cartão.
 
-Testar o Gestor grátis por 15 dias
+Testar o Gestor grátis por 7 dias
 
 ### Como a conta é feita
 
@@ -1188,7 +1188,7 @@ Para entender a conta por trás do custo, leia como calcular o custo do milheiro
 
 O GO Manager é grátis?
 
-Tem o plano Pessoal, grátis para sempre, com até 5 contas em programas e 1 titular. Ao criar a conta, você tem 15 dias de teste com os recursos do plano Gestor, sem cartão de crédito.
+Tem o plano Pessoal, grátis para sempre, com até 5 contas em programas e 1 titular. Ao criar a conta, você tem 7 dias de teste com os recursos do plano Gestor, sem cartão de crédito.
 
 Preciso informar a senha dos programas?
 
@@ -2140,7 +2140,7 @@ O passo a passo da emissão em si, do pedido ao localizador, está em como emiti
 
 Para a conta da cotação, use a calculadora de preço de passagem com milhas: ela mostra o piso, o preço com a sua margem, a comparação com vender as milhas e a economia do cliente sobre a tarifa.
 
-No GO Manager, o custo do milheiro de cada conta é calculado sozinho a partir do que você lança, e cada venda registrada mostra o lucro. Antes de responder o cliente, você já sabe o piso da conta que vai emitir. O teste do plano Gestor é grátis por 15 dias, sem cartão.
+No GO Manager, o custo do milheiro de cada conta é calculado sozinho a partir do que você lança, e cada venda registrada mostra o lucro. Antes de responder o cliente, você já sabe o piso da conta que vai emitir. O teste do plano Gestor é grátis por 7 dias, sem cartão.
 
 ### Perguntas frequentes
 
@@ -2864,13 +2864,13 @@ Custo do milheiro e lucro de cada titular no GO Manager, compra e venda de milha
 
 O GO Manager calcula o custo do milheiro e o lucro de cada titular. O GO Balcão reúne quem compra e quem vende milhas, com identidade conferida e a opção de PIX intermediado até a emissão. E a GO Educação ensina a emitir passagens com milhas no curso Método Norte.
 
-Trabalho com milhas Agentes, agências, emissores e milheiros: custo de cada CPF, lucro de cada emissão, equipe e compra e venda no balcão. Testar o Gestor grátis por 15 dias Ver para agências Sou milheiro
+Trabalho com milhas Agentes, agências, emissores e milheiros: custo de cada CPF, lucro de cada emissão, equipe e compra e venda no balcão. Testar o Gestor grátis por 7 dias Ver para agências Sou milheiro
 
 Estou começando Quer uma renda extra com milhas ou viajar pagando menos? Veja como funciona, quanto custa e quais são os riscos. Ver por onde começar
 
 Viajo com milhas Pontos da família num lugar só, grátis. Quando faltar milha, compre com PIX intermediado até a emissão. Ver para viajantes
 
-Manager: 15 dias com tudo do Gestor, sem cartão. Balcão: sem cobrança automática.
+Manager: 7 dias com tudo do Gestor, sem cartão. Balcão: sem cobrança automática.
 
 [Painel do GO Manager no celular, com saldo total e custo do milheiro por programa]
 
@@ -2994,7 +2994,7 @@ Por que a GONORTE
 
 [Vista noturna do Vidigal e da orla do Rio de Janeiro]
 
-15 dias de teste grátis no Manager com os recursos do plano Gestor, sem cartão de crédito
+7 dias de teste grátis no Manager com os recursos do plano Gestor, sem cartão de crédito
 
 #### Custo do milheiro
 
@@ -3054,7 +3054,7 @@ Grátis no plano Pessoal
 
 - PRO por R$ 19,90/mês e Gestor por R$ 59,90/mês, com desconto no anual
 
-- 15 dias de teste com os recursos do Gestor, sem cartão de crédito
+- 7 dias de teste com os recursos do Gestor, sem cartão de crédito
 
 Criar conta grátis Ver os planos
 
@@ -3090,7 +3090,7 @@ Não. Cada produto tem a própria conta e os próprios planos. Use só o que fiz
 
 O Manager tem teste grátis?
 
-Sim. Toda conta nova começa com 15 dias com os recursos do plano Gestor, sem cartão de crédito. Depois, continua grátis no plano Pessoal se você não assinar.
+Sim. Toda conta nova começa com 7 dias com os recursos do plano Gestor, sem cartão de crédito. Depois, continua grátis no plano Pessoal se você não assinar.
 
 Qual a diferença entre o PRO e o Gestor?
 
@@ -3218,7 +3218,7 @@ Não. Você cadastra os titulares e os programas, informa os saldos e vai lança
 
 O Manager tem teste grátis?
 
-Sim. Toda conta nova começa com 15 dias com os recursos do plano Gestor, sem cartão de crédito. Depois, continua grátis no plano Pessoal se você não assinar.
+Sim. Toda conta nova começa com 7 dias com os recursos do plano Gestor, sem cartão de crédito. Depois, continua grátis no plano Pessoal se você não assinar.
 
 Quantos titulares e programas posso cadastrar?
 
