@@ -1494,6 +1494,220 @@ Guias práticos sobre milhas, custo do milheiro, transferências bonificadas e c
 
 ---
 
+# Calendário de transferências bonificadas
+
+Endereço: https://gonorte.com.br/blog/calendario-transferencias-bonificadas/
+
+Quantas transferências bonificadas saíram por mês em 2025 e 2026, o bônus típico de Azul, Smiles e LATAM Pass e por que setembro a novembro é o pico.
+
+## Calendário de transferências bonificadas: quando as promoções aparecem
+
+O levantamento de quase dois anos de promoções de transferência: os meses com mais campanhas, o bônus típico de cada programa e como planejar o ano.
+
+Quem trabalha com milhas sabe que as transferências bonificadas não aparecem por acaso. Levantamos as campanhas de 2025 e de 2026 para responder a uma pergunta prática: em que época do ano elas se concentram, e quanto cada programa costuma pagar?
+
+### Como fizemos o levantamento
+
+A base são as notícias de promoções publicadas pelos blogs Passageiro de Primeira e Pontos pra Voar de janeiro de 2025 a 3 de dezembro de 2026. Cada promoção foi lida da matéria, com origem, destino, percentual e datas, e a mesma campanha noticiada mais de uma vez virou uma linha só. Contamos apenas transferências bonificadas de um programa para outro, com a origem identificada: ficaram de fora as transferências entre contas do mesmo programa, as compras de pontos e as promoções de clube.
+
+Os percentuais são os máximos divulgados. Quase sempre são “até”: o teto depende de clube ativo e da categoria do cliente.
+
+### Mês a mês: quando as campanhas aparecem
+
+Campanhas de transferência bonificada por mês de início, bônus mediano e campanhas de 100% ou mais
+
+Mês | 2025 | Mediana 2025 | 100%+ em 2025 | 2026 |
+
+Janeiro | 23 | 90% | 10 | 21 |
+
+Fevereiro | 26 | 75% | 3 | 24 |
+
+Março | 24 | 75% | 2 | 23 |
+
+Abril | 25 | 70% | 5 | 22 |
+
+Maio | 20 | 70% | 2 | 23 |
+
+Junho | 24 | 70% | 4 | 21 |
+
+Julho | 25 | 80% | 5 | 21 |
+
+Agosto | 24 | 70% | 4 | 19 |
+
+Setembro | 40 | 85% | 13 | 34 |
+
+Outubro | 35 | 70% | 6 | 34 |
+
+Novembro | 30 | 70% | 7 | 34 |
+
+Dezembro | 17 | 70% | 6 | 3* |
+
+* Dezembro de 2026 conta só até o dia 3. O bônus mediano é o do meio da lista: metade das campanhas do mês pagou mais que ele, metade pagou menos.
+
+O padrão se repetiu nos dois anos:
+
+- De setembro a novembro está o pico. Em 2025 esses três meses tiveram 105 das 313 campanhas do ano; em 2026, 102. Setembro de 2025 foi o mês mais cheio, com 40 campanhas, 24 delas para a Azul, e também o que mais teve bônus de 100% ou mais.
+
+- De fevereiro a agosto o ritmo é constante, entre 19 e 26 campanhas por mês, com bônus mediano entre 70% e 80%.
+
+- Janeiro tem poucas campanhas, mas fortes. Em janeiro de 2025, 10 das 23 campanhas foram de 100% ou mais, puxadas pelo aniversário da Caixa, com até 164% para Azul, LATAM Pass e Smiles no dia 12 (fonte).
+
+- Dezembro é o mês mais fraco. Em 2025 foram 17 campanhas, o menor número do ano.
+
+### Quanto cada programa costuma pagar
+
+Transferências bonificadas em 2025 por programa de destino
+
+Destino | Campanhas | Bônus mediano | Faixa |
+
+Azul Fidelidade | 161 | 90% | 60% a 164% |
+
+LATAM Pass | 65 | 30% | 20% a 164% |
+
+Smiles | 48 | 80% | 60% a 164% |
+
+ALL Accor | 21 | 25% | 15% a 35% |
+
+A Azul domina em número de campanhas: mais da metade das 313 do ano. A Smiles aparece menos, mas com bônus perto dos da Azul. A LATAM Pass paga bem menos: o bônus típico fica em 30%, e só o aniversário da Caixa passou dos 100%.
+
+As combinações mais frequentes em 2025 foram Esfera para Azul (27 campanhas), Livelo para Azul (24), Itaú e Credicard para Azul (23), Átomos do C6 para Azul (21), Inter Loop para Azul (17) e Itaú e Credicard para LATAM Pass (15).
+
+### Como usar o calendário a seu favor
+
+- Junte pontos para o segundo semestre. Se você acumula pontos de banco para transferir, setembro a novembro é a época com mais chances de bônus alto.
+
+- Saiba o custo dos seus pontos antes de a promoção sair. As campanhas costumam durar poucos dias, às vezes um só. Com o custo do milheiro de cada conta em dia, você só aplica o bônus e decide. O simulador de transferência bonificada faz a conta.
+
+- Compare programas, não só percentuais. 30% na LATAM Pass e 90% na Azul não se comparam diretamente: o que vale é o custo final do milheiro e o preço que você consegue nas milhas de cada programa.
+
+- Use o passado como referência, não como promessa. O calendário mostra tendências de dois anos. Nada garante que uma campanha se repita na mesma data.
+
+### O calendário completo no GO Manager
+
+O GO Manager tem esse levantamento em Compliance › Promoções: um calendário por dia e por mês com as transferências bonificadas, as compras de pontos com bônus e as promoções de clube de 2025 em diante, cada uma com o link da matéria de onde saiu. Ele é atualizado conforme as novas promoções são noticiadas.
+
+### Perguntas frequentes
+
+Qual é a melhor época para transferências bonificadas?
+
+No levantamento de 2025 e 2026, setembro, outubro e novembro concentraram o maior número de campanhas, perto de um terço das do ano. Janeiro teve menos campanhas, mas muitas de 100% ou mais.
+
+Qual programa costuma dar o maior bônus de transferência?
+
+Em 2025, a Azul Fidelidade teve o bônus mediano mais alto (90%) e o maior número de campanhas. A Smiles ficou perto, com 80%. A LATAM Pass teve bônus mediano de 30%.
+
+As promoções se repetem todo ano nas mesmas datas?
+
+Algumas se repetem, como as campanhas de aniversário de bancos, mas não há garantia. Use o histórico como referência e confira o regulamento de cada campanha.
+
+Levantamento feito a partir das notícias dos blogs Passageiro de Primeira e Pontos pra Voar publicadas de janeiro de 2025 a 3 de dezembro de 2026. Campanhas não noticiadas por esses blogs podem ter ficado de fora. Percentuais, datas e regras são os divulgados nas matérias; confira sempre o regulamento oficial de cada programa.
+
+---
+
+# Transferências bonificadas de novembro de 2026
+
+Endereço: https://gonorte.com.br/blog/transferencias-bonificadas-novembro-2026/
+
+As transferências bonificadas de novembro de 2026, mês da Black Friday: Azul até 120% quase toda semana, Smiles até 80% e LATAM Pass entre 25% e 60%.
+
+## Transferências bonificadas de novembro de 2026: o que rolou
+
+O levantamento das transferências bonificadas de novembro de 2026, programa por programa, com as fontes e o que olhar antes da próxima promoção.
+
+Novembro é o mês da Black Friday, e os programas de milhas entram na época com campanhas de bônus quase todos os dias. Juntamos as transferências bonificadas de novembro de 2026 que saíram nas notícias para mostrar o que se repetiu, quanto pagou cada programa e o que dá para aprender para a próxima rodada. Para o ano inteiro, veja o calendário de transferências bonificadas.
+
+### Como fizemos o levantamento
+
+A base são as notícias de promoções publicadas pelos blogs Passageiro de Primeira e Pontos pra Voar. Cada promoção foi lida da matéria, com origem, destino, percentual e datas, e promoções repetidas em mais de uma matéria viraram uma linha só. Ficaram de fora as transferências entre contas do mesmo programa e as promoções sem programa de origem identificado. O resultado: 34 campanhas de transferência bonificada com início em novembro de 2026.
+
+Quase todos os percentuais são “até”: o máximo costuma depender do clube de assinatura e da categoria do cliente. Quem não tem clube recebe menos.
+
+### Azul Fidelidade: até 120% quase toda semana
+
+A Azul foi o destino com mais campanhas no mês: 14 das 34. O teto de até 120% apareceu para quase todos os parceiros, em janelas curtas, muitas vezes de um dia só.
+
+Transferências bonificadas para a Azul Fidelidade em novembro de 2026
+
+Origem | Bônus | Período |
+
+Livelo | até 130% | 3 a 6/11 |
+
+Uau Caixa | até 120% | a partir de 4/11 e de novo em 30/11 |
+
+Nubank | até 120% | 5 e 6/11 |
+
+Premmia | até 120% | 6 a 13/11 e 23 e 24/11 |
+
+Itaú e Credicard | até 120% | a partir de 9/11 |
+
+Átomos (C6) | até 120% | 9 e 10/11 |
+
+Curtaí (BRB) | até 120% | 10 e 11/11 |
+
+Inter Loop | até 120% | 11 e 12/11 e a partir de 24/11 |
+
+Alloyal (Nomad) | até 120% | 13/11 |
+
+Livelo | até 120% | 19/11 |
+
+Esfera | até 120% | 27/11 |
+
+O maior percentual do mês foi o da Livelo para a Azul, de até 130%, logo na primeira semana (fonte). Quem esperou a Black Friday propriamente dita encontrou o teto de 120%.
+
+### Smiles: até 80%, em datas espalhadas
+
+A Smiles teve menos campanhas de bancos no mês, mas com bônus altos: até 80% para pontos do Nubank (a partir de 9/11) e da Livelo (25 e 26/11), e até 70% para o BB Empresas (25/11) (fonte da Livelo).
+
+### LATAM Pass: entre 25% e 60%
+
+Na LATAM Pass, os bônus ficaram bem abaixo dos da Azul e da Smiles, como costuma acontecer. Foram 25% para Porto Bank, PicPay, Itaú e Credicard, C6 e Inter Loop em datas diferentes; 27% para a Livelo (23 e 24/11); até 35% para clientes dos cartões LATAM Pass Itaú; e até 60% para a Premmia, a partir de 25/11 (fonte).
+
+### Outros destinos
+
+- ALL Accor: até 30% vindo da Azul (11 a 13/11 e 19/11), até 25% vindo da LATAM Pass (25 a 30/11) e 20% vindo da Esfera (4 a 6/11).
+
+- ConnectMiles: 80% vindo da Esfera, só em 27/11.
+
+- Qatar Privilege Club: 35% vindo da Livelo, a partir de 9/11.
+
+- Livelo: 10% vindo do Nubank (16 a 18/11).
+
+### Novembro de 2026 comparado com novembro de 2025
+
+Com o mesmo critério, novembro de 2025 teve 30 campanhas de transferência bonificada, e o bônus do meio da lista (a mediana) foi de 70%. Em novembro de 2026 foram 34. O que mais mudou foi a frequência da Azul: o teto de até 120% apareceu para quase todos os parceiros, um atrás do outro.
+
+### O que levar para a próxima promoção
+
+- Bônus alto não é sinônimo de milheiro barato. O que importa é o custo dos pontos que você transfere. Pontos de R$ 35,00 o milheiro com 120% de bônus ficam em R$ 15,91 o milheiro; com 25%, ficam em R$ 28,00. Faça a sua conta no simulador de transferência bonificada.
+
+- Confira o “até”. O percentual máximo quase sempre exige clube ativo e uma categoria específica. Veja no regulamento quanto você recebe na sua situação.
+
+- As janelas são curtas. Muitas campanhas duraram um dia. Quem já tem o custo das contas calculado decide na hora; quem precisa fazer a conta do zero perde a promoção.
+
+- Atenção ao limite de bônus. Alguns clubes limitam quantas milhas de bônus a conta recebe por mês. Transferir acima do limite rende milhas sem bônus.
+
+### Acompanhe as promoções no GO Manager
+
+No GO Manager, a área Compliance › Promoções reúne em um calendário as transferências bonificadas, as compras de pontos com bônus e as promoções de clube, por dia e por mês, cada uma com o link da matéria de onde saiu. Do lado, o custo do milheiro de cada conta mostra se a promoção do dia compensa para você.
+
+### Perguntas frequentes
+
+Qual foi o maior bônus de transferência de novembro de 2026?
+
+Entre as campanhas levantadas, foi o da Livelo para a Azul Fidelidade, de até 130%, de 3 a 6 de novembro. Depois, o teto de até 120% para a Azul se repetiu com quase todos os parceiros.
+
+Por que o bônus da LATAM Pass é menor que o da Azul?
+
+Cada programa define as próprias campanhas. Em novembro de 2026, a LATAM Pass pagou entre 25% e 60%, enquanto a Azul chegou a até 120%. Compare sempre o custo final do milheiro, não só o percentual.
+
+O bônus “até 120%” vale para todo mundo?
+
+Não. O máximo costuma valer só para quem tem clube ativo e para algumas categorias de cliente. Sem clube, o bônus é menor. A regra de cada campanha está no regulamento.
+
+Levantamento feito a partir das notícias dos blogs Passageiro de Primeira e Pontos pra Voar, publicadas até 3 de dezembro de 2026. Campanhas não noticiadas por esses blogs podem ter ficado de fora. Percentuais, datas e regras são os divulgados nas matérias; confira sempre o regulamento oficial de cada programa.
+
+---
+
 # Apps para controlar milhas: comparativo 2026
 
 Endereço: https://gonorte.com.br/blog/apps-para-controlar-milhas/
@@ -2529,6 +2743,8 @@ Bônus | Milhas para cada 10.000 pontos | Novo custo do milheiro |
 - A validade. Milhas transferidas podem ter um prazo de expiração diferente dos pontos de origem.
 
 - A transferência não volta. Depois de enviados, os pontos normalmente não retornam para o programa de origem.
+
+Para saber em que época as campanhas costumam aparecer e quanto cada programa paga, veja o calendário de transferências bonificadas, com o levantamento de 2025 e 2026, e o resumo das transferências bonificadas de novembro de 2026.
 
 Uma promoção de bônus alto sobre pontos caros pode render um custo final pior do que um bônus menor sobre pontos baratos. O que importa é o custo que sobra no fim da conta.
 
