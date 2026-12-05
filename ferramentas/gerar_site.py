@@ -450,7 +450,7 @@ LEIA = {
     "/seguranca/": ("Segurança no GO Balcão", "Verificação de identidade, intermediação e reputação pública."),
     "/gestao-de-milhas/": ("Gestão de milhas", "O guia completo: custo, vencimentos, lucro e ferramentas grátis."),
     "/controle-de-milhas/": ("Controle de milhas", "Saldo, validade e custo de cada conta, por titular e programa."),
-    "/calculadora-valor-da-milha/": ("Calculadora de valor da milha", "Quanto cada milheiro rende numa passagem, comparado ao custo."),
+    "/calculadora-valor-da-milha/": ("Calculadora de milhas em reais", "Converta milhas em reais e veja quanto o milheiro rende na passagem."),
     "/calculadora-preco-passagem-milhas/": ("Calculadora de preço de passagem com milhas", "Custo da emissão, preço com a sua margem e lucro, sem cadastro."),
     "/simulador-transferencia-bonificada/": ("Simulador de transferência bonificada", "Milhas que chegam, novo custo do milheiro e lucro se vender."),
     "/vender-milhas/": ("Vender milhas", "Regras dos programas, riscos e como vender com segurança."),
