@@ -818,17 +818,35 @@ Ler o guia completo do custo do milheiro
 
 ---
 
-# Calculadora de valor da milha em reais, grátis
+# Calculadora de milhas: converta milhas em reais
 
 Endereço: https://gonorte.com.br/calculadora-valor-da-milha/
 
-Descubra quanto cada milheiro rende numa passagem, compare com o custo das suas milhas e com o preço de venda, e saiba se vale emitir com milhas.
+Converta milhas em reais e veja quanto valem 10 mil, 50 mil ou 100 mil milhas. Calcule também quanto cada milheiro rende na sua passagem.
 
 Ferramenta grátis
 
-## Calculadora de valor da milha
+## Calculadora de milhas em reais
 
-Informe o preço da passagem em dinheiro e quantas milhas ela custa. A calculadora mostra quanto cada milheiro rende nessa emissão e compara com o custo das suas milhas. Nada é enviado: a conta acontece no seu navegador.
+Converta milhas em reais pelo preço do milheiro e veja quanto cada milheiro rende numa passagem, comparado com o custo das suas milhas. Nada é enviado: a conta acontece no seu navegador.
+
+Suas milhas valem – Conta: milhas ÷ 1.000 × preço do milheiro.
+
+### Quanto valem 10 mil, 50 mil e 100 mil milhas em reais
+
+Valor em reais conforme o preço do milheiro. São exemplos de conta, não cotação: o preço muda por programa e por dia.
+
+Milhas | R$ 15 | R$ 20 | R$ 25 |
+
+10.000 | R$ 150 | R$ 200 | R$ 250 |
+
+30.000 | R$ 450 | R$ 600 | R$ 750 |
+
+50.000 | R$ 750 | R$ 1.000 | R$ 1.250 |
+
+100.000 | R$ 1.500 | R$ 2.000 | R$ 2.500 |
+
+Esse é o valor das milhas numa venda. Usadas numa passagem, elas podem render mais ou menos: depende do preço da passagem em dinheiro. A calculadora abaixo faz essa conta. Para saber quanto as suas milhas custaram, use a calculadora do custo do milheiro, e para entender os três valores de uma milha, leia o guia quanto vale uma milha em reais.
 
 Cada milheiro rende nesta emissão –
 
@@ -837,6 +855,18 @@ Quer saber o custo real do seu milheiro, por titular e por programa, atualizado 
 Ver o custo das minhas milhas, grátis
 
 ### Como a conta é feita
+
+Quanto valem 50 mil milhas em reais?
+
+Depende do preço do milheiro do programa. A conta é milhas ÷ 1.000 × preço do milheiro: com o milheiro a R$ 20,00, 50.000 milhas valem R$ 1.000,00; a R$ 25,00, valem R$ 1.250,00. Use o conversor no topo da página com o preço que você conseguiu.
+
+Quanto vale 1 milha em reais?
+
+Uma milha vale o preço do milheiro dividido por 1.000. Com o milheiro a R$ 20,00, cada milha vale R$ 0,02. Por isso o mercado sempre fala em milheiro, e não em milha.
+
+Quanto vale a milha Smiles, LATAM Pass e Azul?
+
+Cada programa tem o seu preço, e ele muda com a oferta e a procura. Não existe tabela oficial: o preço é o que comprador e vendedor aceitam. Veja ofertas recentes, coloque o preço no conversor e, antes de vender, leia o regulamento do programa e o guia vender milhas com segurança.
 
 O que é o valor da milha numa emissão?
 
@@ -1094,7 +1124,7 @@ A planilha é grátis. No GO Manager, o plano Pessoal é grátis para sempre (at
 
 - Calculadora de custo do milheiro: o custo de uma compra ou transferência, com bônus.
 
-- Calculadora de valor da milha: quanto cada milha rende numa emissão, comparado com o custo.
+- Calculadora de milhas: converte milhas em reais e mostra quanto cada milha rende numa emissão, comparado com o custo.
 
 - Calculadora de preço de passagem com milhas: quanto cobrar do cliente por uma emissão, com a sua margem.
 
@@ -1228,7 +1258,7 @@ Por isso, os nomes e documentos precisam estar exatamente como nos documentos of
 
 ### Quanto custa
 
-O preço é combinado por milheiro (cada 1.000 milhas). Para saber se a compra compensa, compare o total com o preço da passagem em dinheiro. A calculadora de valor da milha faz essa conta.
+O preço é combinado por milheiro (cada 1.000 milhas). Para saber se a compra compensa, compare o total com o preço da passagem em dinheiro. A calculadora de milhas em reais faz essa conta.
 
 Total da compra = milhas da passagem ÷ 1.000 × preço do milheiro + taxas de embarque
 
@@ -1356,7 +1386,7 @@ Empresa que compra milhas | Paga um valor fixo por milheiro e cuida da emissão 
 
 Negociação de milhas entre pessoas (um balcão de milhas) | O comprador diz quanto paga, e você aceita ou faz contraproposta. | O preço costuma ser melhor, e o risco depende de quem está do outro lado: veja se há verificação de identidade e pagamento intermediado. |
 
-Usar as milhas | Emitir passagens para você ou para a família. | Muitas vezes é o melhor valor por milha. Compare com a calculadora de valor da milha. |
+Usar as milhas | Emitir passagens para você ou para a família. | Muitas vezes é o melhor valor por milha. Compare com a calculadora de milhas. |
 
 Em qualquer opção, saiba o seu custo do milheiro antes de fechar: é ele que diz se a venda deu lucro.
 
@@ -2540,7 +2570,7 @@ Custo, valor de resgate e preço de venda são três números diferentes. Veja c
 
 Custo, valor de resgate e preço de venda não são a mesma coisa. Veja como calcular cada um e usar os três para decidir o que fazer com as suas milhas.
 
-"Quanto vale uma milha?" parece ter uma resposta só, mas tem três. Uma milha tem um custo (quanto você pagou), um valor de resgate (quanto ela economiza numa passagem) e um preço de venda (quanto alguém paga por ela). Misturar os três é o erro mais comum de quem começa na gestão de milhas.
+"Quanto vale uma milha?" parece ter uma resposta só, mas tem três. Uma milha tem um custo (quanto você pagou), um valor de resgate (quanto ela economiza numa passagem) e um preço de venda (quanto alguém paga por ela). Misturar os três é o erro mais comum de quem começa na gestão de milhas. Se você só quer converter as suas milhas em reais, use a calculadora de milhas.
 
 Por convenção, os três são medidos por milheiro: o valor de cada 1.000 milhas. Os outros termos estão no glossário de milhas.
 
@@ -2562,7 +2592,7 @@ valor de resgate = (preço em dinheiro − taxas da emissão) ÷ milhas × 1.000
 
 Exemplo: uma passagem custa R$ 1.250,00 em dinheiro ou 40.000 milhas mais R$ 50,00 de taxas. O valor de resgate é (R$ 1.250,00 − R$ 50,00) ÷ 40.000 × 1.000 = R$ 30,00 por milheiro.
 
-Na calculadora de valor da milha, você faz essa conta para qualquer passagem.
+Na calculadora de milhas em reais, você faz essa conta para qualquer passagem e também converte milhas em reais pelo preço do milheiro.
 
 ### 3. O preço de venda: quanto alguém paga
 
@@ -3075,6 +3105,8 @@ Blog
 ### Guias para tirar mais das suas milhas
 
 Ver todos os artigos
+
+Ferramentas grátis, sem cadastro: calculadora de milhas em reais, calculadora do custo do milheiro e simulador de transferência bonificada.
 
 Dúvidas
 
