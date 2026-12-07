@@ -29,5 +29,7 @@ Todas em domínio público (CC0), do Wikimedia Commons. Uso comercial livre, sem
 | notebook-graficos.webp | https://commons.wikimedia.org/wiki/File:Statistics_on_a_laptop_(Unsplash).jpg |
 | calendario-ano.webp | https://commons.wikimedia.org/wiki/File:Calendar_Year_(Unsplash).jpg |
 | compras-shopping.webp | https://commons.wikimedia.org/wiki/File:Mall_Shopping_(Unsplash).jpg |
+| foguete-lancamento.webp | https://commons.wikimedia.org/wiki/File:JCSAT-14_Launch_(26751237322).jpg |
+| martelo-justica.webp | https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg |
 
 As telas em `assets/telas/` são do GO Manager com a conta de demonstração (dados fictícios).
