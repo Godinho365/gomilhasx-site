@@ -1698,7 +1698,7 @@ Quem trabalha com milhas sabe que as transferências bonificadas não aparecem p
 
 ### Como fizemos o levantamento
 
-A base são as notícias de promoções publicadas pelos blogs Passageiro de Primeira e Pontos pra Voar de janeiro de 2025 a 3 de dezembro de 2026. Cada promoção foi lida da matéria, com origem, destino, percentual e datas, e a mesma campanha noticiada mais de uma vez virou uma linha só. Contamos apenas transferências bonificadas de um programa para outro, com a origem identificada: ficaram de fora as transferências entre contas do mesmo programa, as compras de pontos e as promoções de clube.
+A base são as notícias de promoções publicadas em blogs especializados em milhas de janeiro de 2025 a 3 de dezembro de 2026. Cada promoção foi lida da matéria, com origem, destino, percentual e datas, e a mesma campanha noticiada mais de uma vez virou uma linha só. Contamos apenas transferências bonificadas de um programa para outro, com a origem identificada: ficaram de fora as transferências entre contas do mesmo programa, as compras de pontos e as promoções de clube.
 
 Os percentuais são os máximos divulgados. Quase sempre são “até”: o teto depende de clube ativo e da categoria do cliente.
 
@@ -1740,7 +1740,7 @@ O padrão se repetiu nos dois anos:
 
 - De fevereiro a agosto o ritmo é constante, entre 19 e 26 campanhas por mês, com bônus mediano entre 70% e 80%.
 
-- Janeiro tem poucas campanhas, mas fortes. Em janeiro de 2025, 10 das 23 campanhas foram de 100% ou mais, puxadas pelo aniversário da Caixa, com até 164% para Azul, LATAM Pass e Smiles no dia 12 (fonte).
+- Janeiro tem poucas campanhas, mas fortes. Em janeiro de 2025, 10 das 23 campanhas foram de 100% ou mais, puxadas pelo aniversário da Caixa, com até 164% para Azul, LATAM Pass e Smiles no dia 12.
 
 - Dezembro é o mês mais fraco. Em 2025 foram 17 campanhas, o menor número do ano.
 
@@ -1790,7 +1790,7 @@ As promoções se repetem todo ano nas mesmas datas?
 
 Algumas se repetem, como as campanhas de aniversário de bancos, mas não há garantia. Use o histórico como referência e confira o regulamento de cada campanha.
 
-Levantamento feito a partir das notícias dos blogs Passageiro de Primeira e Pontos pra Voar publicadas de janeiro de 2025 a 3 de dezembro de 2026. Campanhas não noticiadas por esses blogs podem ter ficado de fora. Percentuais, datas e regras são os divulgados nas matérias; confira sempre o regulamento oficial de cada programa.
+Levantamento feito a partir de notícias de blogs especializados em milhas publicadas de janeiro de 2025 a 3 de dezembro de 2026. Campanhas não noticiadas podem ter ficado de fora. Percentuais, datas e regras são os divulgados nas matérias; confira sempre o regulamento oficial de cada programa.
 
 ---
 
@@ -1808,7 +1808,7 @@ Novembro é o mês da Black Friday, e os programas de milhas entram na época co
 
 ### Como fizemos o levantamento
 
-A base são as notícias de promoções publicadas pelos blogs Passageiro de Primeira e Pontos pra Voar. Cada promoção foi lida da matéria, com origem, destino, percentual e datas, e promoções repetidas em mais de uma matéria viraram uma linha só. Ficaram de fora as transferências entre contas do mesmo programa e as promoções sem programa de origem identificado. O resultado: 34 campanhas de transferência bonificada com início em novembro de 2026.
+A base são as notícias de promoções publicadas em blogs especializados em milhas. Cada promoção foi lida da matéria, com origem, destino, percentual e datas, e promoções repetidas em mais de uma matéria viraram uma linha só. Ficaram de fora as transferências entre contas do mesmo programa e as promoções sem programa de origem identificado. O resultado: 34 campanhas de transferência bonificada com início em novembro de 2026.
 
 Quase todos os percentuais são “até”: o máximo costuma depender do clube de assinatura e da categoria do cliente. Quem não tem clube recebe menos.
 
@@ -1842,7 +1842,7 @@ Livelo | até 120% | 19/11 |
 
 Esfera | até 120% | 27/11 |
 
-O maior percentual do mês foi o da Livelo para a Azul, de até 130%, logo na primeira semana (fonte). Quem esperou a Black Friday propriamente dita encontrou o teto de 120%.
+O maior percentual do mês foi o da Livelo para a Azul, de até 130%, logo na primeira semana. Quem esperou a Black Friday propriamente dita encontrou o teto de 120%.
 
 ### Smiles: até 80%, em datas espalhadas
 
@@ -1850,7 +1850,7 @@ A Smiles teve menos campanhas de bancos no mês, mas com bônus altos: até 80% 
 
 ### LATAM Pass: entre 25% e 60%
 
-Na LATAM Pass, os bônus ficaram bem abaixo dos da Azul e da Smiles, como costuma acontecer. Foram 25% para Porto Bank, PicPay, Itaú e Credicard, C6 e Inter Loop em datas diferentes; 27% para a Livelo (23 e 24/11); até 35% para clientes dos cartões LATAM Pass Itaú; e até 60% para a Premmia, a partir de 25/11 (fonte).
+Na LATAM Pass, os bônus ficaram bem abaixo dos da Azul e da Smiles, como costuma acontecer. Foram 25% para Porto Bank, PicPay, Itaú e Credicard, C6 e Inter Loop em datas diferentes; 27% para a Livelo (23 e 24/11); até 35% para clientes dos cartões LATAM Pass Itaú; e até 60% para a Premmia, a partir de 25/11.
 
 ### Outros destinos
 
@@ -1894,7 +1894,7 @@ O bônus “até 120%” vale para todo mundo?
 
 Não. O máximo costuma valer só para quem tem clube ativo e para algumas categorias de cliente. Sem clube, o bônus é menor. A regra de cada campanha está no regulamento.
 
-Levantamento feito a partir das notícias dos blogs Passageiro de Primeira e Pontos pra Voar, publicadas até 3 de dezembro de 2026. Campanhas não noticiadas por esses blogs podem ter ficado de fora. Percentuais, datas e regras são os divulgados nas matérias; confira sempre o regulamento oficial de cada programa.
+Levantamento feito a partir de notícias de blogs especializados em milhas, publicadas até 3 de dezembro de 2026. Campanhas não noticiadas podem ter ficado de fora. Percentuais, datas e regras são os divulgados nas matérias; confira sempre o regulamento oficial de cada programa.
 
 ---
 
@@ -2572,7 +2572,7 @@ Clube Smiles | 10 anos nos planos de 1.000 a 5.000; sem validade para as milhas 
 
 LATAM Pass | 36 meses, renovados por mais 36 a cada voo pago na LATAM | termos, item 4.4 |
 
-Azul Fidelidade | 3 anos (Topázio), 4 (Safira), 5 (Diamante) e 10 (Diamante Unique) | Passageiro de Primeira, 01/2026 |
+Azul Fidelidade | 3 anos (Topázio), 4 (Safira), 5 (Diamante) e 10 (Diamante Unique) | regulamento do programa |
 
 Milhas de promoções podem ter prazo diferente. Na dúvida, o extrato do programa mostra a data de cada lote.
 
