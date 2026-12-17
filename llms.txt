@@ -10,20 +10,20 @@
 
 ## Planos (resumo)
 
-- Manager: plano Pessoal grátis; PRO R$ 19,90/mês; Gestor R$ 59,90/mês; desconto no anual; 7 dias de teste com os recursos do Gestor, sem cartão de crédito. PRO: vendas com lucro, até 2 titulares, GO Balcão dentro do app e conector do Claude. Gestor: tudo do PRO, titulares ilimitados, fornecedores, financeiro, CRM de passagens e página do titular. Comparação: https://gonorte.com.br/planos/
+- Manager: sem plano grátis; toda conta nova tem 7 dias de teste do Viajante, sem cartão de crédito, e depois, sem assinatura, fica só para consulta (nada é apagado). Viajante R$ 9,90/mês; Milheiro R$ 39,90/mês; Agência R$ 149/mês com 3 logins da equipe incluídos (além do dono) e +R$ 19/mês por login a mais; anual com 16% de desconto (Viajante R$ 99,84/ano, Milheiro R$ 402,24/ano, Agência R$ 1.501,92/ano). Viajante: até 5 contas em programas, 1 titular, extrato, custo do milheiro e relatórios, economia nas emissões, buscador, calculadoras e sugestores, alertas de saldo e promoções. Milheiro: tudo do Viajante, contas ilimitadas e até 2 titulares, vendas, clientes e fornecedores, CRM Milhas e Dropshipping, Chat Balcões (1 conta do Telegram) e GO Balcão, conector do Claude, página pública com sua cor e banner. Agência: tudo do Milheiro, titulares ilimitados e até 5 contas do Telegram, CRM Passagens (pedidos, cotações e funil), financeiro, metas e GO Parceiros, equipe com permissões, site, vitrine e tráfego da agência, página do titular. Comparação: https://gonorte.com.br/planos/
 - Balcão: módulos Viajante (R$ 9,90/mês), Agentes (R$ 24,90/mês) e Milheiro (R$ 49,90/mês), também em planos anual (17% de desconto) ou vitalício, sem cobrança automática e com 7 dias para desistir da assinatura. Vender milhas só no Milheiro. Detalhes: https://balcao.gonorte.com.br/#planos
 - Todos os planos, preços e limites em Markdown: https://gonorte.com.br/pricing.md
 
 ## Páginas dos produtos
 
 - [Recursos do GO Manager e do GO Balcão](https://gonorte.com.br/recursos/): Carteira por CPF, custo do milheiro, lucro por venda, CRM e equipe no GO Manager; ofertas de membros com identidade conferida e PIX intermediado no GO Balcão.
-- [Planos e preços do GO Manager e do GO Balcão](https://gonorte.com.br/planos/): Planos do GO Manager (Pessoal grátis, PRO e Gestor) e do GO Balcão (módulos Viajante, Agentes e Milheiro), com preços mensais, anuais e vitalícios.
+- [Planos e preços do GO Manager e do GO Balcão](https://gonorte.com.br/planos/): Planos do GO Manager (Viajante, Milheiro e Agência, com 7 dias de teste) e do GO Balcão (módulos Viajante, Agentes e Milheiro), com preços mensais, anuais e vitalícios.
 - [Como o GO Balcão protege a compra de milhas](https://gonorte.com.br/seguranca/): Como o GO Balcão reduz o risco na negociação de milhas: identidade conferida, PIX intermediado até a emissão, reputação pública e LGPD.
 - [GO Manager no Claude: sua carteira de milhas](https://gonorte.com.br/claude/): Conecte o GO Manager ao Claude e pergunte sobre saldos, custo do milheiro, vendas, CRM Milhas e ofertas do GO Balcão. Cada pessoa entra com a própria conta.
 
 ## Por público
 
-- [Milhas para viajantes: organize e compre milhas](https://gonorte.com.br/para-viajantes/): Para quem viaja com milhas: controle os pontos da família de graça no GO Manager e compre no GO Balcão de quem tem identidade conferida, com PIX intermediado.
+- [Milhas para viajantes: organize e compre milhas](https://gonorte.com.br/para-viajantes/): Para quem viaja com milhas: controle os pontos da família no GO Manager e compre no GO Balcão de quem tem identidade conferida, com PIX intermediado.
 - [Sistema para milheiros: custo e venda de milhas](https://gonorte.com.br/para-milheiros/): Para quem compra e vende milhas: custo médio e CPFs livres de cada titular no GO Manager, e venda com contrapropostas e alertas por programa no GO Balcão.
 - [Sistema de milhas para agências de viagens](https://gonorte.com.br/para-agencias/): Para agências e agentes: clientes, fornecedores, lucro por emissão e equipe com permissões no GO Manager; compra de milhas com CNPJ conferido no GO Balcão.
 - [Como começar com milhas: primeiros passos](https://gonorte.com.br/comecar-com-milhas/): Quer renda extra com milhas ou viajar pagando menos? Veja como funciona, o que os programas proíbem, os riscos e os primeiros passos, sem promessa.
@@ -39,7 +39,7 @@
 ## Guias
 
 - [Gestão de milhas: o que é e como fazer bem](https://gonorte.com.br/gestao-de-milhas/): Guia de gestão de milhas: o que é, para quem é, como calcular o custo do milheiro, cuidar de vencimentos e medir o lucro, com ferramentas grátis.
-- [Controle de milhas por titular e por programa](https://gonorte.com.br/controle-de-milhas/): Controle de milhas por titular e programa: saldos, vencimentos, custo do milheiro e lucro de cada venda no GO Manager. Comece grátis ou baixe a planilha.
+- [Controle de milhas por titular e por programa](https://gonorte.com.br/controle-de-milhas/): Controle de milhas por titular e programa: saldos, vencimentos, custo do milheiro e lucro de cada venda no GO Manager. Teste por 7 dias ou baixe a planilha.
 - [Comprar milhas com segurança: como funciona](https://gonorte.com.br/comprar-milhas/): Como comprar milhas de outra pessoa: o que você recebe, onde estão os riscos, o que conferir antes de pagar e como o GO Balcão intermedia o PIX até a emissão.
 - [Onde vender milhas com segurança: como funciona](https://gonorte.com.br/vender-milhas/): Onde vender milhas, como funciona a negociação de milhas, os riscos de negociar com desconhecidos e como saber se a venda dá lucro antes de fechar.
 - [Golpes com milhas: como reconhecer e se proteger](https://gonorte.com.br/golpes-de-milhas/): Os golpes mais comuns na compra e venda de milhas e passagens com milhas, com casos noticiados pela polícia e pelos programas, e como se proteger de cada um.

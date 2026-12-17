@@ -126,7 +126,7 @@ python3 ferramentas/gerar_site.py
 A página mostra só um resumo (os planos completos ficam nos sites de cada produto). Os valores do resumo são
 copiados dos apps; ao mudar um preço lá, confira a seção "Planos" de `_fontes/paginas/inicio.html` e a página `_fontes/paginas/planos.html`:
 
-- **Manager**: `src/domain/plans.ts` no repositório do Manager (PRO, Gestor e o teste grátis).
+- **Manager**: `src/domain/plans.ts` no repositório do Manager (Viajante, Milheiro e Agência, o teste de 7 dias e os logins da equipe da Agência).
 - Também citam preços: `_fontes/paginas/para-milheiros.html` (tabela e perguntas do Módulo Milheiro) e
   `_fontes/paginas/para-viajantes.html` (tabela dos planos).
 - **Balcão**: `DEFAULT_PRICES` em `bot/config.py` no repositório do Balcão (o "a partir de" é o Viajante mensal).

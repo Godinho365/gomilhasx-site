@@ -18,7 +18,7 @@ Dos saldos de cada titular ao lucro de cada venda, e da oferta no Telegram à em
 
 Ver os planos Sobre a GONORTE
 
-7 dias de teste grátis no Manager, com os recursos do plano Gestor
+7 dias de teste grátis no Manager, com os recursos do plano Viajante
 
 GO Manager
 
@@ -118,17 +118,17 @@ Acompanhe saldos, custos e lucro no Manager e feche negociações intermediadas 
 
 Endereço: https://gonorte.com.br/planos/
 
-Planos do GO Manager (Pessoal grátis, PRO e Gestor) e do GO Balcão (módulos Viajante, Agentes e Milheiro), com preços mensais, anuais e vitalícios.
+Planos do GO Manager (Viajante, Milheiro e Agência, com 7 dias de teste) e do GO Balcão (módulos Viajante, Agentes e Milheiro), com preços mensais, anuais e vitalícios.
 
 Planos
 
 ## Planos e preços do GO Manager e do GO Balcão
 
-O GO Manager é grátis para começar e o GO Balcão sai a partir de R$ 9,90. Escolha no Balcão o módulo do seu objetivo: cada produto tem a própria assinatura.
+O GO Manager tem 7 dias de teste sem cartão e planos a partir de R$ 9,90 por mês; o GO Balcão também sai a partir de R$ 9,90. Escolha no Balcão o módulo do seu objetivo: cada produto tem a própria assinatura.
 
-Testar o Gestor grátis por 7 dias Comparar os planos
+Começar o teste de 7 dias Comparar os planos
 
-Manager: 7 dias de teste, sem cartão · Balcão: sem cobrança automática e 7 dias para desistir
+Manager: 7 dias de teste do Viajante, sem cartão · Balcão: sem cobrança automática e 7 dias para desistir
 
 ### Escolha o plano que cabe no seu momento
 
@@ -140,113 +140,123 @@ Anual
 
 16% off
 
-#### Pessoal
+#### Viajante
 
 Para organizar os seus próprios pontos
 
-Grátis
+R$ 9,90 /mês
 
-para sempre
+cobrado por mês
 
 - Até 5 contas em programas
 
 - 1 titular
 
-- Extrato e relatórios
+- Extrato, custo do milheiro e relatórios
 
-- Simuladores básicos
+- Economia nas emissões
 
-- Alertas de saldo
+- Buscador, calculadoras e sugestores
 
-Criar conta grátis
+- Alertas de saldo e promoções
 
-#### PRO
+Começar o teste de 7 dias
 
-Para quem acumula com estratégia
+#### Milheiro
 
-R$ 19,90 /mês
+Para quem compra e vende milhas
+
+R$ 39,90 /mês
 
 cobrado por mês
 
-- Tudo do Pessoal
+- Tudo do Viajante
 
-- Contas ilimitadas
+- Contas ilimitadas e até 2 titulares
 
-- Até 2 titulares
+- Vendas, clientes e fornecedores
 
-- Preço do milheiro, potencial de lucro e sugestor de compra
+- CRM Milhas e Dropshipping
 
-- Comprovantes e limite de CPFs
+- Chat Balcões (1 conta do Telegram) e GO Balcão
 
-- Evolução e anexos
+- Conector do Claude
 
 - Página pública com sua cor e banner
 
-Começar teste grátis
+Começar o teste de 7 dias
 
 Para quem trabalha com milhas
 
-#### Gestor
+#### Agência
 
 Para quem gerencia contas de terceiros e vende emissões
 
-R$ 59,90 /mês
+R$ 149,00 /mês
 
-cobrado por mês
+cobrado por mês · 3 logins da equipe incluídos
 
-- Tudo do PRO
+- Tudo do Milheiro
 
-- Clientes ilimitados
+- Titulares ilimitados e até 5 contas do Telegram
 
-- Contas de clientes e fornecedores
+- CRM Passagens: pedidos, cotações e funil
 
-- Emissão com fornecedores
+- Financeiro, metas e GO Parceiros
 
-- Milheiro e saldo por fornecedor
+- Equipe com permissões: 3 logins incluídos (+R$ 19/mês por login a mais)
 
-- Equipe com permissões, métricas e financeiro
+- Site, vitrine e tráfego da agência
 
 - Página do titular
 
-Testar o Gestor grátis
+Começar o teste de 7 dias
 
-7 dias de teste com os recursos do Gestor, sem cartão de crédito
+7 dias de teste do Viajante, sem cartão de crédito. Depois, sem assinatura, a conta fica só para consulta e nada é apagado
 
-### Por que o Gestor custa R$ 59,90
+### Por que a Agência custa R$ 149
 
-O Gestor é o plano de quem trabalha para outras pessoas. Nele, a equipe, o financeiro e os clientes ficam no mesmo sistema em que você controla as milhas, sem plano “sob consulta” e sem cobrança por pessoa da equipe.
+A Agência é o plano de quem trabalha para outras pessoas. Nela, a equipe, o financeiro e os clientes ficam no mesmo sistema em que você controla as milhas, sem plano “sob consulta”. O preço já inclui 3 logins da equipe, além do dono; cada login a mais custa R$ 19 por mês.
 
-E ele conversa com o mercado: você vê as ofertas do GO Balcão com o lucro calculado pelo seu custo do milheiro, propõe sem sair do app e, se quiser, pede ao Claude para preparar a proposta, que só sai com a sua confirmação.
+E ela conversa com o mercado: você vê as ofertas do GO Balcão com o lucro calculado pelo seu custo do milheiro, propõe sem sair do app e, se quiser, pede ao Claude para preparar a proposta, que só sai com a sua confirmação.
 
-Se você controla só os seus pontos e vende de vez em quando, o PRO (R$ 19,90) resolve. Na dúvida, use os 7 dias com tudo do Gestor e decida com os seus números.
+Se você trabalha sozinho, com as suas milhas e as de até 2 titulares, o Milheiro (R$ 39,90) resolve. Toda conta nova começa com 7 dias de teste do Viajante, sem cartão de crédito.
 
-PRO × Gestor
+Milheiro × Agência
 
-Recurso | PRO | Gestor |
+Recurso | Milheiro | Agência |
+
+Preço por mês | R$ 39,90 | R$ 149 |
 
 Titulares | Até 2 | Ilimitados |
 
-Vendas com o lucro de cada uma | Incluído | Incluído |
+Contas do Telegram no Chat Balcões | 1 | Até 5 |
+
+Vendas, clientes e fornecedores | Incluído | Incluído |
+
+CRM Milhas e Dropshipping | Incluído | Incluído |
 
 GO Balcão dentro do app: ver ofertas, propor e comprar | Incluído | Incluído |
 
 Conector do Claude | Incluído | Incluído |
 
-Fornecedores e emissão com fornecedor | Não | Incluído |
+CRM Passagens: pedidos, cotações e funil | Não | Incluído |
+
+Financeiro, metas e GO Parceiros | Não | Incluído |
+
+Equipe com permissões | Não | 3 logins incluídos, +R$ 19/mês por login a mais |
+
+Site, vitrine e tráfego da agência | Não | Incluído |
 
 Página do titular para o seu cliente | Não | Incluído |
 
-Financeiro: contas a pagar e a receber, fluxo de caixa | Não | Incluído |
-
-CRM de passagens | Não | Incluído |
-
 ### Qual combinação é a sua?
 
-Para viajantes Pessoal grátis no Manager para os pontos da família e o Módulo Viajante do Balcão para comprar milhas com PIX intermediado.
+Para viajantes Viajante no Manager para os pontos da família e o Módulo Viajante do Balcão para comprar milhas com PIX intermediado.
 
-Para milheiros PRO no Manager para o custo do milheiro e o lucro de cada venda, e o Módulo Milheiro do Balcão para vender.
+Para milheiros Milheiro no Manager para o custo do milheiro e o lucro de cada venda, e o Módulo Milheiro do Balcão para vender.
 
-Para agências Gestor no Manager para contas de clientes e equipe, e o Módulo Agentes do Balcão para comprar para vários CPFs.
+Para agências Agência no Manager para contas de clientes e equipe, e o Módulo Agentes do Balcão para comprar para vários CPFs.
 
 Incluído
 
@@ -254,7 +264,7 @@ Incluído
 
 A lista completa está em recursos do GO Manager e do GO Balcão.
 
-7 dias de teste grátis no Manager com os recursos do plano Gestor, sem cartão de crédito
+7 dias de teste grátis no Manager com os recursos do plano Viajante, sem cartão de crédito
 
 #### Identidade conferida
 
@@ -278,7 +288,7 @@ Dúvidas
 
 O que acontece quando o teste grátis do Manager acaba?
 
-Depois dos 7 dias a conta continua funcionando no plano Pessoal, sem cobrança. Você só paga se escolher assinar o PRO ou o Gestor.
+Depois dos 7 dias, se você não assinar um plano, a conta fica só para consulta: você continua vendo o que lançou, mas não lança nada novo. Nada é apagado, e é só assinar o Viajante, o Milheiro ou a Agência para voltar a lançar.
 
 Preciso assinar os dois produtos?
 
@@ -414,7 +424,7 @@ No GO Manager, abra Configurações › Claude e copie o endereço do conector. 
 
 Em qual plano está disponível?
 
-O conector faz parte do plano PRO e do plano Gestor do GO Manager. Veja os planos.
+O conector faz parte do plano Milheiro e do plano Agência do GO Manager. Veja os planos.
 
 O Claude vê os dados de todo mundo?
 
@@ -432,7 +442,7 @@ Preciso pagar o Claude?
 
 O uso do Claude sai da conta Claude de cada pessoa, conforme o plano dela na Anthropic. O GO Manager não cobra a mais pelo conector.
 
-Começar grátis no GO Manager
+Criar conta no GO Manager
 
 ---
 
@@ -440,7 +450,7 @@ Começar grátis no GO Manager
 
 Endereço: https://gonorte.com.br/para-viajantes/
 
-Para quem viaja com milhas: controle os pontos da família de graça no GO Manager e compre no GO Balcão de quem tem identidade conferida, com PIX intermediado.
+Para quem viaja com milhas: controle os pontos da família no GO Manager e compre no GO Balcão de quem tem identidade conferida, com PIX intermediado.
 
 Para viajantes
 
@@ -448,13 +458,13 @@ Para viajantes
 
 Junte os pontos da família num lugar só, saiba quanto custou cada milha e, quando faltar, compre de vendedores com identidade conferida e PIX intermediado até a emissão.
 
-Organizar meus pontos grátis
+Organizar meus pontos
 
 Comprar milhas no GO Balcão
 
 ### O que muda no seu dia a dia
 
-Pontos da família num lugar só Saldos de cada programa, com vencimentos e a origem de cada milha. O plano Pessoal do GO Manager é grátis para sempre.
+Pontos da família num lugar só Saldos de cada programa, com vencimentos e a origem de cada milha. O plano Viajante do GO Manager custa R$ 9,90 por mês, com 7 dias de teste sem cartão.
 
 Saber se a passagem com milhas compensa O custo do milheiro é recalculado a cada compra, transferência e bônus. Use também a calculadora grátis.
 
@@ -468,11 +478,11 @@ Os dois planos de quem viaja com milhas
 
 Plano | Preço | Para que serve | O que vem |
 
-GO Manager · Pessoal | Grátis para sempre | Organizar os pontos da família | Até 5 contas em programas, 1 titular, extrato, relatórios, simuladores básicos e alertas de saldo |
+GO Manager · Viajante | R$ 9,90/mês, com 7 dias de teste | Organizar os pontos da família | Até 5 contas em programas, 1 titular, extrato, custo do milheiro e relatórios, economia nas emissões, buscador, calculadoras e sugestores, alertas de saldo e promoções |
 
 GO Balcão · Módulo Viajante | A partir de R$ 9,90/mês | Comprar milhas para as suas viagens | Compra para um ou mais passageiros, intermediação em todas as compras e a reputação de cada vendedor |
 
-Para os pontos de mais pessoas da família, o PRO do GO Manager tem contas ilimitadas e até 2 titulares.
+Para os pontos de mais pessoas da família, o Milheiro do GO Manager tem contas ilimitadas e até 2 titulares.
 
 Ver todos os planos e preços
 
@@ -492,7 +502,7 @@ Membros com identidade conferida: documento (frente e verso), selfie com o docum
 
 Preciso pagar para organizar meus pontos?
 
-Não. O plano Pessoal do GO Manager é grátis para sempre, e toda conta nova começa com 7 dias de teste com os recursos do plano Gestor, sem cartão de crédito.
+No GO Manager, sim: o plano Viajante custa R$ 9,90 por mês, e toda conta nova começa com 7 dias de teste, sem cartão de crédito. A planilha de milhas e as calculadoras do site são grátis.
 
 ---
 
@@ -508,7 +518,7 @@ Para milheiros
 
 Controle saldo, custo médio e CPFs livres de cada titular no GO Manager. Venda no GO Balcão com contrapropostas, alertas por programa e recebimento por PIX.
 
-Começar grátis no GO Manager
+Testar o GO Manager por 7 dias
 
 Vender no GO Balcão
 
@@ -522,9 +532,9 @@ Vendas e lucro Lucro de cada venda e emissão, CRM de pedidos e o que falta rece
 
 Cartões e pontos a receber Compras de pontos e clubes na fatura certa, com os pontos a receber de cada cartão.
 
-Preço do milheiro e potencial de lucro No plano PRO, o sugestor de compra e o potencial de lucro de cada conta.
+Preço do milheiro e potencial de lucro No GO Manager, o sugestor de compra e o potencial de lucro de cada conta.
 
-Pergunte ao Claude Nos planos PRO e Gestor, o conector do Claude responde sobre saldos, custo e vendas.
+Pergunte ao Claude Nos planos Milheiro e Agência, o conector do Claude responde sobre saldos, custo e vendas.
 
 ### Venda no GO Balcão com o Módulo Milheiro
 
@@ -552,7 +562,7 @@ Módulo Milheiro, vitalício | R$ 749,00 em pagamento único | Também há a op�
 
 Taxa de intermediação | R$ 0,75 por milheiro | Só nas negociações intermediadas, somada ao valor que o comprador paga |
 
-GO Manager · Pessoal | Grátis para sempre | Saldos, vencimentos e o custo de cada milha; o lucro de cada venda vem no PRO e no Gestor |
+GO Manager · Viajante | R$ 9,90/mês, com 7 dias de teste | Saldos, vencimentos e o custo de cada milha; as vendas com o lucro de cada uma vêm no Milheiro (R$ 39,90/mês) e na Agência |
 
 ### Dúvidas de quem vende milhas
 
@@ -586,17 +596,17 @@ Para agências e agentes
 
 Administre as contas dos clientes e fornecedores, registre cada emissão com o lucro e dê acesso à equipe no GO Manager. Compre milhas para vários CPFs no GO Balcão, com o CNPJ conferido no seu perfil.
 
-Testar o plano Gestor grátis
+Começar o teste de 7 dias
 
 Comprar milhas no GO Balcão
 
-### O plano Gestor do GO Manager
+### O plano Agência do GO Manager
 
 Clientes e fornecedores Clientes ilimitados, contas de clientes e de fornecedores, e o milheiro e o saldo de cada fornecedor.
 
 Emissões com lucro Cada emissão registrada com o lucro, no CRM de pedidos, clientes, passageiros e fornecedores.
 
-Equipe com permissões Login próprio para cada pessoa, permissões por função, metas, comissões e financeiro.
+Equipe com permissões Login próprio para cada pessoa, permissões por função, metas, comissões e financeiro. O plano inclui 3 logins da equipe, além do dono; cada login a mais custa R$ 19 por mês.
 
 Página do titular O titular recebe por e-mail um link para ver, só para leitura, os saldos e movimentos dele, sem acesso ao resto da operação.
 
@@ -614,43 +624,51 @@ Ver planos e preços
 
 Vai cotar uma emissão agora? Veja o custo, o preço com a sua margem e o lucro na calculadora de preço de passagem com milhas, grátis e sem cadastro.
 
-### Por que o Gestor custa R$ 59,90
+### Por que a Agência custa R$ 149
 
-Numa agência, a conta que importa é o lucro de cada emissão depois de pagar milhas, fornecedor e equipe. O Gestor junta isso num lugar só. Nele, a equipe, o financeiro e os clientes ficam no mesmo sistema em que você controla as milhas, sem plano “sob consulta” e sem cobrança por pessoa da equipe.
+Numa agência, a conta que importa é o lucro de cada emissão depois de pagar milhas, fornecedor e equipe. A Agência junta isso num lugar só. Nela, a equipe, o financeiro e os clientes ficam no mesmo sistema em que você controla as milhas, sem plano “sob consulta”. O preço já inclui 3 logins da equipe, além do dono; cada login a mais custa R$ 19 por mês.
 
-E ele conversa com o mercado: você vê as ofertas do GO Balcão com o lucro calculado pelo seu custo do milheiro, propõe sem sair do app e, se quiser, pede ao Claude para preparar a proposta, que só sai com a sua confirmação.
+E ela conversa com o mercado: você vê as ofertas do GO Balcão com o lucro calculado pelo seu custo do milheiro, propõe sem sair do app e, se quiser, pede ao Claude para preparar a proposta, que só sai com a sua confirmação.
 
-Se você controla só os seus pontos e vende de vez em quando, o PRO (R$ 19,90) resolve. Na dúvida, use os 7 dias com tudo do Gestor e decida com os seus números.
+Se você trabalha sozinho, com as suas milhas e as de até 2 titulares, o Milheiro (R$ 39,90) resolve. Toda conta nova começa com 7 dias de teste do Viajante, sem cartão de crédito.
 
-PRO × Gestor
+Milheiro × Agência
 
-Recurso | PRO | Gestor |
+Recurso | Milheiro | Agência |
+
+Preço por mês | R$ 39,90 | R$ 149 |
 
 Titulares | Até 2 | Ilimitados |
 
-Vendas com o lucro de cada uma | Incluído | Incluído |
+Contas do Telegram no Chat Balcões | 1 | Até 5 |
+
+Vendas, clientes e fornecedores | Incluído | Incluído |
+
+CRM Milhas e Dropshipping | Incluído | Incluído |
 
 GO Balcão dentro do app: ver ofertas, propor e comprar | Incluído | Incluído |
 
 Conector do Claude | Incluído | Incluído |
 
-Fornecedores e emissão com fornecedor | Não | Incluído |
+CRM Passagens: pedidos, cotações e funil | Não | Incluído |
+
+Financeiro, metas e GO Parceiros | Não | Incluído |
+
+Equipe com permissões | Não | 3 logins incluídos, +R$ 19/mês por login a mais |
+
+Site, vitrine e tráfego da agência | Não | Incluído |
 
 Página do titular para o seu cliente | Não | Incluído |
 
-Financeiro: contas a pagar e a receber, fluxo de caixa | Não | Incluído |
-
-CRM de passagens | Não | Incluído |
-
 ### Dúvidas de agências e agentes
 
-Quanto custa o plano Gestor?
+Quanto custa o plano Agência?
 
-R$ 59,90 por mês, ou R$ 50,32 por mês no plano anual. Inclui fornecedores, financeiro, CRM de passagens e a página do titular, além de tudo do PRO. Toda conta nova começa com 7 dias de teste com os recursos do Gestor, sem cartão de crédito: compare com o que você usa hoje.
+R$ 149 por mês, ou R$ 125,16 por mês no plano anual (R$ 1.501,92 por ano), com 3 logins da equipe incluídos além do dono; cada login a mais custa R$ 19 por mês. Inclui titulares ilimitados, CRM Passagens, financeiro, metas e GO Parceiros, site, vitrine e tráfego da agência e a página do titular, além de tudo do Milheiro. Toda conta nova começa com 7 dias de teste do Viajante, sem cartão de crédito.
 
-Preciso do PRO ou do Gestor?
+Preciso do Milheiro ou da Agência?
 
-Se você emite só com as suas milhas e sem clientes de terceiros, o PRO resolve. Se você trabalha para clientes, com fornecedores, financeiro e CRM de passagens, é o Gestor.
+Se você trabalha sozinho, com até 2 titulares, o Milheiro resolve: ele já tem vendas, clientes e fornecedores. Se você administra contas de terceiros, tem equipe ou precisa do CRM Passagens e do financeiro, é a Agência.
 
 E o Módulo Agentes do GO Balcão?
 
@@ -678,13 +696,13 @@ Para quem está começando
 
 Quer uma renda extra com milhas? Quer viajar pagando menos com os seus pontos? Veja como funciona, quanto custa, o que os programas proíbem e quais são os riscos, antes de gastar o primeiro real.
 
-Organizar meus pontos grátis
+Organizar meus pontos
 
 Ver os primeiros passos
 
 ### Dois motivos para começar, dois caminhos
 
-Quero viajar pagando menos Junte os pontos que você já tem, veja quanto cada milha custou e transfira na hora certa. Ferramentas: o plano Pessoal do GO Manager (grátis), o simulador de transferência bonificada, a calculadora de valor da milha e o guia quanto vale uma milha. Para viajar, não é preciso vender nada.
+Quero viajar pagando menos Junte os pontos que você já tem, veja quanto cada milha custou e transfira na hora certa. Ferramentas: o plano Viajante do GO Manager (R$ 9,90 por mês, com 7 dias de teste), o simulador de transferência bonificada, a calculadora de valor da milha e o guia quanto vale uma milha. Para viajar, não é preciso vender nada.
 
 Quero uma renda extra com milhas Aqui entram custo do milheiro, regras dos programas, imposto e risco de bloqueio. Pode haver ganho, mas ele depende do seu custo, das regras de cada programa e do tempo que você dedica, e não há garantia. Leia esta página inteira antes de comprar pontos para revender.
 
@@ -734,7 +752,7 @@ Também conta o tempo: acompanhar promoções, controlar vencimentos e CPFs, ate
 
 ### Primeiros passos, em ordem
 
-- Organize os pontos que você já tem. O plano Pessoal do GO Manager é grátis para sempre: saldos, vencimentos e o custo de cada milha, num lugar só.
+- Organize os pontos que você já tem. O plano Viajante do GO Manager (R$ 9,90 por mês, com 7 dias de teste sem cartão) reúne saldos, vencimentos e o custo de cada milha num lugar só.
 
 - Entenda o seu custo. Use a calculadora do custo do milheiro e o simulador de transferência bonificada antes de comprar ou transferir.
 
@@ -768,7 +786,7 @@ Não há um valor certo. Comece com os pontos que você já tem e descubra o seu
 
 Por onde começo?
 
-Organize os seus pontos no plano Pessoal do GO Manager, que é grátis, entenda o seu custo com a calculadora e o simulador, e leia os guias de entrada do blog. Se quiser aprender com aulas, conheça o Método Norte, da GO Educação. Pré-venda: R$ 297 até 31/12/2026 (depois, R$ 497). Aulas a partir de 15/01/2027.
+Organize os seus pontos no plano Viajante do GO Manager, com 7 dias de teste sem cartão, entenda o seu custo com a calculadora e o simulador, e leia os guias de entrada do blog. Se quiser aprender com aulas, conheça o Método Norte, da GO Educação. Pré-venda: R$ 297 até 31/12/2026 (depois, R$ 497). Aulas a partir de 15/01/2027.
 
 ---
 
@@ -788,9 +806,9 @@ Milhas no programa –
 
 Custo do milheiro (R$ por 1.000 milhas) –
 
-Quer esse número atualizado sozinho a cada compra, transferência e venda, por titular e por programa? O GO Manager faz essa conta para você, com plano grátis.
+Quer esse número atualizado sozinho a cada compra, transferência e venda, por titular e por programa? O GO Manager faz essa conta para você, com 7 dias de teste sem cartão.
 
-Acompanhar meu custo no GO Manager, grátis
+Acompanhar meu custo no GO Manager
 
 ### Como a conta é feita
 
@@ -850,9 +868,9 @@ Esse é o valor das milhas numa venda. Usadas numa passagem, elas podem render m
 
 Cada milheiro rende nesta emissão –
 
-Quer saber o custo real do seu milheiro, por titular e por programa, atualizado a cada compra e transferência? O GO Manager faz essa conta para você, com plano grátis.
+Quer saber o custo real do seu milheiro, por titular e por programa, atualizado a cada compra e transferência? O GO Manager faz essa conta para você, com 7 dias de teste sem cartão.
 
-Ver o custo das minhas milhas, grátis
+Ver o custo das minhas milhas
 
 ### Como a conta é feita
 
@@ -908,9 +926,9 @@ Custo da emissão (milhas + taxas) –
 
 Preço com a sua margem –
 
-Não sabe o seu custo do milheiro? Calcule na calculadora do custo do milheiro. No GO Manager, o custo de cada conta se atualiza sozinho a cada compra, transferência e venda, e cada venda registrada mostra o lucro. Toda conta nova tem 7 dias com os recursos do Gestor, sem cartão.
+Não sabe o seu custo do milheiro? Calcule na calculadora do custo do milheiro. No GO Manager, o custo de cada conta se atualiza sozinho a cada compra, transferência e venda, e cada venda registrada mostra o lucro. Toda conta nova tem 7 dias de teste, sem cartão.
 
-Testar o Gestor grátis por 7 dias
+Testar o GO Manager por 7 dias
 
 ### Como a conta é feita
 
@@ -960,9 +978,9 @@ Milhas que chegam no destino –
 
 Custo do milheiro depois do bônus –
 
-Faz transferências toda promoção? O GO Manager registra cada compra e transferência e recalcula o custo do milheiro de cada conta sozinho, com plano grátis.
+Faz transferências toda promoção? O GO Manager registra cada compra e transferência e recalcula o custo do milheiro de cada conta sozinho, com 7 dias de teste sem cartão.
 
-Registrar minhas transferências, grátis
+Registrar minhas transferências
 
 ### Como a simulação é feita
 
@@ -1044,7 +1062,7 @@ Ela não soma sozinha entre as abas: depois de cada movimentação, você atuali
 
 Qual a diferença para o GO Manager?
 
-No GO Manager cada compra, transferência e venda atualiza o saldo e o custo do milheiro na hora, por titular e por programa, com o lucro de cada venda. Tem plano grátis.
+No GO Manager cada compra, transferência e venda atualiza o saldo e o custo do milheiro na hora, por titular e por programa, com o lucro de cada venda. Toda conta nova tem 7 dias de teste, sem cartão.
 
 ---
 
@@ -1104,7 +1122,7 @@ Um sistema guarda cada movimento e refaz as contas sozinho. No controle de milha
 
 #### Quanto custa
 
-A planilha é grátis. No GO Manager, o plano Pessoal é grátis para sempre (até 5 contas e 1 titular), e os planos PRO e Gestor são pagos. Os valores atualizados estão em planos e preços.
+A planilha é grátis. No GO Manager não há plano grátis: toda conta nova tem 7 dias de teste, sem cartão, e depois os planos são o Viajante (R$ 9,90 por mês, até 5 contas e 1 titular), o Milheiro e a Agência. Os valores atualizados estão em planos e preços.
 
 ### Guias de gestão de milhas
 
@@ -1154,7 +1172,7 @@ Não. Quem só viaja também ganha ao saber o custo das milhas: dá para compara
 
 Endereço: https://gonorte.com.br/controle-de-milhas/
 
-Controle de milhas por titular e programa: saldos, vencimentos, custo do milheiro e lucro de cada venda no GO Manager. Comece grátis ou baixe a planilha.
+Controle de milhas por titular e programa: saldos, vencimentos, custo do milheiro e lucro de cada venda no GO Manager. Teste por 7 dias ou baixe a planilha.
 
 Controle de milhas
 
@@ -1162,7 +1180,7 @@ Controle de milhas
 
 Quando as milhas estão em vários programas e em nome de várias pessoas, a planilha começa a errar. O GO Manager guarda cada conta por titular, recalcula o custo do milheiro a cada movimento e mostra o lucro de cada venda.
 
-Começar grátis no GO Manager
+Testar o GO Manager por 7 dias
 
 Baixar a planilha grátis
 
@@ -1190,15 +1208,15 @@ Um gerenciador de milhas, como o GO Manager, faz essas contas sozinho: você lan
 
 | Planilha | GO Manager |
 
-Custo | Grátis | Plano Pessoal grátis; PRO e Gestor pagos |
+Custo | Grátis | A partir de R$ 9,90 por mês, com 7 dias de teste |
 
 Saldo e custo médio | Atualizados à mão | Atualizados a cada lançamento |
 
-Vários titulares | Uma aba ou linha por titular | Carteira por titular (no Pessoal, 1 titular) |
+Vários titulares | Uma aba ou linha por titular | Carteira por titular (no Viajante, 1 titular) |
 
 Lucro por venda | Fórmula por linha | Calculado com o custo das milhas usadas |
 
-Equipe | Arquivo compartilhado | Login próprio e permissões por função (Gestor) |
+Equipe | Arquivo compartilhado | Login próprio e permissões por função (Agência) |
 
 Celular | Depende do aplicativo de planilhas | No navegador, no computador e no celular |
 
@@ -1218,7 +1236,7 @@ Para entender a conta por trás do custo, leia como calcular o custo do milheiro
 
 O GO Manager é grátis?
 
-Tem o plano Pessoal, grátis para sempre, com até 5 contas em programas e 1 titular. Ao criar a conta, você tem 7 dias de teste com os recursos do plano Gestor, sem cartão de crédito.
+Não há plano grátis. Ao criar a conta, você tem 7 dias de teste do plano Viajante, sem cartão de crédito. Depois, o Viajante custa R$ 9,90 por mês, com até 5 contas em programas e 1 titular; sem assinatura, a conta fica só para consulta e nada é apagado.
 
 Preciso informar a senha dos programas?
 
@@ -1226,7 +1244,7 @@ Não. O controle é feito com os lançamentos que você registra: saldo, compras
 
 Dá para controlar milhas da família ou de clientes?
 
-Sim. Cada titular tem a própria carteira. O PRO permite até 2 titulares, e o Gestor, clientes ilimitados, com contas de clientes e fornecedores.
+Sim. Cada titular tem a própria carteira. O Milheiro permite até 2 titulares, com clientes e fornecedores, e a Agência, titulares ilimitados.
 
 Funciona no celular?
 
@@ -1948,7 +1966,7 @@ Para: milheiros e equipes | Gestão de milhas com fluxo de caixa, orçamentos e 
 
 GO Manager (nosso)
 
-Para: do viajante a quem vende emissões | Custo do milheiro calculado sozinho em cada conta, lucro por venda, clientes e fornecedores no Gestor, conexão com o Claude e integração com o GO Balcão. | Pessoal grátis; PRO R$ 19,90; Gestor R$ 59,90 por mês |
+Para: do viajante a quem vende emissões | Custo do milheiro calculado sozinho em cada conta, lucro por venda, clientes e fornecedores a partir do Milheiro, conexão com o Claude e integração com o GO Balcão. | Viajante R$ 9,90; Milheiro R$ 39,90; Agência R$ 149 por mês (7 dias de teste) |
 
 * Preços conferidos nos sites de cada empresa em 25/11/2026 (Oktoplus em 17/11/2026). Eles mudam: confira antes de assinar.
 
@@ -1968,7 +1986,7 @@ A planilha funciona enquanto você lembra de atualizar tudo. Com vários titular
 
 ### Por que fizemos o GO Manager
 
-O GO Manager nasceu da operação do fundador, que vende milhas há mais de 3 anos e precisava saber o custo de cada conta antes de responder um cliente. O plano Pessoal é grátis, sem cartão, para 1 titular e até 5 contas. Se ele não for o melhor para o seu caso, qualquer uma das opções acima já é melhor do que não controlar.
+O GO Manager nasceu da operação do fundador, que vende milhas há mais de 3 anos e precisava saber o custo de cada conta antes de responder um cliente. O plano Viajante custa R$ 9,90 por mês, para 1 titular e até 5 contas, e toda conta nova tem 7 dias de teste, sem cartão. Se ele não for o melhor para o seu caso, qualquer uma das opções acima já é melhor do que não controlar.
 
 ### Perguntas frequentes
 
@@ -1978,7 +1996,7 @@ Saldo e validade de cada conta, por titular e por programa; o custo do milheiro 
 
 Existe app para controlar milhas grátis?
 
-Sim. A planilha é grátis, o Oktoplus tem o plano Basic grátis, o AwardWallet tem a versão Free, o Meu Milheiro tem um plano de R$ 0 e o GO Manager tem o plano Pessoal grátis, para 1 titular e até 5 contas. Preços conferidos em novembro de 2026: confira antes de assinar.
+Sim. A planilha é grátis, o Oktoplus tem o plano Basic grátis, o AwardWallet tem a versão Free e o Meu Milheiro tem um plano de R$ 0. O GO Manager não tem plano grátis: tem 7 dias de teste sem cartão, e o Viajante, para 1 titular e até 5 contas, custa R$ 9,90 por mês. Preços conferidos em novembro de 2026: confira antes de assinar.
 
 Planilha ou app: qual é melhor para controlar milhas?
 
@@ -2062,7 +2080,7 @@ Comece com um volume que você aguentaria perder sem apertar as contas da casa.
 
 ### Onde aprender e organizar
 
-Para controlar as contas, o GO Manager calcula o custo do milheiro de cada conta a partir do que você lança, e o plano Pessoal é grátis. Para aprender do começo, com emissão, custo, preço e compra e venda com segurança, o Método Norte, da GO Educação. Pré-venda: R$ 297 até 31/12/2026 (depois, R$ 497). Aulas a partir de 15/01/2027. Antes de pagar qualquer curso, passe ele pelo checklist do guia curso de milhas vale a pena?
+Para controlar as contas, o GO Manager calcula o custo do milheiro de cada conta a partir do que você lança, com 7 dias de teste sem cartão. Para aprender do começo, com emissão, custo, preço e compra e venda com segurança, o Método Norte, da GO Educação. Pré-venda: R$ 297 até 31/12/2026 (depois, R$ 497). Aulas a partir de 15/01/2027. Antes de pagar qualquer curso, passe ele pelo checklist do guia curso de milhas vale a pena?
 
 ### Perguntas frequentes
 
@@ -2330,7 +2348,7 @@ O passo a passo da emissão em si, do pedido ao localizador, está em como emiti
 
 Para a conta da cotação, use a calculadora de preço de passagem com milhas: ela mostra o piso, o preço com a sua margem, a comparação com vender as milhas e a economia do cliente sobre a tarifa.
 
-No GO Manager, o custo do milheiro de cada conta é calculado sozinho a partir do que você lança, e cada venda registrada mostra o lucro. Antes de responder o cliente, você já sabe o piso da conta que vai emitir. O teste do plano Gestor é grátis por 7 dias, sem cartão.
+No GO Manager, o custo do milheiro de cada conta é calculado sozinho a partir do que você lança, e cada venda registrada mostra o lucro. Antes de responder o cliente, você já sabe o piso da conta que vai emitir. Toda conta nova tem 7 dias de teste, sem cartão.
 
 ### Perguntas frequentes
 
@@ -3054,13 +3072,13 @@ Custo do milheiro e lucro de cada titular no GO Manager, compra e venda de milha
 
 O GO Manager calcula o custo do milheiro e o lucro de cada titular. O GO Balcão reúne quem compra e quem vende milhas, com identidade conferida e a opção de PIX intermediado até a emissão. E a GO Educação ensina a emitir passagens com milhas no curso Método Norte.
 
-Trabalho com milhas Agentes, agências, emissores e milheiros: custo de cada CPF, lucro de cada emissão, equipe e compra e venda no balcão. Testar o Gestor grátis por 7 dias Ver para agências Sou milheiro
+Trabalho com milhas Agentes, agências, emissores e milheiros: custo de cada CPF, lucro de cada emissão, equipe e compra e venda no balcão. Testar o GO Manager por 7 dias Ver para agências Sou milheiro
 
 Estou começando Quer uma renda extra com milhas ou viajar pagando menos? Veja como funciona, quanto custa e quais são os riscos. Ver por onde começar
 
-Viajo com milhas Pontos da família num lugar só, grátis. Quando faltar milha, compre com PIX intermediado até a emissão. Ver para viajantes
+Viajo com milhas Pontos da família num lugar só, a partir de R$ 9,90 por mês. Quando faltar milha, compre com PIX intermediado até a emissão. Ver para viajantes
 
-Manager: 7 dias com tudo do Gestor, sem cartão. Balcão: sem cobrança automática.
+Manager: 7 dias de teste do Viajante, sem cartão. Balcão: sem cobrança automática.
 
 [Painel do GO Manager no celular, com saldo total e custo do milheiro por programa]
 
@@ -3100,7 +3118,7 @@ Faturas, pontos a receber e o que cada cartão rende em milhas.
 
 Entenda quanto você tem, quanto custou e quanto lucrou, com o custo do milheiro recalculado a cada movimento.
 
-Criar conta grátis
+Começar o teste de 7 dias
 
 Ver os planos
 
@@ -3138,7 +3156,7 @@ Funciona no navegador, no computador e no celular, com alertas de saldo e vencim
 
 #### Cresce com você
 
-Do plano grátis para organizar os próprios pontos ao Gestor para equipes e contas de clientes.
+Do Viajante, para organizar os próprios pontos, à Agência, para equipes e contas de clientes.
 
 ### Compre e venda milhas com quem tem identidade conferida
 
@@ -3164,7 +3182,7 @@ GO Educação
 
 O Método Norte é a formação da GO Educação: como o mercado de milhas funciona, os programas de fidelidade, a emissão passo a passo, o custo do milheiro e o preço de venda, compra e venda com segurança, atendimento e a gestão da operação.
 
-Aulas gravadas com acesso vitalício, aulas ao vivo e mentorias da turma, planilhas e exercícios, e certificado. Para quem está começando, para agentes e agências e para emissores e milheiros. Pré-venda: R$ 297 até 31/12/2026 (depois, R$ 497). Aulas a partir de 15/01/2027. Bônus: 90 dias do GO Manager Gestor e 30 dias do GO Balcão no plano Agentes.
+Aulas gravadas com acesso vitalício, aulas ao vivo e mentorias da turma, planilhas e exercícios, e certificado. Para quem está começando, para agentes e agências e para emissores e milheiros. Pré-venda: R$ 297 até 31/12/2026 (depois, R$ 497). Aulas a partir de 15/01/2027. Bônus: 90 dias do GO Manager Agência e 30 dias do GO Balcão no plano Agentes.
 
 Conhecer o Método Norte
 
@@ -3184,7 +3202,7 @@ Por que a GONORTE
 
 [Vista noturna do Vidigal e da orla do Rio de Janeiro]
 
-7 dias de teste grátis no Manager com os recursos do plano Gestor, sem cartão de crédito
+7 dias de teste grátis no Manager com os recursos do plano Viajante, sem cartão de crédito
 
 #### Custo do milheiro
 
@@ -3234,19 +3252,19 @@ Fale com a gente
 
 Planos
 
-### Comece grátis ou pelo plano que cabe na sua operação
+### Teste por 7 dias e escolha o plano que cabe na sua operação
 
 Cada produto tem a própria assinatura. Os planos completos ficam no site de cada um.
 
 [GO Manager]
 
-Grátis no plano Pessoal
+A partir de R$ 9,90 /mês no plano Viajante · 16% de desconto no anual
 
-- PRO por R$ 19,90/mês e Gestor por R$ 59,90/mês, com desconto no anual
+- Milheiro por R$ 39,90/mês e Agência por R$ 149/mês, com 3 logins da equipe incluídos
 
-- 7 dias de teste com os recursos do Gestor, sem cartão de crédito
+- 7 dias de teste do Viajante, sem cartão de crédito
 
-Criar conta grátis Ver os planos
+Começar o teste de 7 dias Ver os planos
 
 [GO Balcão]
 
@@ -3282,11 +3300,11 @@ Não. Cada produto tem a própria conta e os próprios planos. Use só o que fiz
 
 O Manager tem teste grátis?
 
-Sim. Toda conta nova começa com 7 dias com os recursos do plano Gestor, sem cartão de crédito. Depois, continua grátis no plano Pessoal se você não assinar.
+Sim. Toda conta nova começa com 7 dias de teste do plano Viajante, sem cartão de crédito. Depois, se você não assinar, a conta fica só para consulta: nada é apagado.
 
-Qual a diferença entre o PRO e o Gestor?
+Qual a diferença entre o Milheiro e a Agência?
 
-O PRO é para quem trabalha com as próprias milhas: vendas com o lucro de cada uma, até 2 titulares, GO Balcão dentro do app e o conector do Claude. O Gestor soma o que uma operação com clientes precisa: titulares ilimitados, fornecedores e emissão com fornecedor, financeiro, CRM de passagens e a página do titular.
+O Milheiro é para quem compra e vende milhas: contas ilimitadas e até 2 titulares, vendas, clientes e fornecedores, CRM Milhas e Dropshipping, Chat Balcões (1 conta do Telegram), GO Balcão dentro do app e o conector do Claude. A Agência soma o que uma operação com clientes e equipe precisa: titulares ilimitados e até 5 contas do Telegram, CRM Passagens (pedidos, cotações e funil), financeiro, metas e GO Parceiros, equipe com permissões (3 logins incluídos, +R$ 19/mês por login a mais), site, vitrine e tráfego da agência e a página do titular.
 
 Como assino o Balcão?
 
@@ -3410,19 +3428,19 @@ Não. Você cadastra os titulares e os programas, informa os saldos e vai lança
 
 O Manager tem teste grátis?
 
-Sim. Toda conta nova começa com 7 dias com os recursos do plano Gestor, sem cartão de crédito. Depois, continua grátis no plano Pessoal se você não assinar.
+Sim. Toda conta nova começa com 7 dias de teste do plano Viajante, sem cartão de crédito. Depois, se você não assinar, a conta fica só para consulta: nada é apagado.
 
 Quantos titulares e programas posso cadastrar?
 
-Depende do plano: o Pessoal permite 1 titular e até 5 contas; o PRO, contas ilimitadas e até 2 titulares; o Gestor é para quem administra contas de terceiros.
+Depende do plano: o Viajante permite 1 titular e até 5 contas; o Milheiro, contas ilimitadas e até 2 titulares; a Agência, titulares ilimitados, para quem administra contas de terceiros.
 
-Qual a diferença entre o PRO e o Gestor?
+Qual a diferença entre o Milheiro e a Agência?
 
-O PRO é para quem trabalha com as próprias milhas: vendas com o lucro de cada uma, até 2 titulares, GO Balcão dentro do app e o conector do Claude. O Gestor soma o que uma operação com clientes precisa: titulares ilimitados, fornecedores e emissão com fornecedor, financeiro, CRM de passagens e a página do titular. Veja a comparação em planos.
+O Milheiro é para quem compra e vende milhas: contas ilimitadas e até 2 titulares, vendas, clientes e fornecedores, CRM Milhas e Dropshipping, Chat Balcões (1 conta do Telegram), GO Balcão dentro do app e o conector do Claude. A Agência soma o que uma operação com clientes e equipe precisa: titulares ilimitados e até 5 contas do Telegram, CRM Passagens (pedidos, cotações e funil), financeiro, metas e GO Parceiros, equipe com permissões (3 logins incluídos, +R$ 19/mês por login a mais), site, vitrine e tráfego da agência e a página do titular. Veja a comparação em planos.
 
 Serve para quem vende milhas ou emite passagens?
 
-Sim. O plano Gestor tem clientes, fornecedores, emissões, contas de terceiros e relatórios de lucro por venda, além de CRM de pedidos e acesso para a equipe.
+Sim. O Milheiro já tem vendas, clientes e fornecedores. A Agência soma titulares ilimitados, o CRM Passagens (pedidos, cotações e funil), o financeiro e a equipe com permissões.
 
 Meus dados ficam seguros?
 

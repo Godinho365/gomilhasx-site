@@ -2,34 +2,35 @@
 
 Gerado a partir de https://gonorte.com.br/planos/. Valores em reais (BRL). Cada produto tem a própria assinatura.
 
-Manager: 7 dias de teste, sem cartão · Balcão: sem cobrança automática e 7 dias para desistir.
+Manager: 7 dias de teste do Viajante, sem cartão · Balcão: sem cobrança automática e 7 dias para desistir.
 
 ## GO Manager
 
 Site: https://manager.gonorte.com.br/
 
-### Pessoal
+### Viajante
 
 Para organizar os seus próprios pontos.
 
-- Preço: Grátis (para sempre)
-- Inclui: Até 5 contas em programas; 1 titular; Extrato e relatórios; Simuladores básicos; Alertas de saldo
+- Mensal: R$ 9,90/mês (cobrado por mês)
+- Anual: R$ 99,84/ano (R$ 8,32 por mês · economize 16%)
+- Inclui: Até 5 contas em programas; 1 titular; Extrato, custo do milheiro e relatórios; Economia nas emissões; Buscador, calculadoras e sugestores; Alertas de saldo e promoções
 
-### PRO
+### Milheiro
 
-Para quem acumula com estratégia.
+Para quem compra e vende milhas.
 
-- Mensal: R$ 19,90/mês (cobrado por mês)
-- Anual: R$ 200,64/ano (R$ 16,72 por mês · economize 16%)
-- Inclui: Tudo do Pessoal; Contas ilimitadas; Até 2 titulares; Preço do milheiro, potencial de lucro e sugestor de compra; Comprovantes e limite de CPFs; Evolução e anexos; Página pública com sua cor e banner
+- Mensal: R$ 39,90/mês (cobrado por mês)
+- Anual: R$ 402,24/ano (R$ 33,52 por mês · economize 16%)
+- Inclui: Tudo do Viajante; Contas ilimitadas e até 2 titulares; Vendas, clientes e fornecedores; CRM Milhas e Dropshipping; Chat Balcões (1 conta do Telegram) e GO Balcão; Conector do Claude; Página pública com sua cor e banner
 
-### Gestor
+### Agência
 
 Para quem gerencia contas de terceiros e vende emissões.
 
-- Mensal: R$ 59,90/mês (cobrado por mês)
-- Anual: R$ 603,84/ano (R$ 50,32 por mês · economize 16%)
-- Inclui: Tudo do PRO; Clientes ilimitados; Contas de clientes e fornecedores; Emissão com fornecedores; Milheiro e saldo por fornecedor; Equipe com permissões, métricas e financeiro; Página do titular
+- Mensal: R$ 149,00/mês (cobrado por mês · 3 logins da equipe incluídos)
+- Anual: R$ 1.501,92/ano (R$ 125,16 por mês · economize 16%)
+- Inclui: Tudo do Milheiro; Titulares ilimitados e até 5 contas do Telegram; CRM Passagens: pedidos, cotações e funil; Financeiro, metas e GO Parceiros; Equipe com permissões: 3 logins incluídos (+R$ 19/mês por login a mais); Site, vitrine e tráfego da agência; Página do titular
 
 ## GO Balcão
 
@@ -65,7 +66,7 @@ Para quem tem milhas e quer vender.
 ## Perguntas sobre os planos
 
 **O que acontece quando o teste grátis do Manager acaba?**
-Depois dos 7 dias a conta continua funcionando no plano Pessoal, sem cobrança. Você só paga se escolher assinar o PRO ou o Gestor.
+Depois dos 7 dias, se você não assinar um plano, a conta fica só para consulta: você continua vendo o que lançou, mas não lança nada novo. Nada é apagado, e é só assinar o Viajante, o Milheiro ou a Agência para voltar a lançar.
 
 **Preciso assinar os dois produtos?**
 Não. Cada produto tem a própria conta e os próprios planos. Use só o que fizer sentido: o Manager para controle e gestão, o Balcão para negociar milhas, ou os dois juntos.
