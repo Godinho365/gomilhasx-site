@@ -30,7 +30,7 @@ Para quem gerencia contas de terceiros e vende emissões.
 
 - Mensal: R$ 149,00/mês (cobrado por mês · 3 logins da equipe incluídos)
 - Anual: R$ 1.501,92/ano (R$ 125,16 por mês · economize 16%)
-- Inclui: Tudo do Milheiro; Titulares ilimitados e até 5 contas do Telegram; CRM Passagens: pedidos, cotações e funil; Financeiro, metas e GO Parceiros; Equipe com permissões: 3 logins incluídos (+R$ 19/mês por login a mais); Site, vitrine e tráfego da agência; Página do titular
+- Inclui: Tudo do Milheiro; Titulares ilimitados e até 5 contas do Telegram; CRM Passagens: pedidos, cotações e funil; Financeiro, metas e GO Parceiros; Equipe com permissões: 3 logins incluídos (+R$ 19/mês por login a mais); GO Whats: WhatsApp da agência com IA; Site, vitrine e tráfego da agência; Página do titular
 
 ## GO Balcão
 
