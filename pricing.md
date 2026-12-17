@@ -10,11 +10,11 @@ Site: https://manager.gonorte.com.br/
 
 ### Viajante
 
-Para organizar os seus próprios pontos.
+Para viajar mais com os pontos que você já tem.
 
 - Mensal: R$ 9,90/mês (cobrado por mês)
 - Anual: R$ 99,84/ano (R$ 8,32 por mês · economize 16%)
-- Inclui: Até 5 contas em programas; 1 titular; Extrato, custo do milheiro e relatórios; Economia nas emissões; Buscador, calculadoras e sugestores; Alertas de saldo e promoções
+- Inclui: Seus pontos num painel só (até 5 contas, 1 titular); Buscador que compara milhas com dinheiro; Quanto você economizou em cada viagem; Alertas de transferência bonificada e de saldo; Custo do milheiro, extrato e relatórios; Calculadoras e sugestores
 
 ### Milheiro
 

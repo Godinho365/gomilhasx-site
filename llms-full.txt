@@ -142,23 +142,23 @@ Anual
 
 #### Viajante
 
-Para organizar os seus próprios pontos
+Para viajar mais com os pontos que você já tem
 
 R$ 9,90 /mês
 
 cobrado por mês
 
-- Até 5 contas em programas
+- Seus pontos num painel só (até 5 contas, 1 titular)
 
-- 1 titular
+- Buscador que compara milhas com dinheiro
 
-- Extrato, custo do milheiro e relatórios
+- Quanto você economizou em cada viagem
 
-- Economia nas emissões
+- Alertas de transferência bonificada e de saldo
 
-- Buscador, calculadoras e sugestores
+- Custo do milheiro, extrato e relatórios
 
-- Alertas de saldo e promoções
+- Calculadoras e sugestores
 
 Começar o teste de 7 dias
 
@@ -450,29 +450,33 @@ Criar conta no GO Manager
 
 ---
 
-# Milhas para viajantes: organize e compre milhas
+# Milhas para viajantes: viaje mais com seus pontos
 
 Endereço: https://gonorte.com.br/para-viajantes/
 
-Para quem viaja com milhas: controle os pontos da família no GO Manager e compre no GO Balcão de quem tem identidade conferida, com PIX intermediado.
+Descubra quanto seus pontos valem em passagem, saiba se a milha compensa antes de emitir e veja quanto economizou em cada viagem. R$ 9,90 por mês.
 
 Para viajantes
 
-## Milhas para viajantes: organize os pontos e compre quando faltar
+## Seus pontos já valem uma viagem. Descubra qual.
 
-Junte os pontos da família num lugar só, saiba quanto custou cada milha e, quando faltar, compre de vendedores com identidade conferida e PIX intermediado até a emissão.
+O GO Manager junta os pontos do cartão, dos clubes e da família, compara a passagem em milhas com o preço em dinheiro e mostra quanto você economizou em cada viagem. Tudo por R$ 9,90 por mês, menos que um café no aeroporto.
 
-Organizar meus pontos
+Testar 7 dias sem cartão
 
 Comprar milhas no GO Balcão
 
-### O que muda no seu dia a dia
+### Pare de deixar pontos parados no cartão
 
-Pontos da família num lugar só Saldos de cada programa, com vencimentos e a origem de cada milha. O plano Viajante do GO Manager custa R$ 9,90 por mês, com 7 dias de teste sem cartão.
+Muita gente junta pontos por anos e paga a passagem em dinheiro por não saber quanto eles valem. Com o Viajante, você descobre em minutos.
 
-Saber se a passagem com milhas compensa O custo do milheiro é recalculado a cada compra, transferência e bônus. Use também a calculadora grátis.
+Todos os pontos num painel só Cartão, clubes e programas de fidelidade lado a lado, com o saldo, o extrato e a origem de cada milha. Sem abrir cinco aplicativos para saber quanto você tem.
 
-Transferir na hora certa O simulador mostra quantas milhas chegam e o novo custo do milheiro antes de transferir com bônus.
+Saiba se compensa antes de emitir O buscador compara a passagem em milhas com o menor preço em dinheiro do mesmo voo. Você só gasta pontos quando eles rendem mais. Quer testar antes? Use a calculadora grátis.
+
+Veja quanto você economizou Cada passagem que você registra mostra a economia em reais em relação ao preço em dinheiro do mesmo voo. Ao fim do ano, você sabe quanto os seus pontos colocaram no seu bolso.
+
+Transfira na hora do bônus Alertas de promoções avisam quando sai transferência bonificada, e o simulador mostra quantas milhas chegam antes de você transferir. Uma transferência com bônus bem feita costuma pagar o plano do ano inteiro.
 
 Comprar milhas com o pagamento intermediado No Módulo Viajante do GO Balcão, toda compra tem intermediação: você paga ao balcão por PIX e o vendedor recebe depois da emissão, quando você confirma ou em até 3 dias, se não houver reclamação. Taxa de R$ 0,75 por milheiro, somada ao valor que você paga.
 
@@ -482,7 +486,7 @@ Os dois planos de quem viaja com milhas
 
 Plano | Preço | Para que serve | O que vem |
 
-GO Manager · Viajante | R$ 9,90/mês, com 7 dias de teste | Organizar os pontos da família | Até 5 contas em programas, 1 titular, extrato, custo do milheiro e relatórios, economia nas emissões, buscador, calculadoras e sugestores, alertas de saldo e promoções |
+GO Manager · Viajante | R$ 9,90/mês, com 7 dias de teste | Viajar mais com os pontos que você já tem | Até 5 contas em programas e 1 titular, buscador que compara milhas com dinheiro, economia de cada viagem, alertas de saldo e de promoções, custo do milheiro, extrato, relatórios, calculadoras e sugestores |
 
 GO Balcão · Módulo Viajante | A partir de R$ 9,90/mês | Comprar milhas para as suas viagens | Compra para um ou mais passageiros, intermediação em todas as compras e a reputação de cada vendedor |
 
@@ -3322,7 +3326,7 @@ Trabalho com milhas Agentes, agências, emissores e milheiros: custo de cada CPF
 
 Estou começando Quer uma renda extra com milhas ou viajar pagando menos? Veja como funciona, quanto custa e quais são os riscos. Ver por onde começar
 
-Viajo com milhas Pontos da família num lugar só, a partir de R$ 9,90 por mês. Quando faltar milha, compre com PIX intermediado até a emissão. Ver para viajantes
+Viajo com milhas Descubra quanto seus pontos valem em passagem e quanto você economiza em cada viagem, por R$ 9,90 por mês. Quando faltar milha, compre com PIX intermediado. Ver para viajantes
 
 Manager: 7 dias de teste do Viajante, sem cartão. Balcão: renovação automática opcional.
 
