@@ -75,6 +75,9 @@ Não. Cada produto tem a própria conta e os próprios planos. Use só o que fiz
 Pelo Mercado Pago: PIX (confirmação na hora), cartão em até 12x ou boleto. Os planos podem ser mensais, anuais ou vitalícios, aceitam cupom de desconto e a renovação também pode ser feita pelo próprio bot.
 
 **Posso cancelar a assinatura do Balcão?**
-Sim. No PIX e no boleto não existe cobrança automática: o plano vale pelo período pago e você renova só se quiser. No cartão, a renovação automática é opcional e você cancela quando quiser pelo bot. E você tem 7 dias para desistir da assinatura: se desistir em até 7 dias depois do pagamento, o valor pago é devolvido. É só falar com o suporte pelo bot.
+Sim. No PIX e no boleto não existe cobrança automática: o plano vale pelo período pago e você renova só se quiser. No cartão, a renovação automática é opcional e você cancela quando quiser no bot do GO Balcão no Telegram, no menu 🔄 Renovar plano. E você tem 7 dias para desistir da assinatura: se desistir em até 7 dias depois do pagamento, o valor pago é devolvido. É só falar com o suporte pelo bot.
+
+**Posso cancelar a assinatura do GO Manager?**
+Sim, sem multa. No cartão, a cobrança se renova sozinha todo mês ou todo ano, e você cancela quando quiser no próprio GO Manager, em Configurações › Assinatura. O plano continua liberado até o fim do período pago. No PIX, o plano vale pelo período pago, sem renovação automática.
 
 Mais detalhes: https://gonorte.com.br/planos/ e https://gonorte.com.br/duvidas/. Contato: contato@gonorte.com.br.
