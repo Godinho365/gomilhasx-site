@@ -1546,6 +1546,104 @@ Guias práticos sobre milhas, custo do milheiro, transferências bonificadas e c
 
 ---
 
+# Comprar milhas para emitir passagem: vale a pena?
+
+Endereço: https://gonorte.com.br/blog/comprar-milhas-para-emitir-passagem/
+
+Achou uma passagem boa em milhas, mas não tem saldo? Veja a conta para comparar milhas compradas com a tarifa em dinheiro e o que conferir antes de pagar.
+
+## Comprar milhas para emitir uma passagem vale a pena? Faça a conta
+
+A passagem em milhas está boa, mas falta saldo. Em quatro passos você descobre se comprar as milhas sai mais barato que pagar a tarifa em dinheiro.
+
+Você achou uma passagem boa em milhas, mas não tem saldo para emitir. Antes de desistir ou pagar a tarifa cheia, dá para fazer uma conta rápida: comprar as milhas que faltam e emitir pode sair bem mais barato que a mesma passagem em dinheiro. E às vezes não sai.
+
+Este guia mostra a conta, quando ela compensa e o que conferir antes de pagar por milhas de outra pessoa.
+
+### Como funciona comprar milhas para uma passagem
+
+Na prática, você não recebe milhas na sua conta. Você combina com um vendedor o preço do milheiro (cada mil milhas), e ele emite a passagem com as milhas dele, no nome do passageiro que você indicar. Você paga pelas milhas usadas e as taxas de embarque.
+
+Por isso, o que importa é quanto a passagem vai custar no fim, e não o saldo. O guia comprar milhas com segurança explica o caminho completo.
+
+### A conta em 4 passos
+
+- Veja quantas milhas a passagem pede no site ou no app do programa, para o voo e a data que você quer.
+
+- Divida por mil. Uma passagem de 30.000 milhas tem 30 milheiros.
+
+- Multiplique pelo preço do milheiro que o vendedor cobra.
+
+- Some as taxas de embarque e compare com a tarifa em dinheiro do mesmo voo.
+
+preço em milhas = (milhas ÷ 1.000 × preço do milheiro) + taxas
+
+Exemplo ilustrativo: a passagem pede 30.000 milhas, o milheiro custa R$ 22,00 e as taxas são R$ 90,00. A mesma passagem em dinheiro custa R$ 1.150,00.
+
+(30 × R$ 22,00) + R$ 90,00 = R$ 750,00, contra R$ 1.150,00 em dinheiro: R$ 400,00 de economia
+
+Se o resultado ficar perto da tarifa em dinheiro, pagar em dinheiro costuma ser melhor: você não depende de outra pessoa e ainda pode acumular pontos com a compra. A calculadora de preço de passagem com milhas faz essa conta para você.
+
+### Quanto pagar pelo milheiro
+
+O preço do milheiro muda por programa e pela época. Para saber se uma proposta está boa, use uma referência de preço de negociações que aconteceram de verdade, e não só de anúncios, que costumam pedir mais do que fecham.
+
+No GO Balcão, a cotação média de cada programa é calculada com as negociações dos últimos 30 dias e aparece no site e no bot. Para entender o que faz o preço subir ou cair, veja quanto vale uma milha em reais.
+
+### Quando comprar milhas não compensa
+
+- A economia é pequena. Se a diferença para a tarifa em dinheiro é de poucos reais, o risco e o trabalho não valem.
+
+- A tarifa em dinheiro está em promoção. Promoção de companhia aérea às vezes bate qualquer preço de milheiro.
+
+- Você precisa de flexibilidade. Alterar ou cancelar uma passagem emitida por outra pessoa depende das regras do programa e do combinado com o vendedor.
+
+- As taxas são altas. Em alguns voos internacionais, as taxas pesam tanto que comem a economia. Sempre some as taxas na conta.
+
+### O que conferir antes de pagar
+
+O risco de comprar milhas não está na conta, está em quem recebe o dinheiro. Antes de fechar:
+
+- Identidade do vendedor. Prefira quem teve os documentos conferidos.
+
+- Reputação. Veja avaliações de quem já negociou com a pessoa. Duas propostas com o mesmo preço podem ter vendedores bem diferentes.
+
+- Pagamento protegido. Use uma intermediação que só libera o dinheiro ao vendedor depois que a passagem é emitida.
+
+- Localizador. Confira a reserva no site da companhia, com o sobrenome do passageiro, antes de dar a negociação por encerrada.
+
+Os golpes mais comuns e como reconhecer cada um estão no guia golpes com milhas.
+
+### E para quem é agente de viagens?
+
+A mesma conta serve para montar orçamentos. Quando o voo em milhas compradas sai bem abaixo da tarifa em dinheiro, o agente pode oferecer um preço mais competitivo ao cliente e ainda ficar com margem. O artigo quanto cobrar por uma passagem emitida com milhas mostra como chegar ao preço final.
+
+### Como a GONORTE ajuda
+
+No GO Balcão, você publica uma oferta de compra com o programa e a quantidade de milhas e recebe propostas de vendedores. Cada membro tem reputação pública, e o pagamento pode ser feito por PIX intermediado, que só chega ao vendedor depois da emissão. Não é preciso fazer curso para usar: o acesso é direto, com plano mensal, anual ou vitalício.
+
+### Perguntas frequentes
+
+Comprar milhas para emitir passagem é permitido?
+
+Os programas permitem emitir passagens para outras pessoas, com limites de quantidade por conta. Vender milhas pode contrariar o regulamento de alguns programas, e a conta do vendedor fica sujeita a essas regras. Por isso, vale negociar com quem conhece os limites do programa e conferir a reserva depois da emissão.
+
+As milhas compradas vão para a minha conta?
+
+Não. O vendedor emite a passagem com as milhas dele, no nome do passageiro que você indicar. Você recebe o localizador da reserva.
+
+Como saber se o preço do milheiro está bom?
+
+Compare com uma referência de negociações reais do mesmo programa, como a cotação média do GO Balcão, e faça a conta completa com as taxas. O que decide é o preço final da passagem comparado com a tarifa em dinheiro.
+
+Quanto tempo leva a emissão?
+
+Depende do vendedor e do programa. Combine o prazo antes de pagar e só considere a compra concluída depois de conferir o localizador no site da companhia.
+
+Os valores do exemplo são ilustrativos. Preços de milheiro, taxas e regras dos programas mudam com frequência: confira sempre antes de fechar.
+
+---
+
 # STJ decide que milhas podem ser herdadas
 
 Endereço: https://gonorte.com.br/blog/stj-milhas-podem-ser-herdadas/
