@@ -645,6 +645,32 @@
    ]
   ]
  },
+ "/assets/fotos/painel-partidas.webp": {
+  "w": 1440,
+  "h": 960,
+  "versoes": [
+   [
+    "/assets/r/fotos-painel-partidas-360.webp",
+    360
+   ],
+   [
+    "/assets/r/fotos-painel-partidas-480.webp",
+    480
+   ],
+   [
+    "/assets/r/fotos-painel-partidas-640.webp",
+    640
+   ],
+   [
+    "/assets/r/fotos-painel-partidas-720.webp",
+    720
+   ],
+   [
+    "/assets/r/fotos-painel-partidas-960.webp",
+    960
+   ]
+  ]
+ },
  "/assets/fotos/pouso-cidade.webp": {
   "w": 900,
   "h": 762,
