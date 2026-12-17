@@ -17,7 +17,7 @@
 ## Páginas dos produtos
 
 - [Recursos do GO Manager e do GO Balcão](https://gonorte.com.br/recursos/): Carteira por CPF, custo do milheiro, lucro por venda, CRM e equipe no GO Manager; ofertas de membros com identidade conferida e PIX intermediado no GO Balcão.
-- [Planos e preços do GO Manager e do GO Balcão](https://gonorte.com.br/planos/): Planos do GO Manager (Viajante, Milheiro e Agência, com 7 dias de teste) e do GO Balcão (módulos Viajante, Agentes e Milheiro), com preços mensais, anuais e vitalícios.
+- [Planos e preços do GO Manager e do GO Balcão](https://gonorte.com.br/planos/): Planos do GO Manager (Viajante, Milheiro e Agência, com 7 dias de teste) e do GO Balcão (Viajante, Agentes e Milheiro): preços mensais, anuais e vitalícios.
 - [Como o GO Balcão protege a compra de milhas](https://gonorte.com.br/seguranca/): Como o GO Balcão reduz o risco na negociação de milhas: identidade conferida, PIX intermediado até a emissão, reputação pública e LGPD.
 - [GO Manager no Claude: sua carteira de milhas](https://gonorte.com.br/claude/): Conecte o GO Manager ao Claude e pergunte sobre saldos, custo do milheiro, vendas, CRM Milhas e ofertas do GO Balcão. Cada pessoa entra com a própria conta.
 
@@ -47,8 +47,8 @@
 ## Blog
 
 - [Blog de milhas: custo do milheiro e transferências](https://gonorte.com.br/blog/): Guias práticos sobre milhas, custo do milheiro, transferências bonificadas e como comprar e vender milhas com segurança.
-- [STJ decide que milhas podem ser herdadas](https://gonorte.com.br/blog/stj-milhas-podem-ser-herdadas/): A Terceira Turma do STJ decidiu em 1º/12/2026 que milhas têm valor econômico e passam aos herdeiros. Entenda o caso da Smiles, o que muda e o que fazer com as milhas da família.
-- [Turbo Livelo até 15x: milheiro a partir de R$ 30,18](https://gonorte.com.br/blog/turbo-livelo-dezembro-2026/): A Livelo reabriu o Turbo Livelo até 13/12/2026: multiplique em até 15x os pontos dos últimos 12 meses, a partir de R$ 30,18 o milheiro no Pix. Veja regras, limites e a conta.
+- [STJ decide que milhas podem ser herdadas](https://gonorte.com.br/blog/stj-milhas-podem-ser-herdadas/): O STJ decidiu em 1º/12/2026 que milhas têm valor econômico e passam aos herdeiros. Entenda o caso da Smiles e o que fazer com as milhas da família.
+- [Turbo Livelo até 15x: milheiro a partir de R$ 30,18](https://gonorte.com.br/blog/turbo-livelo-dezembro-2026/): Campanha encerrada em 13/12/2026. Como funcionou o Turbo Livelo (até 15x, milheiro a partir de R$ 30,18 no Pix) e a conta para a próxima rodada.
 - [Calendário de transferências bonificadas](https://gonorte.com.br/blog/calendario-transferencias-bonificadas/): Quantas transferências bonificadas saíram por mês em 2025 e 2026, o bônus típico de Azul, Smiles e LATAM Pass e por que setembro a novembro é o pico.
 - [Transferências bonificadas de novembro de 2026](https://gonorte.com.br/blog/transferencias-bonificadas-novembro-2026/): As transferências bonificadas de novembro de 2026, mês da Black Friday: Azul até 120% quase toda semana, Smiles até 80% e LATAM Pass entre 25% e 60%.
 - [Apps para controlar milhas: comparativo 2026](https://gonorte.com.br/blog/apps-para-controlar-milhas/): Planilha, Oktoplus, AwardWallet, Meu Milheiro, Iddas e GO Manager: o que cada gerenciador de milhas faz, quanto custa e para quem serve.
