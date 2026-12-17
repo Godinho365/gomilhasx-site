@@ -608,7 +608,7 @@ Comprar milhas no GO Balcão
 
 Clientes e fornecedores Clientes ilimitados, contas de clientes e de fornecedores, e o milheiro e o saldo de cada fornecedor.
 
-Emissões com lucro Cada emissão registrada com o lucro, no CRM de pedidos, clientes, passageiros e fornecedores.
+Emissões com lucro Cada emissão registrada com o lucro, no CRM de pedidos, clientes, passageiros e fornecedores. Veja como organizar os pedidos de passagem da agência.
 
 Equipe com permissões Login próprio para cada pessoa, permissões por função, metas, comissões e financeiro. O plano inclui 3 logins da equipe, além do dono; cada login a mais custa R$ 19 por mês.
 
@@ -1234,7 +1234,7 @@ Os limites de cada plano estão em planos e preços.
 
 - Lance cada movimento. Compras, transferências com bônus, vendas e emissões. É isso que mantém o custo do milheiro certo.
 
-Para entender a conta por trás do custo, leia como calcular o custo do milheiro ou use a calculadora grátis. O guia completo do tema está em gestão de milhas.
+Para entender a conta por trás do custo, leia como calcular o custo do milheiro ou use a calculadora grátis. O guia completo do tema está em gestão de milhas. Com o saldo de cada titular anotado, fica mais fácil também em caso de herança: o STJ decidiu que milhas podem ser herdadas.
 
 ### Dúvidas sobre o controle de milhas
 
@@ -1280,7 +1280,7 @@ Por isso, os nomes e documentos precisam estar exatamente como nos documentos of
 
 ### Quanto custa
 
-O preço é combinado por milheiro (cada 1.000 milhas). Para saber se a compra compensa, compare o total com o preço da passagem em dinheiro. A calculadora de milhas em reais faz essa conta.
+O preço é combinado por milheiro (cada 1.000 milhas). Para saber se a compra compensa, compare o total com o preço da passagem em dinheiro. A calculadora de milhas em reais faz essa conta, e o guia comprar milhas para emitir passagem mostra o passo a passo.
 
 Total da compra = milhas da passagem ÷ 1.000 × preço do milheiro + taxas de embarque
 
@@ -2030,7 +2030,7 @@ As combinações mais frequentes em 2025 foram Esfera para Azul (27 campanhas), 
 
 - Junte pontos para o segundo semestre. Se você acumula pontos de banco para transferir, setembro a novembro é a época com mais chances de bônus alto.
 
-- Saiba o custo dos seus pontos antes de a promoção sair. As campanhas costumam durar poucos dias, às vezes um só. Com o custo do milheiro de cada conta em dia, você só aplica o bônus e decide. O simulador de transferência bonificada faz a conta.
+- Saiba o custo dos seus pontos antes de a promoção sair. As campanhas costumam durar poucos dias, às vezes um só. Com o custo do milheiro de cada conta em dia, você só aplica o bônus e decide. O simulador de transferência bonificada faz a conta. O mesmo vale para a compra de pontos com desconto, como o Turbo Livelo de dezembro de 2026.
 
 - Compare programas, não só percentuais. 30% na LATAM Pass e 90% na Azul não se comparam diretamente: o que vale é o custo final do milheiro e o preço que você consegue nas milhas de cada programa.
 
@@ -2732,6 +2732,8 @@ valor do milheiro = (preço em dinheiro − taxas) ÷ milhas × 1.000
 
 Se o valor do milheiro for menor que o seu custo, emitir com milhas dá prejuízo, e é melhor vender a tarifa em dinheiro. A calculadora de valor da milha faz essa conta e compara com o seu custo.
 
+Antes de cotar, cada pedido precisa estar anotado com datas, passageiros e prazo de resposta. O guia como organizar os pedidos de passagem da agência mostra as etapas.
+
 ### 3. Escolha a conta que vai emitir
 
 Com várias contas, a escolha muda o lucro. Olhe três coisas:
@@ -2852,7 +2854,7 @@ Milhas de promoções podem ter prazo diferente. Na dúvida, o extrato do progra
 
 #### 1. Emitir uma passagem
 
-É a saída mais segura. Mesmo que a viagem seja só daqui a meses, a emissão usa as milhas antes do prazo. Antes, veja se a emissão vale a pena com a calculadora de valor da milha: compare o que cada milheiro rende com o preço em dinheiro.
+É a saída mais segura. Mesmo que a viagem seja só daqui a meses, a emissão usa as milhas antes do prazo. Antes, veja se a emissão vale a pena com a calculadora de valor da milha: compare o que cada milheiro rende com o preço em dinheiro. Se faltar pouco saldo para a emissão, veja se vale comprar milhas para emitir a passagem.
 
 #### 2. Emitir para alguém da família
 
@@ -2860,7 +2862,7 @@ Os programas permitem emitir para outras pessoas, dentro dos limites de cada um:
 
 #### 3. Renovar a validade, quando o programa permite
 
-Na LATAM, um voo pago renova a validade de todas as milhas por mais 36 meses. Mudar de categoria ou assinar um clube também pode mudar o prazo; confira a regra no seu programa.
+Na LATAM, um voo pago renova a validade de todas as milhas por mais 36 meses. Mudar de categoria ou assinar um clube também pode mudar o prazo; confira a regra no seu programa. Se o titular faleceu, as milhas não precisam vencer: o STJ decidiu que milhas podem ser herdadas.
 
 #### 4. Planejar melhor da próxima vez
 
@@ -3072,7 +3074,7 @@ Saiba calcular o custo do milheiro, o custo médio de uma conta com milhas de or
 
 A fórmula, o custo médio quando as milhas vêm de lugares diferentes e como usar o resultado para saber o lucro real de cada venda.
 
-O custo do milheiro é quanto você pagou, em média, por cada mil milhas ou pontos de uma conta. É o número que separa uma boa compra de pontos de um prejuízo disfarçado, e é a base para saber se uma venda de milhas deu lucro de verdade.
+O custo do milheiro é quanto você pagou, em média, por cada mil milhas ou pontos de uma conta. É o número que separa uma boa compra de pontos de um prejuízo disfarçado, e é a base para saber se uma venda de milhas deu lucro de verdade. Um exemplo real de conta de compra está no Turbo Livelo de dezembro de 2026.
 
 ### Qual é a fórmula do custo do milheiro?
 
