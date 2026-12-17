@@ -8,109 +8,133 @@ Texto completo das páginas e artigos de https://gonorte.com.br/ (índice em htt
 
 Endereço: https://gonorte.com.br/recursos/
 
-Carteira por CPF, custo do milheiro, lucro por venda, CRM e equipe no GO Manager; ofertas de membros com identidade conferida e PIX intermediado no GO Balcão.
+O que cada plano faz, com as telas de verdade: Viajante, Milheiro e Agência no GO Manager, e compra e venda com identidade conferida no GO Balcão.
 
 Recursos
 
-## Recursos do GO Manager e do GO Balcão
+## O que cada plano faz por você, com as telas de verdade
 
-Dos saldos de cada titular ao lucro de cada venda, e da oferta no Telegram à emissão com intermediação: dois produtos que conversam entre si.
+Do viajante que quer pagar menos na passagem à agência com equipe e WhatsApp: veja o que vem em cada plano do GO Manager e como funciona a compra e venda no GO Balcão.
 
-Ver os planos Sobre a GONORTE
+Viajante · R$ 9,90 Milheiro · R$ 39,90 Agência · R$ 149 GO Balcão
 
-7 dias de teste grátis no Manager, com os recursos do plano Viajante
+GO Manager · Viajante R$ 9,90 /mês · 7 dias de teste sem cartão
 
-GO Manager
+### Pague menos nas passagens com os pontos que você já tem
 
-### Os recursos que movem a sua operação
+- Seus pontos num painel só. Até 5 contas de programas, com o saldo e o valor em reais de cada uma.
 
-Gestão de milhas e pontos no navegador, no computador e no celular.
+- Emitir com milhas compensa? O buscador compara a passagem em milhas com a em dinheiro.
 
-#### Carteiras por titular
+- Quanto você economizou em cada viagem, descontadas as taxas e o custo das milhas.
 
-Saldos de cada CPF em todos os programas, com vencimentos e extrato da origem de cada milha.
+- Alertas de transferência bonificada e de saldo, para mandar os pontos do cartão na hora do bônus.
 
-#### Custo do milheiro
+- Cartões e faturas: os pontos que cada fatura vai render e quando caem.
 
-Recalculado a cada compra, transferência e bônus, para saber o lucro real de cada venda.
+- Custo do milheiro, extrato, relatórios, calculadoras e sugestores.
 
-#### Simulador de transferências
+Testar o Viajante grátis por 7 dias Ver para viajantes
 
-Veja quantas milhas recebe e o novo custo do milheiro antes de transferir com bônus.
+[Painel do GO Manager com saldo total, valor em reais e custo do milheiro por programa]
 
-#### Vendas e emissões
+Painel: saldo, valor em reais e custo do milheiro de cada programa.
 
-Lucro de cada venda e emissão, CRM de pedidos, clientes, passageiros e fornecedores.
+[Central de Cartões do GO Manager com pontos esperados das faturas]
 
-#### Cartões e faturas
+Central de Cartões: os pontos que cada fatura vai render.
 
-Compras de pontos, clubes e emissões caem na fatura certa, com os pontos a receber de cada cartão.
+GO Manager · Milheiro R$ 39,90 /mês · tudo do Viajante
 
-#### Equipe e financeiro
+### Saiba o lucro antes de aceitar a oferta
 
-Login próprio para a equipe, permissões por função, metas, comissões e contas a pagar e a receber.
+- Custo do milheiro de cada titular, recalculado a cada compra, transferência e bônus, com os CPFs livres de cada conta.
 
-#### Alertas
+- Contas ilimitadas e até 2 titulares.
 
-Avisos de saldo abaixo do limite, pontos a receber e lançamentos agendados para não perder prazo.
+- CRM Milhas: cada negociação por etapa, com o lucro calculado antes de fechar. Também tem o Dropshipping.
 
-#### Conecta ao Claude
+- Vendas, clientes e fornecedores, com o lucro de cada venda.
 
-Pergunte sobre a sua operação em português; ações só acontecem se você permitir e confirmar.
+- Chat Balcões e GO Balcão no app: os grupos de balcão do Telegram (1 conta) e as ofertas de compra num lugar só.
 
-GO Balcão
+- Conector do Claude e página pública com a sua cor e banner.
 
-### Compra e venda de milhas com identidade conferida
+Ver o plano Milheiro Ver para milheiros
 
-Um balcão de milhas no Telegram, com conferência de identidade e PIX intermediado.
+[Central de Contas do GO Manager com saldo, custo do milheiro e CPFs usados por titular]
 
-Quem quer comprar publica a oferta com programa, quantidade e preço do milheiro; vendedores aceitam ou fazem contraproposta pelo bot.
+Central de Contas: saldo, custo do milheiro e CPFs de cada titular.
 
-Documento (frente e verso), selfie com o documento, vídeo curto e termo assinado com a conta GOV.BR, conferidos pela equipe antes de liberar o acesso.
+[CRM Milhas do GO Manager com negociações por etapa e o lucro de cada uma]
 
-Com intermediação, o comprador paga ao balcão por PIX e o vendedor recebe depois da emissão: quando o comprador confirma ou em até 3 dias, se não houver reclamação. Obrigatória no Módulo Viajante, opcional no Agentes e no Milheiro.
+CRM Milhas: negociações por etapa, com o lucro de cada uma.
 
-Reputação pública, avaliações e histórico de cada membro para negociar com quem entrega.
+GO Manager · Agência R$ 149 /mês · tudo do Milheiro · 3 logins da equipe
 
-Para quem é
+### Pedidos, equipe e o WhatsApp da agência num lugar só
 
-### Feito para operações de todos os tamanhos
+- CRM Passagens: pedidos, cotações e funil, do pedido que chega ao bilhete emitido.
 
-Fale com a gente
+- GO Whats: o WhatsApp da agência com IA. Ela responde o cliente, pergunta trecho, datas e passageiros e passa o pedido para a equipe.
 
-#### Viajantes
+- Equipe com permissões: 3 logins incluídos; cada login a mais custa R$ 19/mês.
 
-Organize os pontos da família, saiba quanto custou cada milha e compre milhas no Balcão com a intermediação em todas as compras. Veja o GO Manager e o GO Balcão para viajantes
+- Financeiro, metas e GO Parceiros, com o resultado da operação no mês.
 
-#### Agentes e agências
+- Titulares ilimitados e até 5 contas do Telegram.
 
-Administre as contas dos clientes, registre emissões com o lucro de cada uma e compre de vendedores com identidade conferida, com o CNPJ conferido no perfil. Veja o sistema de milhas para agências
+- Site, vitrine e tráfego da agência, e a página do titular para o cliente ver os próprios saldos.
 
-#### Milheiros
+Falar sobre a Agência Ver para agências
 
-Acompanhe o custo médio e os CPFs livres de cada titular, controle as vendas e venda milhas com contrapropostas e alertas por programa. Veja o sistema para milheiros
+[CRM Passagens do GO Manager com pedidos de passagem em colunas por etapa]
 
-Como funciona
+CRM Passagens: cada pedido por etapa, com trecho, passageiros e orçamento.
+
+[Tela de equipe do GO Manager com membros, funções e acesso]
+
+Equipe: cada pessoa com a sua função e o seu acesso.
+
+As telas são do GO Manager de verdade, numa conta com dados de demonstração.
+
+GO Balcão · a partir de R$ 9,90 por 30 dias
+
+### Compre e venda milhas sabendo com quem está negociando
+
+No Telegram, com identidade conferida de todos os membros e o PIX intermediado até a emissão. Módulos Viajante, Agentes e Milheiro, conforme o seu objetivo.
+
+A oferta sai com programa, quantidade e preço do milheiro. Vendedores aceitam ou fazem contraproposta pelo bot, e a negociação fecha ali mesmo.
+
+Para entrar, cada membro envia documento, selfie e vídeo curto e assina o termo com a conta GOV.BR. A equipe confere tudo antes de liberar o acesso.
+
+Com intermediação, o PIX fica com o balcão e o vendedor recebe quando o comprador confirma ou em até 3 dias, se não houver reclamação. Obrigatória no Módulo Viajante, opcional no Agentes e no Milheiro. Taxa de R$ 0,75 por milheiro.
+
+Avaliações e histórico de cada membro, consultáveis pelo @ do Telegram, para negociar com quem entrega.
+
+Abrir o GO Balcão Ver os módulos
+
+Como começar
 
 ### Comece em 3 passos
 
 1
 
-#### Escolha o produto
+#### Escolha o plano
 
-O Manager para organizar a operação, o Balcão para negociar milhas, ou os dois juntos.
+Viajante para pagar menos nas suas passagens, Milheiro para comprar e vender milhas, Agência para a operação com clientes e equipe.
 
 2
 
-#### Crie o seu acesso
+#### Crie a conta
 
-No Manager, conta com e-mail ou Google e 7 dias de teste. No Balcão, assinatura e verificação única de identidade.
+Com e-mail ou Google. Toda conta começa com 7 dias do Viajante, sem cartão; o Milheiro e a Agência valem a partir da assinatura.
 
 3
 
-#### Organize e negocie
+#### Lance o que você já tem
 
-Acompanhe saldos, custos e lucro no Manager e feche negociações intermediadas no Balcão.
+Saldos e quanto pagou em cada conta. A partir daí, o custo do milheiro e o lucro se atualizam sozinhos.
 
 ---
 
@@ -3360,9 +3384,9 @@ Para quem viaja
 
 A economia sai de quatro lugares, e o plano Viajante cuida de todos por R$ 9,90 por mês.
 
-#### Milha parada vence
+#### Tudo o que você tem, em reais
 
-Até 5 contas de programas num painel só, com o saldo e a validade de cada uma.
+Até 5 contas de programas num painel só, com o saldo e o valor em reais de cada uma.
 
 #### Transfira na hora do bônus
 
@@ -3406,7 +3430,7 @@ GO Manager
 
 ### Cada CPF com o seu custo. Cada venda com o seu lucro.
 
-Todos os programas de cada titular num lugar só, com a validade e a origem de cada milha.
+Todos os programas de cada titular num lugar só, com o extrato e a origem de cada milha.
 
 Recalculado a cada compra, transferência e bônus. Antes de transferir, o simulador mostra se a promoção compensa.
 
