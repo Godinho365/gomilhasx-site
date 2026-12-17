@@ -40,9 +40,9 @@ Testar o Viajante grátis por 7 dias Ver para viajantes
 
 Painel: saldo, valor em reais e custo do milheiro de cada programa.
 
-[Central de Cartões do GO Manager com pontos esperados das faturas]
+[Tela de Economia do GO Manager com a economia líquida dos resgates e o valor obtido por milheiro]
 
-Central de Cartões: os pontos que cada fatura vai render.
+Economia: quanto você deixou de pagar em cada viagem, já descontado o custo das milhas.
 
 GO Manager · Milheiro R$ 39,90 /mês · tudo do Viajante
 

@@ -763,6 +763,24 @@
    ]
   ]
  },
+ "/assets/telas/celular-crm-passagens.webp": {
+  "w": 600,
+  "h": 1298,
+  "versoes": [
+   [
+    "/assets/r/telas-celular-crm-passagens-300.webp",
+    300
+   ],
+   [
+    "/assets/r/telas-celular-crm-passagens-380.webp",
+    380
+   ],
+   [
+    "/assets/r/telas-celular-crm-passagens-450.webp",
+    450
+   ]
+  ]
+ },
  "/assets/telas/celular-crm.webp": {
   "w": 600,
   "h": 1298,
@@ -777,6 +795,24 @@
    ],
    [
     "/assets/r/telas-celular-crm-450.webp",
+    450
+   ]
+  ]
+ },
+ "/assets/telas/celular-economia.webp": {
+  "w": 600,
+  "h": 1298,
+  "versoes": [
+   [
+    "/assets/r/telas-celular-economia-300.webp",
+    300
+   ],
+   [
+    "/assets/r/telas-celular-economia-380.webp",
+    380
+   ],
+   [
+    "/assets/r/telas-celular-economia-450.webp",
     450
    ]
   ]
@@ -871,6 +907,24 @@
    ]
   ]
  },
+ "/assets/telas-pc/milheiro-vendas.webp": {
+  "w": 1440,
+  "h": 900,
+  "versoes": [
+   [
+    "/assets/r/telas-pc-milheiro-vendas-480.webp",
+    480
+   ],
+   [
+    "/assets/r/telas-pc-milheiro-vendas-720.webp",
+    720
+   ],
+   [
+    "/assets/r/telas-pc-milheiro-vendas-960.webp",
+    960
+   ]
+  ]
+ },
  "/assets/telas-pc/viajante-cartoes.webp": {
   "w": 1440,
   "h": 900,
@@ -885,6 +939,24 @@
    ],
    [
     "/assets/r/telas-pc-viajante-cartoes-960.webp",
+    960
+   ]
+  ]
+ },
+ "/assets/telas-pc/viajante-economia.webp": {
+  "w": 1440,
+  "h": 900,
+  "versoes": [
+   [
+    "/assets/r/telas-pc-viajante-economia-480.webp",
+    480
+   ],
+   [
+    "/assets/r/telas-pc-viajante-economia-720.webp",
+    720
+   ],
+   [
+    "/assets/r/telas-pc-viajante-economia-960.webp",
     960
    ]
   ]
