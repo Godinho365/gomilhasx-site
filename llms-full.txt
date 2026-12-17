@@ -128,7 +128,7 @@ O GO Manager tem 7 dias de teste sem cartão e planos a partir de R$ 9,90 por m�
 
 Começar o teste de 7 dias Comparar os planos
 
-Manager: 7 dias de teste do Viajante, sem cartão · Balcão: sem cobrança automática e 7 dias para desistir
+Manager: 7 dias de teste do Viajante, sem cartão · Balcão: renovação automática opcional e 7 dias para desistir
 
 ### Escolha o plano que cabe no seu momento
 
@@ -300,7 +300,11 @@ Pelo Mercado Pago: PIX (confirmação na hora), cartão em até 12x ou boleto. O
 
 Posso cancelar a assinatura do Balcão?
 
-Sim. Não existe cobrança automática: o plano vale pelo período pago e você renova só se quiser. E você tem 7 dias para desistir da assinatura: se desistir em até 7 dias depois do pagamento, o valor pago é devolvido. É só falar com o suporte pelo bot.
+Sim. No PIX e no boleto não existe cobrança automática: o plano vale pelo período pago e você renova só se quiser. No cartão, a renovação automática é opcional e você cancela quando quiser no bot do GO Balcão no Telegram, no menu 🔄 Renovar plano. E você tem 7 dias para desistir da assinatura: se desistir em até 7 dias depois do pagamento, o valor pago é devolvido. É só falar com o suporte pelo bot.
+
+Posso cancelar a assinatura do GO Manager?
+
+Sim, sem multa. No cartão, a cobrança se renova sozinha todo mês ou todo ano, e você cancela quando quiser no próprio GO Manager, em Configurações › Assinatura. O plano continua liberado até o fim do período pago. No PIX, o plano vale pelo período pago, sem renovação automática.
 
 Outras respostas sobre a GONORTE, o GO Manager e o GO Balcão estão nas perguntas frequentes.
 
@@ -348,7 +352,7 @@ Passagem cancelada depois | Se a emissão for cancelada, bloqueada ou perdida, o
 
 7. Suporte dentro do bot Falar com Suporte e Reportar problema chegam na hora à equipe, que acompanha até resolver.
 
-8. Assinatura sem armadilha Planos pagos pelo Mercado Pago, sem renovação automática e com 7 dias para desistir da assinatura.
+8. Assinatura sem armadilha Planos pagos pelo Mercado Pago, renovação automática só no cartão, se você quiser, e 7 dias para desistir da assinatura.
 
 Negociar no GO Balcão
 
@@ -556,7 +560,7 @@ O que você paga no Módulo Milheiro
 
 Item | Valor | Como funciona |
 
-Módulo Milheiro, mensal | R$ 49,90 por mês | Sem renovação automática, com 7 dias para desistir da assinatura |
+Módulo Milheiro, mensal | R$ 49,90 por mês | Renovação automática opcional no cartão, com 7 dias para desistir da assinatura |
 
 Módulo Milheiro, vitalício | R$ 749,00 em pagamento único | Também há a opção anual, em planos e preços |
 
@@ -568,7 +572,7 @@ GO Manager · Viajante | R$ 9,90/mês, com 7 dias de teste | Saldos, vencimentos
 
 Quanto custa o Módulo Milheiro?
 
-R$ 49,90 por mês, com opções anual e vitalícia (R$ 749,00 em pagamento único). Não há renovação automática e você tem 7 dias para desistir da assinatura.
+R$ 49,90 por mês, com opções anual e vitalícia (R$ 749,00 em pagamento único). A renovação automática é opcional, só no cartão, e você tem 7 dias para desistir da assinatura.
 
 Tem taxa nas negociações?
 
@@ -672,7 +676,7 @@ Se você trabalha sozinho, com até 2 titulares, o Milheiro resolve: ele já tem
 
 E o Módulo Agentes do GO Balcão?
 
-R$ 24,90 por mês, com opções anual e vitalícia (R$ 379,00 em pagamento único). Sem renovação automática e com 7 dias para desistir da assinatura.
+R$ 24,90 por mês, com opções anual e vitalícia (R$ 379,00 em pagamento único). Renovação automática só no cartão, se você quiser, e 7 dias para desistir da assinatura.
 
 Minha equipe vê tudo?
 
@@ -3078,7 +3082,7 @@ Estou começando Quer uma renda extra com milhas ou viajar pagando menos? Veja c
 
 Viajo com milhas Pontos da família num lugar só, a partir de R$ 9,90 por mês. Quando faltar milha, compre com PIX intermediado até a emissão. Ver para viajantes
 
-Manager: 7 dias de teste do Viajante, sem cartão. Balcão: sem cobrança automática.
+Manager: 7 dias de teste do Viajante, sem cartão. Balcão: renovação automática opcional.
 
 [Painel do GO Manager no celular, com saldo total e custo do milheiro por programa]
 
@@ -3268,7 +3272,7 @@ Começar o teste de 7 dias Ver os planos
 
 [GO Balcão]
 
-A partir de R$ 9,90 /mês · sem cobrança automática · + R$ 0,75 por milheiro nas negociações intermediadas
+A partir de R$ 9,90 /mês · renovação automática opcional · + R$ 0,75 por milheiro nas negociações intermediadas
 
 - Módulos Viajante, Agentes e Milheiro, conforme o seu objetivo
 
@@ -3490,7 +3494,7 @@ Escolha o módulo e o período, pague pela página de assinatura e ative o plano
 
 Posso cancelar minha assinatura?
 
-Sim. Não existe cobrança automática: o plano vale pelo período pago e você renova só se quiser. E você tem 7 dias para desistir da assinatura: se desistir em até 7 dias depois do pagamento, o valor pago é devolvido.
+Sim. No PIX e no boleto não existe cobrança automática: o plano vale pelo período pago e você renova só se quiser. No cartão, a renovação automática é opcional e você cancela quando quiser no bot do GO Balcão no Telegram, no menu 🔄 Renovar plano. E você tem 7 dias para desistir da assinatura: se desistir em até 7 dias depois do pagamento, o valor pago é devolvido.
 
 ---
 

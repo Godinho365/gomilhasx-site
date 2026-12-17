@@ -2,7 +2,7 @@
 
 Gerado a partir de https://gonorte.com.br/planos/. Valores em reais (BRL). Cada produto tem a própria assinatura.
 
-Manager: 7 dias de teste do Viajante, sem cartão · Balcão: sem cobrança automática e 7 dias para desistir.
+Manager: 7 dias de teste do Viajante, sem cartão · Balcão: renovação automática opcional e 7 dias para desistir.
 
 ## GO Manager
 
@@ -40,8 +40,8 @@ Site: https://balcao.gonorte.com.br/
 
 Para quem quer viajar gastando menos.
 
-- Mensal: R$ 9,90 (por 30 dias · sem renovação automática)
-- Anual: R$ 99,00/ano (R$ 8,25 por mês · sem renovação automática)
+- Mensal: R$ 9,90 (por 30 dias · renovação automática opcional)
+- Anual: R$ 99,00/ano (R$ 8,25 por mês · renovação automática opcional)
 - Vitalício: R$ 149,00 em pagamento único
 - Inclui: Comprar milhas para as suas viagens; Um ou mais passageiros; PIX intermediado em todas as compras (R$ 0,75 por milheiro); Reputação dos vendedores; Histórico das negociações
 
@@ -49,8 +49,8 @@ Para quem quer viajar gastando menos.
 
 Para agências e agentes autônomos que emitem para clientes.
 
-- Mensal: R$ 24,90 (por 30 dias · sem renovação automática)
-- Anual: R$ 249,00/ano (R$ 20,75 por mês · sem renovação automática)
+- Mensal: R$ 24,90 (por 30 dias · renovação automática opcional)
+- Anual: R$ 249,00/ano (R$ 20,75 por mês · renovação automática opcional)
 - Vitalício: R$ 379,00 em pagamento único
 - Inclui: Comprar milhas para vários CPFs; CNPJ conferido no perfil; PIX intermediado opcional (R$ 0,75 por milheiro quando usado); Reputação dos vendedores; Histórico das negociações
 
@@ -58,8 +58,8 @@ Para agências e agentes autônomos que emitem para clientes.
 
 Para quem tem milhas e quer vender.
 
-- Mensal: R$ 49,90 (por 30 dias · sem renovação automática)
-- Anual: R$ 499,00/ano (R$ 41,58 por mês · sem renovação automática)
+- Mensal: R$ 49,90 (por 30 dias · renovação automática opcional)
+- Anual: R$ 499,00/ano (R$ 41,58 por mês · renovação automática opcional)
 - Vitalício: R$ 749,00 em pagamento único
 - Inclui: Comprar e vender milhas; Contrapropostas nas ofertas; Alertas por programa; Recebimento via PIX; Intermediação opcional; Histórico das negociações
 
@@ -75,6 +75,9 @@ Não. Cada produto tem a própria conta e os próprios planos. Use só o que fiz
 Pelo Mercado Pago: PIX (confirmação na hora), cartão em até 12x ou boleto. Os planos podem ser mensais, anuais ou vitalícios, aceitam cupom de desconto e a renovação também pode ser feita pelo próprio bot.
 
 **Posso cancelar a assinatura do Balcão?**
-Sim. Não existe cobrança automática: o plano vale pelo período pago e você renova só se quiser. E você tem 7 dias para desistir da assinatura: se desistir em até 7 dias depois do pagamento, o valor pago é devolvido. É só falar com o suporte pelo bot.
+Sim. No PIX e no boleto não existe cobrança automática: o plano vale pelo período pago e você renova só se quiser. No cartão, a renovação automática é opcional e você cancela quando quiser no bot do GO Balcão no Telegram, no menu 🔄 Renovar plano. E você tem 7 dias para desistir da assinatura: se desistir em até 7 dias depois do pagamento, o valor pago é devolvido. É só falar com o suporte pelo bot.
+
+**Posso cancelar a assinatura do GO Manager?**
+Sim, sem multa. No cartão, a cobrança se renova sozinha todo mês ou todo ano, e você cancela quando quiser no próprio GO Manager, em Configurações › Assinatura. O plano continua liberado até o fim do período pago. No PIX, o plano vale pelo período pago, sem renovação automática.
 
 Mais detalhes: https://gonorte.com.br/planos/ e https://gonorte.com.br/duvidas/. Contato: contato@gonorte.com.br.
