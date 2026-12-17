@@ -489,6 +489,32 @@
    ]
   ]
  },
+ "/assets/fotos/mesa-organizada.webp": {
+  "w": 1440,
+  "h": 960,
+  "versoes": [
+   [
+    "/assets/r/fotos-mesa-organizada-360.webp",
+    360
+   ],
+   [
+    "/assets/r/fotos-mesa-organizada-480.webp",
+    480
+   ],
+   [
+    "/assets/r/fotos-mesa-organizada-640.webp",
+    640
+   ],
+   [
+    "/assets/r/fotos-mesa-organizada-720.webp",
+    720
+   ],
+   [
+    "/assets/r/fotos-mesa-organizada-960.webp",
+    960
+   ]
+  ]
+ },
  "/assets/fotos/moedas.webp": {
   "w": 1440,
   "h": 960,

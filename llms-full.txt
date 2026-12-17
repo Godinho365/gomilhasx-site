@@ -1644,6 +1644,138 @@ Os valores do exemplo são ilustrativos. Preços de milheiro, taxas e regras dos
 
 ---
 
+# Como organizar os pedidos de passagem da agência
+
+Endereço: https://gonorte.com.br/blog/organizar-pedidos-de-passagem-da-agencia/
+
+Pedido no WhatsApp, cotação na planilha e lucro na cabeça? Veja como organizar os pedidos de passagem da agência, da chegada ao pós-venda.
+
+## Como organizar os pedidos de passagem da agência
+
+Do pedido que chega no WhatsApp ao pós-venda: as etapas de um funil de pedidos, o que anotar em cada uma e como saber o lucro de cada passagem.
+
+Na maioria das agências pequenas, o pedido de passagem chega pelo WhatsApp, a cotação vai para uma planilha, a resposta do cliente fica em outra conversa e o lucro só aparece no fim do mês, quando aparece. Funciona enquanto são poucos pedidos. Quando o volume cresce, ou quando entra mais alguém na equipe, começam as perguntas: quem cotou esse? O cliente já respondeu? Essa passagem foi emitida com milhas ou em dinheiro?
+
+Este guia mostra um jeito simples de organizar os pedidos em etapas, o que anotar em cada uma e como fechar cada pedido sabendo quanto ele rendeu.
+
+### 1. Junte todos os pedidos num lugar só
+
+O primeiro passo é ter uma lista única de pedidos, não importa por onde o cliente chamou: WhatsApp, Instagram, telefone ou indicação. Cada pedido entra na lista no momento em que chega, mesmo que você ainda não tenha cotado nada.
+
+Para cada pedido, anote desde o começo:
+
+- nome e contato do cliente;
+
+- origem, destino, datas e se as datas são flexíveis;
+
+- quantidade de passageiros, com adultos, crianças e bebês;
+
+- bagagem e classe;
+
+- de onde veio o pedido (WhatsApp, Instagram, indicação), para saber depois qual canal mais vende.
+
+Pedido que fica só na conversa do WhatsApp se perde fácil, principalmente quando dois atendentes usam o mesmo número.
+
+### 2. Separe os pedidos por etapa
+
+Com a lista pronta, divida os pedidos em colunas, como num quadro de tarefas. Um funil que funciona bem para passagens tem cinco etapas:
+
+Etapa | O que significa |
+
+Novos pedidos | O cliente pediu e ninguém cotou ainda. |
+
+Pesquisa e cotação | Alguém da equipe está procurando voos e preços. |
+
+Cotação enviada | O cliente recebeu os valores e falta a resposta dele. |
+
+Negociação e emissão | O cliente aceitou e a passagem está sendo emitida ou paga. |
+
+Emitido | O localizador foi enviado ao cliente. |
+
+Só de olhar o quadro você sabe o que está parado. Muitos pedidos em "Cotação enviada" querem dizer clientes esperando um retorno seu. Muitos em "Novos pedidos" querem dizer que falta gente para cotar.
+
+### 3. Dê um responsável a cada pedido
+
+Quando a agência tem mais de uma pessoa, cada pedido precisa de um dono. Quem pegou o pedido cota, responde e acompanha até a emissão. Isso evita dois atendentes cotando o mesmo voo e, pior, cliente sem resposta porque cada um achou que o outro tinha respondido.
+
+Anote também a data do último contato. Um pedido sem novidade há mais de dois dias merece uma mensagem ao cliente.
+
+### 4. Cote em milhas e em dinheiro
+
+Para cada pedido, compare o preço em milhas com a tarifa em dinheiro do mesmo voo. Às vezes as milhas rendem muito mais; às vezes a tarifa promocional em dinheiro sai mais barata e é melhor para todo mundo. A conta que decide é o valor que cada milheiro rende:
+
+valor do milheiro = (preço em dinheiro − taxas) ÷ milhas × 1.000
+
+Se esse valor for maior que o custo das suas milhas, emitir com milhas dá lucro. A calculadora de valor da milha faz a conta para você. Guarde as duas cotações no pedido: se o cliente pedir para mudar a data, você já sabe de onde partir.
+
+### 5. Faça o acompanhamento depois de enviar a cotação
+
+Boa parte das vendas perdidas não é por preço: é porque o cliente não foi lembrado. Combine uma regra simples para a etapa "Cotação enviada":
+
+- no dia seguinte, pergunte se ficou alguma dúvida;
+
+- se a tarifa estiver perto de mudar, avise o cliente;
+
+- sem resposta em três dias, mande um último contato e mova o pedido para uma lista de recuperação.
+
+Na lista de recuperação ficam os pedidos perdidos recentes. De tempos em tempos, vale chamar esses clientes de novo com uma proposta diferente, como outra data ou outro aeroporto.
+
+### 6. Emita e registre o lucro do pedido
+
+Na emissão, confira o nome de cada passageiro igual ao documento e envie o localizador ao cliente. O passo a passo completo está no guia como emitir passagem com milhas para clientes.
+
+Antes de mover o pedido para "Emitido", registre quanto ele rendeu:
+
+lucro = valor cobrado − custo das milhas (ou da tarifa) − taxas
+
+Exemplo ilustrativo: o cliente paga R$ 2.100,00. A emissão usa 60.000 milhas de uma conta com custo de R$ 17,00 o milheiro, e as taxas são R$ 180,00.
+
+R$ 2.100,00 − (60 × R$ 17,00) − R$ 180,00 = R$ 900,00 de lucro
+
+Com o lucro anotado em cada pedido, o fim do mês deixa de ser uma surpresa: você sabe quanto vendeu, quanto ganhou e qual atendente ou canal trouxe mais resultado.
+
+### 7. Cuide do pós-venda
+
+O pedido não termina na emissão. Depois dela, ele passa por outras etapas: aguardando a viagem, viagem em curso e viagem concluída. Esse acompanhamento ajuda em três momentos:
+
+- Antes da viagem: lembrar o cliente do check-in e avisar sobre mudança de horário do voo.
+
+- Durante a viagem: estar por perto se houver atraso ou cancelamento.
+
+- Na volta: pedir uma avaliação e perguntar qual é a próxima viagem.
+
+Cliente bem atendido no pós-venda volta e indica, e indicação é o pedido mais fácil de fechar.
+
+### Planilha ou sistema?
+
+Dá para começar tudo isso numa planilha, com uma linha por pedido e uma coluna para a etapa. O problema aparece com o volume: a planilha não avisa quem está sem resposta, não junta a conversa com a cotação e fica difícil quando duas pessoas mexem ao mesmo tempo. Quando a agência passa de alguns pedidos por semana, um sistema feito para isso economiza tempo e evita pedidos esquecidos.
+
+### Como a GONORTE ajuda
+
+No GO Manager, o CRM de Passagens já vem com o Funil Comercial (Novos pedidos, Pesquisa e cotação, Cotação enviada, Negociação e emissão, Emitido), o funil de Pós-Venda e o de Recuperação de Venda. Cada pedido guarda o cliente, os passageiros, as cotações e o lucro. O Buscador compara a cotação em milhas com a menor tarifa em dinheiro, e as milhas dos clientes e o financeiro ficam no mesmo lugar. O plano Agência custa R$ 149 por mês com 3 logins para a equipe. Veja mais na página do sistema para agências e agentes.
+
+### Perguntas frequentes
+
+Quais são as etapas de um funil de pedidos de passagem?
+
+Um funil simples tem cinco etapas: novos pedidos, pesquisa e cotação, cotação enviada, negociação e emissão, e emitido. Depois da emissão, o pedido segue para o pós-venda: aguardando viagem, viagem em curso e viagem concluída.
+
+Como saber se vale emitir com milhas ou em dinheiro?
+
+Calcule o valor do milheiro: (preço em dinheiro − taxas) ÷ milhas × 1.000. Se o resultado for maior que o custo das suas milhas, emitir com milhas dá lucro. Se for menor, a tarifa em dinheiro é a melhor escolha.
+
+Como calcular o lucro de cada pedido de passagem?
+
+Lucro = valor cobrado − custo das milhas ou da tarifa − taxas. No exemplo do artigo, R$ 2.100,00 − (60 × R$ 17,00) − R$ 180,00 = R$ 900,00.
+
+Quando sair da planilha e usar um sistema?
+
+Quando a agência passa de alguns pedidos por semana ou tem mais de uma pessoa atendendo. É nesse ponto que pedidos começam a ficar sem resposta e fica difícil saber o lucro de cada um.
+
+Os valores dos exemplos são ilustrativos. O custo das milhas, as taxas e as tarifas mudam a cada emissão.
+
+---
+
 # STJ decide que milhas podem ser herdadas
 
 Endereço: https://gonorte.com.br/blog/stj-milhas-podem-ser-herdadas/
