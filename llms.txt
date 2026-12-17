@@ -16,7 +16,7 @@
 
 ## Páginas dos produtos
 
-- [Recursos do GO Manager e do GO Balcão](https://gonorte.com.br/recursos/): Carteira por CPF, custo do milheiro, lucro por venda, CRM e equipe no GO Manager; ofertas de membros com identidade conferida e PIX intermediado no GO Balcão.
+- [Recursos do GO Manager e do GO Balcão](https://gonorte.com.br/recursos/): O que cada plano faz, com as telas de verdade: Viajante, Milheiro e Agência no GO Manager, e compra e venda com identidade conferida no GO Balcão.
 - [Planos e preços do GO Manager e do GO Balcão](https://gonorte.com.br/planos/): Planos do GO Manager (Viajante, Milheiro e Agência, com 7 dias de teste) e do GO Balcão (Viajante, Agentes e Milheiro): preços mensais, anuais e vitalícios.
 - [Como o GO Balcão protege a compra de milhas](https://gonorte.com.br/seguranca/): Como o GO Balcão reduz o risco na negociação de milhas: identidade conferida, PIX intermediado até a emissão, reputação pública e LGPD.
 - [GO Manager no Claude: sua carteira de milhas](https://gonorte.com.br/claude/): Conecte o GO Manager ao Claude e pergunte sobre saldos, custo do milheiro, vendas, CRM Milhas e ofertas do GO Balcão. Cada pessoa entra com a própria conta.
@@ -69,7 +69,7 @@
 
 ## Institucional
 
-- [Sistema de gestão de milhas e compra e venda](https://gonorte.com.br/): Custo do milheiro e lucro de cada titular no GO Manager, compra e venda de milhas com identidade conferida no GO Balcão e o curso Método Norte na GO Educação.
+- [Sistema de gestão de milhas e compra e venda](https://gonorte.com.br/): Saiba o lucro de cada emissão antes de fechar a venda: o GO Manager calcula o custo do milheiro de cada CPF, e o GO Balcão negocia milhas com identidade conferida.
 - [Sobre a GONORTE: tecnologia brasileira para viagens](https://gonorte.com.br/sobre/): A GONORTE é uma empresa brasileira de tecnologia para viagens, criadora do GO Manager e do GO Balcão. Conheça a missão, os valores e o fundador.
 - [Dúvidas sobre o GO Manager e o GO Balcão](https://gonorte.com.br/duvidas/): Respostas sobre a GONORTE, o GO Manager (custo do milheiro, teste grátis, titulares) e o GO Balcão (verificação, intermediação, cancelamento e planos).
 - [Contato: WhatsApp, Telegram e Instagram](https://gonorte.com.br/contato/): Fale com a equipe da GONORTE pelo WhatsApp, Telegram ou Instagram: dúvidas sobre o GO Manager, o GO Balcão, planos e parcerias.

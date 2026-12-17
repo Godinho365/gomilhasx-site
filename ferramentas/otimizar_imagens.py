@@ -24,7 +24,7 @@ from PIL import Image
 RAIZ = Path(__file__).resolve().parents[1]
 SAIDA = RAIZ / "assets/r"
 QUALIDADE = 74
-GRUPOS = {"fotos": (360, 480, 640, 720, 960, 1440), "telas": (300, 380, 450)}
+GRUPOS = {"fotos": (360, 480, 640, 720, 960, 1440), "telas": (300, 380, 450), "telas-pc": (480, 720, 960)}
 PROGRAMAS = ["smiles", "latam-pass", "azul-fidelidade", "livelo", "esfera", "tap-miles-go", "flying-blue", "iberia",
              "connectmiles", "all-accor"]
 

@@ -31,7 +31,7 @@ def data_iso(d: str) -> str:
 RAIZ = Path(__file__).resolve().parents[1]
 FONTES = RAIZ / "_fontes"
 SITE = "https://gonorte.com.br"
-MENU = [("recursos", "/recursos/", "Recursos"), ("agencias", "/para-agencias/", "Para agências"),
+MENU = [("recursos", "/recursos/", "Recursos"), ("viajantes", "/para-viajantes/", "Para viajantes"), ("agencias", "/para-agencias/", "Para agências"),
         ("planos", "/planos/", "Planos"), ("sobre", "/sobre/", "Sobre"),
         ("blog", "/blog/", "Blog"), ("contato", "/contato/", "Contato")]
 # Links para os produtos levam a origem (utm_*) para o Manager, o Balcão e o GO Educação saberem de qual botão do site a pessoa veio.

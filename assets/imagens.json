@@ -798,5 +798,113 @@
     450
    ]
   ]
+ },
+ "/assets/telas-pc/agencia-crm-passagens.webp": {
+  "w": 1440,
+  "h": 900,
+  "versoes": [
+   [
+    "/assets/r/telas-pc-agencia-crm-passagens-480.webp",
+    480
+   ],
+   [
+    "/assets/r/telas-pc-agencia-crm-passagens-720.webp",
+    720
+   ],
+   [
+    "/assets/r/telas-pc-agencia-crm-passagens-960.webp",
+    960
+   ]
+  ]
+ },
+ "/assets/telas-pc/agencia-equipe.webp": {
+  "w": 1440,
+  "h": 900,
+  "versoes": [
+   [
+    "/assets/r/telas-pc-agencia-equipe-480.webp",
+    480
+   ],
+   [
+    "/assets/r/telas-pc-agencia-equipe-720.webp",
+    720
+   ],
+   [
+    "/assets/r/telas-pc-agencia-equipe-960.webp",
+    960
+   ]
+  ]
+ },
+ "/assets/telas-pc/milheiro-contas.webp": {
+  "w": 1440,
+  "h": 900,
+  "versoes": [
+   [
+    "/assets/r/telas-pc-milheiro-contas-480.webp",
+    480
+   ],
+   [
+    "/assets/r/telas-pc-milheiro-contas-720.webp",
+    720
+   ],
+   [
+    "/assets/r/telas-pc-milheiro-contas-960.webp",
+    960
+   ]
+  ]
+ },
+ "/assets/telas-pc/milheiro-crm-milhas.webp": {
+  "w": 1440,
+  "h": 900,
+  "versoes": [
+   [
+    "/assets/r/telas-pc-milheiro-crm-milhas-480.webp",
+    480
+   ],
+   [
+    "/assets/r/telas-pc-milheiro-crm-milhas-720.webp",
+    720
+   ],
+   [
+    "/assets/r/telas-pc-milheiro-crm-milhas-960.webp",
+    960
+   ]
+  ]
+ },
+ "/assets/telas-pc/viajante-cartoes.webp": {
+  "w": 1440,
+  "h": 900,
+  "versoes": [
+   [
+    "/assets/r/telas-pc-viajante-cartoes-480.webp",
+    480
+   ],
+   [
+    "/assets/r/telas-pc-viajante-cartoes-720.webp",
+    720
+   ],
+   [
+    "/assets/r/telas-pc-viajante-cartoes-960.webp",
+    960
+   ]
+  ]
+ },
+ "/assets/telas-pc/viajante-painel.webp": {
+  "w": 1440,
+  "h": 900,
+  "versoes": [
+   [
+    "/assets/r/telas-pc-viajante-painel-480.webp",
+    480
+   ],
+   [
+    "/assets/r/telas-pc-viajante-painel-720.webp",
+    720
+   ],
+   [
+    "/assets/r/telas-pc-viajante-painel-960.webp",
+    960
+   ]
+  ]
  }
 }
