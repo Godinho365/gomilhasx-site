@@ -118,7 +118,7 @@ Acompanhe saldos, custos e lucro no Manager e feche negociações intermediadas 
 
 Endereço: https://gonorte.com.br/planos/
 
-Planos do GO Manager (Viajante, Milheiro e Agência, com 7 dias de teste) e do GO Balcão (módulos Viajante, Agentes e Milheiro), com preços mensais, anuais e vitalícios.
+Planos do GO Manager (Viajante, Milheiro e Agência, com 7 dias de teste) e do GO Balcão (Viajante, Agentes e Milheiro): preços mensais, anuais e vitalícios.
 
 Planos
 
@@ -1550,7 +1550,7 @@ Guias práticos sobre milhas, custo do milheiro, transferências bonificadas e c
 
 Endereço: https://gonorte.com.br/blog/stj-milhas-podem-ser-herdadas/
 
-A Terceira Turma do STJ decidiu em 1º/12/2026 que milhas têm valor econômico e passam aos herdeiros. Entenda o caso da Smiles, o que muda e o que fazer com as milhas da família.
+O STJ decidiu em 1º/12/2026 que milhas têm valor econômico e passam aos herdeiros. Entenda o caso da Smiles e o que fazer com as milhas da família.
 
 ## STJ decide por unanimidade que milhas podem ser herdadas
 
@@ -1612,11 +1612,13 @@ Informações sobre a decisão publicadas na imprensa em 7 de dezembro de 2026. 
 
 Endereço: https://gonorte.com.br/blog/turbo-livelo-dezembro-2026/
 
-A Livelo reabriu o Turbo Livelo até 13/12/2026: multiplique em até 15x os pontos dos últimos 12 meses, a partir de R$ 30,18 o milheiro no Pix. Veja regras, limites e a conta.
+Campanha encerrada em 13/12/2026. Como funcionou o Turbo Livelo (até 15x, milheiro a partir de R$ 30,18 no Pix) e a conta para a próxima rodada.
 
 ## Turbo Livelo: pontos em até 15x, milheiro a partir de R$ 30,18
 
-O Turbo Livelo volta até 13 de dezembro de 2026, com milheiro a partir de R$ 30,18 no Pix. Veja como funciona, os limites e quando a compra compensa.
+Campanha encerrada em 13 de dezembro de 2026. Veja como o Turbo Livelo funcionou, os limites e a conta para saber se a próxima rodada compensa.
+
+Campanha encerrada. Esta rodada do Turbo Livelo terminou em 13/12/2026. As regras e a conta abaixo continuam valendo para avaliar a próxima.
 
 A Livelo abriu de novo o Turbo Livelo, a opção de pagar para multiplicar os pontos que você já ganhou. Nesta rodada, os pontos acumulados nos últimos 12 meses podem ser multiplicados em até 15 vezes, e o milheiro sai a partir de R$ 30,18 no Pix ou R$ 30,80 no cartão, em até 12 vezes sem juros. A campanha vai até 13 de dezembro de 2026.
 
