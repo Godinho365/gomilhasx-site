@@ -3436,6 +3436,24 @@ Ver os planos
 
 Falar com a gente
 
+Por dentro do GO Manager
+
+### As telas de verdade, uma por plano
+
+[Painel do GO Manager com saldo total, valor em reais e custo do milheiro por programa]
+
+Viajante: o saldo, o valor em reais e o custo do milheiro de cada programa.
+
+[CRM Milhas do GO Manager com negociações por etapa e o lucro de cada uma]
+
+Milheiro: cada negociação por etapa, com o lucro antes de fechar.
+
+[CRM Passagens do GO Manager com pedidos de passagem em colunas por etapa]
+
+Agência: os pedidos de passagem por etapa, do pedido à emissão.
+
+Telas do GO Manager numa conta com dados de demonstração. Veja tudo o que vem em cada plano.
+
 GO Manager
 
 ### Cada CPF com o seu custo. Cada venda com o seu lucro.
