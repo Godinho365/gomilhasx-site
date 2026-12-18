@@ -405,7 +405,7 @@ def montar(meta: dict[str, str], conteudo: str, extra_jsonld: list[dict] | None 
         nome = meta.get("migalha", meta["titulo"].split(" | ")[0])
         conteudo = re.sub(r'(<section class="page-hero"[^>]*>\s*<div class="wrap center">)', lambda m: m.group(1) + trilha([("Início", "/"), (nome, caminho)]), conteudo, count=1)
     conteudo = imagens_responsivas(conteudo)
-    imagem = meta.get("imagem", "/og-image.png?v=5")
+    imagem = meta.get("imagem", "/og-image.png?v=6")
     valores = {
         **COMUM,
         "titulo": html.escape(meta["titulo"], quote=True),
