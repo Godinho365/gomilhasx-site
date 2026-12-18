@@ -98,7 +98,7 @@ GO Whats: a IA atende o cliente no WhatsApp e passa o pedido para a equipe fecha
 
 As telas são do GO Manager de verdade, numa conta com dados de demonstração.
 
-GO Balcão · a partir de R$ 9,90 por 30 dias
+GO Balcão · a partir de R$ 19,90 por 30 dias
 
 ### Compre e venda milhas sabendo com quem está negociando
 
@@ -152,7 +152,7 @@ Planos
 
 ## Planos e preços: do controle dos seus pontos à agência com equipe
 
-O GO Manager tem 7 dias de teste sem cartão e planos a partir de R$ 9,90 por mês; o GO Balcão também sai a partir de R$ 9,90. Escolha no Balcão o módulo do seu objetivo: cada produto tem a própria assinatura.
+O GO Manager tem 7 dias de teste sem cartão e planos a partir de R$ 9,90 por mês; o GO Balcão, a partir de R$ 19,90. Escolha no Balcão o módulo do seu objetivo: cada produto tem a própria assinatura.
 
 Testar o Viajante grátis por 7 dias Comparar os planos
 
@@ -520,7 +520,7 @@ Plano | Preço | Para que serve | O que vem |
 
 GO Manager · Viajante | R$ 9,90/mês, com 7 dias de teste | Viajar mais com os pontos que você já tem | Até 5 contas em programas e 1 titular, buscador que compara milhas com dinheiro, economia de cada viagem, alertas de saldo e de promoções, custo do milheiro, extrato, relatórios, calculadoras e sugestores |
 
-GO Balcão · Módulo Viajante | A partir de R$ 9,90/mês | Comprar milhas para as suas viagens | Compra para um ou mais passageiros, intermediação em todas as compras e a reputação de cada vendedor |
+GO Balcão · Módulo Viajante | A partir de R$ 19,90/mês | Comprar milhas para as suas viagens | Compra para um ou mais passageiros, intermediação em todas as compras e a reputação de cada vendedor |
 
 Para os pontos de mais pessoas da família, o Milheiro do GO Manager tem contas ilimitadas e até 2 titulares.
 
@@ -596,9 +596,9 @@ O que você paga no Módulo Milheiro
 
 Item | Valor | Como funciona |
 
-Módulo Milheiro, mensal | R$ 49,90 por mês | Renovação automática opcional no cartão, com 7 dias para desistir da assinatura |
+Módulo Milheiro, mensal | R$ 79,90 por mês | Renovação automática opcional no cartão, com 7 dias para desistir da assinatura |
 
-Módulo Milheiro, vitalício | R$ 749,00 em pagamento único | Também há a opção anual, em planos e preços |
+Módulo Milheiro, vitalício | R$ 1.497,00 em pagamento único | Também há a opção anual, em planos e preços |
 
 Taxa de intermediação | R$ 0,75 por milheiro | Só nas negociações intermediadas, somada ao valor que o comprador paga |
 
@@ -608,7 +608,7 @@ GO Manager · Viajante | R$ 9,90/mês, com 7 dias de teste | Saldos e o custo de
 
 Quanto custa o Módulo Milheiro?
 
-R$ 49,90 por mês, com opções anual e vitalícia (R$ 749,00 em pagamento único). A renovação automática é opcional, só no cartão, e você tem 7 dias para desistir da assinatura.
+R$ 79,90 por mês, com opções anual e vitalícia (R$ 1.497,00 em pagamento único). A renovação automática é opcional, só no cartão, e você tem 7 dias para desistir da assinatura.
 
 Tem taxa nas negociações?
 
@@ -714,7 +714,7 @@ Se você trabalha sozinho, com até 2 titulares, o Milheiro resolve: ele já tem
 
 E o Módulo Agentes do GO Balcão?
 
-R$ 24,90 por mês, com opções anual e vitalícia (R$ 379,00 em pagamento único). Renovação automática só no cartão, se você quiser, e 7 dias para desistir da assinatura.
+R$ 49,90 por mês, com opções anual e vitalícia (R$ 997,00 em pagamento único). Renovação automática só no cartão, se você quiser, e 7 dias para desistir da assinatura.
 
 Minha equipe vê tudo?
 
