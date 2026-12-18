@@ -660,7 +660,8 @@ def principal() -> None:
         cartoes = cartoes.replace('<a class="post-card destaque', f'<a data-cat="{html.escape(posts[0]["categoria"])}" class="post-card destaque', 1)
         corpo = f'''<section class="page-hero" aria-labelledby="titulo">
   <div class="wrap center"><span class="kicker">Blog</span><h1 id="titulo" data-split="100">Blog de milhas: guias de custo, compra e venda</h1>
-  <p class="lead-p gx-reveal">Guias práticos sobre milhas, custo do milheiro, transferências e negociação com segurança.</p></div>
+  <p class="lead-p gx-reveal">Guias práticos sobre milhas, custo do milheiro, transferências e negociação com segurança.</p>
+  <nav class="blog-abas" aria-label="Seções do blog"><a href="/blog/" aria-current="page">Artigos</a><a href="/cartoes/">Comparador de cartões</a></nav></div>
 </section>
 <section class="sec" style="padding-top:24px" aria-label="Artigos">
   <div class="wrap">
