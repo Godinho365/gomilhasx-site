@@ -53,7 +53,7 @@ section { position: relative; scroll-margin-top: 88px; }
 
 /* Cabeçalho flutuante */
 header { position: fixed; top: 14px; left: 0; right: 0; z-index: 40; padding: 0 12px; }
-header .bar { position: relative; max-width: 880px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 54px; padding: 0 7px 0 16px; border-radius: 999px; background: rgba(255,255,255,.88); border: 1px solid rgba(0,0,0,.06); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: 0 10px 30px -18px rgba(0,0,0,.35); }
+header .bar { position: relative; max-width: 1040px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 54px; padding: 0 7px 0 16px; border-radius: 999px; background: rgba(255,255,255,.88); border: 1px solid rgba(0,0,0,.06); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); box-shadow: 0 10px 30px -18px rgba(0,0,0,.35); }
 .brand { display: flex; align-items: center; gap: 9px; text-decoration: none; }
 .brand img.mark { width: 32px; height: 32px; flex: none; }
 .wm { display: inline-flex; align-items: baseline; font-size: 20px; font-weight: 800; letter-spacing: -.035em; line-height: 1; white-space: nowrap; }
@@ -67,6 +67,7 @@ header .bar { position: relative; max-width: 880px; margin: 0 auto; display: fle
 .nav a:hover { color: var(--text); }
 .nav a.on { color: var(--text); background: var(--off); }
 @media (min-width: 1024px) { .nav { display: flex; } }
+@media (min-width: 1024px) and (max-width: 1199px) { .nav a { padding: 8px 9px; } }
 .head-cta { display: flex; align-items: center; gap: 8px; }
 .head-cta .btn { height: 40px; padding: 0 16px; }
 .menu-btn { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--text); cursor: pointer; }
