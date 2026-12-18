@@ -62,9 +62,9 @@ GO Manager · Milheiro R$ 39,90 /mês · tudo do Viajante
 
 Ver o plano Milheiro Ver para milheiros
 
-[Central de Contas do GO Manager com saldo, custo do milheiro e CPFs usados por titular]
+[GO Balcão dentro do GO Manager com ofertas de compra, reputação do comprador e o lucro estimado pelo custo das suas milhas]
 
-Central de Contas: saldo, custo do milheiro e CPFs de cada titular.
+GO Balcão no app: as ofertas de compra com o lucro estimado pelo custo das suas milhas.
 
 [CRM Milhas do GO Manager com negociações por etapa e o lucro de cada uma]
 
@@ -92,9 +92,9 @@ Falar sobre a Agência Ver para agências
 
 CRM Passagens: cada pedido por etapa, com trecho, passageiros e orçamento.
 
-[Tela de equipe do GO Manager com membros, funções e acesso]
+[GO Whats com a caixa de conversas da agência e a IA respondendo o cliente no WhatsApp]
 
-Equipe: cada pessoa com a sua função e o seu acesso.
+GO Whats: a IA atende o cliente no WhatsApp e passa o pedido para a equipe fechar.
 
 As telas são do GO Manager de verdade, numa conta com dados de demonstração.
 
@@ -111,6 +111,10 @@ Para entrar, cada membro envia documento, selfie e vídeo curto e assina o termo
 Com intermediação, o PIX fica com o balcão e o vendedor recebe quando o comprador confirma ou em até 3 dias, se não houver reclamação. Obrigatória no Módulo Viajante, opcional no Agentes e no Milheiro. Taxa de R$ 0,75 por milheiro.
 
 Avaliações e histórico de cada membro, consultáveis pelo @ do Telegram, para negociar com quem entrega.
+
+[Ofertas de compra do GO Balcão com programa, milhas, preço do milheiro e reputação de quem compra]
+
+As ofertas de compra do GO Balcão, vistas de dentro do GO Manager.
 
 Abrir o GO Balcão Ver os módulos
 
@@ -3504,7 +3508,9 @@ Comprar e vender no GO Balcão
 
 Ver os planos
 
-[Viajante sentada na areia de uma praia em Fernando de Noronha]
+[Ofertas de compra do GO Balcão com programa, milhas, preço do milheiro e reputação de quem compra]
+
+Ofertas de compra do GO Balcão, com a reputação de quem compra e o lucro estimado.
 
 [Foto de Raphael Godinho]Raphael Godinho Sócio fundador da GONORTE · vende milhas há mais de 3 anos
 
