@@ -1,13 +1,14 @@
 // Aviso de cookies: Google Tag Manager e Microsoft Clarity só com permissão (LGPD). Sem escolha guardada, nada do Google
 // nem da Microsoft é pedido. Clarity (gravação de sessão, textos digitados mascarados) só com "Analíticos".
+// Pixel da Meta (GONORTE, um só para todos os produtos) só com "Marketing": PageView e os cliques para assinar.
 // A escolha fica neste navegador (localStorage "gn_consent" e cookie first-party "gn_consent", 12 meses, SameSite=Lax),
 // com versão: se o texto ou as categorias mudarem, VERSAO sobe e o aviso aparece de novo. O Umami (/stats/) não usa
 // cookie e não depende desta escolha. "Preferências de cookies" no rodapé ([data-cookies]) reabre as opções.
 (function () {
   "use strict";
-  var VERSAO = 2, CHAVE = "gn_consent", DIAS = 365, GTM = "GTM-N742HXVS", CLARITY = "zurtafjfl6"; // VERSAO 2: entrou o Clarity
+  var VERSAO = 3, CHAVE = "gn_consent", DIAS = 365, GTM = "GTM-N742HXVS", CLARITY = "zurtafjfl6", PIXEL = "1613056384177973"; // VERSAO 2: Clarity; 3: pixel da Meta
   var POLITICA = "https://manager.gonorte.com.br/privacidade";
-  var gtmCarregado = false, clarityCarregado = false, box = null, abriuPor = null;
+  var gtmCarregado = false, clarityCarregado = false, metaCarregado = false, box = null, abriuPor = null;
 
   function ler() {
     var bruto = null;
@@ -66,12 +67,35 @@
     window.clarity("consent");
   }
 
+  // Pixel da Meta: carrega uma vez, só com "Marketing"; marca a visita e os cliques que levam a assinar (Manager, Balcão,
+  // GO Educação). Sem o <noscript> com imagem: ele mandaria a visita sem a permissão.
+  function carregarMeta() {
+    if (metaCarregado) { window.fbq("consent", "grant"); return; }
+    metaCarregado = true;
+    /* eslint-disable */
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;
+    s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");
+    /* eslint-enable */
+    window.fbq("consent", "grant");
+    window.fbq("init", PIXEL);
+    window.fbq("track", "PageView");
+    document.addEventListener("click", function (ev) {
+      var a = ev.target.closest && ev.target.closest("a[href]");
+      if (!a || !window.fbq) return;
+      var h = a.href || "";
+      if (/manager\.gonorte\.com\.br\/register/.test(h)) window.fbq("track", "Lead", { content_name: "manager" });
+      else if (/balcao\.gonorte\.com\.br/.test(h)) window.fbq("track", "Lead", { content_name: "balcao" });
+      else if (/educacao\.gonorte\.com\.br|pay\.kiwify\.com\.br/.test(h)) window.fbq("track", "Lead", { content_name: "educacao" });
+    }, true);
+  }
+
   // Permissão retirada: o Google é avisado (consent update denied) e os cookies dele neste site são apagados
   function apagarCookiesGoogle() {
     var dominios = ["", "; domain=" + location.hostname, "; domain=." + location.hostname.replace(/^www\./, "")];
     document.cookie.split(";").forEach(function (par) {
       var nome = par.split("=")[0].trim();
-      if (!/^(_ga|_gid|_gat|_gcl|_gac|_clck|_clsk)/.test(nome)) return;
+      if (!/^(_ga|_gid|_gat|_gcl|_gac|_clck|_clsk|_fbp|_fbc)/.test(nome)) return;
       dominios.forEach(function (d) { document.cookie = nome + "=; Max-Age=0; Path=/" + d; });
     });
   }
@@ -83,6 +107,7 @@
       gtag("consent", "update", sinais(c));
     }
     if (c.a) carregarClarity(); else if (clarityCarregado) window.clarity("consent", false);
+    if (c.m) carregarMeta(); else if (metaCarregado) window.fbq("consent", "revoke");
     if (antes && ((antes.a && !c.a) || (antes.m && !c.m))) apagarCookiesGoogle();
   }
 
@@ -97,12 +122,12 @@
       '<div class="ck-opcoes" id="ck-opcoes" hidden>' +
         '<p class="ck-tit">Escolha o que permitir</p>' +
         '<label class="ck-op"><input type="checkbox" name="ck-a"><span><b>Analíticos</b><small>Google Analytics, pelo Google Tag Manager: quantas pessoas visitam e quais páginas leem. Microsoft Clarity: como as páginas são usadas (cliques e rolagem), sem o que você digita.</small></span></label>' +
-        '<label class="ck-op"><input type="checkbox" name="ck-m"><span><b>Marketing</b><small>Medir anúncios do Google e mostrar anúncios mais relevantes.</small></span></label>' +
+        '<label class="ck-op"><input type="checkbox" name="ck-m"><span><b>Marketing</b><small>Medir anúncios do Google e da Meta (Instagram e Facebook) e mostrar anúncios mais relevantes.</small></span></label>' +
         '<p class="ck-nota">Sem cookie e sempre ligada: a contagem de visitas no nosso próprio servidor, sem dado pessoal.</p>' +
         '<button type="button" class="ck-btn ck-salvar" data-ck="salvar">Salvar escolha</button>' +
       '</div>' +
       '<div class="ck-linha">' +
-        '<p class="ck-txt">Usamos cookies do Google e da Microsoft para medir visitas, só com a sua permissão. ' +
+        '<p class="ck-txt">Usamos cookies do Google, da Microsoft e da Meta para medir visitas e anúncios, só com a sua permissão. ' +
           '<a href="' + POLITICA + '">Saiba mais</a> · ' +
           '<button type="button" class="ck-link" data-ck="personalizar" aria-expanded="false" aria-controls="ck-opcoes">Personalizar</button></p>' +
         '<div class="ck-acoes">' +
