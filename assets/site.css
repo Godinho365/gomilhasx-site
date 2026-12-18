@@ -198,6 +198,10 @@ header .bar { position: relative; max-width: 880px; margin: 0 auto; display: fle
 .pow { display: grid; gap: 40px; align-items: center; }
 @media (min-width: 960px) { .pow { grid-template-columns: 1fr 1fr; gap: 72px; } }
 .chips-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.blog-abas { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 20px 0 0; }
+.blog-abas a { padding: 8px 16px; border-radius: 999px; border: 1px solid var(--line); background: #fff; color: var(--ink); font: 500 14px "Stack Sans Headline", Inter, system-ui, sans-serif; text-decoration: none; transition: all .3s; }
+.blog-abas a:hover { border-color: var(--ink); }
+.blog-abas a[aria-current="page"] { background: var(--ink); color: #fff; border-color: var(--ink); }
 .chips-row button { height: 32px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); background: #fff; color: var(--muted); font: 500 13px "Stack Sans Headline", Inter, system-ui, sans-serif; cursor: pointer; transition: all .3s; }
 .chips-row button[aria-selected="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
 .pow h2 { margin-top: 22px; }
