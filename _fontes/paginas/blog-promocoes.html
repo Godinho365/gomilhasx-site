@@ -1,0 +1,125 @@
+<!--
+titulo: Calendário de promoções de milhas | GONORTE
+descricao: Transferências bonificadas, compra de pontos com bônus e clubes, dia a dia, com o link da notícia de cada promoção. Veja o que está valendo agora.
+caminho: /blog/promocoes/
+atualizado: 2026-12-18
+menu: blog
+migalha: Calendário de promoções
+jsonld: faq-pagina
+-->
+<style>
+.pc-wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.pc-topo{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:14px}
+.pc-mes{display:flex;gap:8px;align-items:center}
+.pc-mes button{font:inherit;width:38px;height:38px;border-radius:999px;border:1px solid var(--line);background:#fff;cursor:pointer}
+.pc-mes button:disabled{opacity:.35;cursor:default}
+.pc-mes b{min-width:170px;text-align:center;font-size:18px;color:var(--ink)}
+.pc-filtro{display:flex;flex-wrap:wrap;gap:6px}
+.pc-filtro button{font:500 13px "Stack Sans Headline",Inter,system-ui,sans-serif;height:32px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--muted);cursor:pointer}
+.pc-filtro button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pc-grade{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.pc-dsem{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);text-align:center;padding:4px 0}
+.pc-dia{min-width:0;min-height:92px;padding:6px;border:1px solid var(--line);border-radius:12px;background:#fff;text-align:left;font:inherit;cursor:pointer;display:flex;flex-direction:column;gap:3px}
+.pc-dia.vazio{background:transparent;border-color:transparent;cursor:default}
+.pc-dia.hoje{outline:2px solid var(--gold)}
+.pc-dia[aria-pressed="true"]{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.pc-dia .n{font-size:13px;font-weight:600;color:var(--ink)}
+.pc-dia .t{font-size:11px;line-height:1.25;padding:2px 5px;border-radius:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pc-dia .mais{font-size:11px;color:var(--muted)}
+.t-TRANSFER{background:rgba(217,164,65,.18);color:#6b4a0c}
+.t-BUY{background:rgba(16,36,66,.10);color:var(--ink)}
+.t-CLUB{background:rgba(46,125,50,.12);color:#1f5a24}
+@media(max-width:700px){.pc-dia{min-height:54px}.pc-dia .t{display:none}.pc-dia .pts{display:flex;gap:3px;flex-wrap:wrap}.pc-dia .pts i{width:7px;height:7px;border-radius:50%;display:block}}
+@media(min-width:701px){.pc-dia .pts{display:none}}
+.pts .t-TRANSFER{background:#d9a441}.pts .t-BUY{background:#102442}.pts .t-CLUB{background:#2e7d32}
+.pc-lista{margin-top:18px;display:grid;gap:10px}
+.pc-item{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.pc-item b{color:var(--ink)}
+.pc-item small{color:var(--muted)}
+.pc-item a{margin-left:auto;font-size:13.5px}
+.pc-leg{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px;font-size:13px;color:var(--muted)}
+.pc-leg span{display:inline-flex;align-items:center;gap:6px}.pc-leg i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.pc-cta{margin-top:28px;padding:22px;border-radius:20px;background:var(--ink);color:#fff;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.pc-cta p{margin:0;max-width:640px;color:#d4dbe6}.pc-cta b{color:#fff}
+</style>
+<section class="page-hero" aria-labelledby="titulo">
+  <div class="wrap center">
+    <span class="kicker">Blog · Promoções</span>
+    <h1 id="titulo" data-split="100">Calendário de promoções de milhas</h1>
+    <p class="lead-p gx-reveal" style="--gx-delay:400ms">Transferências bonificadas, compra de pontos com bônus e clubes, dia a dia. Toque num dia para ver o que estava valendo, com o link da notícia de cada promoção.</p>
+    <nav class="blog-abas" aria-label="Seções do blog"><a href="/blog/">Artigos</a><a href="/blog/promocoes/" aria-current="page">Calendário de promoções</a><a href="/cartoes/">Comparador de cartões</a></nav>
+  </div>
+</section>
+<section class="sec" style="padding-top:8px" aria-label="Calendário">
+  <div class="pc-wrap">
+    <div class="pc-topo">
+      <div class="pc-mes"><button type="button" id="pc-ant" aria-label="Mês anterior">‹</button><b id="pc-mes-nome" aria-live="polite"></b><button type="button" id="pc-prox" aria-label="Próximo mês">›</button></div>
+      <div class="pc-filtro" role="group" aria-label="Tipo de promoção"><button type="button" data-k="" aria-pressed="true">Todas</button><button type="button" data-k="TRANSFER" aria-pressed="false">Transferências</button><button type="button" data-k="BUY" aria-pressed="false">Compra de pontos</button><button type="button" data-k="CLUB" aria-pressed="false">Clubes</button></div>
+    </div>
+    <div class="pc-grade" id="pc-grade"></div>
+    <div class="pc-leg"><span><i class="t-TRANSFER" style="background:#d9a441"></i>Transferência bonificada</span><span><i style="background:#102442"></i>Compra de pontos</span><span><i style="background:#2e7d32"></i>Clube</span></div>
+    <h2 class="h2" id="pc-titulo-lista" style="font-size:clamp(20px,2.6vw,26px);margin-top:26px"></h2>
+    <div class="pc-lista" id="pc-lista"></div>
+    <div class="pc-cta">
+      <p><b>O calendário completo está no GO Manager.</b> Lá ficam 2025 e 2026 inteiros, com filtro por programa e atualização todo dia, ao lado do custo do milheiro de cada conta sua, para saber na hora se a promoção compensa.</p>
+      <a class="btn btn-gold" href="https://manager.gonorte.com.br/register" data-utm="blog_promocoes_manager">Ver o calendário completo</a>
+    </div>
+    <p style="margin-top:14px;font-size:13px;color:var(--muted)">Promoções levantadas pelo robô do GO Manager nas notícias dos blogs Passageiro de Primeira e Pontos pra Voar; cada uma traz o link da matéria. Percentuais são os máximos divulgados ("até") e as regras mudam: confira sempre o regulamento oficial. Atualizado em 18 de dezembro de 2026.</p>
+  </div>
+</section>
+<section class="sec" style="padding-top:0" aria-labelledby="duvidas-titulo">
+  <div class="wrap" style="max-width:820px">
+    <h2 id="duvidas-titulo" class="h2 center" style="font-size:clamp(24px,3vw,32px)">Perguntas sobre as promoções</h2>
+    <div class="faq" style="margin-top:22px">
+      <details class="gx-faq"><summary>O que é transferência bonificada?</summary><p>É quando o programa de milhas dá um bônus sobre os pontos que você transfere do banco (Livelo, Esfera, Átomos e outros). Com 100% de bônus, 10 mil pontos viram 20 mil milhas. Para saber se compensa, use o <a href="/simulador-transferencia-bonificada/">simulador de transferência bonificada</a>.</p></details>
+      <details class="gx-faq"><summary>Quando costumam sair as melhores promoções?</summary><p>No levantamento de 2025 e 2026, setembro, outubro e novembro concentraram o maior número de campanhas. Veja o <a href="/blog/calendario-transferencias-bonificadas/">calendário de transferências bonificadas</a> mês a mês.</p></details>
+      <details class="gx-faq"><summary>De onde vêm as promoções do calendário?</summary><p>Das notícias de promoções publicadas pelos blogs Passageiro de Primeira e Pontos pra Voar, lidas pelo robô do GO Manager. Cada promoção leva o link da matéria de onde saiu.</p></details>
+    </div>
+  </div>
+</section>
+{{cta_b2c}}
+<script type="application/json" id="pc-dados">{{promocoes_json}}</script>
+<script>
+// Calendário de promoções: dados de _fontes/dados/promocoes.json (Compliance do GO Manager); tudo no navegador
+(function () {
+  var dados = []; try { dados = JSON.parse(document.getElementById("pc-dados").textContent); } catch (e) {}
+  var $ = function (id) { return document.getElementById(id); };
+  var MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
+  var TIPO = { TRANSFER: "Transferência", BUY: "Compra de pontos", CLUB: "Clube" };
+  var hoje = new Date(); var hojeIso = hoje.getFullYear() + "-" + String(hoje.getMonth() + 1).padStart(2, "0") + "-" + String(hoje.getDate()).padStart(2, "0");
+  var meses = {}; dados.forEach(function (p) { meses[p.inicio.slice(0, 7)] = 1; if (p.fim) meses[p.fim.slice(0, 7)] = 1; });
+  var lista = Object.keys(meses).sort(); var idx = lista.indexOf(hojeIso.slice(0, 7)); if (idx < 0) idx = lista.length - 1;
+  var filtro = "", dia = null;
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function vale(p, d) { var fim = p.fim || p.inicio; return p.inicio <= d && d <= fim; }
+  function rot(p) { var pct = p.pct != null ? (p.ate ? "até " : "") + p.pct + "%" : ""; return (p.tipo === "TRANSFER" ? (p.origem || "") + " → " + p.destino : (TIPO[p.tipo] + " " + p.destino)) + (pct ? " · " + pct : ""); }
+  function curto(p) { var pct = p.pct != null ? " " + p.pct + "%" : ""; var nome = (p.destino || "").replace(" Fidelidade", "").replace(" Pass", ""); return p.tipo === "TRANSFER" ? (p.origem || "").split(" ")[0] + " → " + nome + pct : (p.tipo === "BUY" ? "Compra " : "Clube ") + nome + pct; }
+  function dataBr(d) { return d ? d.slice(8, 10) + "/" + d.slice(5, 7) : ""; }
+  function desenhar() {
+    var ym = lista[idx]; var y = +ym.slice(0, 4), m = +ym.slice(5, 7);
+    $("pc-mes-nome").textContent = MESES[m - 1] + " de " + y;
+    $("pc-ant").disabled = idx === 0; $("pc-prox").disabled = idx === lista.length - 1;
+    var ps = dados.filter(function (p) { return !filtro || p.tipo === filtro; });
+    var h = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"].map(function (s) { return '<div class="pc-dsem">' + s + "</div>"; }).join("");
+    var primeiro = new Date(y, m - 1, 1).getDay(), dias = new Date(y, m, 0).getDate();
+    for (var i = 0; i < primeiro; i++) h += '<div class="pc-dia vazio" aria-hidden="true"></div>';
+    for (var d = 1; d <= dias; d++) {
+      var iso = ym + "-" + String(d).padStart(2, "0"); var doDia = ps.filter(function (p) { return vale(p, iso); });
+      var t = doDia.slice(0, 3).map(function (p) { return '<span class="t t-' + p.tipo + '" title="' + esc(rot(p)) + '">' + esc(curto(p)) + "</span>"; }).join("");
+      var pts = '<span class="pts">' + doDia.slice(0, 6).map(function (p) { return '<i class="t-' + p.tipo + '"></i>'; }).join("") + "</span>";
+      h += '<button type="button" class="pc-dia' + (iso === hojeIso ? " hoje" : "") + '" data-d="' + iso + '" aria-pressed="' + (dia === iso) + '" aria-label="' + d + " de " + MESES[m - 1] + ": " + doDia.length + ' promoções"><span class="n">' + d + "</span>" + t + (doDia.length > 3 ? '<span class="mais">+' + (doDia.length - 3) + "</span>" : "") + pts + "</button>";
+    }
+    $("pc-grade").innerHTML = h;
+    var alvo = dia && dia.slice(0, 7) === ym ? ps.filter(function (p) { return vale(p, dia); }) : ps.filter(function (p) { var fim = p.fim || p.inicio; return p.inicio.slice(0, 7) <= ym && fim.slice(0, 7) >= ym; });
+    $("pc-titulo-lista").textContent = dia && dia.slice(0, 7) === ym ? "Promoções de " + dataBr(dia) : "Promoções de " + MESES[m - 1] + " (" + alvo.length + ")";
+    $("pc-lista").innerHTML = alvo.length ? alvo.map(function (p) {
+      return '<div class="pc-item"><b>' + esc(rot(p)) + "</b><small>" + TIPO[p.tipo] + " · " + (p.fim ? dataBr(p.inicio) + " a " + dataBr(p.fim) : "a partir de " + dataBr(p.inicio)) + "</small>" + (p.fonte ? '<a href="' + esc(p.fonte) + '" target="_blank" rel="noopener nofollow">notícia (' + esc(p.site || "fonte") + ")</a>" : "") + "</div>";
+    }).join("") : '<p style="color:var(--muted)">Nenhuma promoção encontrada.</p>';
+  }
+  $("pc-grade").addEventListener("click", function (e) { var b = e.target.closest && e.target.closest("[data-d]"); if (!b) return; dia = dia === b.getAttribute("data-d") ? null : b.getAttribute("data-d"); desenhar(); });
+  $("pc-ant").addEventListener("click", function () { if (idx > 0) { idx--; dia = null; desenhar(); } });
+  $("pc-prox").addEventListener("click", function () { if (idx < lista.length - 1) { idx++; dia = null; desenhar(); } });
+  [].forEach.call(document.querySelectorAll(".pc-filtro button"), function (b) { b.addEventListener("click", function () { filtro = b.getAttribute("data-k"); [].forEach.call(document.querySelectorAll(".pc-filtro button"), function (x) { x.setAttribute("aria-pressed", String(x === b)); }); desenhar(); }); });
+  if (lista.length) desenhar();
+})();
+</script>
