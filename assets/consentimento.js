@@ -1,12 +1,13 @@
-// Aviso de cookies e Google Tag Manager só com permissão (LGPD). Sem escolha guardada, nada do Google é pedido.
+// Aviso de cookies: Google Tag Manager e Microsoft Clarity só com permissão (LGPD). Sem escolha guardada, nada do Google
+// nem da Microsoft é pedido. Clarity (gravação de sessão, textos digitados mascarados) só com "Analíticos".
 // A escolha fica neste navegador (localStorage "gn_consent" e cookie first-party "gn_consent", 12 meses, SameSite=Lax),
 // com versão: se o texto ou as categorias mudarem, VERSAO sobe e o aviso aparece de novo. O Umami (/stats/) não usa
 // cookie e não depende desta escolha. "Preferências de cookies" no rodapé ([data-cookies]) reabre as opções.
 (function () {
   "use strict";
-  var VERSAO = 1, CHAVE = "gn_consent", DIAS = 365, GTM = "GTM-N742HXVS";
+  var VERSAO = 2, CHAVE = "gn_consent", DIAS = 365, GTM = "GTM-N742HXVS", CLARITY = "zurtafjfl6"; // VERSAO 2: entrou o Clarity
   var POLITICA = "https://manager.gonorte.com.br/privacidade";
-  var gtmCarregado = false, box = null, abriuPor = null;
+  var gtmCarregado = false, clarityCarregado = false, box = null, abriuPor = null;
 
   function ler() {
     var bruto = null;
@@ -53,12 +54,24 @@
     document.head.appendChild(s);
   }
 
+  // Microsoft Clarity: carrega uma vez, só com "Analíticos", e recebe o consentimento (sem ele o Clarity não grava cookie)
+  function carregarClarity() {
+    if (clarityCarregado) return;
+    clarityCarregado = true;
+    window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+    var s = document.createElement("script");
+    s.async = true;
+    s.src = "https://www.clarity.ms/tag/" + CLARITY;
+    document.head.appendChild(s);
+    window.clarity("consent");
+  }
+
   // Permissão retirada: o Google é avisado (consent update denied) e os cookies dele neste site são apagados
   function apagarCookiesGoogle() {
     var dominios = ["", "; domain=" + location.hostname, "; domain=." + location.hostname.replace(/^www\./, "")];
     document.cookie.split(";").forEach(function (par) {
       var nome = par.split("=")[0].trim();
-      if (!/^(_ga|_gid|_gat|_gcl|_gac)/.test(nome)) return;
+      if (!/^(_ga|_gid|_gat|_gcl|_gac|_clck|_clsk)/.test(nome)) return;
       dominios.forEach(function (d) { document.cookie = nome + "=; Max-Age=0; Path=/" + d; });
     });
   }
@@ -69,6 +82,7 @@
     } else if (gtmCarregado) {
       gtag("consent", "update", sinais(c));
     }
+    if (c.a) carregarClarity(); else if (clarityCarregado) window.clarity("consent", false);
     if (antes && ((antes.a && !c.a) || (antes.m && !c.m))) apagarCookiesGoogle();
   }
 
@@ -82,13 +96,13 @@
     box.innerHTML =
       '<div class="ck-opcoes" id="ck-opcoes" hidden>' +
         '<p class="ck-tit">Escolha o que permitir</p>' +
-        '<label class="ck-op"><input type="checkbox" name="ck-a"><span><b>Analíticos</b><small>Google Analytics, pelo Google Tag Manager: quantas pessoas visitam e quais páginas leem.</small></span></label>' +
+        '<label class="ck-op"><input type="checkbox" name="ck-a"><span><b>Analíticos</b><small>Google Analytics, pelo Google Tag Manager: quantas pessoas visitam e quais páginas leem. Microsoft Clarity: como as páginas são usadas (cliques e rolagem), sem o que você digita.</small></span></label>' +
         '<label class="ck-op"><input type="checkbox" name="ck-m"><span><b>Marketing</b><small>Medir anúncios do Google e mostrar anúncios mais relevantes.</small></span></label>' +
         '<p class="ck-nota">Sem cookie e sempre ligada: a contagem de visitas no nosso próprio servidor, sem dado pessoal.</p>' +
         '<button type="button" class="ck-btn ck-salvar" data-ck="salvar">Salvar escolha</button>' +
       '</div>' +
       '<div class="ck-linha">' +
-        '<p class="ck-txt">Usamos cookies do Google para medir visitas, só com a sua permissão. ' +
+        '<p class="ck-txt">Usamos cookies do Google e da Microsoft para medir visitas, só com a sua permissão. ' +
           '<a href="' + POLITICA + '">Saiba mais</a> · ' +
           '<button type="button" class="ck-link" data-ck="personalizar" aria-expanded="false" aria-controls="ck-opcoes">Personalizar</button></p>' +
         '<div class="ck-acoes">' +
