@@ -40,27 +40,27 @@ Site: https://balcao.gonorte.com.br/
 
 Para quem quer viajar gastando menos.
 
-- Mensal: R$ 9,90 (por 30 dias · renovação automática opcional)
-- Anual: R$ 99,00/ano (R$ 8,25 por mês · renovação automática opcional)
-- Vitalício: R$ 149,00 em pagamento único
+- Mensal: R$ 19,90 (por 30 dias · renovação automática opcional)
+- Anual: R$ 199,00/ano (R$ 16,58 por mês · renovação automática opcional)
+- Vitalício: R$ 397,00 em pagamento único
 - Inclui: Comprar milhas para as suas viagens; Um ou mais passageiros; PIX intermediado em todas as compras (R$ 0,75 por milheiro); Reputação dos vendedores; Histórico das negociações
 
 ### Módulo Agentes
 
 Para agências e agentes autônomos que emitem para clientes.
 
-- Mensal: R$ 24,90 (por 30 dias · renovação automática opcional)
-- Anual: R$ 249,00/ano (R$ 20,75 por mês · renovação automática opcional)
-- Vitalício: R$ 379,00 em pagamento único
+- Mensal: R$ 49,90 (por 30 dias · renovação automática opcional)
+- Anual: R$ 499,00/ano (R$ 41,58 por mês · renovação automática opcional)
+- Vitalício: R$ 997,00 em pagamento único
 - Inclui: Comprar milhas para vários CPFs; CNPJ conferido no perfil; PIX intermediado opcional (R$ 0,75 por milheiro quando usado); Reputação dos vendedores; Histórico das negociações
 
 ### Módulo Milheiro
 
 Para quem tem milhas e quer vender.
 
-- Mensal: R$ 49,90 (por 30 dias · renovação automática opcional)
-- Anual: R$ 499,00/ano (R$ 41,58 por mês · renovação automática opcional)
-- Vitalício: R$ 749,00 em pagamento único
+- Mensal: R$ 79,90 (por 30 dias · renovação automática opcional)
+- Anual: R$ 799,00/ano (R$ 66,58 por mês · renovação automática opcional)
+- Vitalício: R$ 1.497,00 em pagamento único
 - Inclui: Comprar e vender milhas; Contrapropostas nas ofertas; Alertas por programa; Recebimento via PIX; Intermediação opcional; Histórico das negociações
 
 ## Perguntas sobre os planos
