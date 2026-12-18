@@ -93,6 +93,30 @@ subprocess.run([sys.executable, str(ROOT / "ferramentas/gerar_site.py")], check=
 for p, conteudo in antes.items():
     if p.read_bytes() != conteudo:
         erros.append(f"{p.relative_to(ROOT)}: diferente do que as fontes geram; rode python3 ferramentas/gerar_site.py e envie o resultado")
+# Caddy: o servidor só publica os caminhos da lista @site do bloco gonorte.com.br (Caddyfile do repositório do Manager).
+# Página nova fora da lista responde 404 no ar mesmo com o arquivo aqui (aconteceu com /cartoes/ em 18/12/2026).
+# Só roda onde o Caddyfile existe (no servidor); no GitHub, sem o outro repositório, avisa e segue.
+import os
+CADDYFILE = Path(os.environ.get("CADDYFILE", "/home/deploy/manager_gomilhasx-app/MilhasX/docker/Caddyfile"))
+if CADDYFILE.exists():
+    m = re.search(r"^\s*@site\s+path\s+(.+)$", CADDYFILE.read_text(encoding="utf-8"), re.M)
+    if not m:
+        erros.append(f"{CADDYFILE}: não achei a linha '@site path' para conferir as páginas liberadas")
+    else:
+        padroes = m.group(1).split()
+        def liberado(caminho: str) -> bool:
+            for pd in padroes:
+                if pd.endswith("*") and caminho.startswith(pd[:-1]):
+                    return True
+                if caminho == pd or caminho.rstrip("/") == pd.rstrip("/"):
+                    return True
+            return False
+        for loc in re.findall(r"<loc>https://gonorte\.com\.br([^<]*)</loc>", (ROOT / "sitemap.xml").read_text(encoding="utf-8")):
+            if not liberado(loc or "/"):
+                erros.append(f"sitemap.xml: {loc or '/'} não está liberado no Caddy (@site em {CADDYFILE}); acrescente '{loc.rstrip('/')} {loc.rstrip('/')}/*' e recarregue o Caddy")
+else:
+    print(f"aviso: {CADDYFILE} não encontrado; páginas liberadas no Caddy não conferidas")
+
 for e in erros:
     print(e)
 print(f"{len(erros)} problema(s)" if erros else f"ok: {len(paginas)} páginas, {len(refs)} referências, {total_jsonld} bloco(s) JSON-LD")
