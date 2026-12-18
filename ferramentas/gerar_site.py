@@ -16,6 +16,7 @@ from __future__ import annotations
 import hashlib
 import html
 import json
+import sys
 import unicodedata
 import re
 import subprocess
@@ -596,8 +597,9 @@ def gravar_llms(urls: list[tuple[str, str]], paginas: dict[str, tuple[str, str, 
     descrição) e llms-full.txt (o texto de cada página e artigo, sem HTML)."""
     no_sitemap = [u for u, _ in urls]
     artigos = [u for u in no_sitemap if u.startswith("/blog/") and u != "/blog/"]
+    cartoes_pg = [u for u in no_sitemap if u.startswith("/cartoes/") and u != "/cartoes/"]
     agrupadas = [u for _, lista in LLMS_GRUPOS for u in lista]
-    faltam = set(no_sitemap) - set(agrupadas) - set(artigos)
+    faltam = set(no_sitemap) - set(agrupadas) - set(artigos) - set(cartoes_pg)
     sobram = set(agrupadas) - set(no_sitemap)
     if faltam or sobram:
         raise SystemExit(f"LLMS_GRUPOS em gerar_site.py: sem grupo {sorted(faltam)}; fora do sitemap {sorted(sobram)}")
@@ -606,6 +608,8 @@ def gravar_llms(urls: list[tuple[str, str]], paginas: dict[str, tuple[str, str, 
     for titulo, lista in LLMS_GRUPOS:
         if titulo == "Blog":
             lista = lista + artigos
+        if "/cartoes/" in lista:
+            lista = lista + cartoes_pg
         secoes.append(f"## {titulo}\n\n" + "\n".join(f"- [{nome(u)}]({SITE}{u}): {paginas[u][1]}" for u in lista))
         for u in lista:
             corpo = texto_limpo(paginas[u][2])
@@ -659,6 +663,17 @@ def principal() -> None:
                 raise SystemExit(f"paginas/{f.name}: atualizado: precisa ser AAAA-MM-DD")
             urls.append((meta["caminho"], data_da_fonte(f, meta.get("atualizado", ""))))
             paginas_llms[meta["caminho"]] = (meta["titulo"], meta["descricao"], meta_e_corpo(ler(f))[1])  # sem a chamada final
+
+    # Uma página por cartão do comparador (ferramentas/cartoes_paginas.py)
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from cartoes_paginas import pagina_cartao
+    cartoes_dados = json.loads(ler(FONTES / "dados" / "cartoes.json"))
+    for cartao in cartoes_dados:
+        meta, corpo, ld = pagina_cartao(cartao, cartoes_dados, SITE, trilha)
+        corpo = corpo.replace("{{cta_b2c}}", CTAS["{{cta_b2c}}"])
+        gravar(meta["caminho"], montar(meta, corpo, ld), gerados)
+        urls.append((meta["caminho"], data_da_fonte(FONTES / "dados" / "cartoes.json", "")))
+        paginas_llms[meta["caminho"]] = (meta["titulo"], meta["descricao"], corpo)
 
     # Lista do blog
     if posts:
