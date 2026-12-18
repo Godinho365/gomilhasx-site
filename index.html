@@ -303,7 +303,9 @@
   .dep-num small{display:block;font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
   .dep-num b{font-size:18px;color:var(--ink)}
   .dep-foto{width:100%;max-height:280px;object-fit:cover;border-radius:14px}
-  .dep-print{font-size:13.5px}
+  .dep-print{display:block;position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#0b141a}
+  .dep-print img{display:block;width:100%;height:360px;object-fit:cover;object-position:top}
+  .dep-print span{position:absolute;left:10px;bottom:10px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.92);color:var(--ink);font-size:13px;font-weight:500}
   .dep-nota{margin-top:16px;text-align:center;font-size:13px;color:var(--muted)}
   </style>
   <div class="wrap" style="max-width:1040px">
@@ -313,13 +315,12 @@
         <blockquote class="dep-q">Depois que comecei a utilizar o Balcão, minha forma de trabalhar com milhas mudou bastante. A plataforma trouxe muito mais facilidade para encontrar oportunidades, negociar e fechar vendas.</blockquote>
         <div class="dep-num"><div><small>Vendas</small><b>R$ 33.781,22</b><br><small>24 vendas</small></div><div><small>Milhas negociadas</small><b>1.225.623</b><br><small>média de 39.536 por emissão</small></div></div>
         <figcaption class="dep-quem"><span class="dep-av" aria-hidden="true">K</span><span><b>Kamila</b><small>Membro do GO Balcão · números do painel dela</small></span></figcaption>
-        <a class="dep-print" href="/assets/depoimentos/kamila-print.webp" target="_blank" rel="noopener">Ver o print da conversa</a>
+        <a class="dep-print" href="/assets/depoimentos/kamila-print.webp" target="_blank" rel="noopener"><img src="/assets/depoimentos/kamila-print.webp?v=d137dd8d8f" alt="Print da conversa no WhatsApp em que a Kamila conta como o GO Balcão mudou o trabalho dela e mostra os números do painel" width="720" height="1085" loading="lazy" decoding="async"><span>Ver o print inteiro</span></a>
       </figure>
       <figure class="dep gx-reveal" style="margin:0;--gx-delay:80ms">
         <blockquote class="dep-q">Consegui fechar uma negociação pelo Balcão que me permitiu emitir minha passagem e viajar para os Lençóis Maranhenses! Foi uma experiência muito positiva e mostrou na prática como a plataforma pode facilitar esse mercado.</blockquote>
-        <img class="dep-foto" src="/assets/depoimentos/xavier-lencois.webp?v=f125ed84c9" alt="Xavier nos Lençóis Maranhenses, viagem emitida com milhas negociadas no GO Balcão" width="446" height="502" loading="lazy" decoding="async">
         <figcaption class="dep-quem"><span class="dep-av" aria-hidden="true">X</span><span><b>Xavier</b><small>Membro do GO Balcão</small></span></figcaption>
-        <a class="dep-print" href="/assets/depoimentos/xavier-print.webp" target="_blank" rel="noopener">Ver o print da conversa</a>
+        <a class="dep-print" href="/assets/depoimentos/xavier-print.webp" target="_blank" rel="noopener"><img style="object-position:center 80%" src="/assets/depoimentos/xavier-print.webp?v=a9726042a0" alt="Print da conversa no WhatsApp em que o Xavier conta a negociação no GO Balcão e manda a foto nos Lençóis Maranhenses" width="720" height="1245" loading="lazy" decoding="async"><span>Ver o print inteiro</span></a>
       </figure>
     </div>
     <p class="dep-nota">Depoimentos enviados pelos próprios membros no WhatsApp e publicados com a autorização deles. Telefones e fotos de perfil foram ocultados.</p>
