@@ -273,7 +273,7 @@ COMUM = {
 # Chamada final por jornada: {{cta}} = duas portas (páginas neutras, blog); {{cta_b2b}} = quem trabalha com milhas;
 # {{cta_b2c}} = quem viaja com milhas; {{cta_iniciante}} = quem está começando (renda extra ou viajar pagando menos)
 CTA = ler(FONTES / "cta-final.html").strip()
-CTAS = {"{{cta_b2b}}": ler(FONTES / "cta-final-b2b.html").strip(), "{{cta_b2c}}": ler(FONTES / "cta-final-b2c.html").strip(),
+CTAS = {"{{depoimentos_balcao}}": ler(FONTES / "depoimentos-balcao.html").strip(), "{{cta_b2b}}": ler(FONTES / "cta-final-b2b.html").strip(), "{{cta_b2c}}": ler(FONTES / "cta-final-b2c.html").strip(),
         "{{cta_iniciante}}": ler(FONTES / "cta-final-iniciante.html").strip(), "{{cta}}": CTA}
 JSONLD_ARQ = {f.stem.removeprefix("jsonld-"): ler(f) for f in sorted(FONTES.glob("jsonld-*.json"))}
 
