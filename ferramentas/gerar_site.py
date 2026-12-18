@@ -425,6 +425,8 @@ def montar(meta: dict[str, str], conteudo: str, extra_jsonld: list[dict] | None 
     saida = BASE
     for k, v in valores.items():
         saida = saida.replace("{{" + k + "}}", v)
+    if "{{promocoes_json}}" in saida:  # /blog/promocoes/: as promoções do Compliance do GO Manager (fatos + fonte), de _fontes/dados/promocoes.json
+        saida = saida.replace("{{promocoes_json}}", json.dumps(json.loads(ler(FONTES / "dados" / "promocoes.json")), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
     if "{{cartoes_json}}" in saida:  # /cartoes/: os dados do comparador, de _fontes/dados/cartoes.json (fontes oficiais)
         saida = saida.replace("{{cartoes_json}}", json.dumps(json.loads(ler(FONTES / "dados" / "cartoes.json")), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
     saida = sem_comentarios(saida.replace("{{metodo_norte_oferta}}", metodo_norte_oferta()))
@@ -671,7 +673,7 @@ def principal() -> None:
         corpo = f'''<section class="page-hero" aria-labelledby="titulo">
   <div class="wrap center"><span class="kicker">Blog</span><h1 id="titulo" data-split="100">Blog de milhas: guias de custo, compra e venda</h1>
   <p class="lead-p gx-reveal">Guias práticos sobre milhas, custo do milheiro, transferências e negociação com segurança.</p>
-  <nav class="blog-abas" aria-label="Seções do blog"><a href="/blog/" aria-current="page">Artigos</a><a href="/cartoes/">Comparador de cartões</a></nav></div>
+  <nav class="blog-abas" aria-label="Seções do blog"><a href="/blog/" aria-current="page">Artigos</a><a href="/blog/promocoes/">Calendário de promoções</a><a href="/cartoes/">Comparador de cartões</a></nav></div>
 </section>
 <section class="sec" style="padding-top:24px" aria-label="Artigos">
   <div class="wrap">
