@@ -572,6 +572,17 @@ header .head-cta { animation: sm-right .8s .15s cubic-bezier(.22,.61,.36,1) both
 .blog-filtros { justify-content: center; margin-bottom: 28px; }
 .blog-filtros button[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
 .post-grid { display: grid; gap: 18px; }
+.blog-busca { max-width: 560px; margin: 0 auto 16px; }
+.blog-busca input { width: 100%; height: 46px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--line); background: #fff; font: inherit; font-size: 15px; color: var(--text); }
+.blog-busca input:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
+.blog-filtros { justify-content: center; }
+.blog-conta { margin: 14px 0 12px; text-align: center; font-size: 13.5px; color: var(--muted); }
+.blog-vazio { padding: 28px; text-align: center; color: var(--muted); border: 1px dashed var(--line); border-radius: 18px; }
+.blog-pag { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 28px; }
+.blog-pag button { min-width: 40px; height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); background: #fff; color: var(--text); font: 500 14px "Stack Sans Headline", Inter, system-ui, sans-serif; cursor: pointer; }
+.blog-pag button[aria-current="page"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+.blog-pag button:disabled { opacity: .4; cursor: default; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 @media (min-width: 760px) { .post-grid { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 1040px) { .post-grid { grid-template-columns: repeat(3, 1fr); } .post-grid .destaque { grid-column: 1 / -1; grid-template-columns: 1.3fr 1fr; display: grid; } }
 .post-grid.tres { margin-top: 32px; }
