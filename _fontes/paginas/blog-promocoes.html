@@ -92,8 +92,8 @@ jsonld: faq-pagina
   var filtro = "", dia = null;
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function vale(p, d) { var fim = p.fim || p.inicio; return p.inicio <= d && d <= fim; }
-  function rot(p) { var pct = p.pct != null ? (p.ate ? "até " : "") + p.pct + "%" : ""; return (p.tipo === "TRANSFER" ? (p.origem || "") + " → " + p.destino : (TIPO[p.tipo] + " " + p.destino)) + (pct ? " · " + pct : ""); }
-  function curto(p) { var pct = p.pct != null ? " " + p.pct + "%" : ""; var nome = (p.destino || "").replace(" Fidelidade", "").replace(" Pass", ""); return p.tipo === "TRANSFER" ? (p.origem || "").split(" ")[0] + " → " + nome + pct : (p.tipo === "BUY" ? "Compra " : "Clube ") + nome + pct; }
+  function rot(p) { var pct = p.pct != null ? (p.ate ? "até " : "") + p.pct + "%" : ""; return (p.tipo === "TRANSFER" ? (p.origem || "Transferência") + " → " + p.destino : (TIPO[p.tipo] + " " + p.destino)) + (pct ? " · " + pct : ""); }
+  function curto(p) { var pct = p.pct != null ? " " + p.pct + "%" : ""; var nome = (p.destino || "").replace(" Fidelidade", "").replace(" Pass", ""); return p.tipo === "TRANSFER" ? (p.origem ? p.origem.split(" ")[0] : "Transf.") + " → " + nome + pct : (p.tipo === "BUY" ? "Compra " : "Clube ") + nome + pct; }
   function dataBr(d) { return d ? d.slice(8, 10) + "/" + d.slice(5, 7) : ""; }
   function desenhar() {
     var ym = lista[idx]; var y = +ym.slice(0, 4), m = +ym.slice(5, 7);
