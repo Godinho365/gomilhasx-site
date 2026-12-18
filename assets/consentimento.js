@@ -87,6 +87,7 @@
       if (/manager\.gonorte\.com\.br\/register/.test(h)) window.fbq("track", "Lead", { content_name: "manager" });
       else if (/balcao\.gonorte\.com\.br/.test(h)) window.fbq("track", "Lead", { content_name: "balcao" });
       else if (/educacao\.gonorte\.com\.br|pay\.kiwify\.com\.br/.test(h)) window.fbq("track", "Lead", { content_name: "educacao" });
+      else if (/gonorte\.gonorte\.com\.br/.test(h)) window.fbq("track", "Lead", { content_name: "agencia" });
     }, true);
   }
 
