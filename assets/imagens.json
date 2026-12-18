@@ -763,6 +763,24 @@
    ]
   ]
  },
+ "/assets/telas/celular-crm-passagens.webp": {
+  "w": 600,
+  "h": 1298,
+  "versoes": [
+   [
+    "/assets/r/telas-celular-crm-passagens-300.webp",
+    300
+   ],
+   [
+    "/assets/r/telas-celular-crm-passagens-380.webp",
+    380
+   ],
+   [
+    "/assets/r/telas-celular-crm-passagens-450.webp",
+    450
+   ]
+  ]
+ },
  "/assets/telas/celular-crm.webp": {
   "w": 600,
   "h": 1298,
@@ -777,6 +795,78 @@
    ],
    [
     "/assets/r/telas-celular-crm-450.webp",
+    450
+   ]
+  ]
+ },
+ "/assets/telas/celular-economia.webp": {
+  "w": 600,
+  "h": 1298,
+  "versoes": [
+   [
+    "/assets/r/telas-celular-economia-300.webp",
+    300
+   ],
+   [
+    "/assets/r/telas-celular-economia-380.webp",
+    380
+   ],
+   [
+    "/assets/r/telas-celular-economia-450.webp",
+    450
+   ]
+  ]
+ },
+ "/assets/telas/celular-go-balcao.webp": {
+  "w": 600,
+  "h": 1298,
+  "versoes": [
+   [
+    "/assets/r/telas-celular-go-balcao-300.webp",
+    300
+   ],
+   [
+    "/assets/r/telas-celular-go-balcao-380.webp",
+    380
+   ],
+   [
+    "/assets/r/telas-celular-go-balcao-450.webp",
+    450
+   ]
+  ]
+ },
+ "/assets/telas/celular-go-trading.webp": {
+  "w": 600,
+  "h": 1298,
+  "versoes": [
+   [
+    "/assets/r/telas-celular-go-trading-300.webp",
+    300
+   ],
+   [
+    "/assets/r/telas-celular-go-trading-380.webp",
+    380
+   ],
+   [
+    "/assets/r/telas-celular-go-trading-450.webp",
+    450
+   ]
+  ]
+ },
+ "/assets/telas/celular-go-whats.webp": {
+  "w": 600,
+  "h": 1298,
+  "versoes": [
+   [
+    "/assets/r/telas-celular-go-whats-300.webp",
+    300
+   ],
+   [
+    "/assets/r/telas-celular-go-whats-380.webp",
+    380
+   ],
+   [
+    "/assets/r/telas-celular-go-whats-450.webp",
     450
    ]
   ]
@@ -835,6 +925,42 @@
    ]
   ]
  },
+ "/assets/telas-pc/agencia-financeiro.webp": {
+  "w": 1440,
+  "h": 900,
+  "versoes": [
+   [
+    "/assets/r/telas-pc-agencia-financeiro-480.webp",
+    480
+   ],
+   [
+    "/assets/r/telas-pc-agencia-financeiro-720.webp",
+    720
+   ],
+   [
+    "/assets/r/telas-pc-agencia-financeiro-960.webp",
+    960
+   ]
+  ]
+ },
+ "/assets/telas-pc/agencia-go-whats.webp": {
+  "w": 1440,
+  "h": 900,
+  "versoes": [
+   [
+    "/assets/r/telas-pc-agencia-go-whats-480.webp",
+    480
+   ],
+   [
+    "/assets/r/telas-pc-agencia-go-whats-720.webp",
+    720
+   ],
+   [
+    "/assets/r/telas-pc-agencia-go-whats-960.webp",
+    960
+   ]
+  ]
+ },
  "/assets/telas-pc/milheiro-contas.webp": {
   "w": 1440,
   "h": 900,
@@ -871,6 +997,60 @@
    ]
   ]
  },
+ "/assets/telas-pc/milheiro-go-balcao.webp": {
+  "w": 1440,
+  "h": 900,
+  "versoes": [
+   [
+    "/assets/r/telas-pc-milheiro-go-balcao-480.webp",
+    480
+   ],
+   [
+    "/assets/r/telas-pc-milheiro-go-balcao-720.webp",
+    720
+   ],
+   [
+    "/assets/r/telas-pc-milheiro-go-balcao-960.webp",
+    960
+   ]
+  ]
+ },
+ "/assets/telas-pc/milheiro-go-trading.webp": {
+  "w": 1440,
+  "h": 900,
+  "versoes": [
+   [
+    "/assets/r/telas-pc-milheiro-go-trading-480.webp",
+    480
+   ],
+   [
+    "/assets/r/telas-pc-milheiro-go-trading-720.webp",
+    720
+   ],
+   [
+    "/assets/r/telas-pc-milheiro-go-trading-960.webp",
+    960
+   ]
+  ]
+ },
+ "/assets/telas-pc/milheiro-vendas.webp": {
+  "w": 1440,
+  "h": 900,
+  "versoes": [
+   [
+    "/assets/r/telas-pc-milheiro-vendas-480.webp",
+    480
+   ],
+   [
+    "/assets/r/telas-pc-milheiro-vendas-720.webp",
+    720
+   ],
+   [
+    "/assets/r/telas-pc-milheiro-vendas-960.webp",
+    960
+   ]
+  ]
+ },
  "/assets/telas-pc/viajante-cartoes.webp": {
   "w": 1440,
   "h": 900,
@@ -885,6 +1065,24 @@
    ],
    [
     "/assets/r/telas-pc-viajante-cartoes-960.webp",
+    960
+   ]
+  ]
+ },
+ "/assets/telas-pc/viajante-economia.webp": {
+  "w": 1440,
+  "h": 900,
+  "versoes": [
+   [
+    "/assets/r/telas-pc-viajante-economia-480.webp",
+    480
+   ],
+   [
+    "/assets/r/telas-pc-viajante-economia-720.webp",
+    720
+   ],
+   [
+    "/assets/r/telas-pc-viajante-economia-960.webp",
     960
    ]
   ]

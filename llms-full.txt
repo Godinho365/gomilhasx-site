@@ -40,9 +40,9 @@ Testar o Viajante grátis por 7 dias Ver para viajantes
 
 Painel: saldo, valor em reais e custo do milheiro de cada programa.
 
-[Central de Cartões do GO Manager com pontos esperados das faturas]
+[Tela de Economia do GO Manager com a economia líquida dos resgates e o valor obtido por milheiro]
 
-Central de Cartões: os pontos que cada fatura vai render.
+Economia: quanto você deixou de pagar em cada viagem, já descontado o custo das milhas.
 
 GO Manager · Milheiro R$ 39,90 /mês · tudo do Viajante
 
@@ -62,9 +62,9 @@ GO Manager · Milheiro R$ 39,90 /mês · tudo do Viajante
 
 Ver o plano Milheiro Ver para milheiros
 
-[Central de Contas do GO Manager com saldo, custo do milheiro e CPFs usados por titular]
+[GO Balcão dentro do GO Manager com ofertas de compra, reputação do comprador e o lucro estimado pelo custo das suas milhas]
 
-Central de Contas: saldo, custo do milheiro e CPFs de cada titular.
+GO Balcão no app: as ofertas de compra com o lucro estimado pelo custo das suas milhas.
 
 [CRM Milhas do GO Manager com negociações por etapa e o lucro de cada uma]
 
@@ -92,9 +92,9 @@ Falar sobre a Agência Ver para agências
 
 CRM Passagens: cada pedido por etapa, com trecho, passageiros e orçamento.
 
-[Tela de equipe do GO Manager com membros, funções e acesso]
+[GO Whats com a caixa de conversas da agência e a IA respondendo o cliente no WhatsApp]
 
-Equipe: cada pessoa com a sua função e o seu acesso.
+GO Whats: a IA atende o cliente no WhatsApp e passa o pedido para a equipe fechar.
 
 As telas são do GO Manager de verdade, numa conta com dados de demonstração.
 
@@ -111,6 +111,10 @@ Para entrar, cada membro envia documento, selfie e vídeo curto e assina o termo
 Com intermediação, o PIX fica com o balcão e o vendedor recebe quando o comprador confirma ou em até 3 dias, se não houver reclamação. Obrigatória no Módulo Viajante, opcional no Agentes e no Milheiro. Taxa de R$ 0,75 por milheiro.
 
 Avaliações e histórico de cada membro, consultáveis pelo @ do Telegram, para negociar com quem entrega.
+
+[Ofertas de compra do GO Balcão com programa, milhas, preço do milheiro e reputação de quem compra]
+
+As ofertas de compra do GO Balcão, vistas de dentro do GO Manager.
 
 Abrir o GO Balcão Ver os módulos
 
@@ -146,11 +150,11 @@ Planos do GO Manager (Viajante, Milheiro e Agência, com 7 dias de teste) e do G
 
 Planos
 
-## Planos e preços do GO Manager e do GO Balcão
+## Planos e preços: do controle dos seus pontos à agência com equipe
 
 O GO Manager tem 7 dias de teste sem cartão e planos a partir de R$ 9,90 por mês; o GO Balcão também sai a partir de R$ 9,90. Escolha no Balcão o módulo do seu objetivo: cada produto tem a própria assinatura.
 
-Começar o teste de 7 dias Comparar os planos
+Testar o Viajante grátis por 7 dias Comparar os planos
 
 Manager: 7 dias de teste do Viajante, sem cartão · Balcão: renovação automática opcional e 7 dias para desistir
 
@@ -184,7 +188,7 @@ cobrado por mês
 
 - Calculadoras e sugestores
 
-Começar o teste de 7 dias
+Testar o Viajante grátis por 7 dias
 
 #### Milheiro
 
@@ -208,7 +212,7 @@ cobrado por mês
 
 - Página pública com sua cor e banner
 
-Começar o teste de 7 dias
+Criar conta e assinar o Milheiro
 
 Para quem trabalha com milhas
 
@@ -230,11 +234,13 @@ cobrado por mês · 3 logins da equipe incluídos
 
 - Equipe com permissões: 3 logins incluídos (+R$ 19/mês por login a mais)
 
+- GO Whats: WhatsApp da agência com IA
+
 - Site, vitrine e tráfego da agência
 
 - Página do titular
 
-Começar o teste de 7 dias
+Falar sobre a Agência
 
 7 dias de teste do Viajante, sem cartão de crédito. Depois, sem assinatura, a conta fica só para consulta e nada é apagado
 
@@ -345,6 +351,8 @@ Segurança
 ## Como o GO Balcão reduz o risco de quem negocia milhas
 
 Golpe em milhas costuma ter duas causas: o dinheiro vai antes da passagem e ninguém sabe quem está do outro lado. O GO Balcão trata as duas: confere a identidade de quem entra e oferece PIX intermediado até a emissão. Nenhum sistema elimina o risco; estas são as regras que valem aqui.
+
+Negociar no GO Balcão
 
 O risco de cada negociação e o que o GO Balcão faz
 
@@ -546,13 +554,13 @@ Para quem compra e vende milhas: custo médio e CPFs livres de cada titular no G
 
 Para milheiros
 
-## Sistema para milheiros: o custo de cada milha e venda com identidade conferida
+## Sistema para milheiros: saiba o lucro antes de aceitar a oferta
 
-Controle saldo, custo médio e CPFs livres de cada titular no GO Manager. Venda no GO Balcão com contrapropostas, alertas por programa e recebimento por PIX.
+O custo do milheiro de cada titular, recalculado a cada compra e bônus no GO Manager. No GO Balcão, as ofertas de compra chegam no Telegram e você responde com contraproposta e recebe por PIX.
 
 Testar o GO Manager por 7 dias
 
-Vender no GO Balcão
+Ver ofertas de compra no GO Balcão
 
 ### A operação sob controle no GO Manager
 
@@ -594,7 +602,7 @@ Módulo Milheiro, vitalício | R$ 749,00 em pagamento único | Também há a op�
 
 Taxa de intermediação | R$ 0,75 por milheiro | Só nas negociações intermediadas, somada ao valor que o comprador paga |
 
-GO Manager · Viajante | R$ 9,90/mês, com 7 dias de teste | Saldos, vencimentos e o custo de cada milha; as vendas com o lucro de cada uma vêm no Milheiro (R$ 39,90/mês) e na Agência |
+GO Manager · Viajante | R$ 9,90/mês, com 7 dias de teste | Saldos e o custo de cada milha; as vendas com o lucro de cada uma vêm no Milheiro (R$ 39,90/mês) e na Agência |
 
 ### Dúvidas de quem vende milhas
 
@@ -624,19 +632,21 @@ Para agências e agentes: clientes, fornecedores, lucro por emissão e equipe co
 
 Para agências e agentes
 
-## Sistema de milhas para agências e agentes de viagem
+## Sistema de milhas para agências: lucro, equipe e pedidos num lugar só
 
 Administre as contas dos clientes e fornecedores, registre cada emissão com o lucro e dê acesso à equipe no GO Manager. Compre milhas para vários CPFs no GO Balcão, com o CNPJ conferido no seu perfil.
 
-Começar o teste de 7 dias
+Ver a Agência funcionando
 
-Comprar milhas no GO Balcão
+Criar conta (7 dias do Viajante)
 
 ### O plano Agência do GO Manager
 
 Clientes e fornecedores Clientes ilimitados, contas de clientes e de fornecedores, e o milheiro e o saldo de cada fornecedor.
 
 Emissões com lucro Cada emissão registrada com o lucro, no CRM de pedidos, clientes, passageiros e fornecedores. Veja como organizar os pedidos de passagem da agência.
+
+GO Whats: o WhatsApp da agência com IA A IA responde o cliente na hora, pergunta trecho, datas e passageiros e passa o pedido para a equipe fechar no CRM Passagens. Incluído no plano Agência.
 
 Equipe com permissões Login próprio para cada pessoa, permissões por função, metas, comissões e financeiro. O plano inclui 3 logins da equipe, além do dono; cada login a mais custa R$ 19 por mês.
 
@@ -726,9 +736,9 @@ Para quem está começando
 
 ## Como começar com milhas
 
-Quer uma renda extra com milhas? Quer viajar pagando menos com os seus pontos? Veja como funciona, quanto custa, o que os programas proíbem e quais são os riscos, antes de gastar o primeiro real.
+Viajar pagando menos com os seus pontos ou trabalhar com milhas: veja o que cada caminho exige, quanto custa, o que os programas proíbem e quais são os riscos, antes de gastar o primeiro real.
 
-Organizar meus pontos
+Organizar meus pontos (7 dias grátis)
 
 Ver os primeiros passos
 
@@ -902,7 +912,7 @@ Cada milheiro rende nesta emissão –
 
 Quer saber o custo real do seu milheiro, por titular e por programa, atualizado a cada compra e transferência? O GO Manager faz essa conta para você, com 7 dias de teste sem cartão.
 
-Ver o custo das minhas milhas
+Ver quanto meus pontos valem (7 dias grátis)
 
 ### Como a conta é feita
 
@@ -960,7 +970,7 @@ Preço com a sua margem –
 
 Não sabe o seu custo do milheiro? Calcule na calculadora do custo do milheiro. No GO Manager, o custo de cada conta se atualiza sozinho a cada compra, transferência e venda, e cada venda registrada mostra o lucro. Toda conta nova tem 7 dias de teste, sem cartão.
 
-Testar o GO Manager por 7 dias
+Cotar com o meu custo real no GO Manager
 
 ### Como a conta é feita
 
@@ -1058,6 +1068,8 @@ Saldos por titular e programa, custo do milheiro, transferências com bônus e l
 
 Baixar a planilha grátis (.xlsx)
 
+Cansou de atualizar à mão? O GO Manager refaz o custo do milheiro sozinho a cada lançamento, com 7 dias de teste sem cartão.
+
 Sem cadastro e sem e-mail.
 
 ### O que vem na planilha
@@ -1110,6 +1122,8 @@ Guia
 
 Gestão de milhas é saber, a qualquer momento, quantas milhas você tem, quanto pagou por elas, quando vencem e quanto cada uso ou venda rendeu. Este guia junta tudo o que a GONORTE publicou sobre o assunto.
 
+Baixar a planilha grátis Testar o GO Manager por 7 dias
+
 ### O que é gestão de milhas
 
 É o controle organizado das contas em programas de fidelidade: saldos, vencimentos, origem de cada milha e o custo de cada lote. Vai além de anotar o saldo. A pergunta que a gestão responde é: quanto custou cada mil milhas, e quanto elas valem agora?
@@ -1154,7 +1168,7 @@ Um sistema guarda cada movimento e refaz as contas sozinho. No controle de milha
 
 #### Quanto custa
 
-A planilha é grátis. No GO Manager não há plano grátis: toda conta nova tem 7 dias de teste, sem cartão, e depois os planos são o Viajante (R$ 9,90 por mês, até 5 contas e 1 titular), o Milheiro e a Agência. Os valores atualizados estão em planos e preços.
+A planilha é grátis. No GO Manager não há plano grátis: toda conta nova tem 7 dias de teste, sem cartão, e depois os planos são o Viajante (R$ 9,90 por mês, até 5 contas e 1 titular), o Milheiro (R$ 39,90 por mês, com vendas e lucro de cada venda) e a Agência (R$ 149 por mês, com equipe e pedidos de passagem). Os valores atualizados estão em planos e preços.
 
 ### Guias de gestão de milhas
 
@@ -1168,7 +1182,7 @@ A planilha é grátis. No GO Manager não há plano grátis: toda conta nova tem
 
 - O que é milheiro: glossário de milhas
 
-- Controle de milhas: saldo, validade e custo por titular
+- Controle de milhas: saldo e custo por titular
 
 ### Ferramentas grátis
 
@@ -1204,23 +1218,21 @@ Não. Quem só viaja também ganha ao saber o custo das milhas: dá para compara
 
 Endereço: https://gonorte.com.br/controle-de-milhas/
 
-Controle de milhas por titular e programa: saldos, vencimentos, custo do milheiro e lucro de cada venda no GO Manager. Teste por 7 dias ou baixe a planilha.
+Controle de milhas por titular e programa: saldos, extrato, custo do milheiro e lucro de cada venda no GO Manager. Teste por 7 dias ou baixe a planilha.
 
 Controle de milhas
 
-## Controle de milhas com saldo, validade e custo de cada conta
+## Controle de milhas por titular: saldo, custo e lucro sem planilha
 
 Quando as milhas estão em vários programas e em nome de várias pessoas, a planilha começa a errar. O GO Manager guarda cada conta por titular, recalcula o custo do milheiro a cada movimento e mostra o lucro de cada venda.
 
-Testar o GO Manager por 7 dias
+Testar o controle grátis por 7 dias
 
 Baixar a planilha grátis
 
 ### O que um bom controle de milhas precisa mostrar
 
 Saldo por titular e programa Cada CPF com as contas dele, em todos os programas, num lugar só.
-
-Vencimentos Quando cada lote de milhas vence, para usar ou vender antes de perder.
 
 Custo do milheiro Quanto custou cada mil milhas, recalculado a cada compra, transferência e bônus.
 
@@ -1292,11 +1304,11 @@ Como comprar milhas de outra pessoa: o que você recebe, onde estão os riscos, 
 
 Guia
 
-## Comprar milhas com segurança
+## Comprar milhas com segurança e pagar menos na passagem
 
-Comprar milhas pode deixar a passagem bem mais barata, mas o dinheiro e a emissão passam por pessoas que muitas vezes não se conhecem. Veja como a compra funciona, onde estão os riscos e o que conferir antes de pagar.
+Comprar as milhas que faltam pode deixar a passagem bem mais barata que a tarifa em dinheiro. Para não levar calote, compare o total antes e só pague com identidade conferida e o PIX retido até a emissão. Veja como a compra funciona, onde estão os riscos e o que conferir antes de pagar.
 
-Comprar no GO Balcão
+Comprar milhas com PIX intermediado
 
 Como funciona a segurança
 
@@ -1390,11 +1402,11 @@ Onde vender milhas, como funciona a negociação de milhas, os riscos de negocia
 
 Guia
 
-## Vender milhas com segurança
+## Vender milhas com segurança: receba por PIX e saiba o lucro antes
 
 Como a venda de milhas funciona, como saber se ela dá lucro e o que fazer para não levar calote nem cair em golpe.
 
-Vender no GO Balcão Calcular o lucro da venda
+Ver ofertas de compra no GO Balcão Calcular o lucro da venda
 
 ### Como a venda de milhas funciona
 
@@ -1545,6 +1557,8 @@ Como se proteger: entre no programa digitando o endereço, nunca pelo link da me
 ### Como o GO Balcão trata esses riscos
 
 No GO Balcão, todos os membros passam por verificação de identidade conferida pela equipe, e o PIX pode ser intermediado até a emissão. Cada membro tem reputação pública. Pelo termo que todo membro assina, se a emissão for cancelada, o comprador deve ser reembolsado. Veja os detalhes em segurança no GO Balcão e os guias comprar milhas e vender milhas.
+
+Negociar com identidade conferida
 
 Está começando com milhas? Veja por onde começar, com as regras dos programas e os riscos.
 
@@ -2876,7 +2890,7 @@ Milhas de promoções podem ter prazo diferente. Na dúvida, o extrato do progra
 
 - Anote, por titular, o saldo e a data de cada lote que vence nos próximos 6 meses.
 
-- Junte tudo num lugar só: a planilha de milhas grátis tem uma coluna de vencimento, e o controle de milhas do GO Manager mostra os vencimentos de cada conta. Outras opções estão no comparativo de apps para controlar milhas.
+- Junte tudo num lugar só: a planilha de milhas grátis tem uma coluna de vencimento, e o controle de milhas do GO Manager mostra o saldo e o extrato de cada conta, por titular. Outras opções estão no comparativo de apps para controlar milhas.
 
 ### O que fazer quando as milhas estão para vencer
 
@@ -3340,7 +3354,7 @@ Este artigo explica como funcionam as negociações de milhas entre pessoas e n�
 
 Endereço: https://gonorte.com.br/
 
-Saiba o lucro de cada emissão antes de fechar a venda: o GO Manager calcula o custo do milheiro de cada CPF, e o GO Balcão negocia milhas com identidade conferida.
+Saiba o lucro de cada emissão antes de fechar a venda: custo do milheiro de cada CPF no GO Manager e milhas com identidade conferida no GO Balcão.
 
 [Praia em Fernando de Noronha com o Morro Dois Irmãos ao fundo]
 
@@ -3426,6 +3440,24 @@ Ver os planos
 
 Falar com a gente
 
+Por dentro do GO Manager
+
+### As telas de verdade, uma por plano
+
+[Painel do GO Manager com saldo total, valor em reais e custo do milheiro por programa]
+
+Viajante: o saldo, o valor em reais e o custo do milheiro de cada programa.
+
+[CRM Milhas do GO Manager com negociações por etapa e o lucro de cada uma]
+
+Milheiro: cada negociação por etapa, com o lucro antes de fechar.
+
+[CRM Passagens do GO Manager com pedidos de passagem em colunas por etapa]
+
+Agência: os pedidos de passagem por etapa, do pedido à emissão.
+
+Telas do GO Manager numa conta com dados de demonstração. Veja tudo o que vem em cada plano.
+
 GO Manager
 
 ### Cada CPF com o seu custo. Cada venda com o seu lucro.
@@ -3476,7 +3508,9 @@ Comprar e vender no GO Balcão
 
 Ver os planos
 
-[Viajante sentada na areia de uma praia em Fernando de Noronha]
+[Ofertas de compra do GO Balcão com programa, milhas, preço do milheiro e reputação de quem compra]
+
+Ofertas de compra do GO Balcão, com a reputação de quem compra e o lucro estimado.
 
 [Foto de Raphael Godinho]Raphael Godinho Sócio fundador da GONORTE · vende milhas há mais de 3 anos
 
@@ -3586,7 +3620,7 @@ Sobre
 
 ## Tecnologia brasileira para quem viaja, emite e negocia com milhas
 
-A GONORTE existe para trocar planilhas, grupos e conta de cabeça por números confiáveis e negociações mais seguras.
+Feita por quem vende milhas há mais de 3 anos, para trocar planilhas, grupos e conta de cabeça por números confiáveis e negociações mais seguras.
 
 Tecnologia para viagens · CNPJ 70.001.231/0001-03
 
@@ -3770,7 +3804,7 @@ Instagram @somosgonorte
 
 YouTube @gonorte
 
-TikTok @somosgonorte
+TikTok @gonorte
 
 Pinterest somosgonorte
 

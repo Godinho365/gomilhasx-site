@@ -1,6 +1,6 @@
 <!--
 titulo: Sistema de gestão de milhas e compra e venda | GONORTE
-descricao: Saiba o lucro de cada emissão antes de fechar a venda: o GO Manager calcula o custo do milheiro de cada CPF, e o GO Balcão negocia milhas com identidade conferida.
+descricao: Saiba o lucro de cada emissão antes de fechar a venda: custo do milheiro de cada CPF no GO Manager e milhas com identidade conferida no GO Balcão.
 caminho: /
 atualizado: 2026-12-17
 menu: inicio
@@ -110,6 +110,20 @@ preload: /assets/fotos/noronha-dois-irmaos.webp
     </div>
   </section>
 
+  <!-- 5b. Telas reais do GO Manager, uma por plano -->
+  <section class="sec" style="padding-top:0" aria-labelledby="telas-titulo">
+    <style>.telas3{display:grid;gap:16px;margin-top:28px}@media (min-width:900px){.telas3{grid-template-columns:repeat(3,1fr)}}.tela-pc{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 40px -24px rgba(16,36,66,.35);background:#fff}.tela-pc img{display:block;width:100%;height:auto}.tela-pc figcaption{padding:10px 14px;font-size:13.5px;color:var(--muted);border-top:1px solid var(--line)}.tela-pc figcaption b{color:var(--ink);font-weight:600}</style>
+    <div class="wrap">
+      <div class="center"><span class="kicker">Por dentro do GO Manager</span><h2 id="telas-titulo" class="h2" data-split style="margin-top:12px">As telas de verdade, uma por plano</h2></div>
+      <div class="telas3">
+        <figure class="tela-pc gx-reveal"><img sizes="(max-width: 899px) 100vw, 360px" src="/assets/telas-pc/viajante-painel.webp" alt="Painel do GO Manager com saldo total, valor em reais e custo do milheiro por programa" width="1440" height="900" loading="lazy" decoding="async"><figcaption><b>Viajante:</b> o saldo, o valor em reais e o custo do milheiro de cada programa.</figcaption></figure>
+        <figure class="tela-pc gx-reveal"><img sizes="(max-width: 899px) 100vw, 360px" src="/assets/telas-pc/milheiro-crm-milhas.webp" alt="CRM Milhas do GO Manager com negociações por etapa e o lucro de cada uma" width="1440" height="900" loading="lazy" decoding="async"><figcaption><b>Milheiro:</b> cada negociação por etapa, com o lucro antes de fechar.</figcaption></figure>
+        <figure class="tela-pc gx-reveal"><img sizes="(max-width: 899px) 100vw, 360px" src="/assets/telas-pc/agencia-crm-passagens.webp" alt="CRM Passagens do GO Manager com pedidos de passagem em colunas por etapa" width="1440" height="900" loading="lazy" decoding="async"><figcaption><b>Agência:</b> os pedidos de passagem por etapa, do pedido à emissão.</figcaption></figure>
+      </div>
+      <p class="center" style="margin-top:16px;font-size:13px;color:var(--muted)">Telas do GO Manager numa conta com dados de demonstração. <a href="/recursos/">Veja tudo o que vem em cada plano</a>.</p>
+    </div>
+  </section>
+
   <!-- 6. Manager: sanfona + painel com celular -->
   <section id="manager" class="sec off" aria-labelledby="manager-titulo">
     <div class="wrap">
@@ -188,15 +202,7 @@ preload: /assets/fotos/noronha-dois-irmaos.webp
           <a class="btn btn-ghost" href="https://balcao.gonorte.com.br/#planos" data-utm="home_balcao_ver_planos">Ver os planos</a>
         </div>
       </div>
-      <div class="pow-media gx-reveal">
-        <img sizes="(max-width: 767px) 100vw, 540px" src="/assets/fotos/praia-viajante.webp" alt="Viajante sentada na areia de uma praia em Fernando de Noronha" loading="lazy" decoding="async">
-        <div class="chatcard chatui" aria-hidden="true">
-          <div class="bar2"><span class="icon"><svg><use href="#i-store"/></svg></span>GO Balcão<small>bot</small></div>
-          <div class="bubble"><b>Nova oferta de compra</b><span class="m">85.000 milhas LATAM Pass · R$ 25,00 o milheiro</span></div>
-          <div class="bubble me"><b>Contraproposta</b><span class="m">R$ 26,50 o milheiro · emissão hoje</span></div>
-          <div class="bubble"><b class="ok"><svg><use href="#p-check-bold"/></svg>Negociação fechada</b><span class="m">PIX com intermediação</span></div>
-        </div>
-      </div>
+      <figure class="tela-pc gx-reveal" style="align-self:center"><img sizes="(max-width: 767px) 100vw, 560px" src="/assets/telas-pc/milheiro-go-balcao.webp" alt="Ofertas de compra do GO Balcão com programa, milhas, preço do milheiro e reputação de quem compra" width="1440" height="900" loading="lazy" decoding="async"><figcaption>Ofertas de compra do GO Balcão, com a reputação de quem compra e o lucro estimado.</figcaption></figure>
     </div>
   </section>
 
