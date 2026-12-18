@@ -35,3 +35,5 @@ Todas em domínio público (CC0), do Wikimedia Commons. Uso comercial livre, sem
 | painel-partidas.webp | https://commons.wikimedia.org/wiki/File:Arrivals_and_departures_(Unsplash).jpg |
 
 As telas em `assets/telas/` são do GO Manager com a conta de demonstração (dados fictícios).
+
+- viagem-cataratas-1.webp e viagem-cataratas-2.webp: fotos de viagem cedidas à GONORTE, com uso autorizado pelas pessoas fotografadas (18/12/2026). Não são fotos CC0.

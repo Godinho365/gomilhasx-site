@@ -745,6 +745,50 @@
    ]
   ]
  },
+ "/assets/fotos/viagem-cataratas-1.webp": {
+  "w": 1080,
+  "h": 530,
+  "versoes": [
+   [
+    "/assets/r/fotos-viagem-cataratas-1-360.webp",
+    360
+   ],
+   [
+    "/assets/r/fotos-viagem-cataratas-1-480.webp",
+    480
+   ],
+   [
+    "/assets/r/fotos-viagem-cataratas-1-640.webp",
+    640
+   ],
+   [
+    "/assets/r/fotos-viagem-cataratas-1-720.webp",
+    720
+   ],
+   [
+    "/assets/r/fotos-viagem-cataratas-1-960.webp",
+    960
+   ]
+  ]
+ },
+ "/assets/fotos/viagem-cataratas-2.webp": {
+  "w": 720,
+  "h": 705,
+  "versoes": [
+   [
+    "/assets/r/fotos-viagem-cataratas-2-360.webp",
+    360
+   ],
+   [
+    "/assets/r/fotos-viagem-cataratas-2-480.webp",
+    480
+   ],
+   [
+    "/assets/r/fotos-viagem-cataratas-2-640.webp",
+    640
+   ]
+  ]
+ },
  "/assets/telas/celular-cartoes.webp": {
   "w": 600,
   "h": 1298,
