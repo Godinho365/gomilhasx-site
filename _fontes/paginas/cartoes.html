@@ -124,7 +124,7 @@ jsonld: aplicativo, faq-pagina
   function anuTxt(c) { return c.anuidade_ano == null ? "não informada" : (c.anuidade_ano === 0 ? "Sem anuidade" : brl.format(c.anuidade_ano) + "/ano"); }
   function card(c) {
     var r = rendeAno(c), fontes = (c.fontes || []).map(function (u, i) { return '<a href="' + esc(u) + '" target="_blank" rel="noopener nofollow">fonte ' + (i + 1) + "</a>"; }).join(" · ");
-    return '<article class="cc-card"><div class="cc-topo"><div class="cc-banco">' + esc(c.banco) + '</div><h3 class="cc-nome">' + esc(c.nome) + '</h3><div class="cc-tags"><span class="cc-tag">' + esc(c.bandeira) + (c.variante ? " " + esc(c.variante) : "") + "</span>" + (c.programa ? '<span class="cc-tag ouro">' + esc(c.programa) + "</span>" : "") + (c.cobranded ? '<span class="cc-tag">Companhia aérea</span>' : "") + "</div></div>" +
+    return '<article class="cc-card"><div class="cc-topo"><div class="cc-banco">' + esc(c.banco) + '</div><h3 class="cc-nome"><a href="/cartoes/' + esc(c.id) + '/" style="color:inherit;text-decoration:none">' + esc(c.nome) + '</a></h3><div class="cc-tags"><span class="cc-tag">' + esc(c.bandeira) + (c.variante ? " " + esc(c.variante) : "") + "</span>" + (c.programa ? '<span class="cc-tag ouro">' + esc(c.programa) + "</span>" : "") + (c.cobranded ? '<span class="cc-tag">Companhia aérea</span>' : "") + "</div></div>" +
       '<div class="cc-nums"><div class="cc-num"><small>No Brasil</small><b>' + (pts(c) == null ? "—" : nf.format(pts(c))) + "</b><span>pt por US$</span></div>" +
       '<div class="cc-num"><small>No exterior</small><b>' + (c.pontos_internacional == null ? "—" : nf.format(c.pontos_internacional)) + "</b><span>pt por US$</span></div>" +
       '<div class="cc-num"><small>Anuidade</small><b>' + (c.anuidade_ano == null ? "—" : (c.anuidade_ano === 0 ? "Grátis" : brl.format(c.anuidade_ano))) + "</b><span>" + (c.anuidade_ano ? "por ano" : "&nbsp;") + "</span></div></div>" +
@@ -136,7 +136,7 @@ jsonld: aplicativo, faq-pagina
       "<dt>Adicionais grátis</dt><dd>" + (c.adicionais_gratis == null ? "não informado" : esc(c.adicionais_gratis)) + "</dd>" +
       (c.renda_minima ? "<dt>Renda mínima</dt><dd>" + brl.format(c.renda_minima) + " por mês</dd>" : "") +
       (c.observacoes ? "<dt>Observação</dt><dd>" + esc(c.observacoes) + "</dd>" : "") +
-      "<dt>Fontes oficiais</dt><dd>" + (fontes || "—") + "</dd></dl></details>" +
+      "<dt>Fontes oficiais</dt><dd>" + (fontes || "—") + '</dd></dl><p style="margin:10px 0 4px"><a href="/cartoes/' + esc(c.id) + '/">Página completa do cartão</a></p></details>' +
       '<div class="cc-acoes"><label><input type="checkbox" data-cmp="' + esc(c.id) + '"' + (sel.indexOf(c.id) >= 0 ? " checked" : "") + "> Comparar</label>" + (c.link ? '<a href="' + esc(c.link) + '" target="_blank" rel="noopener nofollow">Site oficial</a>' : "") + "</div></article>";
   }
   function filtrar() {
