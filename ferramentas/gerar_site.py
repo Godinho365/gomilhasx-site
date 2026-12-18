@@ -16,6 +16,7 @@ from __future__ import annotations
 import hashlib
 import html
 import json
+import unicodedata
 import re
 import subprocess
 from datetime import date, datetime, timedelta, timezone
@@ -498,6 +499,15 @@ def leia_tambem(slug: str, itens: str) -> str:
     return f'\n  <aside class="leia-tambem" aria-labelledby="leia-titulo"><p class="t" id="leia-titulo">Leia também</p><ul>{"".join(lis)}</ul></aside>'
 
 
+def palavras_busca(p: dict) -> str:
+    """Busca do blog: as palavras do artigo (sem acento, sem repetir, 3+ letras), para achar o que não está no título."""
+    texto = html.unescape(re.sub(r"<[^>]+>", " ", p.get("descricao", "") + " " + p.get("corpo", ""))).lower()
+    texto = unicodedata.normalize("NFD", texto)
+    texto = "".join(ch for ch in texto if unicodedata.category(ch) != "Mn")
+    vistas = dict.fromkeys(w for w in re.findall(r"[a-z0-9]{3,}", texto))
+    return " ".join(vistas)
+
+
 def cartao_post(p: dict, destaque: bool = False) -> str:
     classe = "post-card destaque" if destaque else "post-card"
     sizes = "(max-width: 767px) 100vw, " + ("610px" if destaque else "360px")
@@ -656,8 +666,8 @@ def principal() -> None:
         filtros = '<button type="button" aria-pressed="true" data-cat="">Todos</button>' + "".join(
             f'<button type="button" aria-pressed="false" data-cat="{html.escape(c)}">{html.escape(c)}</button>' for c in cats)
         cartoes = cartao_post(posts[0], destaque=True) + "\n" + "\n".join(
-            cartao_post(p).replace('class="post-card', f'data-cat="{html.escape(p["categoria"])}" class="post-card') for p in posts[1:])
-        cartoes = cartoes.replace('<a class="post-card destaque', f'<a data-cat="{html.escape(posts[0]["categoria"])}" class="post-card destaque', 1)
+            cartao_post(p).replace('class="post-card', f'data-cat="{html.escape(p["categoria"])}" data-busca="{palavras_busca(p)}" class="post-card') for p in posts[1:])
+        cartoes = cartoes.replace('<a class="post-card destaque', f'<a data-cat="{html.escape(posts[0]["categoria"])}" data-busca="{palavras_busca(posts[0])}" class="post-card destaque', 1)
         corpo = f'''<section class="page-hero" aria-labelledby="titulo">
   <div class="wrap center"><span class="kicker">Blog</span><h1 id="titulo" data-split="100">Blog de milhas: guias de custo, compra e venda</h1>
   <p class="lead-p gx-reveal">Guias práticos sobre milhas, custo do milheiro, transferências e negociação com segurança.</p>
@@ -665,22 +675,55 @@ def principal() -> None:
 </section>
 <section class="sec" style="padding-top:24px" aria-label="Artigos">
   <div class="wrap">
+    <div class="blog-busca"><label for="blog-q" class="sr-only">Buscar no blog</label><input id="blog-q" type="search" placeholder="Buscar no blog: milheiro, Smiles, transferência..." autocomplete="off"></div>
     <div class="chips-row blog-filtros" role="group" aria-label="Filtrar por assunto">{filtros}</div>
-    <div class="post-grid">
+    <p class="blog-conta" id="blog-conta" aria-live="polite"></p>
+    <div class="post-grid" id="blog-grid">
 {cartoes}
     </div>
+    <p class="blog-vazio" id="blog-vazio" hidden>Nenhum artigo encontrado. Tente outra palavra ou outro assunto.</p>
+    <nav class="blog-pag" id="blog-pag" aria-label="Páginas do blog"></nav>
   </div>
 </section>
 {CTA}
 <script>
-// Blog: filtro por assunto
+// Blog: busca, filtro por assunto e paginação (todos os artigos ficam no HTML; o script só mostra a página atual)
 (function () {{
-  var bts = document.querySelectorAll(".blog-filtros button"), cards = document.querySelectorAll(".post-grid [data-cat]");
-  bts.forEach(function (b) {{ b.addEventListener("click", function () {{
-    var c = b.getAttribute("data-cat");
-    bts.forEach(function (x) {{ x.setAttribute("aria-pressed", String(x === b)); }});
-    cards.forEach(function (k) {{ k.hidden = !!c && k.getAttribute("data-cat") !== c; }});
-  }}); }});
+  var POR_PAGINA = 10;
+  var bts = [].slice.call(document.querySelectorAll(".blog-filtros button")), cards = [].slice.call(document.querySelectorAll("#blog-grid [data-cat]"));
+  var q = document.getElementById("blog-q"), pag = document.getElementById("blog-pag"), conta = document.getElementById("blog-conta"), vazio = document.getElementById("blog-vazio");
+  var sem = function (t) {{ return (t || "").toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g, ""); }};
+  var texto = cards.map(function (k) {{ return sem(k.textContent) + " " + (k.getAttribute("data-busca") || ""); }});
+  var url = new URL(location.href), cat = url.searchParams.get("assunto") || "", pagina = Math.max(1, parseInt(url.searchParams.get("pagina"), 10) || 1);
+  q.value = url.searchParams.get("q") || "";
+  function guardar() {{
+    var u = new URL(location.href); u.search = "";
+    if (q.value.trim()) u.searchParams.set("q", q.value.trim()); if (cat) u.searchParams.set("assunto", cat); if (pagina > 1) u.searchParams.set("pagina", pagina);
+    history.replaceState(null, "", u.pathname + u.search);
+  }}
+  function mostrar(rolar) {{
+    var termos = sem(q.value).split(/\\s+/).filter(Boolean);
+    var achados = cards.filter(function (k, i) {{ return (!cat || k.getAttribute("data-cat") === cat) && termos.every(function (t) {{ return texto[i].indexOf(t) >= 0; }}); }});
+    var total = Math.max(1, Math.ceil(achados.length / POR_PAGINA)); if (pagina > total) pagina = total;
+    var ini = (pagina - 1) * POR_PAGINA, fim = ini + POR_PAGINA;
+    cards.forEach(function (k) {{ k.hidden = true; }});
+    achados.slice(ini, fim).forEach(function (k) {{ k.hidden = false; k.classList.add("in", "is-in"); k.style.opacity = 1; k.style.transform = "none"; }});
+    bts.forEach(function (x) {{ x.setAttribute("aria-pressed", String(x.getAttribute("data-cat") === cat)); }});
+    vazio.hidden = achados.length > 0;
+    conta.textContent = (q.value.trim() || cat) ? achados.length + (achados.length === 1 ? " artigo encontrado" : " artigos encontrados") : cards.length + " artigos";
+    var h = "";
+    if (total > 1) {{
+      h += '<button type="button" data-p="' + (pagina - 1) + '"' + (pagina === 1 ? " disabled" : "") + '>Anterior</button>';
+      for (var n = 1; n <= total; n++) h += '<button type="button" data-p="' + n + '"' + (n === pagina ? ' aria-current="page"' : "") + ">" + n + "</button>";
+      h += '<button type="button" data-p="' + (pagina + 1) + '"' + (pagina === total ? " disabled" : "") + '>Próxima</button>';
+    }}
+    pag.innerHTML = h; guardar();
+    if (rolar) document.getElementById("blog-grid").scrollIntoView({{ behavior: "smooth", block: "start" }});
+  }}
+  bts.forEach(function (b) {{ b.addEventListener("click", function () {{ cat = b.getAttribute("data-cat"); pagina = 1; mostrar(false); }}); }});
+  q.addEventListener("input", function () {{ pagina = 1; mostrar(false); }});
+  pag.addEventListener("click", function (e) {{ var p = e.target.getAttribute && e.target.getAttribute("data-p"); if (!p || e.target.disabled) return; pagina = Number(p); mostrar(true); }});
+  mostrar(false);
 }})();
 </script>'''
         lista = {"@context": "https://schema.org", "@type": "Blog", "name": "Blog da GONORTE", "url": SITE + "/blog/",
