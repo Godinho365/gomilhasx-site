@@ -424,6 +424,8 @@ def montar(meta: dict[str, str], conteudo: str, extra_jsonld: list[dict] | None 
     saida = BASE
     for k, v in valores.items():
         saida = saida.replace("{{" + k + "}}", v)
+    if "{{cartoes_json}}" in saida:  # /cartoes/: os dados do comparador, de _fontes/dados/cartoes.json (fontes oficiais)
+        saida = saida.replace("{{cartoes_json}}", json.dumps(json.loads(ler(FONTES / "dados" / "cartoes.json")), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
     saida = sem_comentarios(saida.replace("{{metodo_norte_oferta}}", metodo_norte_oferta()))
     resto = re.findall(r"\{\{\w+\}\}", saida)
     if resto:
@@ -450,6 +452,7 @@ LEIA = {
     "/seguranca/": ("Segurança no GO Balcão", "Verificação de identidade, intermediação e reputação pública."),
     "/gestao-de-milhas/": ("Gestão de milhas", "O guia completo: custo, vencimentos, lucro e ferramentas grátis."),
     "/controle-de-milhas/": ("Controle de milhas", "Saldo, validade e custo de cada conta, por titular e programa."),
+    "/cartoes/": ("Comparador de cartões para milhas", "Pontos por dólar, anuidade e salas VIP, com dados dos sites oficiais."),
     "/calculadora-valor-da-milha/": ("Calculadora de milhas em reais", "Converta milhas em reais e veja quanto o milheiro rende na passagem."),
     "/calculadora-preco-passagem-milhas/": ("Calculadora de preço de passagem com milhas", "Custo da emissão, preço com a sua margem e lucro, sem cadastro."),
     "/simulador-transferencia-bonificada/": ("Simulador de transferência bonificada", "Milhas que chegam, novo custo do milheiro e lucro se vender."),
@@ -508,7 +511,7 @@ def cartao_post(p: dict, destaque: bool = False) -> str:
 LLMS_GRUPOS = [
     ("Páginas dos produtos", ["/recursos/", "/planos/", "/seguranca/", "/claude/"]),
     ("Por público", ["/para-viajantes/", "/para-milheiros/", "/para-agencias/", "/comecar-com-milhas/"]),
-    ("Ferramentas grátis (sem cadastro)", ["/calculadora-custo-do-milheiro/", "/calculadora-valor-da-milha/", "/calculadora-preco-passagem-milhas/",
+    ("Ferramentas grátis (sem cadastro)", ["/calculadora-custo-do-milheiro/", "/calculadora-valor-da-milha/", "/cartoes/", "/calculadora-preco-passagem-milhas/",
                                            "/simulador-transferencia-bonificada/", "/planilha-de-milhas/"]),
     ("Guias", ["/gestao-de-milhas/", "/controle-de-milhas/", "/comprar-milhas/", "/vender-milhas/", "/golpes-de-milhas/"]),
     ("Blog", ["/blog/"]),  # + cada artigo, do mais novo ao mais antigo
