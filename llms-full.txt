@@ -952,6 +952,52 @@ Ler o guia: quanto vale uma milha em reais
 
 ---
 
+# Comparador de cartões de crédito para milhas
+
+Endereço: https://gonorte.com.br/cartoes/
+
+Compare cartões de crédito para juntar milhas: pontos por dólar, anuidade, salas VIP e programa de cada um, com os dados dos sites oficiais.
+
+Ferramenta grátis
+
+## Comparador de cartões de crédito para milhas
+
+Pontos por dólar, anuidade, salas VIP e o programa de cada cartão, lado a lado. Coloque quanto você gasta por mês e veja quantos pontos cada um rende por ano.
+
+Quanto você gasta no cartão por mês (R$)
+
+Cotação do dólar (R$)
+
+Com o gasto, cada cartão mostra quantos pontos rende por ano em compras no Brasil. A cotação é só para a conta: use a do seu banco.
+
+Dados conferidos nos sites oficiais dos bancos, das bandeiras e dos programas em dezembro de 2026 (veja as fontes em cada cartão). As condições mudam sem aviso: confira no site do emissor antes de pedir o cartão. A GONORTE não recebe comissão dos bancos.
+
+0 cartões
+
+### Cartões lado a lado
+
+### Como escolher um cartão para juntar milhas
+
+O que significa "pontos por dólar"?
+
+É quantos pontos o cartão dá para cada US$ 1 gasto. Compras em reais são convertidas pela cotação do dólar do dia: com o dólar a R$ 5,50, gastar R$ 5.500 equivale a US$ 1.000; num cartão de 2 pontos por dólar, isso rende 2.000 pontos.
+
+A anuidade alta compensa?
+
+Compensa quando os pontos a mais valem mais do que a anuidade. Faça a conta: pontos por ano × valor do milheiro ÷ 1.000, menos a anuidade. Muitos bancos isentam a anuidade com gasto mínimo ou investimento; a regra de cada um está nos detalhes do cartão.
+
+Cartão de companhia aérea ou de pontos do banco?
+
+O de companhia aérea (LATAM Pass, Azul, Smiles) manda as milhas direto para o programa. O de pontos do banco (Livelo, Esfera e outros) deixa você escolher o programa e aproveitar as transferências bonificadas, que muitas vezes dão mais milhas no fim.
+
+De onde vêm os dados?
+
+Dos sites oficiais dos bancos, das bandeiras e dos programas, conferidos em dezembro de 2026. Quando um dado não está publicado no site oficial, aparece como "não informado". Cada cartão traz os links das fontes.
+
+Já tem cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render e quando eles caem. Para saber quanto valem as milhas, use a calculadora de milhas.
+
+---
+
 # Calculadora de preço de passagem com milhas
 
 Endereço: https://gonorte.com.br/calculadora-preco-passagem-milhas/
@@ -3564,7 +3610,7 @@ Blog
 
 Ver todos os artigos
 
-Ferramentas grátis, sem cadastro: calculadora de milhas em reais, calculadora do custo do milheiro e simulador de transferência bonificada.
+Ferramentas grátis, sem cadastro: calculadora de milhas em reais, calculadora do custo do milheiro, simulador de transferência bonificada e comparador de cartões para milhas.
 
 Dúvidas
 
