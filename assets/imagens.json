@@ -515,6 +515,32 @@
    ]
   ]
  },
+ "/assets/fotos/mapa-planejamento-viagem.webp": {
+  "w": 1440,
+  "h": 960,
+  "versoes": [
+   [
+    "/assets/r/fotos-mapa-planejamento-viagem-360.webp",
+    360
+   ],
+   [
+    "/assets/r/fotos-mapa-planejamento-viagem-480.webp",
+    480
+   ],
+   [
+    "/assets/r/fotos-mapa-planejamento-viagem-640.webp",
+    640
+   ],
+   [
+    "/assets/r/fotos-mapa-planejamento-viagem-720.webp",
+    720
+   ],
+   [
+    "/assets/r/fotos-mapa-planejamento-viagem-960.webp",
+    960
+   ]
+  ]
+ },
  "/assets/fotos/maresias.webp": {
   "w": 1200,
   "h": 676,
