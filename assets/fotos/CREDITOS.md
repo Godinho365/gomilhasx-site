@@ -38,6 +38,7 @@ Todas em domínio público (CC0), do Wikimedia Commons. Uso comercial livre, sem
 | grupo-viajantes-rochas.webp | https://commons.wikimedia.org/wiki/File:Adventurers_taking_a_break_(Unsplash).jpg |
 | passageira-janela-asa.webp | https://commons.wikimedia.org/wiki/File:Bright_skies_seen_from_a_plane_(Unsplash).jpg |
 | tablet-financas-cafe.webp | https://commons.wikimedia.org/wiki/File:Finance_analytics_over_coffee_(Unsplash).jpg |
+| terminal-janela-sol.webp | https://commons.wikimedia.org/wiki/File:Airport_terminal_window_sun_(Unsplash).jpg |
 
 As telas em `assets/telas/` são do GO Manager com a conta de demonstração (dados fictícios).
 
