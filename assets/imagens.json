@@ -467,6 +467,32 @@
    ]
   ]
  },
+ "/assets/fotos/grupo-viajantes-rochas.webp": {
+  "w": 1440,
+  "h": 960,
+  "versoes": [
+   [
+    "/assets/r/fotos-grupo-viajantes-rochas-360.webp",
+    360
+   ],
+   [
+    "/assets/r/fotos-grupo-viajantes-rochas-480.webp",
+    480
+   ],
+   [
+    "/assets/r/fotos-grupo-viajantes-rochas-640.webp",
+    640
+   ],
+   [
+    "/assets/r/fotos-grupo-viajantes-rochas-720.webp",
+    720
+   ],
+   [
+    "/assets/r/fotos-grupo-viajantes-rochas-960.webp",
+    960
+   ]
+  ]
+ },
  "/assets/fotos/janela-aviao.webp": {
   "w": 900,
   "h": 1200,
