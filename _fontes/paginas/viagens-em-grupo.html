@@ -1,0 +1,108 @@
+<!--
+titulo: Passagens para grupos e instituições | GONORTE
+descricao: Igreja, escola, empresa, associação ou grupo de amigos? Conte quantas pessoas, de onde e para onde: a equipe da GONORTE responde com a cotação.
+caminho: /viagens-em-grupo/
+atualizado: 2026-12-21
+migalha: Viagens em grupo
+jsonld: faq-pagina
+-->
+<section class="page-hero" aria-labelledby="titulo">
+  <div class="wrap center">
+    <span class="kicker">Viagens em grupo</span>
+    <h1 id="titulo" data-split="100">Passagens para grupos e instituições</h1>
+    <p class="lead-p gx-reveal" style="--gx-delay:400ms">Caravana da igreja, excursão da escola, viagem da empresa ou da associação: conte quantas pessoas vão, de onde saem e para onde querem ir. A equipe da GONORTE estuda o melhor caminho, com tarifa de grupo ou com milhas, e responde pelo contato que você deixar.</p>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:8px" aria-labelledby="pra-quem-titulo">
+  <div class="wrap">
+    <div class="center"><span class="kicker">Para quem</span><h2 id="pra-quem-titulo" class="h2" data-split style="margin-top:12px">Quem já pode pedir a cotação</h2></div>
+    <div class="steps3">
+      <div class="step3 gx-reveal"><span class="n">1</span><h3>Igrejas e grupos religiosos</h3><p>Caravanas, retiros, congressos, peregrinações e viagens missionárias.</p></div>
+      <div class="step3 gx-reveal" style="--gx-delay:80ms"><span class="n">2</span><h3>Escolas e universidades</h3><p>Excursões, viagens de formatura, congressos acadêmicos e competições.</p></div>
+      <div class="step3 gx-reveal" style="--gx-delay:160ms"><span class="n">3</span><h3>Empresas, associações e grupos</h3><p>Equipes, eventos, feiras, clubes, sindicatos e grupos de amigos ou família.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec off" aria-labelledby="cotar-titulo">
+  <div class="wrap contact-wrap">
+    <form class="cform gx-reveal" id="cotacao" novalidate>
+      <h2 id="cotar-titulo">Peça a cotação do grupo</h2>
+      <p class="hint">Leva 1 minuto. Os dados servem só para a equipe responder sobre esta viagem.</p>
+      <div class="fgrid">
+        <label>Seu nome<input name="name" autocomplete="name" maxlength="120" required></label>
+        <label>Tipo de grupo<select name="groupType" required>
+          <option value="IGREJA">Igreja ou grupo religioso</option><option value="ESCOLA">Escola</option>
+          <option value="UNIVERSIDADE">Faculdade ou centro acadêmico</option><option value="EMPRESA">Empresa</option>
+          <option value="ASSOCIACAO">Associação, clube ou sindicato</option><option value="GRUPO">Grupo de amigos ou família</option>
+          <option value="AGENCIA">Agência ou agente de viagens</option><option value="OUTRO">Outro</option>
+        </select></label>
+        <label>Nome da instituição (opcional)<input name="org" maxlength="120" autocomplete="organization"></label>
+        <label>Quantas pessoas<input name="people" type="number" min="2" max="2000" inputmode="numeric" required></label>
+        <label>Cidade de saída<input name="origin" maxlength="80" required placeholder="Ex.: Brasília"></label>
+        <label>Destino<input name="destination" maxlength="80" required placeholder="Ex.: Aparecida (SP)"></label>
+        <label>Ida<input name="dateFrom" type="date"></label>
+        <label>Volta<input name="dateTo" type="date"></label>
+        <label class="full chk"><input type="checkbox" name="flexible"> As datas são flexíveis</label>
+        <label>WhatsApp<input name="phone" type="tel" autocomplete="tel" maxlength="30" placeholder="(61) 99999-9999"></label>
+        <label>E-mail<input name="email" type="email" autocomplete="email" maxlength="160"></label>
+        <label class="full">Algo mais? (opcional)<textarea name="message" maxlength="1000" placeholder="Ex.: preferimos voo direto; parte do grupo vai de ônibus"></textarea></label>
+        <label class="hp" aria-hidden="true">Site<input name="site" tabindex="-1" autocomplete="off"></label>
+        <label class="full chk"><input type="checkbox" name="consent" required> Autorizo a GONORTE a entrar em contato pelo WhatsApp ou e-mail informado para falar desta cotação. Veja a <a href="https://manager.gonorte.com.br/privacidade">política de privacidade</a>.</label>
+      </div>
+      <p class="err" role="alert" aria-live="polite"></p>
+      <button class="btn btn-primary" type="submit">Pedir cotação</button>
+      <p class="ok" role="status" aria-live="polite" hidden>Pedido recebido. A equipe da GONORTE vai responder pelo contato que você deixou.</p>
+    </form>
+    <div class="channels">
+      <div class="note gx-reveal"><b>Como funciona</b><br>1. Você conta o grupo e a viagem.<br>2. A equipe compara tarifa de grupo das companhias e emissão com milhas.<br>3. Você recebe a cotação e decide, sem compromisso.</div>
+      <a class="contact gx-card gx-reveal" href="https://wa.me/556131993455?text=Ol%C3%A1!%20Quero%20uma%20cota%C3%A7%C3%A3o%20para%20um%20grupo." target="_blank" rel="noopener noreferrer"><span class="icon"><svg><use href="#i-phone"/></svg></span><span><b>Prefere conversar?</b><small>WhatsApp (61) 3199-3455</small></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="duvidas-titulo">
+  <div class="wrap">
+    <div class="center"><span class="kicker">Dúvidas</span><h2 id="duvidas-titulo" class="h2" data-split style="margin-top:12px">Perguntas sobre viagens em grupo</h2></div>
+    <div class="faq">
+      <details class="gx-faq"><summary>A partir de quantas pessoas posso pedir?</summary><p>A partir de 2 pessoas. Cada companhia aérea tem a própria regra para tarifa de grupo; a equipe confere qual caminho sai melhor para o tamanho do seu grupo.</p></details>
+      <details class="gx-faq"><summary>Preciso saber o nome de todos os passageiros agora?</summary><p>Não. Para a cotação bastam a quantidade de pessoas, a origem, o destino e as datas aproximadas. Os nomes entram só na hora de emitir.</p></details>
+      <details class="gx-faq"><summary>A cotação tem custo ou compromisso?</summary><p>Não. Você recebe a proposta e decide se segue.</p></details>
+      <details class="gx-faq"><summary>Vocês também cuidam de ônibus e hospedagem?</summary><p>A cotação é de passagens aéreas. Se a viagem combina avião e ônibus, conte no campo "Algo mais?" para a equipe considerar na resposta.</p></details>
+      <details class="gx-faq"><summary>Como os meus dados são usados?</summary><p>Só para responder a este pedido de cotação, pelo WhatsApp ou e-mail que você informar. Nada é vendido ou repassado.</p></details>
+    </div>
+  </div>
+</section>
+{{cta}}
+<style>.cform .chk{display:flex;gap:8px;align-items:flex-start;font-weight:400}.cform .chk input{width:auto;margin-top:4px}.cform .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}.cform .ok{margin-top:12px;color:#166534;font-weight:500}</style>
+<script>
+// Cotação de grupo: envia para /api/cotacao-grupo (o Caddy repassa ao GO Manager). Sem dado pessoal em URL ou evento.
+(function () {
+  var f = document.getElementById("cotacao"); if (!f || !window.fetch) return;
+  var t0 = Date.now(), err = f.querySelector(".err"), ok = f.querySelector(".ok"), btn = f.querySelector("button[type=submit]");
+  var utm = {}; try { var q = new URLSearchParams(location.search); ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"].forEach(function (k) { if (q.get(k)) utm[k] = q.get(k).slice(0, 200); }); } catch (e) {}
+  f.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var v = function (n) { return (f[n].value || "").trim(); };
+    var people = parseInt(v("people"), 10);
+    if (!v("name") || !v("origin") || !v("destination") || !(people >= 2)) { err.textContent = "Preencha o nome, quantas pessoas (a partir de 2), a cidade de saída e o destino."; return; }
+    if (!v("phone") && !v("email")) { err.textContent = "Informe um WhatsApp ou e-mail para receber a cotação."; f.phone.focus(); return; }
+    if (!f.consent.checked) { err.textContent = "Marque a autorização para a equipe entrar em contato."; return; }
+    err.textContent = ""; btn.disabled = true;
+    var body = { name: v("name"), groupType: f.groupType.value, org: v("org") || null, people: people, origin: v("origin"), destination: v("destination"),
+      dateFrom: v("dateFrom") || null, dateTo: v("dateTo") || null, flexible: f.flexible.checked, phone: v("phone") || null, email: v("email") || null,
+      message: v("message") || null, consent: true, site: v("site") || null, elapsedMs: Date.now() - t0, utm: utm };
+    fetch("/api/cotacao-grupo", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(body) })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, d: d }; }); })
+      .then(function (r) {
+        btn.disabled = false;
+        if (!r.ok) { err.textContent = (r.d && r.d.erro) || "Não foi possível enviar agora. Tente de novo ou chame no WhatsApp."; return; }
+        f.querySelectorAll("input,select,textarea,button").forEach(function (el) { if (el !== btn) el.disabled = true; });
+        btn.hidden = true; ok.hidden = false;
+        if (window.umami && umami.track) umami.track("cotacao_grupo", { tipo: body.groupType });
+      })
+      .catch(function () { btn.disabled = false; err.textContent = "Sem conexão. Tente de novo ou chame no WhatsApp."; });
+  });
+})();
+</script>
