@@ -666,7 +666,7 @@ Vendedores com identidade conferida Documento, selfie, vídeo curto e termo assi
 
 Intermediação quando quiser No Módulo Agentes a intermediação é opcional: com ela, você paga ao balcão por PIX e o vendedor recebe depois da emissão, quando você confirma ou em até 3 dias, se não houver reclamação. Taxa de R$ 0,75 por milheiro, só quando usada.
 
-Ver planos e preços
+Abrir o GO Balcão Ver planos e preços
 
 Vai cotar uma emissão agora? Veja o custo, o preço com a sua margem e o lucro na calculadora de preço de passagem com milhas, grátis e sem cadastro.
 
