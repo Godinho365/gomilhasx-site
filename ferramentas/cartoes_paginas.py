@@ -34,11 +34,10 @@ def pagina_cartao(c: dict, todos: list[dict], site: str, trilha) -> tuple[dict, 
     nome = nome_curto(c)
     caminho = f"/cartoes/{c['id']}/"
 
-    titulo = f"{nome}: pontos, anuidade e salas VIP | GONORTE" if c["salas_vip"] else f"{nome}: pontos e anuidade | GONORTE"
-    if len(titulo) > 65:
-        titulo = f"{nome}: pontos e anuidade | GONORTE"
-    if len(titulo) > 65:
-        titulo = f"{nome} | GONORTE"
+    # O Google corta o título por volta de 60 caracteres: fica a primeira opção que cabe (o assunto antes da marca)
+    opcoes = ([f"{nome}: pontos, anuidade e salas VIP | GONORTE"] if c["salas_vip"] else []) + [
+        f"{nome}: pontos e anuidade | GONORTE", f"{nome}: pontos e anuidade", f"{nome} | GONORTE", nome]
+    titulo = next((t for t in opcoes if len(t) <= 60), nome)
     anu = ("sem anuidade" if c["anuidade_ano"] == 0 else
            f"anuidade de {brl(c['anuidade_ano'])} por ano" if c["anuidade_ano"] is not None else "anuidade não informada")
     if c["pontos_nacional"] is not None:

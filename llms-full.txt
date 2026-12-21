@@ -1578,7 +1578,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Azul Itaú Visa Infinite: pontos, anuidade e salas VIP
+# Azul Itaú Visa Infinite: pontos e anuidade
 
 Endereço: https://gonorte.com.br/cartoes/azul-itau-infinite/
 
@@ -2558,7 +2558,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Bradesco Visa Infinite: pontos, anuidade e salas VIP
+# Bradesco Visa Infinite: pontos e anuidade
 
 Endereço: https://gonorte.com.br/cartoes/bradesco-visa-infinite/
 
@@ -2656,7 +2656,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Bradesco Visa Aeternum: pontos, anuidade e salas VIP
+# Bradesco Visa Aeternum: pontos e anuidade
 
 Endereço: https://gonorte.com.br/cartoes/bradesco-aeternum/
 
@@ -3048,7 +3048,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Santander / AAdvantage Mastercard Black
+# Santander / AAdvantage Mastercard Black: pontos e anuidade
 
 Endereço: https://gonorte.com.br/cartoes/santander-aadvantage-black/
 
@@ -3244,7 +3244,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Ourocard Visa Infinite: pontos, anuidade e salas VIP
+# Ourocard Visa Infinite: pontos e anuidade
 
 Endereço: https://gonorte.com.br/cartoes/bb-ourocard-visa-infinite/
 
@@ -3734,7 +3734,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Cartão CAIXA Elo Nanquim: pontos, anuidade e salas VIP
+# Cartão CAIXA Elo Nanquim: pontos e anuidade
 
 Endereço: https://gonorte.com.br/cartoes/caixa-elo-nanquim/
 
@@ -4208,7 +4208,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Cartão XP Visa Infinite: pontos, anuidade e salas VIP
+# Cartão XP Visa Infinite: pontos e anuidade
 
 Endereço: https://gonorte.com.br/cartoes/xp-visa-infinite/
 
@@ -4788,7 +4788,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Porto Bank Visa Infinite: pontos, anuidade e salas VIP
+# Porto Bank Visa Infinite: pontos e anuidade
 
 Endereço: https://gonorte.com.br/cartoes/porto-bank-visa-infinite/
 
@@ -5990,7 +5990,7 @@ Informações sobre a decisão publicadas na imprensa em 7 de dezembro de 2026. 
 
 ---
 
-# Turbo Livelo até 15x: milheiro a partir de R$ 30,18
+# Turbo Livelo até 15x: milheiro desde R$ 30,18
 
 Endereço: https://gonorte.com.br/blog/turbo-livelo-dezembro-2026/
 
