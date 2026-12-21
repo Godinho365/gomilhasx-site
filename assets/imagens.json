@@ -849,6 +849,32 @@
    ]
   ]
  },
+ "/assets/fotos/tablet-financas-cafe.webp": {
+  "w": 1440,
+  "h": 960,
+  "versoes": [
+   [
+    "/assets/r/fotos-tablet-financas-cafe-360.webp",
+    360
+   ],
+   [
+    "/assets/r/fotos-tablet-financas-cafe-480.webp",
+    480
+   ],
+   [
+    "/assets/r/fotos-tablet-financas-cafe-640.webp",
+    640
+   ],
+   [
+    "/assets/r/fotos-tablet-financas-cafe-720.webp",
+    720
+   ],
+   [
+    "/assets/r/fotos-tablet-financas-cafe-960.webp",
+    960
+   ]
+  ]
+ },
  "/assets/fotos/viagem-cataratas-1.webp": {
   "w": 1080,
   "h": 530,
