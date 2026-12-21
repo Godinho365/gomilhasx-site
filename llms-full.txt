@@ -5946,6 +5946,106 @@ Das notícias de promoções publicadas pelos blogs Passageiro de Primeira e Pon
 
 ---
 
+# Como abrir uma agência de viagens que emite com milhas
+
+Endereço: https://gonorte.com.br/blog/como-abrir-agencia-de-viagem/
+
+Como abrir uma agência de viagens em casa: CNPJ, MEI, Cadastur, como emitir passagens com milhas para clientes, quanto cobrar e como organizar os pedidos.
+
+## Como abrir uma agência de viagens: CNPJ, Cadastur e emissão com milhas
+
+Abrir uma agência de viagens pede CNPJ e Cadastur. Veja o passo a passo, quando dá para começar como MEI, como vender passagens emitidas com milhas e como organizar.
+
+Muita gente que já emite passagens com milhas para amigos e família pensa em abrir uma agência de viagens e transformar isso em negócio. Dá para começar pequeno, de casa, mas há passos formais que não podem ser pulados: CNPJ, Cadastur e controle de cada venda.
+
+Este guia mostra o passo a passo para abrir a agência, como as milhas entram na operação e o que organizar desde o primeiro cliente. Ele não substitui um contador: as regras de imposto e de enquadramento mudam, e vale conferir o seu caso.
+
+### 1. Defina o que a sua agência vai vender
+
+Antes da papelada, decida o foco. Agências pequenas costumam começar por um destes caminhos:
+
+- Passagens emitidas com milhas: o cliente paga um valor fechado e você emite com milhas, suas ou de um fornecedor. A margem vem da diferença entre o preço cobrado e o custo das milhas.
+
+- Passagens e pacotes em dinheiro: você vende com tarifas das companhias e de consolidadoras e ganha comissão ou taxa de serviço.
+
+- Roteiros e grupos: viagens de grupo, eventos e datas como o Carnaval, com planejamento completo. Veja como organizar uma viagem em grupo.
+
+A maioria das agências que trabalham com milhas mistura os dois primeiros: cota em milhas e em dinheiro e oferece a opção mais barata ao cliente.
+
+### 2. Abra o CNPJ
+
+A atividade de agência de viagens usa o CNAE 7911-2/00. Para quem está começando sozinho, a ocupação "agente de viagens independente" aparece na lista de ocupações permitidas ao MEI (Resolução CGSN nº 140/2018, Anexo XI), e o Sebrae tem uma ficha de ideia de negócio para essa ocupação.
+
+- MEI: abertura simples e imposto fixo mensal, mas com teto de faturamento anual e sem sócio. Confira o teto atual no Portal do Empreendedor.
+
+- Microempresa (ME): para quem já passa do teto do MEI, tem sócio ou quer contratar mais. Normalmente fica no Simples Nacional, com a ajuda de um contador.
+
+Na venda de passagens emitidas com milhas, o valor que entra pode ser alto mesmo com margem pequena. Converse com um contador sobre como registrar essas vendas para não estourar o teto sem perceber.
+
+### 3. Faça o Cadastur
+
+O Cadastur, do Ministério do Turismo, é o cadastro dos prestadores de serviços turísticos. Segundo o gov.br, ele é obrigatório para agências de turismo, é gratuito e emite o Certificado Cadastur, que permite atuar de acordo com a Lei do Turismo (Lei nº 11.771/2008).
+
+O cadastro é feito online, com o CNPJ. O certificado tem validade e precisa ser renovado: anote a data para não ficar irregular.
+
+### 4. Monte a operação de emissão com milhas
+
+É aqui que a agência que trabalha com milhas ganha ou perde dinheiro. Três pontos pesam:
+
+- Custo das milhas: saber quanto custou cada milheiro em cada conta, para não vender abaixo do custo. Use a calculadora de custo do milheiro.
+
+- Limite de passageiros: cada programa limita para quantas pessoas diferentes cada conta pode emitir. Uma agência precisa controlar isso conta por conta. Veja como emitir passagens com milhas para clientes.
+
+- Fornecedores de milhas: quando as suas milhas não bastam, dá para comprar de fornecedores ou emitir com quem tem milhas. Faça isso com intermediação e pagamento garantido. Veja como comprar milhas para emitir passagem.
+
+Lembre-se também das regras de cada programa sobre negociação de milhas: leia o regulamento atual antes de operar em volume.
+
+### 5. Defina quanto cobrar
+
+O preço da passagem emitida com milhas parte do custo: milhas usadas vezes o custo do milheiro, mais as taxas de embarque, mais a sua margem. Ele precisa ficar abaixo do preço em dinheiro para valer a pena para o cliente. A calculadora de preço de passagem com milhas faz essa conta, e o guia quanto cobrar por uma passagem emitida com milhas explica como definir a margem.
+
+### 6. Organize os pedidos desde o primeiro cliente
+
+Agência pequena perde venda por desorganização: pedido esquecido no WhatsApp, cotação sem retorno, emissão sem registro do lucro. Desde o começo, tenha:
+
+- Uma lista única de pedidos, com etapa (cotando, aguardando cliente, emitido, pago).
+
+- O registro de cada emissão: conta usada, milhas, custo, preço e lucro.
+
+- O controle de passageiros por conta e por programa.
+
+Dá para começar com a planilha de milhas grátis. O guia como organizar os pedidos de passagem da agência mostra um fluxo completo.
+
+### Como a GONORTE ajuda
+
+O GO Manager tem um plano para agências, com o custo do milheiro de cada conta, o controle de passageiros por programa, os pedidos e o lucro de cada emissão; veja os planos e preços. O GO Balcão ajuda a comprar milhas de fornecedores no Telegram, com pagamento liberado depois da emissão. Mais detalhes na página para agências.
+
+### Perguntas frequentes
+
+Posso abrir uma agência de viagens como MEI?
+
+A ocupação "agente de viagens independente" (CNAE 7911-2/00) está na lista de ocupações permitidas ao MEI. O MEI tem teto de faturamento anual e não pode ter sócio; confira as regras atuais no Portal do Empreendedor e com um contador.
+
+O Cadastur é obrigatório?
+
+Sim. Segundo o gov.br, o Cadastur é obrigatório para agências de turismo, é gratuito e emite o certificado que permite atuar de acordo com a Lei do Turismo.
+
+Dá para abrir uma agência de viagens em casa?
+
+Dá. Muitas agências pequenas atendem online, por WhatsApp e redes sociais, sem loja física. O CNPJ e o Cadastur continuam necessários.
+
+Preciso ter milhas para abrir a agência?
+
+Não. Dá para vender passagens em dinheiro e comprar milhas de fornecedores quando a emissão com milhas sair mais barata. Ter milhas próprias com custo baixo ajuda a margem.
+
+Quanto ganha uma agência de viagens pequena?
+
+Não há um valor padrão: depende do volume de vendas, da margem em cada passagem e do custo das milhas. Desconfie de promessas de ganho fixo.
+
+Este guia é informativo e não substitui a orientação de um contador. Regras de MEI, Simples Nacional, Cadastur e dos programas de milhas mudam: confira sempre as fontes oficiais.
+
+---
+
 # Como vender milhas Azul: regras e passo a passo
 
 Endereço: https://gonorte.com.br/blog/como-vender-milhas-azul/
