@@ -749,6 +749,32 @@
    ]
   ]
  },
+ "/assets/fotos/passageira-janela-asa.webp": {
+  "w": 1440,
+  "h": 960,
+  "versoes": [
+   [
+    "/assets/r/fotos-passageira-janela-asa-360.webp",
+    360
+   ],
+   [
+    "/assets/r/fotos-passageira-janela-asa-480.webp",
+    480
+   ],
+   [
+    "/assets/r/fotos-passageira-janela-asa-640.webp",
+    640
+   ],
+   [
+    "/assets/r/fotos-passageira-janela-asa-720.webp",
+    720
+   ],
+   [
+    "/assets/r/fotos-passageira-janela-asa-960.webp",
+    960
+   ]
+  ]
+ },
  "/assets/fotos/pouso-cidade.webp": {
   "w": 900,
   "h": 762,

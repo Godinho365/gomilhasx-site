@@ -5860,6 +5860,112 @@ Regras de beneficiários, taxas e prazos do Azul Fidelidade mudam com frequênci
 
 ---
 
+# Como vender milhas Smiles com segurança
+
+Endereço: https://gonorte.com.br/blog/como-vender-milhas-smiles/
+
+Como vender milhas Smiles: o limite de 25 pessoas por ano, o que diz o regulamento, como saber se dá lucro e o passo a passo para vender com segurança.
+
+## Como vender milhas Smiles: o limite de CPFs, o lucro e o passo a passo
+
+Na Smiles, vender milhas é emitir passagens para outras pessoas, com limite de pessoas diferentes por ano. Veja a regra, o risco, a conta do lucro e o passo a passo.
+
+A Smiles é o programa de fidelidade ligado à GOL. Vender milhas Smiles, na prática, é emitir uma passagem com as suas milhas no nome de outra pessoa e receber por isso: as milhas não mudam de conta.
+
+Duas regras pesam para quem vende: o limite de pessoas diferentes para quem você pode emitir por ano e o que o regulamento diz sobre negociar milhas. Entenda as duas antes de fechar a primeira venda.
+
+### Como funciona a venda de milhas Smiles
+
+- O comprador diz o trecho, as datas e os passageiros, ou a quantidade de milhas que quer comprar.
+
+- Vocês combinam o preço por milheiro (cada mil milhas) e o prazo da emissão.
+
+- Você emite a passagem na sua conta Smiles, no nome do passageiro indicado.
+
+- O comprador confere o localizador no site da companhia e o pagamento é liberado.
+
+Combine também quem paga a taxa de embarque, cobrada à parte em dinheiro, e a bagagem.
+
+### O limite: até 25 pessoas diferentes por ano
+
+A Smiles limita as emissões a até 25 pessoas diferentes por ano civil, além do titular da conta, segundo o regulamento citado pelo Passageiro de Primeira. A contagem recomeça em 1º de janeiro.
+
+- Cada passageiro novo usa uma vaga. Emitir de novo para a mesma pessoa no mesmo ano não gasta outra.
+
+- Não há contador oficial no site da Smiles. Quem vende precisa controlar quantas pessoas já recebeu emissões no ano.
+
+- Janeiro libera as vagas. Com a contagem zerada, o começo do ano é quando a conta tem mais espaço para vender.
+
+No GO Manager, cada conta mostra os CPFs já usados e quantos ainda estão livres no programa, além do custo e do lucro de cada venda. Veja também o guia de controle de milhas por titular e programa.
+
+### O que o regulamento diz sobre negociar milhas
+
+O regulamento da Smiles prevê a suspensão ou exclusão da conta em caso de comercialização de milhas. Ou seja, vender milhas Smiles tem risco para o titular, e esse risco não desaparece ao usar um intermediário.
+
+Por isso, quem decide vender deve ler o regulamento atual no site da Smiles, respeitar o limite de pessoas por ano e saber que a responsabilidade pelo uso da conta é sempre do titular. O guia vender milhas explica os riscos de cada forma de venda.
+
+### Quanto vale o milheiro Smiles e como saber se dá lucro
+
+Não há tabela oficial. O preço é combinado entre comprador e vendedor e varia com a quantidade, o prazo e a procura. A venda vale a pena quando o preço recebido fica acima do custo das suas milhas, contando o que for seu na combinação.
+
+- Calcule o seu custo por milheiro: compras de milhas, transferências bonificadas e clube, divididos pelas milhas recebidas. Use a calculadora de custo do milheiro.
+
+- Compare com o preço oferecido.
+
+- Desconte taxas que forem suas.
+
+- Considere a vaga de passageiro que a venda usa: no fim do ano, ela vale mais.
+
+No GO Balcão, a referência do milheiro de cada programa aparece quando há negociações suficientes nos últimos 30 dias.
+
+### Passo a passo para vender milhas Smiles no GO Balcão
+
+- Assine o Módulo Milheiro e passe pela verificação de identidade (todos os membros passam).
+
+- Ative os alertas da Smiles no bot do Telegram para ver as ofertas de compra assim que forem publicadas.
+
+- Aceite a oferta ou faça uma contraproposta com o seu preço por milheiro.
+
+- Emita a passagem no nome do passageiro e informe o localizador.
+
+- Com intermediação, o comprador paga à GONORTE e você recebe por PIX depois da emissão: quando o comprador confirma ou em até 3 dias, se não houver reclamação.
+
+Vende milhas de outros programas? Veja também como vender milhas Azul.
+
+### Cuidados para não cair em golpe
+
+- Nunca passe a sua senha ou o código de acesso da conta Smiles.
+
+- Não emita antes de o pagamento estar garantido, de preferência com intermediação.
+
+- Desconfie de pressa e de comprovantes de PIX "agendados" ou "pendentes".
+
+- Guarde as conversas e o localizador até o fim da viagem.
+
+Mais exemplos no guia golpes com milhas.
+
+### Perguntas frequentes
+
+Para quantas pessoas posso emitir com milhas Smiles?
+
+Até 25 pessoas diferentes por ano civil, além do titular, segundo o regulamento citado por blogs especializados. A contagem recomeça em 1º de janeiro. Confira a regra atual no site da Smiles.
+
+É permitido vender milhas Smiles?
+
+O regulamento da Smiles prevê suspensão ou exclusão da conta em caso de comercialização de milhas. Quem vende assume esse risco; leia o regulamento atual antes de negociar.
+
+Como saber quantos CPFs já usei no ano?
+
+A Smiles não mostra um contador oficial. Dá para conferir pelo histórico de emissões ou acompanhar no GO Manager, que mostra os CPFs usados e livres em cada conta.
+
+Preciso informar a minha senha ao comprador?
+
+Não. Quem emite é você, na sua conta. Pedido de senha é sinal de golpe.
+
+Limites, regras e taxas da Smiles mudam: confira sempre o regulamento atual no site da Smiles antes de vender.
+
+---
+
 # Passagem para o Carnaval 2027: quando comprar
 
 Endereço: https://gonorte.com.br/blog/passagem-aerea-carnaval-2027/
