@@ -1068,33 +1068,49 @@ Ler o guia completo do custo do milheiro
 
 ---
 
-# Calculadora de milhas: converta milhas em reais
+# Calculadora de milhas: quanto valem suas milhas em reais
 
 Endereço: https://gonorte.com.br/calculadora-valor-da-milha/
 
-Converta milhas em reais e veja quanto valem 10 mil, 50 mil ou 100 mil milhas. Calcule também quanto cada milheiro rende na sua passagem.
+Veja na hora quanto valem 1 milha, 10 mil, 26 mil, 50 mil ou 100 mil milhas em reais pelo preço do milheiro. Grátis, sem cadastro e sem enviar dados.
 
 Ferramenta grátis
 
-## Calculadora de milhas em reais
+## Calculadora de milhas: quanto valem em reais
 
 Converta milhas em reais pelo preço do milheiro e veja quanto cada milheiro rende numa passagem, comparado com o custo das suas milhas. Nada é enviado: a conta acontece no seu navegador.
 
 Suas milhas valem – Conta: milhas ÷ 1.000 × preço do milheiro.
 
-### Quanto valem 10 mil, 50 mil e 100 mil milhas em reais
+### Quanto valem 3 mil, 10 mil, 50 mil e 100 mil milhas em reais
 
 Valor em reais conforme o preço do milheiro. São exemplos de conta, não cotação: o preço muda por programa e por dia.
 
 Milhas | R$ 15 | R$ 20 | R$ 25 |
 
+1.000 | R$ 15 | R$ 20 | R$ 25 |
+
+3.000 | R$ 45 | R$ 60 | R$ 75 |
+
+5.000 | R$ 75 | R$ 100 | R$ 125 |
+
 10.000 | R$ 150 | R$ 200 | R$ 250 |
+
+12.000 | R$ 180 | R$ 240 | R$ 300 |
+
+20.000 | R$ 300 | R$ 400 | R$ 500 |
+
+26.000 | R$ 390 | R$ 520 | R$ 650 |
 
 30.000 | R$ 450 | R$ 600 | R$ 750 |
 
 50.000 | R$ 750 | R$ 1.000 | R$ 1.250 |
 
 100.000 | R$ 1.500 | R$ 2.000 | R$ 2.500 |
+
+120.000 | R$ 1.800 | R$ 2.400 | R$ 3.000 |
+
+200.000 | R$ 3.000 | R$ 4.000 | R$ 5.000 |
 
 Esse é o valor das milhas numa venda. Usadas numa passagem, elas podem render mais ou menos: depende do preço da passagem em dinheiro. A calculadora abaixo faz essa conta. Para saber quanto as suas milhas custaram, use a calculadora do custo do milheiro, e para entender os três valores de uma milha, leia o guia quanto vale uma milha em reais.
 
@@ -1109,6 +1125,18 @@ Ver quanto meus pontos valem (7 dias grátis)
 Quanto valem 50 mil milhas em reais?
 
 Depende do preço do milheiro do programa. A conta é milhas ÷ 1.000 × preço do milheiro: com o milheiro a R$ 20,00, 50.000 milhas valem R$ 1.000,00; a R$ 25,00, valem R$ 1.250,00. Use o conversor no topo da página com o preço que você conseguiu.
+
+Quanto valem 10 mil milhas em reais?
+
+Com o milheiro a R$ 20,00, 10.000 milhas valem R$ 200,00 (10 × R$ 20,00). A R$ 15,00 valem R$ 150,00 e a R$ 25,00, R$ 250,00. Para outra quantidade, como 26 mil ou 12 mil milhas, digite o número no conversor do topo.
+
+Quanto valem 100 mil milhas em reais?
+
+Com o milheiro a R$ 20,00, 100.000 milhas valem R$ 2.000,00 (100 × R$ 20,00). A R$ 15,00 valem R$ 1.500,00 e a R$ 25,00, R$ 2.500,00.
+
+Quanto valem 1.000 milhas em reais?
+
+1.000 milhas são um milheiro, então valem exatamente o preço do milheiro: R$ 20,00 se o milheiro estiver a R$ 20,00.
 
 Quanto vale 1 milha em reais?
 
@@ -1394,6 +1422,10 @@ Observação | Bônus de 40 mil milhas com R$ 60 mil em compras nas 3 primeiras 
 
 Fontes oficiais: fonte 1 · fonte 2
 
+### Como o LATAM Pass Itaú Mastercard Black se compara
+
+Em pontos por dólar no Brasil, o LATAM Pass Itaú Mastercard Black fica em 14º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outros 4. A anuidade de R$ 1.356 é menor que a de 11 dos 37 cartões com anuidade informada. Outros 2 cartões do comparador também levam pontos para o LATAM Pass: LATAM Pass Itaú Visa Infinite, LATAM Pass Itaú Mastercard Platinum. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 27.273 pontos por ano, sem contar bônus e promoções.
+
 ### Quantos pontos ele rende com o seu gasto
 
 Gasto no cartão por mês (R$)
@@ -1493,6 +1525,10 @@ Como pontua | Milhas não expiram enquanto o cartão é usado. Assinantes do Clu
 Observação | Bônus de 40 mil milhas com R$ 60 mil em compras nas 3 primeiras faturas; 6 trechos de upgrade na América do Sul e 2 fora. |
 
 Fontes oficiais: fonte 1 · fonte 2
+
+### Como o LATAM Pass Itaú Visa Infinite se compara
+
+Em pontos por dólar no Brasil, o LATAM Pass Itaú Visa Infinite fica em 14º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outros 4. A anuidade de R$ 1.356 é menor que a de 11 dos 37 cartões com anuidade informada. Outros 2 cartões do comparador também levam pontos para o LATAM Pass: LATAM Pass Itaú Mastercard Black, LATAM Pass Itaú Mastercard Platinum. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 27.273 pontos por ano, sem contar bônus e promoções.
 
 ### Quantos pontos ele rende com o seu gasto
 
@@ -1594,6 +1630,10 @@ Observação | Também existe na bandeira Visa; bônus de 16 mil milhas com R$ 1
 
 Fontes oficiais: fonte 1 · fonte 2
 
+### Como o LATAM Pass Itaú Mastercard Platinum se compara
+
+Em pontos por dólar no Brasil, o LATAM Pass Itaú Mastercard Platinum fica em 27º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outros 4. A anuidade de R$ 798 é menor que a de 27 dos 37 cartões com anuidade informada. Outros 2 cartões do comparador também levam pontos para o LATAM Pass: LATAM Pass Itaú Mastercard Black, LATAM Pass Itaú Visa Infinite. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 21.818 pontos por ano, sem contar bônus e promoções.
+
 ### Quantos pontos ele rende com o seu gasto
 
 Gasto no cartão por mês (R$)
@@ -1691,6 +1731,10 @@ Como pontua | Pontos creditados direto no programa da Azul, sem mínimo. |
 Observação | Dá categoria Diamante na Azul, 3 bagagens grátis (Brasil, EUA e Europa) e acompanhante grátis em 4 trechos ao acumular 50 mil pontos no cartão. |
 
 Fontes oficiais: fonte 1
+
+### Como o Azul Itaú Visa Infinite se compara
+
+Em pontos por dólar no Brasil, o Azul Itaú Visa Infinite fica em 4º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outros 7. A anuidade de R$ 1.356 é menor que a de 11 dos 37 cartões com anuidade informada. Outros 2 cartões do comparador também levam pontos para o Azul Fidelidade: Azul Itaú Mastercard Skyline, Azul Itaú Visa Platinum. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 32.727 pontos por ano, sem contar bônus e promoções.
 
 ### Quantos pontos ele rende com o seu gasto
 
@@ -1790,6 +1834,10 @@ Observação | É o Mastercard Black da linha Azul Itaú (o nome 'Azul Itaú Mas
 
 Fontes oficiais: fonte 1 · fonte 2
 
+### Como o Azul Itaú Mastercard Skyline se compara
+
+Em pontos por dólar no Brasil, o Azul Itaú Mastercard Skyline fica em 4º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outros 7. A anuidade de R$ 1.356 é menor que a de 11 dos 37 cartões com anuidade informada. Outros 2 cartões do comparador também levam pontos para o Azul Fidelidade: Azul Itaú Visa Infinite, Azul Itaú Visa Platinum. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 32.727 pontos por ano, sem contar bônus e promoções.
+
 ### Quantos pontos ele rende com o seu gasto
 
 Gasto no cartão por mês (R$)
@@ -1887,6 +1935,10 @@ Como pontua | 2,2 pontos por dólar em compras em geral e 2,6 por dólar em comp
 Observação | Também existe na bandeira Mastercard; 2 bagagens grátis em voos domésticos e para EUA/Europa. |
 
 Fontes oficiais: fonte 1
+
+### Como o Azul Itaú Visa Platinum se compara
+
+Em pontos por dólar no Brasil, o Azul Itaú Visa Platinum fica em 22º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outros 4. A anuidade de R$ 798 é menor que a de 27 dos 37 cartões com anuidade informada. Outros 2 cartões do comparador também levam pontos para o Azul Fidelidade: Azul Itaú Visa Infinite, Azul Itaú Mastercard Skyline. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 24.000 pontos por ano, sem contar bônus e promoções.
 
 ### Quantos pontos ele rende com o seu gasto
 
@@ -1986,6 +2038,10 @@ Observação | Substitui o Personnalité Mastercard Black no catálogo atual; ex
 
 Fontes oficiais: fonte 1 · fonte 2
 
+### Como o Itaú Personnalité The Essential Mastercard se compara
+
+Em pontos por dólar no Brasil, o Itaú Personnalité The Essential Mastercard fica em 12º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outro. A anuidade de R$ 960 é menor que a de 22 dos 37 cartões com anuidade informada. Outro cartão do comparador também leva pontos para o Pontos Itaú Personnalité: Itaú Personnalité The One Mastercard. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 28.364 pontos por ano, sem contar bônus e promoções.
+
 ### Quantos pontos ele rende com o seu gasto
 
 Gasto no cartão por mês (R$)
@@ -2083,6 +2139,10 @@ Como pontua | Pontos não expiram. |
 Observação | Trocado: o Personnalité Visa Infinite não aparece mais no catálogo do Personnalité, que hoje tem só The Essential, The One e The World Legend (todos Mastercard); cartão de metal pedido pelo gerente. |
 
 Fontes oficiais: fonte 1 · fonte 2
+
+### Como o Itaú Personnalité The One Mastercard se compara
+
+Em pontos por dólar no Brasil, o Itaú Personnalité The One Mastercard fica em 4º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outros 7. A anuidade de R$ 4.000 é menor que a de 2 dos 37 cartões com anuidade informada. Outro cartão do comparador também leva pontos para o Pontos Itaú Personnalité: Itaú Personnalité The Essential Mastercard. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 32.727 pontos por ano, sem contar bônus e promoções.
 
 ### Quantos pontos ele rende com o seu gasto
 
@@ -2182,6 +2242,10 @@ Observação | Exige conta Itaú Uniclass; o valor da anuidade está só no PDF 
 
 Fontes oficiais: fonte 1 · fonte 2
 
+### Como o Itaú Uniclass Mastercard Black se compara
+
+Em pontos por dólar no Brasil, o Itaú Uniclass Mastercard Black fica em 14º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outros 4. Outro cartão do comparador também leva pontos para o Pontos Itaú Uniclass: Itaú Uniclass Visa Signature Pontos. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 27.273 pontos por ano, sem contar bônus e promoções.
+
 ### Quantos pontos ele rende com o seu gasto
 
 Gasto no cartão por mês (R$)
@@ -2279,6 +2343,10 @@ Como pontua | 1,5 ponto por dólar gasto (o site não separa nacional e internac
 Observação | Trocado: o Itaú Click Platinum não aparece mais no catálogo do Itaú; este é o cartão Itaú com pontos que pode sair sem anuidade, e exige conta Uniclass. |
 
 Fontes oficiais: fonte 1 · fonte 2
+
+### Como o Itaú Uniclass Visa Signature Pontos se compara
+
+Em pontos por dólar no Brasil, o Itaú Uniclass Visa Signature Pontos fica em 33º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outro. Outro cartão do comparador também leva pontos para o Pontos Itaú Uniclass: Itaú Uniclass Mastercard Black. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 16.364 pontos por ano, sem contar bônus e promoções.
 
 ### Quantos pontos ele rende com o seu gasto
 
@@ -2378,6 +2446,10 @@ Observação | Anuidade de 12x R$ 166,00 na página de contratação, igual à T
 
 Fontes oficiais: fonte 1 · fonte 2 · fonte 3 · fonte 4 · fonte 5 · fonte 6
 
+### Como o The Platinum Card American Express se compara
+
+Em pontos por dólar no Brasil, o The Platinum Card American Express fica em 22º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outros 4. A anuidade de R$ 1.992 é menor que a de 7 dos 37 cartões com anuidade informada. Outros 7 cartões do comparador também levam pontos para o Livelo: American Express Green Card, American Express Gold Card, Bradesco Visa Infinite e outros. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 24.000 pontos por ano, sem contar bônus e promoções.
+
 ### Quantos pontos ele rende com o seu gasto
 
 Gasto no cartão por mês (R$)
@@ -2475,6 +2547,10 @@ Como pontua | Membership Rewards Bradesco (pontos creditados na Livelo). Pontos 
 Observação | Anuidade de 12x R$ 54,00; inclui seguro viagem gratuito. |
 
 Fontes oficiais: fonte 1 · fonte 2 · fonte 3 · fonte 4
+
+### Como o American Express Green Card se compara
+
+Em pontos por dólar no Brasil, o American Express Green Card fica em 36º lugar entre os 36 cartões do comparador que informam a pontuação. A anuidade de R$ 648 é menor que a de 30 dos 37 cartões com anuidade informada. Outros 7 cartões do comparador também levam pontos para o Livelo: The Platinum Card American Express, American Express Gold Card, Bradesco Visa Infinite e outros. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 10.909 pontos por ano, sem contar bônus e promoções.
 
 ### Quantos pontos ele rende com o seu gasto
 
@@ -2574,6 +2650,10 @@ Observação | Anuidade de 12x R$ 68,00; inclui Concierge Bradesco Cartões e se
 
 Fontes oficiais: fonte 1 · fonte 2 · fonte 3
 
+### Como o American Express Gold Card se compara
+
+Em pontos por dólar no Brasil, o American Express Gold Card fica em 35º lugar entre os 36 cartões do comparador que informam a pontuação. A anuidade de R$ 816 é menor que a de 26 dos 37 cartões com anuidade informada. Outros 7 cartões do comparador também levam pontos para o Livelo: The Platinum Card American Express, American Express Green Card, Bradesco Visa Infinite e outros. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 13.091 pontos por ano, sem contar bônus e promoções.
+
 ### Quantos pontos ele rende com o seu gasto
 
 Gasto no cartão por mês (R$)
@@ -2671,6 +2751,10 @@ Como pontua | Pontos Livelo válidos por 24 meses (regulamento do Programa de Fi
 Observação | Anuidade de 12x R$ 105,00. |
 
 Fontes oficiais: fonte 1 · fonte 2 · fonte 3 · fonte 4
+
+### Como o Bradesco Visa Infinite se compara
+
+Em pontos por dólar no Brasil, o Bradesco Visa Infinite fica em 27º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outros 4. A anuidade de R$ 1.260 é menor que a de 15 dos 37 cartões com anuidade informada. Outros 7 cartões do comparador também levam pontos para o Livelo: The Platinum Card American Express, American Express Green Card, American Express Gold Card e outros. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 21.818 pontos por ano, sem contar bônus e promoções.
 
 ### Quantos pontos ele rende com o seu gasto
 
@@ -2770,6 +2854,10 @@ Observação | Permite até 5 cartões adicionais; a página não diz se são gr
 
 Fontes oficiais: fonte 1 · fonte 2 · fonte 3 · fonte 4
 
+### Como o Bradesco Visa Aeternum se compara
+
+Em pontos por dólar no Brasil, o Bradesco Visa Aeternum fica em 2º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outro. A anuidade de R$ 2.112 é menor que a de 6 dos 37 cartões com anuidade informada. Outros 7 cartões do comparador também levam pontos para o Livelo: The Platinum Card American Express, American Express Green Card, American Express Gold Card e outros. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 43.636 pontos por ano, sem contar bônus e promoções.
+
 ### Quantos pontos ele rende com o seu gasto
 
 Gasto no cartão por mês (R$)
@@ -2867,6 +2955,10 @@ Como pontua | 3 milhas por US$ (5,5 para clientes Clube Smiles); 15.000 milhas n
 Observação | A Smiles divulga campanhas temporárias de isenção, que não entraram aqui. |
 
 Fontes oficiais: fonte 1 · fonte 2
+
+### Como o Bradesco GOL Smiles Visa Infinite se compara
+
+Em pontos por dólar no Brasil, o Bradesco GOL Smiles Visa Infinite fica em 4º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outros 7. A anuidade de R$ 1.500 é menor que a de 9 dos 37 cartões com anuidade informada. Outros 2 cartões do comparador também levam pontos para o Smiles: Cartão GOL Smiles Visa Infinite, Cartão GOL Smiles Platinum. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 32.727 pontos por ano, sem contar bônus e promoções.
 
 ### Quantos pontos ele rende com o seu gasto
 
@@ -2966,6 +3058,10 @@ Observação | Também existe na versão Mastercard Black; anuidade de R$ 2.200,
 
 Fontes oficiais: fonte 1 · fonte 2 · fonte 3
 
+### Como o Santander Unlimited Visa Infinite se compara
+
+Em pontos por dólar no Brasil, o Santander Unlimited Visa Infinite fica em 12º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outro. A anuidade de R$ 2.200 é menor que a de 5 dos 37 cartões com anuidade informada. Outros 2 cartões do comparador também levam pontos para o Esfera: Santander Unique Mastercard Black, Santander Elite Pontos Visa Platinum. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 28.364 pontos por ano, sem contar bônus e promoções.
+
 ### Quantos pontos ele rende com o seu gasto
 
 Gasto no cartão por mês (R$)
@@ -3063,6 +3159,10 @@ Como pontua | 2,0 pontos Esfera por US$ é a conversão padrão do regulamento o
 Observação | Também existe na bandeira Visa; anuidade de 12x R$ 96,25, vigente desde 06/02/2026. |
 
 Fontes oficiais: fonte 1 · fonte 2 · fonte 3
+
+### Como o Santander Unique Mastercard Black se compara
+
+Em pontos por dólar no Brasil, o Santander Unique Mastercard Black fica em 27º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outros 4. A anuidade de R$ 1.155 é menor que a de 18 dos 37 cartões com anuidade informada. Outros 2 cartões do comparador também levam pontos para o Esfera: Santander Unlimited Visa Infinite, Santander Elite Pontos Visa Platinum. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 21.818 pontos por ano, sem contar bônus e promoções.
 
 ### Quantos pontos ele rende com o seu gasto
 
@@ -3162,6 +3262,10 @@ Observação | Regulamento de acúmulo de milhas datado de 22/05/2026; anuidade 
 
 Fontes oficiais: fonte 1 · fonte 2 · fonte 3
 
+### Como o Santander / AAdvantage Mastercard Black se compara
+
+Em pontos por dólar no Brasil, o Santander / AAdvantage Mastercard Black fica em 27º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outros 4. A anuidade de R$ 1.632 é menor que a de 8 dos 37 cartões com anuidade informada. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 21.818 pontos por ano, sem contar bônus e promoções.
+
 ### Quantos pontos ele rende com o seu gasto
 
 Gasto no cartão por mês (R$)
@@ -3259,6 +3363,10 @@ Como pontua | 1,5 ponto Esfera por US$ é a conversão padrão do regulamento of
 Observação | Substitui o Santander SX: o SX gera só crédito na fatura (sem pontos) e não aparece na tabela de cartões de ago/2026; o Elite também existe na bandeira Mastercard. |
 
 Fontes oficiais: fonte 1 · fonte 2
+
+### Como o Santander Elite Pontos Visa Platinum se compara
+
+Em pontos por dólar no Brasil, o Santander Elite Pontos Visa Platinum fica em 33º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outro. A anuidade de R$ 660 é menor que a de 29 dos 37 cartões com anuidade informada. Outros 2 cartões do comparador também levam pontos para o Esfera: Santander Unlimited Visa Infinite, Santander Unique Mastercard Black. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 16.364 pontos por ano, sem contar bônus e promoções.
 
 ### Quantos pontos ele rende com o seu gasto
 
@@ -3358,6 +3466,10 @@ Observação | Até 6 adicionais pagam 50% da anuidade do titular. |
 
 Fontes oficiais: fonte 1 · fonte 2 · fonte 3
 
+### Como o Ourocard Visa Infinite se compara
+
+Em pontos por dólar no Brasil, o Ourocard Visa Infinite fica em 27º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outros 4. A anuidade de R$ 996 é menor que a de 21 dos 37 cartões com anuidade informada. Outros 7 cartões do comparador também levam pontos para o Livelo: The Platinum Card American Express, American Express Green Card, American Express Gold Card e outros. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 21.818 pontos por ano, sem contar bônus e promoções.
+
 ### Quantos pontos ele rende com o seu gasto
 
 Gasto no cartão por mês (R$)
@@ -3455,6 +3567,10 @@ Como pontua | Livelo (via Programa de Benefícios BB). Pontos não expiram; bôn
 Observação | Cartão do segmento BB Private; anuidade de 12x R$ 333,33 vigente desde 13/07/2026. |
 
 Fontes oficiais: fonte 1 · fonte 2
+
+### Como o Ourocard Altus Visa Infinite se compara
+
+Em pontos por dólar no Brasil, o Ourocard Altus Visa Infinite fica em 2º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outro. A anuidade de R$ 4.000 é menor que a de 2 dos 37 cartões com anuidade informada. Outros 7 cartões do comparador também levam pontos para o Livelo: The Platinum Card American Express, American Express Green Card, American Express Gold Card e outros. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 43.636 pontos por ano, sem contar bônus e promoções.
 
 ### Quantos pontos ele rende com o seu gasto
 
@@ -3554,6 +3670,10 @@ Observação | Adicional paga 50% da anuidade do titular; a página do BB não s
 
 Fontes oficiais: fonte 1 · fonte 2 · fonte 3
 
+### Como o Cartão GOL Smiles Visa Infinite se compara
+
+Em pontos por dólar no Brasil, o Cartão GOL Smiles Visa Infinite fica em 4º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outros 7. A anuidade de R$ 1.188 é menor que a de 16 dos 37 cartões com anuidade informada. Outros 2 cartões do comparador também levam pontos para o Smiles: Bradesco GOL Smiles Visa Infinite, Cartão GOL Smiles Platinum. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 32.727 pontos por ano, sem contar bônus e promoções.
+
 ### Quantos pontos ele rende com o seu gasto
 
 Gasto no cartão por mês (R$)
@@ -3651,6 +3771,10 @@ Como pontua | 2,3 milhas/US$ para cliente Smiles; 3,5 milhas/US$ para assinante 
 Observação | Também existe na bandeira Visa; adicional paga 50% da anuidade do titular. |
 
 Fontes oficiais: fonte 1 · fonte 2
+
+### Como o Cartão GOL Smiles Platinum se compara
+
+Em pontos por dólar no Brasil, o Cartão GOL Smiles Platinum fica em 19º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outros 2. A anuidade de R$ 576 é menor que a de 31 dos 37 cartões com anuidade informada. Outros 2 cartões do comparador também levam pontos para o Smiles: Bradesco GOL Smiles Visa Infinite, Cartão GOL Smiles Visa Infinite. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 25.091 pontos por ano, sem contar bônus e promoções.
 
 ### Quantos pontos ele rende com o seu gasto
 
@@ -3750,6 +3874,10 @@ Observação | Limite mínimo de contratação de R$ 15.000 (não é renda); a p
 
 Fontes oficiais: fonte 1 · fonte 2 · fonte 3
 
+### Como o Cartão CAIXA Visa Infinite se compara
+
+Em pontos por dólar no Brasil, o Cartão CAIXA Visa Infinite fica em 19º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outros 2. A anuidade de R$ 828 é menor que a de 24 dos 37 cartões com anuidade informada. Outro cartão do comparador também leva pontos para o Pontos Caixa: Cartão CAIXA Elo Nanquim. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 25.091 pontos por ano, sem contar bônus e promoções.
+
 ### Quantos pontos ele rende com o seu gasto
 
 Gasto no cartão por mês (R$)
@@ -3847,6 +3975,10 @@ Como pontua | Programa de Pontos CAIXA. Pontos válidos por 36 meses. |
 Observação | Limite mínimo de contratação de R$ 15.000; a anuidade só é cobrada após o desbloqueio. |
 
 Fontes oficiais: fonte 1 · fonte 2
+
+### Como o Cartão CAIXA Elo Nanquim se compara
+
+Em pontos por dólar no Brasil, o Cartão CAIXA Elo Nanquim fica em 19º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outros 2. A anuidade de R$ 828 é menor que a de 24 dos 37 cartões com anuidade informada. Outro cartão do comparador também leva pontos para o Pontos Caixa: Cartão CAIXA Visa Infinite. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 25.091 pontos por ano, sem contar bônus e promoções.
 
 ### Quantos pontos ele rende com o seu gasto
 
@@ -3946,6 +4078,10 @@ Observação | O antigo Inter Black hoje aparece como Prime; acesso com gasto m�
 
 Fontes oficiais: fonte 1 · fonte 2 · fonte 3
 
+### Como o Inter Prime Mastercard Black se compara
+
+É um dos 5 cartões sem anuidade da lista. Outro cartão do comparador também leva pontos para o Inter Loop: Inter Win Mastercard.
+
 ### Cartões parecidos
 
 Inter Win Mastercard Inter · Inter Loop · não informado por US$ no Brasil · sem anuidade
@@ -4036,6 +4172,10 @@ Observação | Exige R$ 1 milhão ou mais investidos no Inter; a variante da ban
 
 Fontes oficiais: fonte 1 · fonte 2 · fonte 3
 
+### Como o Inter Win Mastercard se compara
+
+É um dos 5 cartões sem anuidade da lista. Outro cartão do comparador também leva pontos para o Inter Loop: Inter Prime Mastercard Black.
+
 ### Cartões parecidos
 
 Inter Prime Mastercard Black Inter · Inter Loop · não informado por US$ no Brasil · sem anuidade
@@ -4125,6 +4265,10 @@ Como pontua | Base de 2,5 pts/US$; 2,7 com R$ 250 mil investidos ou R$ 4 mil em 
 Observação | Anuidade de 12x R$ 98; páginas do C6 divergem sobre faixas e nº de adicionais (6 ou 10). |
 
 Fontes oficiais: fonte 1 · fonte 2 · fonte 3 · fonte 4
+
+### Como o C6 Carbon Mastercard Black se compara
+
+Em pontos por dólar no Brasil, o C6 Carbon Mastercard Black fica em 14º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outros 4. A anuidade de R$ 1.176 é menor que a de 17 dos 37 cartões com anuidade informada. Outro cartão do comparador também leva pontos para o Átomos: C6 Graphene Mastercard World Legend. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 27.273 pontos por ano, sem contar bônus e promoções.
 
 ### Quantos pontos ele rende com o seu gasto
 
@@ -4224,6 +4368,10 @@ Observação | Não é Mastercard Black: é World Legend; exige a partir de R$ 5
 
 Fontes oficiais: fonte 1 · fonte 2 · fonte 3
 
+### Como o C6 Graphene Mastercard World Legend se compara
+
+Em pontos por dólar no Brasil, o C6 Graphene Mastercard World Legend fica em 1º lugar entre os 36 cartões do comparador que informam a pontuação. A anuidade de R$ 3.960 é menor que a de 4 dos 37 cartões com anuidade informada. Outro cartão do comparador também leva pontos para o Átomos: C6 Carbon Mastercard Black. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 54.545 pontos por ano, sem contar bônus e promoções.
+
 ### Quantos pontos ele rende com o seu gasto
 
 Gasto no cartão por mês (R$)
@@ -4321,6 +4469,10 @@ Como pontua | Pontos XP (transferíveis para a Livelo) ou Investback. 2,5 pontos
 Observação | Exige investimentos na XP em vez de renda: a página do cartão diz R$ 30 mil e a FAQ oficial diz R$ 50 mil de patrimônio líquido. |
 
 Fontes oficiais: fonte 1 · fonte 2 · fonte 3
+
+### Como o Cartão XP Visa Infinite se compara
+
+Em pontos por dólar no Brasil, o Cartão XP Visa Infinite fica em 22º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outros 4. É um dos 5 cartões sem anuidade da lista. Outro cartão do comparador também leva pontos para o Pontos XP: Cartão XP Legacy. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 24.000 pontos por ano, sem contar bônus e promoções.
 
 ### Quantos pontos ele rende com o seu gasto
 
@@ -4420,6 +4572,10 @@ Observação | Topo de linha atual da XP, no lugar do XP One (que é o cartão d
 
 Fontes oficiais: fonte 1 · fonte 2 · fonte 3
 
+### Como o Cartão XP Legacy se compara
+
+Em pontos por dólar no Brasil, o Cartão XP Legacy fica em 4º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outros 7. A anuidade de R$ 4.200 é menor que a de 1 dos 37 cartões com anuidade informada. Outro cartão do comparador também leva pontos para o Pontos XP: Cartão XP Visa Infinite. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 32.727 pontos por ano, sem contar bônus e promoções.
+
 ### Quantos pontos ele rende com o seu gasto
 
 Gasto no cartão por mês (R$)
@@ -4517,6 +4673,10 @@ Como pontua | Pontos BTG ou Cashback BTG (escolha do cliente). Até 2,2 pontos/U
 Observação | A anuidade_ano considera cartão base + Pontos BTG (R$ 80/mês), sem módulos; com o Módulo Viagem, que dá as salas VIP, sobe para R$ 120/mês. |
 
 Fontes oficiais: fonte 1 · fonte 2
+
+### Como o Cartão de Crédito BTG Pactual Black se compara
+
+Em pontos por dólar no Brasil, o Cartão de Crédito BTG Pactual Black fica em 22º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outros 4. A anuidade de R$ 960 é menor que a de 22 dos 37 cartões com anuidade informada. Outro cartão do comparador também leva pontos para o Pontos BTG: Cartão Ultrablue BTG Pactual. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 24.000 pontos por ano, sem contar bônus e promoções.
 
 ### Quantos pontos ele rende com o seu gasto
 
@@ -4616,6 +4776,10 @@ Observação | Exige R$ 1 milhão investido no BTG; acima dele há o Ultrablue W
 
 Fontes oficiais: fonte 1 · fonte 2
 
+### Como o Cartão Ultrablue BTG Pactual se compara
+
+Em pontos por dólar no Brasil, o Cartão Ultrablue BTG Pactual fica em 4º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outros 7. A anuidade de R$ 4.800 é menor que a de 0 dos 37 cartões com anuidade informada. Outro cartão do comparador também leva pontos para o Pontos BTG: Cartão de Crédito BTG Pactual Black. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 32.727 pontos por ano, sem contar bônus e promoções.
+
 ### Quantos pontos ele rende com o seu gasto
 
 Gasto no cartão por mês (R$)
@@ -4713,6 +4877,10 @@ Como pontua | Pontos Ultravioleta (transferíveis para Livelo, LATAM Pass, Azul 
 Observação | Tem IOF zero em compras internacionais; o adicional Black é sem custo, mas o site não diz quantos. |
 
 Fontes oficiais: fonte 1 · fonte 2
+
+### Como o Nubank Ultravioleta Mastercard Black se compara
+
+Em pontos por dólar no Brasil, o Nubank Ultravioleta Mastercard Black fica em 22º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outros 4. A anuidade de R$ 1.068 é menor que a de 19 dos 37 cartões com anuidade informada. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 24.000 pontos por ano, sem contar bônus e promoções.
 
 ### Quantos pontos ele rende com o seu gasto
 
@@ -4812,6 +4980,10 @@ Observação | Cartão de entrada sem anuidade; para quem junta milhas, não ger
 
 Fontes oficiais: fonte 1 · fonte 2
 
+### Como o Nubank Mastercard Gold se compara
+
+É um dos 5 cartões sem anuidade da lista.
+
 ### Cartões parecidos
 
 Inter Prime Mastercard Black Inter · Inter Loop · não informado por US$ no Brasil · sem anuidade
@@ -4901,6 +5073,10 @@ Como pontua | 3,5 pontos/US$ quando a fatura mensal passa de R$ 20.000 (regulame
 Observação | Tem IOF zero; o regulamento também cita o Porto Bank Visa Infinite Privilege, com 5 pontos/US$. |
 
 Fontes oficiais: fonte 1 · fonte 2 · fonte 3
+
+### Como o Porto Bank Visa Infinite se compara
+
+Em pontos por dólar no Brasil, o Porto Bank Visa Infinite fica em 14º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outros 4. A anuidade de R$ 1.068 é menor que a de 19 dos 37 cartões com anuidade informada. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 27.273 pontos por ano, sem contar bônus e promoções.
 
 ### Quantos pontos ele rende com o seu gasto
 
@@ -5000,6 +5176,10 @@ Observação | A página nacional não publica anuidade nem isenção, que depen
 
 Fontes oficiais: fonte 1
 
+### Como o Cartão Sicredi Visa Infinite se compara
+
+Em pontos por dólar no Brasil, o Cartão Sicredi Visa Infinite fica em 4º lugar entre os 36 cartões do comparador que informam a pontuação, empatado com outros 7. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 32.727 pontos por ano, sem contar bônus e promoções.
+
 ### Quantos pontos ele rende com o seu gasto
 
 Gasto no cartão por mês (R$)
@@ -5098,6 +5278,10 @@ Observação | O cartão atual é Visa (não Mastercard) e a variante não apare
 
 Fontes oficiais: fonte 1 · fonte 2
 
+### Como o Cartão de Crédito Mercado Pago se compara
+
+É um dos 5 cartões sem anuidade da lista.
+
 ### Cartões parecidos
 
 Inter Prime Mastercard Black Inter · Inter Loop · não informado por US$ no Brasil · sem anuidade
@@ -5187,6 +5371,10 @@ Como pontua | Pontos Livelo com validade de 24 meses. |
 Observação | Anuidade de 12x R$ 119 informada 'nesta data' na página de pedido; não há regra de isenção publicada na página. |
 
 Fontes oficiais: fonte 1 · fonte 2
+
+### Como o Bradesco Elo Nanquim se compara
+
+Em pontos por dólar no Brasil, o Bradesco Elo Nanquim fica em 32º lugar entre os 36 cartões do comparador que informam a pontuação. A anuidade de R$ 1.428 é menor que a de 10 dos 37 cartões com anuidade informada. Outros 7 cartões do comparador também levam pontos para o Livelo: The Platinum Card American Express, American Express Green Card, American Express Gold Card e outros. Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de 19.636 pontos por ano, sem contar bônus e promoções.
 
 ### Quantos pontos ele rende com o seu gasto
 
