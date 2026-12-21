@@ -29,6 +29,38 @@ def nome_curto(c: dict) -> str:
     return c["nome"].split(" (")[0].strip()
 
 
+def comparacao(c: dict, todos: list[dict]) -> str:
+    """Parágrafo próprio de cada cartão, calculado só com os dados do comparador (posição em pontos e anuidade)."""
+    nome = nome_curto(c)
+    frases = []
+    com_pts = [o for o in todos if o["pontos_nacional"] is not None]
+    if c["pontos_nacional"] is not None:
+        acima = sum(1 for o in com_pts if o["pontos_nacional"] > c["pontos_nacional"])
+        empate = sum(1 for o in com_pts if o["pontos_nacional"] == c["pontos_nacional"]) - 1
+        frases.append(f"Em pontos por dólar no Brasil, o {nome} fica em {acima + 1}º lugar entre os {len(com_pts)} cartões do comparador que informam a pontuação"
+                      + (f", empatado com outros {empate}" if empate > 1 else ", empatado com outro" if empate == 1 else "") + ".")
+    com_anu = [o for o in todos if o["anuidade_ano"] is not None]
+    if c["anuidade_ano"] == 0:
+        gratis = sum(1 for o in com_anu if o["anuidade_ano"] == 0)
+        frases.append(f"É um dos {gratis} cartões sem anuidade da lista.")
+    elif c["anuidade_ano"] is not None:
+        mais_caros = sum(1 for o in com_anu if o["anuidade_ano"] > c["anuidade_ano"])
+        frases.append(f"A anuidade de {brl(c['anuidade_ano'])} é menor que a de {mais_caros} dos {len(com_anu)} cartões com anuidade informada.")
+    prog = c["programa"]
+    if prog and prog != "Sem pontos":
+        mesmos = [o for o in todos if o["programa"] == prog and o["id"] != c["id"]]
+        if mesmos:
+            nomes = ", ".join(nome_curto(o) for o in mesmos[:3]) + (" e outros" if len(mesmos) > 3 else "")
+            frases.append(f"Outros {len(mesmos)} cartões do comparador também levam pontos para o {prog}: {nomes}." if len(mesmos) > 1
+                          else f"Outro cartão do comparador também leva pontos para o {prog}: {nomes}.")
+    if c["pontos_nacional"]:
+        ano = round(5000 * 12 / 5.5 * c["pontos_nacional"])
+        ano_txt = f"{ano:,}".replace(",", ".")
+        frases.append(f"Exemplo de conta: com R$ 5.000 por mês em compras no Brasil e o dólar a R$ 5,50, são cerca de "
+                      f"{ano_txt} pontos por ano, sem contar bônus e promoções.")
+    return " ".join(frases)
+
+
 def pagina_cartao(c: dict, todos: list[dict], site: str, trilha) -> tuple[dict, str, list[dict]]:
     e = lambda t: html.escape(str(t), quote=True)
     nome = nome_curto(c)
@@ -143,6 +175,8 @@ def pagina_cartao(c: dict, todos: list[dict], site: str, trilha) -> tuple[dict, 
       </tbody>
     </table></div>
     <p style="margin-top:12px;font-size:13.5px;color:var(--muted)">Fontes oficiais: {fontes}</p>
+    <h2 class="h2 center" style="font-size:clamp(22px,3vw,30px);margin-top:36px">Como o {e(nome)} se compara</h2>
+    <p style="margin-top:14px">{e(comparacao(c, todos))}</p>
   </div>
 </section>{simulador}
 <section class="sec" style="padding-top:0" aria-labelledby="parecidos-titulo">
