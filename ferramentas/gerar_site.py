@@ -522,7 +522,7 @@ def cartao_post(p: dict, destaque: bool = False) -> str:
 
 # llms.txt: as páginas do sitemap, agrupadas (toda página indexável precisa estar num grupo; artigos vão para o blog)
 LLMS_GRUPOS = [
-    ("Páginas dos produtos", ["/recursos/", "/planos/", "/seguranca/", "/claude/"]),
+    ("Páginas dos produtos", ["/recursos/", "/planos/", "/go-whats/", "/seguranca/", "/claude/"]),
     ("Por público", ["/para-viajantes/", "/para-milheiros/", "/para-agencias/", "/comecar-com-milhas/"]),
     ("Ferramentas grátis (sem cadastro)", ["/calculadora-custo-do-milheiro/", "/calculadora-valor-da-milha/", "/cartoes/", "/calculadora-preco-passagem-milhas/",
                                            "/simulador-transferencia-bonificada/", "/planilha-de-milhas/"]),
