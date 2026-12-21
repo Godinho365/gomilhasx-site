@@ -34,6 +34,7 @@ Todas em domínio público (CC0), do Wikimedia Commons. Uso comercial livre, sem
 | mesa-organizada.webp | https://commons.wikimedia.org/wiki/File:Notepad_on_a_busy_workspace_(Unsplash).jpg |
 | painel-partidas.webp | https://commons.wikimedia.org/wiki/File:Arrivals_and_departures_(Unsplash).jpg |
 | carnaval-bloco.webp | https://commons.wikimedia.org/wiki/File:Carnaval_Andrel%C3%A2ndia_bloco.jpg |
+| aviao-portao-entardecer.webp | https://commons.wikimedia.org/wiki/File:Airport_in_the_evening_(Unsplash).jpg |
 
 As telas em `assets/telas/` são do GO Manager com a conta de demonstração (dados fictícios).
 
