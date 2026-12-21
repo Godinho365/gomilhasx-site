@@ -40,8 +40,8 @@ jsonld: faq-pagina
         </select></label>
         <label>Nome da instituição (opcional)<input name="org" maxlength="120" autocomplete="organization"></label>
         <label>Quantas pessoas<input name="people" type="number" min="2" max="2000" inputmode="numeric" required></label>
-        <label>Cidade de saída<input name="origin" maxlength="80" required placeholder="Ex.: Brasília"></label>
-        <label>Destino<input name="destination" maxlength="80" required placeholder="Ex.: Aparecida (SP)"></label>
+        <label class="ap">Cidade de saída<input name="origin" maxlength="80" required placeholder="Cidade ou aeroporto" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false"><ul class="ap-list" role="listbox" hidden></ul></label>
+        <label class="ap">Destino<input name="destination" maxlength="80" required placeholder="Cidade ou aeroporto" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false"><ul class="ap-list" role="listbox" hidden></ul></label>
         <label>Ida<input name="dateFrom" type="date"></label>
         <label>Volta<input name="dateTo" type="date"></label>
         <label class="full chk"><input type="checkbox" name="flexible"> As datas são flexíveis</label>
@@ -75,8 +75,53 @@ jsonld: faq-pagina
   </div>
 </section>
 {{cta}}
-<style>.cform .chk{display:flex;gap:8px;align-items:flex-start;font-weight:400}.cform .chk input{width:auto;margin-top:4px}.cform .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}.cform .ok{margin-top:12px;color:#166534;font-weight:500}</style>
+<style>.cform .chk{display:flex;gap:8px;align-items:flex-start;font-weight:400}.cform .chk input{width:auto;margin-top:4px}.cform .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}.cform .ok{margin-top:12px;color:#166534;font-weight:500}
+.cform .ap{position:relative}.ap-list{position:absolute;left:0;right:0;top:100%;z-index:20;margin:4px 0 0;padding:4px;list-style:none;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 16px 40px -12px rgba(0,0,0,.25)}
+.ap-list li{padding:8px 10px;border-radius:8px;cursor:pointer;font-weight:400;font-size:14px}.ap-list li[aria-selected=true],.ap-list li:hover{background:var(--off)}.ap-list b{margin-right:6px}.ap-list small{color:var(--muted)}</style>
 <script>
+// Campo de aeroporto (a mesma lista e a mesma busca do site de agência do GO Manager): sugestões só ao digitar, até 6,
+// setas + Enter escolhem, Esc fecha. Cidade sem aeroporto (ex.: Aparecida) continua valendo como texto livre.
+(function () {
+  var A = {{aeroportos_json}};
+  var fold = function (s) { return String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim(); };
+  function search(q) {
+    var f = fold(q.replace(/\s*—.*$/, "")); if (!f) return [];
+    return A.map(function (a, i) {
+      var code = a.code.toLowerCase(), city = fold(a.city), name = fold(a.name), w = function (t) { return t.split(/\s+/).some(function (x) { return x.indexOf(f) === 0; }); };
+      var s = code === f ? 0 : code.indexOf(f) === 0 ? 1 : city.indexOf(f) === 0 ? 2 : w(city) ? 3 : (name.indexOf(f) === 0 || w(name)) ? 4 : (city.indexOf(f) >= 0 || name.indexOf(f) >= 0) ? 5 : 9;
+      return { a: a, s: s, i: i };
+    }).filter(function (x) { return x.s < 9; }).sort(function (x, y) { return x.s - y.s || x.i - y.i; }).slice(0, 6).map(function (x) { return x.a; });
+  }
+  var label = function (a) { return a.code + " — " + a.city; };
+  document.querySelectorAll(".ap").forEach(function (box) {
+    var inp = box.querySelector("input"), ul = box.querySelector(".ap-list"), items = [], act = 0;
+    function close() { ul.hidden = true; inp.setAttribute("aria-expanded", "false"); }
+    function render() {
+      items = search(inp.value);
+      if (!items.length || (items.length === 1 && label(items[0]) === inp.value.trim())) return close();
+      ul.innerHTML = "";
+      items.forEach(function (a, i) {
+        var li = document.createElement("li"); li.setAttribute("role", "option"); li.setAttribute("aria-selected", i === act ? "true" : "false");
+        var b = document.createElement("b"); b.textContent = a.code; var sm = document.createElement("small"); sm.textContent = " · " + a.name;
+        li.appendChild(b); li.appendChild(document.createTextNode(a.city)); li.appendChild(sm);
+        li.addEventListener("mousedown", function (e) { e.preventDefault(); pick(i); });
+        ul.appendChild(li);
+      });
+      ul.hidden = false; inp.setAttribute("aria-expanded", "true");
+    }
+    function pick(i) { if (items[i]) inp.value = label(items[i]); close(); }
+    inp.addEventListener("input", function () { act = 0; render(); });
+    inp.addEventListener("focus", render);
+    inp.addEventListener("blur", close);
+    inp.addEventListener("keydown", function (e) {
+      if (ul.hidden) return;
+      if (e.key === "ArrowDown") { e.preventDefault(); act = Math.min(act + 1, items.length - 1); render(); }
+      else if (e.key === "ArrowUp") { e.preventDefault(); act = Math.max(act - 1, 0); render(); }
+      else if (e.key === "Enter") { e.preventDefault(); pick(act); }
+      else if (e.key === "Escape") close();
+    });
+  });
+})();
 // Cotação de grupo: envia para /api/cotacao-grupo (o Caddy repassa ao GO Manager). Sem dado pessoal em URL ou evento.
 (function () {
   var f = document.getElementById("cotacao"); if (!f || !window.fetch) return;
