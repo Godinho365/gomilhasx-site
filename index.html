@@ -326,6 +326,46 @@
     <p class="dep-nota">Depoimentos enviados pelos próprios membros no WhatsApp e publicados com a autorização deles. Telefones e fotos de perfil foram ocultados.</p>
   </div>
 </section>
+<section class="sec" id="depoimentos-manager" aria-labelledby="depm-titulo" hidden>
+  <style>
+  .depm-grid{display:grid;gap:18px;margin-top:28px;align-items:start}@media(min-width:900px){.depm-grid{grid-template-columns:repeat(3,1fr)}}
+  .depm{display:flex;flex-direction:column;gap:14px;margin:0;padding:22px;border:1px solid var(--line);border-radius:20px;background:#fff}
+  .depm-e{color:var(--gold);letter-spacing:2px;font-size:15px}
+  .depm-q{margin:0;font-size:16.5px;line-height:1.5;color:var(--ink)}
+  .depm-q::before{content:"\201C";color:var(--gold);font-size:28px;line-height:0;vertical-align:-8px;margin-right:2px}
+  .depm-quem{display:flex;align-items:center;gap:12px}
+  .depm-av{width:44px;height:44px;flex:none;border-radius:50%;background:var(--off);display:grid;place-items:center;font-weight:600;color:var(--ink)}
+  .depm-quem b{display:block;color:var(--ink)}.depm-quem small{color:var(--muted);font-size:13px}
+  .depm-nota{margin-top:16px;text-align:center;font-size:13px;color:var(--muted)}
+  </style>
+  <div class="wrap" style="max-width:1040px">
+    <div class="center"><span class="kicker">Quem usa o GO Manager</span><h2 id="depm-titulo" class="h2" style="margin-top:12px">O que dizem os clientes</h2></div>
+    <div class="depm-grid" id="depm-lista"></div>
+    <p class="depm-nota">Depoimentos enviados pelos próprios clientes no GO Manager e publicados com a autorização deles.</p>
+  </div>
+  <script>
+  (function(){
+    var sec=document.getElementById("depoimentos-manager"),lista=document.getElementById("depm-lista");
+    if(!sec||!lista||!window.fetch)return;
+    var PLANO={PESSOAL:"Viajante",PRO:"Milheiro",GESTOR:"Agência"};
+    fetch("/api/depoimentos",{headers:{Accept:"application/json"}}).then(function(r){return r.ok?r.json():null}).then(function(d){
+      var itens=(d&&d.items)||[];if(!itens.length)return;
+      itens.slice(0,6).forEach(function(t){
+        var fig=document.createElement("figure");fig.className="depm";
+        var e=document.createElement("div");e.className="depm-e";e.setAttribute("aria-label",t.stars+" de 5");e.textContent="★★★★★".slice(0,Math.max(1,Math.min(5,t.stars|0)));
+        var q=document.createElement("blockquote");q.className="depm-q";q.textContent=String(t.text||"");
+        var cap=document.createElement("figcaption");cap.className="depm-quem";
+        var av=document.createElement("span");av.className="depm-av";av.setAttribute("aria-hidden","true");av.textContent=String(t.name||"?").charAt(0);
+        var who=document.createElement("span"),b=document.createElement("b"),s=document.createElement("small");
+        b.textContent=String(t.name||"Cliente");s.textContent="Cliente do GO Manager"+(PLANO[t.plan]?" · plano "+PLANO[t.plan]:"");
+        who.appendChild(b);who.appendChild(s);cap.appendChild(av);cap.appendChild(who);
+        fig.appendChild(e);fig.appendChild(q);fig.appendChild(cap);lista.appendChild(fig);
+      });
+      sec.hidden=false;
+    }).catch(function(){});
+  })();
+  </script>
+</section>
   <section class="glass-sec" aria-label="Palavra do fundador">
     <img sizes="100vw" src="/assets/fotos/noronha-praia-do-leao.webp?v=363c1925e0" width="1400" height="933" srcset="/assets/r/fotos-noronha-praia-do-leao-360.webp?v=cfa91d1fd3 360w, /assets/r/fotos-noronha-praia-do-leao-480.webp?v=2a9962ebfc 480w, /assets/r/fotos-noronha-praia-do-leao-640.webp?v=60b2ef5c4b 640w, /assets/r/fotos-noronha-praia-do-leao-720.webp?v=46140ee284 720w, /assets/r/fotos-noronha-praia-do-leao-960.webp?v=b68ba9ef2a 960w, /assets/fotos/noronha-praia-do-leao.webp?v=363c1925e0 1400w" alt="" loading="lazy" decoding="async" data-parallax="-80">
     <figure class="glass gx-reveal" style="margin:0">
