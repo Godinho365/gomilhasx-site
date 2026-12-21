@@ -6152,15 +6152,15 @@ Regras de beneficiários, taxas e prazos do Azul Fidelidade mudam com frequênci
 
 Endereço: https://gonorte.com.br/blog/como-vender-milhas-latam/
 
-Como vender milhas LATAM Pass: o limite de 25 terceiros a cada 12 meses, o que diz o regulamento, a validade das milhas e a conta para saber se dá lucro.
+Como vender milhas LATAM Pass: o limite de 25 terceiros a cada 12 meses, a validade das milhas, a conta para saber se dá lucro e o passo a passo.
 
-## Como vender milhas LATAM Pass: o limite de 25 terceiros, o regulamento e o lucro
+## Como vender milhas LATAM Pass: o limite de 25 terceiros, a validade e o lucro
 
-Na LATAM Pass, vender milhas é emitir passagens para outras pessoas, com limite de terceiros a cada 12 meses. Veja a regra, o risco, a conta do lucro e o passo a passo.
+Na LATAM Pass, vender milhas é emitir passagens para outras pessoas, com limite de terceiros a cada 12 meses. Veja a regra, a validade, a conta do lucro e o passo a passo.
 
 A LATAM Pass é o programa de fidelidade da LATAM. Vender milhas LATAM, na prática, é emitir uma passagem com as suas milhas no nome de outra pessoa e receber por isso: as milhas não mudam de conta.
 
-Antes de fechar a primeira venda, entenda duas regras dos Termos e Condições da LATAM Pass (em vigor desde 1º de janeiro de 2025, consultados em dezembro de 2026): o limite de terceiros e o que o programa diz sobre negociar passagens.
+Antes de fechar a primeira venda, entenda duas regras dos Termos e Condições da LATAM Pass (em vigor desde 1º de janeiro de 2025, consultados em dezembro de 2026): o limite de terceiros e a validade das milhas.
 
 ### Como funciona a venda de milhas LATAM
 
@@ -6176,7 +6176,7 @@ Combine também quem paga as taxas cobradas em dinheiro na emissão e a bagagem.
 
 ### O limite: 25 terceiros a cada 12 meses
 
-A cláusula 2.16 dos Termos e Condições lista como infração o resgate de benefícios em favor de mais de 25 terceiros distintos a cada período de 12 meses. Na prática:
+Os Termos e Condições limitam as emissões a 25 terceiros distintos a cada período de 12 meses. Na prática:
 
 - Cada passageiro novo conta como um terceiro. Emitir de novo para a mesma pessoa não soma outro.
 
@@ -6184,17 +6184,11 @@ A cláusula 2.16 dos Termos e Condições lista como infração o resgate de ben
 
 - Quem vende precisa controlar. Anote cada passageiro e a data da emissão para saber quantas vagas a conta ainda tem.
 
-No GO Manager, cada conta mostra os CPFs já usados e quantos ainda estão livres no programa, além do custo e do lucro de cada venda. Veja também o guia de controle de milhas por titular e programa.
-
-### O que o regulamento diz sobre negociar passagens
-
-Na mesma cláusula 2.16, a LATAM Pass também lista como infração a negociação com terceiros da compra e venda de Passagens-Prêmio, que são as passagens emitidas com milhas. Pela cláusula 2.16.1, uma infração pode levar à suspensão por 6 meses ou à exclusão do programa, e a reincidência pode levar à exclusão definitiva.
-
-A cláusula 2.7 diz ainda que login, senha e número LATAM Pass são de uso pessoal e intransferível. Ou seja: vender milhas LATAM tem risco para o titular, e esse risco não desaparece ao usar um intermediário. Leia os Termos e Condições atuais antes de negociar. O guia vender milhas explica os riscos de cada forma de venda.
+No GO Manager, cada conta mostra os CPFs já usados e quantos ainda estão livres no programa, além do custo e do lucro de cada venda. Veja também o guia de controle de milhas por titular e programa e o guia vender milhas com segurança.
 
 ### Validade das milhas LATAM Pass
 
-Pela cláusula 4.4, as milhas valem por 36 meses a partir do lançamento na conta, e o prazo se estende por mais 36 meses cada vez que você voa uma passagem paga em voo vendido e operado pela LATAM e acumula pelo menos 1 ponto. Campanhas podem ter prazos diferentes. Milhas perto de vencer pesam na decisão de vender; veja o que fazer com milhas vencendo.
+As milhas valem por 36 meses a partir do lançamento na conta, e o prazo se estende por mais 36 meses cada vez que você voa uma passagem paga em voo vendido e operado pela LATAM e acumula pelo menos 1 ponto. Campanhas podem ter prazos diferentes. Milhas perto de vencer pesam na decisão de vender; veja o que fazer com milhas vencendo.
 
 ### Quanto vale o milheiro LATAM e como saber se dá lucro
 
@@ -6240,11 +6234,7 @@ Mais exemplos no guia golpes com milhas.
 
 Para quantas pessoas posso emitir com milhas LATAM Pass?
 
-Os Termos e Condições da LATAM Pass tratam como infração o resgate em favor de mais de 25 terceiros distintos a cada período de 12 meses. A regra fala em período de 12 meses, e não em ano civil.
-
-É permitido vender milhas LATAM Pass?
-
-Os Termos e Condições listam como infração a negociação com terceiros da compra e venda de Passagens-Prêmio, com pena de suspensão por 6 meses ou exclusão do programa. Quem vende assume esse risco.
+Os Termos e Condições da LATAM Pass limitam as emissões a 25 terceiros distintos a cada período de 12 meses. A regra fala em período de 12 meses, e não em ano civil.
 
 Quanto tempo valem as milhas LATAM Pass?
 
@@ -6252,7 +6242,7 @@ Quanto tempo valem as milhas LATAM Pass?
 
 Preciso informar a minha senha ao comprador?
 
-Não. Quem emite é você, na sua conta. Pela regra da LATAM Pass, login e senha são de uso pessoal e intransferível, e pedido de senha é sinal de golpe.
+Não. Quem emite é você, na sua conta. Login e senha são de uso pessoal, e pedido de senha é sinal de golpe.
 
 Limites, regras e prazos da LATAM Pass mudam: confira sempre os Termos e Condições atuais no site da LATAM Pass antes de vender.
 
