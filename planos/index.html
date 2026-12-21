@@ -145,7 +145,7 @@
         <h3>Milheiro</h3><p class="tag2">Para quem compra e vende milhas</p>
         <p class="amt"><strong data-mensal="R$ 39,90" data-anual="R$ 402,24">R$ 39,90</strong><span data-mensal="/mês" data-anual="/ano">/mês</span></p><p class="sub2" data-mensal="cobrado por mês" data-anual="R$ 33,52 por mês · economize 16%">cobrado por mês</p>
         <ul><li><svg><use href="#i-selo"/></svg>Tudo do Viajante</li><li><svg><use href="#i-selo"/></svg>Contas ilimitadas e até 2 titulares</li><li><svg><use href="#i-selo"/></svg>Vendas, clientes e fornecedores</li><li><svg><use href="#i-selo"/></svg>CRM Milhas e Dropshipping</li><li><svg><use href="#i-selo"/></svg>Chat Balcões (1 conta do Telegram) e GO Balcão</li><li><svg><use href="#i-selo"/></svg>Conector do Claude</li><li><svg><use href="#i-selo"/></svg>Página pública com sua cor e banner</li></ul>
-        <a class="btn btn-primary" href="https://manager.gonorte.com.br/register?utm_source=gonorte.com.br&amp;utm_medium=site&amp;utm_content=planos_pro" data-umami-event="clique_produto" data-umami-event-botao="planos_pro">Criar conta e assinar o Milheiro</a>
+        <a class="btn btn-primary" href="https://manager.gonorte.com.br/register?plano=pro&amp;periodo=mensal&amp;utm_source=gonorte.com.br&amp;utm_medium=site&amp;utm_content=planos_pro" data-umami-event="clique_produto" data-umami-event-botao="planos_pro" data-plano-manager>Criar conta e assinar o Milheiro</a>
       </div>
       <div class="pcard gx-reveal" style="--gx-delay:160ms">
         <span class="pop">Para quem trabalha com milhas</span>
@@ -281,6 +281,8 @@
     box.querySelectorAll("[data-" + per + "]").forEach(function (el) { el.textContent = el.getAttribute("data-" + per); });
     // troca só o período; plano e utm_* que vieram no endereço gerado continuam
     box.querySelectorAll("[data-plano]").forEach(function (a) { var u = new URL(a.href); u.searchParams.set("periodo", anual ? "yearly" : "monthly"); a.href = u.toString(); });
+    // Manager: depois do cadastro, o checkout já abre no plano e no período escolhidos aqui
+    box.querySelectorAll("[data-plano-manager]").forEach(function (a) { var u = new URL(a.href); u.searchParams.set("periodo", anual ? "anual" : "mensal"); a.href = u.toString(); });
   }
   box.querySelectorAll("[data-prod]").forEach(function (b) { b.addEventListener("click", function () { prod = b.getAttribute("data-prod"); box.querySelectorAll("[data-prod]").forEach(function (x) { x.setAttribute("aria-selected", String(x === b)); }); render(); }); });
   sw.addEventListener("click", function () { anual = !anual; render(); });
