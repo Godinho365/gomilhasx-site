@@ -344,6 +344,122 @@ Outras respostas sobre a GONORTE, o GO Manager e o GO Balcão estão nas pergunt
 
 ---
 
+# GO Whats: WhatsApp com IA para agências de viagens
+
+Endereço: https://gonorte.com.br/go-whats/
+
+A IA atende o WhatsApp da agência, pergunta trecho, datas e passageiros e passa o pedido para a equipe. Incluído no plano Agência do GO Manager, por R$ 149/mês.
+
+GO Whats · incluído no plano Agência
+
+## O WhatsApp da sua agência atendido por IA, a qualquer hora
+
+O cliente chama no WhatsApp da agência e a IA responde na hora, em nome da agência. Ela pergunta o que falta para cotar, como trecho, datas e passageiros, e passa a conversa para a sua equipe fechar a venda.
+
+Assinar a Agência e ganhar o GO Whats
+
+Ver funcionando
+
+R$ 149/mês no plano Agência do GO Manager, com 3 logins da equipe. O GO Whats não é vendido separado.
+
+### Como o atendimento funciona
+
+1. O cliente chama no WhatsApp Você conecta o número da agência pelo QR Code, como no WhatsApp Web, e as conversas passam a chegar no GO Whats.
+
+2. A IA responde na hora Ela atende em nome da agência, com um nome de atendente, e pergunta o que falta para a cotação: trecho, datas e passageiros. Se o cliente mandar várias mensagens seguidas, ela espera e responde tudo de uma vez.
+
+3. A equipe assume Quando alguém da agência responde, a IA para naquele contato. O botão Pausar IA / Devolver para IA fica no topo da conversa. Preço e emissão continuam com a agência.
+
+### O que vem no GO Whats
+
+[GO Whats com a caixa de conversas da agência e a IA respondendo o cliente no WhatsApp]
+
+A caixa de conversas da agência, com a IA respondendo o cliente.
+
+IA já incluída Você não precisa contratar nem configurar uma IA: ela vem no plano, com um limite de uso por mês.
+
+Do seu jeito Você escreve o horário de atendimento, o tom de voz e as regras da agência, e a IA segue. Respostas automáticas de boas-vindas, fora do horário e por palavra-chave.
+
+Funil das conversas Cada cliente numa etapa do funil, com a ficha, o histórico e as propostas da agência.
+
+Pedido no CRM Passagens Ligando a integração em Configurações › WhatsApp, a mensagem de quem pede passagem vira pedido no CRM Passagens, com o trecho, as datas e os passageiros que a mensagem trouxer, e você recebe o aviso no bot.
+
+Entra pelo GO Manager Sem outra senha: o botão Abrir o GO Whats, dentro do Manager, leva você direto para a sua agência.
+
+Só a sua agência Os dados da sua agência ficam separados. Nenhuma outra agência vê as suas conversas nem os seus clientes.
+
+### Por que o GO Whats vem com a Agência
+
+O WhatsApp é por onde o pedido chega, mas a venda acontece depois: cotação, milhas, emissão e lucro. Por isso o GO Whats faz parte do plano Agência do GO Manager, junto com o CRM Passagens, a equipe e o financeiro. O cliente é atendido no WhatsApp e o pedido segue no mesmo sistema em que você controla as milhas.
+
+Com a Agência, por R$ 149 por mês, você tem:
+
+- GO Whats: o WhatsApp da agência com IA.
+
+- CRM Passagens: pedidos, cotações e funil, do pedido que chega ao bilhete emitido.
+
+- Equipe com permissões: 3 logins incluídos, além do dono; cada login a mais custa R$ 19/mês.
+
+- Financeiro, metas e GO Parceiros, titulares ilimitados e até 5 contas do Telegram.
+
+- Site, vitrine e tráfego da agência, e a página do titular.
+
+- Tudo do Milheiro: vendas, clientes, fornecedores e o GO Balcão dentro do app.
+
+Criar conta e assinar a Agência
+
+Ver todos os planos
+
+### GO Whats ou instalar por conta própria?
+
+O GO Whats roda sobre o ZapFlow OS, um projeto aberto (licença MIT) que qualquer pessoa pode instalar de graça no próprio computador ou num servidor. Se você gosta de cuidar disso, é um bom caminho. A diferença está no trabalho que fica com você:
+
+Instalar por conta própria × GO Whats
+
+O que muda | Por conta própria | GO Whats |
+
+Instalação | No seu PC ou servidor, que precisa ficar ligado | Na nuvem, sem instalar nada |
+
+IA | Você contrata e paga a sua chave | Incluída, com limite de uso por mês |
+
+Atualizações e cópias de segurança | Com você | Com a GONORTE |
+
+Suporte | Comunidade do projeto | Equipe da GONORTE, no WhatsApp e no Telegram |
+
+CRM Passagens, milhas e equipe | Não | No GO Manager, com a mesma conta |
+
+### Dúvidas sobre o GO Whats
+
+Dá para assinar só o GO Whats?
+
+Não. O GO Whats vem com o plano Agência do GO Manager, por R$ 149 por mês (ou R$ 125,16 por mês no plano anual), com 3 logins da equipe incluídos além do dono; cada login a mais custa R$ 19 por mês.
+
+Quando a minha agência fica pronta no GO Whats?
+
+Assim que a assinatura da Agência é paga. Você recebe o aviso no GO Manager e entra em GO Whats pelo botão Abrir o GO Whats, sem outra senha. O teste de 7 dias de toda conta nova é do plano Viajante e não inclui o GO Whats.
+
+A IA fecha a venda sozinha?
+
+Não. Ela atende, tira as dúvidas e colhe os dados da cotação. Quem decide o preço e emite a passagem é a agência. Quando alguém da equipe responde, a IA para naquele contato.
+
+O cliente sabe que está falando com uma IA?
+
+A IA atende com um nome de atendente da agência. Se o cliente perguntar se é uma pessoa ou um robô, ela não mente: diz que é a assistente virtual da equipe e que uma pessoa pode assumir a conversa.
+
+Tem limite de uso da IA?
+
+Tem um limite de uso por mês para cada agência, que cobre o atendimento do dia a dia. Se chegar no limite, a IA pausa até o mês seguinte, e as conversas continuam chegando para a equipe responder.
+
+Meu número de WhatsApp corre risco?
+
+A conexão pelo QR Code funciona como o WhatsApp Web e não é oficial da Meta. Para atender os clientes que chamam a agência, funciona bem; disparo em massa ou mensagens automáticas em excesso podem bloquear o número. Use o GO Whats para atender, não para mandar propaganda em lote.
+
+E se eu cancelar a Agência?
+
+O GO Whats fica suspenso: o WhatsApp sai do ar e o acesso é bloqueado, mas nada é apagado. Assinando de novo, a agência volta como estava.
+
+---
+
 # Como o GO Balcão protege a compra de milhas
 
 Endereço: https://gonorte.com.br/seguranca/
@@ -650,7 +766,7 @@ Clientes e fornecedores Clientes ilimitados, contas de clientes e de fornecedore
 
 Emissões com lucro Cada emissão registrada com o lucro, no CRM de pedidos, clientes, passageiros e fornecedores. Veja como organizar os pedidos de passagem da agência.
 
-GO Whats: o WhatsApp da agência com IA A IA responde o cliente na hora, pergunta trecho, datas e passageiros e passa o pedido para a equipe fechar no CRM Passagens. Incluído no plano Agência.
+GO Whats: o WhatsApp da agência com IA A IA responde o cliente na hora, pergunta trecho, datas e passageiros e passa o pedido para a equipe fechar no CRM Passagens. Incluído no plano Agência. Veja como funciona o GO Whats.
 
 Equipe com permissões Login próprio para cada pessoa, permissões por função, metas, comissões e financeiro. O plano inclui 3 logins da equipe, além do dono; cada login a mais custa R$ 19 por mês.
 
