@@ -67,8 +67,9 @@ def pagina_cartao(c: dict, todos: list[dict], site: str, trilha) -> tuple[dict, 
     caminho = f"/cartoes/{c['id']}/"
 
     # O Google corta o título por volta de 60 caracteres: fica a primeira opção que cabe (o assunto antes da marca)
-    opcoes = ([f"{nome}: pontos, anuidade e salas VIP | GONORTE"] if c["salas_vip"] else []) + [
-        f"{nome}: pontos e anuidade | GONORTE", f"{nome}: pontos e anuidade", f"{nome} | GONORTE", nome]
+    # anuidade primeiro: é o que mais se busca junto com o nome do cartão (Search Console, dez/2026)
+    opcoes = ([f"{nome}: anuidade, pontos e sala VIP | GONORTE", f"{nome}: anuidade, pontos e sala VIP"] if c["salas_vip"] else []) + [
+        f"{nome}: anuidade e pontos | GONORTE", f"{nome}: anuidade e pontos", f"{nome} | GONORTE", nome]
     titulo = next((t for t in opcoes if len(t) <= 60), nome)
     anu = ("sem anuidade" if c["anuidade_ano"] == 0 else
            f"anuidade de {brl(c['anuidade_ano'])} por ano" if c["anuidade_ano"] is not None else "anuidade não informada")
@@ -207,3 +208,16 @@ def pagina_cartao(c: dict, todos: list[dict], site: str, trilha) -> tuple[dict, 
               {"@type": "ListItem", "position": 3, "name": nome, "item": site + caminho}]}]
     meta = {"titulo": titulo, "descricao": descricao, "caminho": caminho, "menu": "blog", "migalha": nome}
     return meta, corpo, ld
+
+
+def lista_cartoes(todos: list[dict]) -> str:
+    """Todos os cartões do comparador por banco, com link para a página de cada um (HTML pronto, sem depender do JavaScript)."""
+    e = lambda t: html.escape(str(t), quote=True)
+    bancos: dict[str, list[dict]] = {}
+    for c in sorted(todos, key=lambda c: (c["banco"], nome_curto(c))):
+        bancos.setdefault(c["banco"], []).append(c)
+    blocos = []
+    for banco, cs in bancos.items():
+        itens = "".join(f'<li><a href="/cartoes/{e(c["id"])}/">{e(nome_curto(c))}</a></li>' for c in cs)
+        blocos.append(f'<div class="cc-banco-lista"><h3>{e(banco)}</h3><ul>{itens}</ul></div>')
+    return "\n".join(blocos)
