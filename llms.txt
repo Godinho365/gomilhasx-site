@@ -33,7 +33,7 @@
 ## Ferramentas grátis (sem cadastro)
 
 - [Calculadora de custo do milheiro grátis](https://gonorte.com.br/calculadora-custo-do-milheiro/): Calcule o custo do milheiro de uma compra de pontos ou milhas, com bônus de transferência, e veja o lucro se vender. Grátis, sem cadastro.
-- [Calculadora de milhas: quanto valem suas milhas em reais](https://gonorte.com.br/calculadora-valor-da-milha/): Veja na hora quanto valem 1 milha, 10 mil, 26 mil, 50 mil ou 100 mil milhas em reais pelo preço do milheiro. Grátis, sem cadastro e sem enviar dados.
+- [Quanto vale 1 milha em reais? Calculadora de milhas](https://gonorte.com.br/calculadora-valor-da-milha/): Quanto valem 1 milha, 10 mil, 26 mil, 120 mil ou 235 mil milhas em reais: calculadora e tabela pelo preço do milheiro. Grátis e sem cadastro.
 - [Comparador de cartões de crédito para milhas](https://gonorte.com.br/cartoes/): Compare cartões de crédito para juntar milhas: pontos por dólar, anuidade, salas VIP e programa de cada um, com os dados dos sites oficiais.
 - [Calculadora de preço de passagem com milhas](https://gonorte.com.br/calculadora-preco-passagem-milhas/): Calcule o preço de uma passagem emitida com milhas: custo da emissão, preço com a sua margem, lucro e se vale mais emitir ou vender as milhas. Grátis.
 - [Simulador de transferência bonificada grátis](https://gonorte.com.br/simulador-transferencia-bonificada/): Simule a transferência bonificada de pontos (Livelo, Esfera etc.) para LATAM Pass, Smiles ou Azul: milhas recebidas, novo custo do milheiro e lucro se vender.

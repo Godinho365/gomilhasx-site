@@ -1,8 +1,8 @@
 <!--
-titulo: Calculadora de milhas: quanto valem suas milhas em reais
-descricao: Veja na hora quanto valem 1 milha, 10 mil, 26 mil, 50 mil ou 100 mil milhas em reais pelo preço do milheiro. Grátis, sem cadastro e sem enviar dados.
+titulo: Quanto vale 1 milha em reais? Calculadora de milhas
+descricao: Quanto valem 1 milha, 10 mil, 26 mil, 120 mil ou 235 mil milhas em reais: calculadora e tabela pelo preço do milheiro. Grátis e sem cadastro.
 caminho: /calculadora-valor-da-milha/
-atualizado: 2026-12-05
+atualizado: 2026-12-22
 menu: ferramentas
 migalha: Calculadora de milhas
 jsonld: aplicativo, faq-pagina
@@ -10,7 +10,7 @@ jsonld: aplicativo, faq-pagina
 <section class="page-hero" aria-labelledby="titulo">
   <div class="wrap center">
     <span class="kicker">Ferramenta grátis</span>
-    <h1 id="titulo" data-split="100">Calculadora de milhas: quanto valem em reais</h1>
+    <h1 id="titulo" data-split="100">Quanto vale 1 milha em reais? Calculadora de milhas</h1>
     <p class="lead-p gx-reveal" style="--gx-delay:400ms">Converta milhas em reais pelo preço do milheiro e veja quanto cada milheiro rende numa passagem, comparado com o custo das suas milhas. Nada é enviado: a conta acontece no seu navegador.</p>
   </div>
 </section>
@@ -33,25 +33,35 @@ jsonld: aplicativo, faq-pagina
 </section>
 <section class="sec" style="padding-top:0" aria-labelledby="tabela-titulo">
   <div class="wrap" style="max-width:820px">
-    <h2 id="tabela-titulo" class="h2 center" style="font-size:clamp(24px,3vw,32px)">Quanto valem 3 mil, 10 mil, 50 mil e 100 mil milhas em reais</h2>
+    <h2 id="tabela-titulo" class="h2 center" style="font-size:clamp(24px,3vw,32px)">Tabela: quanto valem de 1 mil a 235 mil milhas em reais</h2>
     <style>.tabela.compacta th,.tabela.compacta td{padding:10px 8px;white-space:nowrap}</style>
     <div class="tabela compacta">
     <table>
       <caption>Valor em reais conforme o preço do milheiro. São exemplos de conta, não cotação: o preço muda por programa e por dia.</caption>
       <thead><tr><th scope="col">Milhas</th><th scope="col">R$ 15</th><th scope="col">R$ 20</th><th scope="col">R$ 25</th></tr></thead>
       <tbody>
+        <tr><th scope="row">1 milha</th><td>R$ 0,015</td><td>R$ 0,02</td><td>R$ 0,025</td></tr>
         <tr><th scope="row">1.000</th><td>R$ 15</td><td>R$ 20</td><td>R$ 25</td></tr>
+        <tr><th scope="row">2.000</th><td>R$ 30</td><td>R$ 40</td><td>R$ 50</td></tr>
         <tr><th scope="row">3.000</th><td>R$ 45</td><td>R$ 60</td><td>R$ 75</td></tr>
         <tr><th scope="row">5.000</th><td>R$ 75</td><td>R$ 100</td><td>R$ 125</td></tr>
+        <tr><th scope="row">7.000</th><td>R$ 105</td><td>R$ 140</td><td>R$ 175</td></tr>
+        <tr><th scope="row">8.000</th><td>R$ 120</td><td>R$ 160</td><td>R$ 200</td></tr>
         <tr><th scope="row">10.000</th><td>R$ 150</td><td>R$ 200</td><td>R$ 250</td></tr>
         <tr><th scope="row">12.000</th><td>R$ 180</td><td>R$ 240</td><td>R$ 300</td></tr>
         <tr><th scope="row">20.000</th><td>R$ 300</td><td>R$ 400</td><td>R$ 500</td></tr>
         <tr><th scope="row">26.000</th><td>R$ 390</td><td>R$ 520</td><td>R$ 650</td></tr>
+        <tr><th scope="row">27.000</th><td>R$ 405</td><td>R$ 540</td><td>R$ 675</td></tr>
         <tr><th scope="row">30.000</th><td>R$ 450</td><td>R$ 600</td><td>R$ 750</td></tr>
+        <tr><th scope="row">36.000</th><td>R$ 540</td><td>R$ 720</td><td>R$ 900</td></tr>
+        <tr><th scope="row">48.000</th><td>R$ 720</td><td>R$ 960</td><td>R$ 1.200</td></tr>
         <tr><th scope="row">50.000</th><td>R$ 750</td><td>R$ 1.000</td><td>R$ 1.250</td></tr>
+        <tr><th scope="row">90.000</th><td>R$ 1.350</td><td>R$ 1.800</td><td>R$ 2.250</td></tr>
         <tr><th scope="row">100.000</th><td>R$ 1.500</td><td>R$ 2.000</td><td>R$ 2.500</td></tr>
         <tr><th scope="row">120.000</th><td>R$ 1.800</td><td>R$ 2.400</td><td>R$ 3.000</td></tr>
+        <tr><th scope="row">180.000</th><td>R$ 2.700</td><td>R$ 3.600</td><td>R$ 4.500</td></tr>
         <tr><th scope="row">200.000</th><td>R$ 3.000</td><td>R$ 4.000</td><td>R$ 5.000</td></tr>
+        <tr><th scope="row">235.000</th><td>R$ 3.525</td><td>R$ 4.700</td><td>R$ 5.875</td></tr>
       </tbody>
     </table>
     </div>
@@ -95,6 +105,8 @@ jsonld: aplicativo, faq-pagina
       <details class="gx-faq"><summary>Quanto valem 50 mil milhas em reais?</summary><p>Depende do preço do milheiro do programa. A conta é milhas ÷ 1.000 × preço do milheiro: com o milheiro a R$ 20,00, 50.000 milhas valem R$ 1.000,00; a R$ 25,00, valem R$ 1.250,00. Use o conversor no topo da página com o preço que você conseguiu.</p></details>
       <details class="gx-faq"><summary>Quanto valem 10 mil milhas em reais?</summary><p>Com o milheiro a R$ 20,00, 10.000 milhas valem R$ 200,00 (10 × R$ 20,00). A R$ 15,00 valem R$ 150,00 e a R$ 25,00, R$ 250,00. Para outra quantidade, como 26 mil ou 12 mil milhas, digite o número no conversor do topo.</p></details>
       <details class="gx-faq"><summary>Quanto valem 100 mil milhas em reais?</summary><p>Com o milheiro a R$ 20,00, 100.000 milhas valem R$ 2.000,00 (100 × R$ 20,00). A R$ 15,00 valem R$ 1.500,00 e a R$ 25,00, R$ 2.500,00.</p></details>
+      <details class="gx-faq"><summary>Quanto valem 26 mil milhas em reais?</summary><p>Com o milheiro a R$ 20,00, 26.000 milhas valem R$ 520,00 (26 × R$ 20,00). A R$ 15,00 valem R$ 390,00 e a R$ 25,00, R$ 650,00.</p></details>
+      <details class="gx-faq"><summary>Quanto valem 120 mil milhas em reais?</summary><p>Com o milheiro a R$ 20,00, 120.000 milhas valem R$ 2.400,00 (120 × R$ 20,00). A R$ 15,00 valem R$ 1.800,00 e a R$ 25,00, R$ 3.000,00.</p></details>
       <details class="gx-faq"><summary>Quanto valem 1.000 milhas em reais?</summary><p>1.000 milhas são um milheiro, então valem exatamente o preço do milheiro: R$ 20,00 se o milheiro estiver a R$ 20,00.</p></details>
       <details class="gx-faq"><summary>Quanto vale 1 milha em reais?</summary><p>Uma milha vale o preço do milheiro dividido por 1.000. Com o milheiro a R$ 20,00, cada milha vale R$ 0,02. Por isso o mercado sempre fala em milheiro, e não em milha.</p></details>
       <details class="gx-faq"><summary>Quanto vale a milha Smiles, LATAM Pass e Azul?</summary><p>Cada programa tem o seu preço, e ele muda com a oferta e a procura. Não existe tabela oficial: o preço é o que comprador e vendedor aceitam. Veja ofertas recentes, coloque o preço no conversor e, antes de vender, leia o regulamento do programa e o guia <a href="/vender-milhas/">vender milhas com segurança</a>.</p></details>
