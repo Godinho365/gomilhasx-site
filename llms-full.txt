@@ -1302,7 +1302,7 @@ Quer aprender emissão, custo e preço com aulas e exercícios? Conheça o Méto
 
 ---
 
-# Simulador de transferência bonificada grátis
+# Simulador de transferência bonificada de pontos grátis
 
 Endereço: https://gonorte.com.br/simulador-transferencia-bonificada/
 
@@ -1310,7 +1310,7 @@ Simule a transferência bonificada de pontos (Livelo, Esfera etc.) para LATAM Pa
 
 Ferramenta grátis
 
-## Simulador de transferência bonificada
+## Simulador de transferência bonificada de pontos
 
 Informe os pontos do banco, quanto pagou por eles e o bônus da promoção. O simulador mostra quantas milhas chegam, o novo custo do milheiro e quanto sobra se vender. Nada é enviado: a conta acontece no seu navegador.
 
@@ -1322,7 +1322,31 @@ Faz transferências toda promoção? O GO Manager registra cada compra e transfe
 
 Registrar minhas transferências
 
+### Quantas milhas chegam com 50%, 80% e 100% de bônus
+
+Transferência de 1 ponto para 1 milha. Exemplo de conta, não promoção: o bônus e as regras mudam a cada campanha.
+
+Pontos transferidos | 50% de bônus | 80% de bônus | 100% de bônus |
+
+10.000 | 15.000 | 18.000 | 20.000 |
+
+20.000 | 30.000 | 36.000 | 40.000 |
+
+50.000 | 75.000 | 90.000 | 100.000 |
+
+100.000 | 150.000 | 180.000 | 200.000 |
+
+Com bônus de 100%, o custo do milheiro cai pela metade: pontos comprados a R$ 35,00 o milheiro viram milhas a R$ 17,50. Para saber quando as promoções costumam acontecer, veja o calendário de transferências bonificadas.
+
 ### Como a simulação é feita
+
+O que é transferência bonificada?
+
+É uma promoção em que o programa de milhas dá milhas extras para quem transfere pontos do banco (Livelo, Esfera e outros). Com 100% de bônus, 10.000 pontos chegam como 20.000 milhas. O bônus, o prazo e o limite mudam a cada campanha: leia o regulamento antes de transferir.
+
+Quando vale a pena transferir pontos com bônus?
+
+Quando o custo do milheiro depois do bônus fica abaixo do que as milhas rendem para você: numa emissão (veja a calculadora de milhas) ou numa venda. Se você não tem uso para as milhas antes de elas vencerem, o bônus pode não compensar. O guia transferência bonificada vale a pena? explica com exemplos.
 
 Como são calculadas as milhas que chegam?
 
