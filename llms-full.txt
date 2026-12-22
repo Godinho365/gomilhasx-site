@@ -1352,15 +1352,15 @@ Ler o guia da transferência bonificada
 
 ---
 
-# Planilha de controle de milhas grátis (Excel)
+# Planilha de milhas grátis: controle de pontos no Excel
 
 Endereço: https://gonorte.com.br/planilha-de-milhas/
 
-Baixe grátis a planilha de milhas da GONORTE: saldos por titular e programa, custo do milheiro, transferências com bônus e lucro das vendas.
+Planilha de milhas e pontos grátis para Excel e Google Planilhas: saldo por titular e programa, custo do milheiro, bônus e lucro das vendas.
 
 Ferramenta grátis
 
-## Planilha de controle de milhas
+## Planilha de controle de milhas e pontos grátis
 
 Saldos por titular e programa, custo do milheiro, transferências com bônus e lucro das vendas, com as fórmulas prontas. Abre no Excel, no Google Planilhas e no LibreOffice.
 
@@ -1380,6 +1380,18 @@ Vendas Receita, custo e lucro de cada venda pelo preço e pelo custo do milheiro
 
 Como usar O passo a passo para preencher. As colunas calculadas ficam em cinza.
 
+### Como usar a planilha de milhas em 4 passos
+
+- Contas: uma linha por programa e titular (LATAM Pass, Smiles, Azul Fidelidade, Livelo, Esfera ou outro), com o saldo, o total pago e o vencimento mais próximo. O custo do milheiro aparece sozinho.
+
+- Movimentações: registre cada compra, transferência, bônus, venda ou emissão. As milhas creditadas saem da conta pontos ÷ pontos por milha × (1 + bônus).
+
+- Vendas: informe as milhas, o preço e o seu custo do milheiro. Receita, custo e lucro são calculados (sem taxas nem impostos).
+
+- Atualize a aba Contas depois de cada movimentação: a planilha não soma sozinha entre as abas.
+
+As colunas com fundo cinza são calculadas e não precisam ser preenchidas.
+
 ### Perguntas sobre a planilha
 
 A planilha é grátis mesmo?
@@ -1389,6 +1401,14 @@ Sim. Pode baixar, usar e adaptar à sua operação, sem cadastro.
 Planilha ou aplicativo?
 
 A planilha resolve para poucas contas, enquanto você lembra de atualizar tudo. O comparativo de apps para controlar milhas mostra as opções quando ela começa a dar trabalho.
+
+Serve para LATAM Pass, Smiles, Azul e Livelo?
+
+Sim. Cada programa é uma linha na aba Contas, por titular, então dá para controlar milhas aéreas e pontos de banco na mesma planilha. Nas transferências, use a proporção do programa (1 quando é 1 para 1) e o bônus da campanha.
+
+Dá para controlar o vencimento das milhas?
+
+Sim. A aba Contas tem a coluna "Vencimento mais próximo" para cada programa e titular. A planilha não avisa sozinha: confira a data de tempos em tempos.
 
 Funciona no Google Planilhas?
 
