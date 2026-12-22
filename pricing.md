@@ -22,7 +22,7 @@ Para quem compra e vende milhas.
 
 - Mensal: R$ 39,90/mês (cobrado por mês)
 - Anual: R$ 402,24/ano (R$ 33,52 por mês · economize 16%)
-- Inclui: Tudo do Viajante; Contas ilimitadas e até 2 titulares; Vendas, clientes e fornecedores; CRM Milhas e Dropshipping; Chat Balcões (1 conta do Telegram) e GO Balcão; Conector do Claude; Página pública com sua cor e banner
+- Inclui: Tudo do Viajante; Contas e titulares ilimitados; Vendas, clientes e fornecedores; CRM Milhas e Dropshipping; Chat Balcões (1 conta do Telegram) e GO Balcão; Conector do Claude; Página pública com sua cor e banner
 
 ### Agência
 
@@ -30,7 +30,7 @@ Para quem gerencia contas de terceiros e vende emissões.
 
 - Mensal: R$ 149,00/mês (cobrado por mês · 3 logins da equipe incluídos)
 - Anual: R$ 1.501,92/ano (R$ 125,16 por mês · economize 16%)
-- Inclui: Tudo do Milheiro; Titulares ilimitados e até 5 contas do Telegram; CRM Passagens: pedidos, cotações e funil; Financeiro, metas e GO Parceiros; Equipe com permissões: 3 logins incluídos (+R$ 19/mês por login a mais); GO Whats: WhatsApp da agência com IA; Site, vitrine e tráfego da agência; Página do titular
+- Inclui: Tudo do Milheiro; Até 5 contas do Telegram; CRM Passagens: pedidos, cotações e funil; Financeiro, metas e GO Parceiros; Equipe com permissões: 3 logins incluídos (+R$ 19/mês por login a mais); GO Whats: WhatsApp da agência com IA; Site, vitrine e tráfego da agência; Página do titular
 
 ## GO Balcão
 
