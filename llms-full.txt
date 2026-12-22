@@ -1068,31 +1068,39 @@ Ler o guia completo do custo do milheiro
 
 ---
 
-# Calculadora de milhas: quanto valem suas milhas em reais
+# Quanto vale 1 milha em reais? Calculadora de milhas
 
 Endereço: https://gonorte.com.br/calculadora-valor-da-milha/
 
-Veja na hora quanto valem 1 milha, 10 mil, 26 mil, 50 mil ou 100 mil milhas em reais pelo preço do milheiro. Grátis, sem cadastro e sem enviar dados.
+Quanto valem 1 milha, 10 mil, 26 mil, 120 mil ou 235 mil milhas em reais: calculadora e tabela pelo preço do milheiro. Grátis e sem cadastro.
 
 Ferramenta grátis
 
-## Calculadora de milhas: quanto valem em reais
+## Quanto vale 1 milha em reais? Calculadora de milhas
 
 Converta milhas em reais pelo preço do milheiro e veja quanto cada milheiro rende numa passagem, comparado com o custo das suas milhas. Nada é enviado: a conta acontece no seu navegador.
 
 Suas milhas valem – Conta: milhas ÷ 1.000 × preço do milheiro.
 
-### Quanto valem 3 mil, 10 mil, 50 mil e 100 mil milhas em reais
+### Tabela: quanto valem de 1 mil a 235 mil milhas em reais
 
 Valor em reais conforme o preço do milheiro. São exemplos de conta, não cotação: o preço muda por programa e por dia.
 
 Milhas | R$ 15 | R$ 20 | R$ 25 |
 
+1 milha | R$ 0,015 | R$ 0,02 | R$ 0,025 |
+
 1.000 | R$ 15 | R$ 20 | R$ 25 |
+
+2.000 | R$ 30 | R$ 40 | R$ 50 |
 
 3.000 | R$ 45 | R$ 60 | R$ 75 |
 
 5.000 | R$ 75 | R$ 100 | R$ 125 |
+
+7.000 | R$ 105 | R$ 140 | R$ 175 |
+
+8.000 | R$ 120 | R$ 160 | R$ 200 |
 
 10.000 | R$ 150 | R$ 200 | R$ 250 |
 
@@ -1102,15 +1110,27 @@ Milhas | R$ 15 | R$ 20 | R$ 25 |
 
 26.000 | R$ 390 | R$ 520 | R$ 650 |
 
+27.000 | R$ 405 | R$ 540 | R$ 675 |
+
 30.000 | R$ 450 | R$ 600 | R$ 750 |
 
+36.000 | R$ 540 | R$ 720 | R$ 900 |
+
+48.000 | R$ 720 | R$ 960 | R$ 1.200 |
+
 50.000 | R$ 750 | R$ 1.000 | R$ 1.250 |
+
+90.000 | R$ 1.350 | R$ 1.800 | R$ 2.250 |
 
 100.000 | R$ 1.500 | R$ 2.000 | R$ 2.500 |
 
 120.000 | R$ 1.800 | R$ 2.400 | R$ 3.000 |
 
+180.000 | R$ 2.700 | R$ 3.600 | R$ 4.500 |
+
 200.000 | R$ 3.000 | R$ 4.000 | R$ 5.000 |
+
+235.000 | R$ 3.525 | R$ 4.700 | R$ 5.875 |
 
 Esse é o valor das milhas numa venda. Usadas numa passagem, elas podem render mais ou menos: depende do preço da passagem em dinheiro. A calculadora abaixo faz essa conta. Para saber quanto as suas milhas custaram, use a calculadora do custo do milheiro, e para entender os três valores de uma milha, leia o guia quanto vale uma milha em reais.
 
@@ -1133,6 +1153,14 @@ Com o milheiro a R$ 20,00, 10.000 milhas valem R$ 200,00 (10 × R$ 20,00). A R$ 
 Quanto valem 100 mil milhas em reais?
 
 Com o milheiro a R$ 20,00, 100.000 milhas valem R$ 2.000,00 (100 × R$ 20,00). A R$ 15,00 valem R$ 1.500,00 e a R$ 25,00, R$ 2.500,00.
+
+Quanto valem 26 mil milhas em reais?
+
+Com o milheiro a R$ 20,00, 26.000 milhas valem R$ 520,00 (26 × R$ 20,00). A R$ 15,00 valem R$ 390,00 e a R$ 25,00, R$ 650,00.
+
+Quanto valem 120 mil milhas em reais?
+
+Com o milheiro a R$ 20,00, 120.000 milhas valem R$ 2.400,00 (120 × R$ 20,00). A R$ 15,00 valem R$ 1.800,00 e a R$ 25,00, R$ 3.000,00.
 
 Quanto valem 1.000 milhas em reais?
 
