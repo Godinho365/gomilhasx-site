@@ -50,7 +50,7 @@ GO Manager · Milheiro R$ 39,90 /mês · tudo do Viajante
 
 - Custo do milheiro de cada titular, recalculado a cada compra, transferência e bônus, com os CPFs livres de cada conta.
 
-- Contas ilimitadas e até 2 titulares.
+- Contas e titulares ilimitados.
 
 - CRM Milhas: cada negociação por etapa, com o lucro calculado antes de fechar. Também tem o Dropshipping.
 
@@ -82,7 +82,7 @@ GO Manager · Agência R$ 149 /mês · tudo do Milheiro · 3 logins da equipe
 
 - Financeiro, metas e GO Parceiros, com o resultado da operação no mês.
 
-- Titulares ilimitados e até 5 contas do Telegram.
+- Até 5 contas do Telegram.
 
 - Site, vitrine e tráfego da agência, e a página do titular para o cliente ver os próprios saldos.
 
@@ -202,7 +202,7 @@ cobrado por mês
 
 - Tudo do Viajante
 
-- Contas ilimitadas e até 2 titulares
+- Contas e titulares ilimitados
 
 - Vendas, clientes e fornecedores
 
@@ -228,7 +228,7 @@ cobrado por mês · 3 logins da equipe incluídos
 
 - Tudo do Milheiro
 
-- Titulares ilimitados e até 5 contas do Telegram
+- Até 5 contas do Telegram
 
 - CRM Passagens: pedidos, cotações e funil
 
@@ -254,7 +254,7 @@ A Agência é o plano de quem trabalha para outras pessoas. Nela, a equipe, o fi
 
 E ela conversa com o mercado: você vê as ofertas do GO Balcão com o lucro calculado pelo seu custo do milheiro, propõe sem sair do app e, se quiser, pede ao Claude para preparar a proposta, que só sai com a sua confirmação.
 
-Se você trabalha sozinho, com as suas milhas e as de até 2 titulares, o Milheiro (R$ 39,90) resolve. Toda conta nova começa com 7 dias de teste do Viajante, sem cartão de crédito.
+Se você trabalha sozinho, com as suas milhas e as de quantos titulares quiser, o Milheiro (R$ 39,90) resolve. Toda conta nova começa com 7 dias de teste do Viajante, sem cartão de crédito.
 
 Milheiro × Agência
 
@@ -262,7 +262,7 @@ Recurso | Milheiro | Agência |
 
 Preço por mês | R$ 39,90 | R$ 149 |
 
-Titulares | Até 2 | Ilimitados |
+Titulares | Ilimitados | Ilimitados |
 
 Contas do Telegram no Chat Balcões | 1 | Até 5 |
 
@@ -642,7 +642,7 @@ GO Manager · Viajante | R$ 9,90/mês, com 7 dias de teste | Viajar mais com os 
 
 GO Balcão · Módulo Viajante | A partir de R$ 19,90/mês | Comprar milhas para as suas viagens | Compra para um ou mais passageiros, intermediação em todas as compras e a reputação de cada vendedor |
 
-Para os pontos de mais pessoas da família, o Milheiro do GO Manager tem contas ilimitadas e até 2 titulares.
+Para os pontos de mais pessoas da família, o Milheiro do GO Manager tem contas e titulares ilimitados.
 
 Ver todos os planos e preços
 
@@ -792,7 +792,7 @@ Numa agência, a conta que importa é o lucro de cada emissão depois de pagar m
 
 E ela conversa com o mercado: você vê as ofertas do GO Balcão com o lucro calculado pelo seu custo do milheiro, propõe sem sair do app e, se quiser, pede ao Claude para preparar a proposta, que só sai com a sua confirmação.
 
-Se você trabalha sozinho, com as suas milhas e as de até 2 titulares, o Milheiro (R$ 39,90) resolve. Toda conta nova começa com 7 dias de teste do Viajante, sem cartão de crédito.
+Se você trabalha sozinho, com as suas milhas e as de quantos titulares quiser, o Milheiro (R$ 39,90) resolve. Toda conta nova começa com 7 dias de teste do Viajante, sem cartão de crédito.
 
 Milheiro × Agência
 
@@ -800,7 +800,7 @@ Recurso | Milheiro | Agência |
 
 Preço por mês | R$ 39,90 | R$ 149 |
 
-Titulares | Até 2 | Ilimitados |
+Titulares | Ilimitados | Ilimitados |
 
 Contas do Telegram no Chat Balcões | 1 | Até 5 |
 
@@ -830,7 +830,7 @@ R$ 149 por mês, ou R$ 125,16 por mês no plano anual (R$ 1.501,92 por ano), com
 
 Preciso do Milheiro ou da Agência?
 
-Se você trabalha sozinho, com até 2 titulares, o Milheiro resolve: ele já tem vendas, clientes e fornecedores. Se você administra contas de terceiros, tem equipe ou precisa do CRM Passagens e do financeiro, é a Agência.
+Se você trabalha sozinho, o Milheiro resolve: ele já tem vendas, clientes e fornecedores. Se você administra contas de terceiros, tem equipe ou precisa do CRM Passagens e do financeiro, é a Agência.
 
 E o Módulo Agentes do GO Balcão?
 
@@ -5608,7 +5608,7 @@ Não. O controle é feito com os lançamentos que você registra: saldo, compras
 
 Dá para controlar milhas da família ou de clientes?
 
-Sim. Cada titular tem a própria carteira. O Milheiro permite até 2 titulares, com clientes e fornecedores, e a Agência, titulares ilimitados.
+Sim. Cada titular tem a própria carteira. O Milheiro e a Agência permitem titulares ilimitados; o Milheiro já tem clientes e fornecedores.
 
 Funciona no celular?
 
@@ -9460,7 +9460,7 @@ Sim. Toda conta nova começa com 7 dias de teste do plano Viajante, sem cartão 
 
 Qual a diferença entre o Milheiro e a Agência?
 
-O Milheiro é para quem compra e vende milhas: contas ilimitadas e até 2 titulares, vendas, clientes e fornecedores, CRM Milhas e Dropshipping, Chat Balcões (1 conta do Telegram), GO Balcão dentro do app e o conector do Claude. A Agência soma o que uma operação com clientes e equipe precisa: titulares ilimitados e até 5 contas do Telegram, CRM Passagens (pedidos, cotações e funil), financeiro, metas e GO Parceiros, equipe com permissões (3 logins incluídos, +R$ 19/mês por login a mais), site, vitrine e tráfego da agência e a página do titular.
+O Milheiro é para quem compra e vende milhas: contas e titulares ilimitados, vendas, clientes e fornecedores, CRM Milhas e Dropshipping, Chat Balcões (1 conta do Telegram), GO Balcão dentro do app e o conector do Claude. A Agência soma o que uma operação com clientes e equipe precisa: titulares ilimitados e até 5 contas do Telegram, CRM Passagens (pedidos, cotações e funil), financeiro, metas e GO Parceiros, equipe com permissões (3 logins incluídos, +R$ 19/mês por login a mais), site, vitrine e tráfego da agência e a página do titular.
 
 Como assino o Balcão?
 
@@ -9588,15 +9588,15 @@ Sim. Toda conta nova começa com 7 dias de teste do plano Viajante, sem cartão 
 
 Quantos titulares e programas posso cadastrar?
 
-Depende do plano: o Viajante permite 1 titular e até 5 contas; o Milheiro, contas ilimitadas e até 2 titulares; a Agência, titulares ilimitados, para quem administra contas de terceiros.
+Depende do plano: o Viajante permite 1 titular e até 5 contas; o Milheiro e a Agência, contas e titulares ilimitados; a Agência é para quem administra contas de terceiros.
 
 Qual a diferença entre o Milheiro e a Agência?
 
-O Milheiro é para quem compra e vende milhas: contas ilimitadas e até 2 titulares, vendas, clientes e fornecedores, CRM Milhas e Dropshipping, Chat Balcões (1 conta do Telegram), GO Balcão dentro do app e o conector do Claude. A Agência soma o que uma operação com clientes e equipe precisa: titulares ilimitados e até 5 contas do Telegram, CRM Passagens (pedidos, cotações e funil), financeiro, metas e GO Parceiros, equipe com permissões (3 logins incluídos, +R$ 19/mês por login a mais), site, vitrine e tráfego da agência e a página do titular. Veja a comparação em planos.
+O Milheiro é para quem compra e vende milhas: contas e titulares ilimitados, vendas, clientes e fornecedores, CRM Milhas e Dropshipping, Chat Balcões (1 conta do Telegram), GO Balcão dentro do app e o conector do Claude. A Agência soma o que uma operação com clientes e equipe precisa: titulares ilimitados e até 5 contas do Telegram, CRM Passagens (pedidos, cotações e funil), financeiro, metas e GO Parceiros, equipe com permissões (3 logins incluídos, +R$ 19/mês por login a mais), site, vitrine e tráfego da agência e a página do titular. Veja a comparação em planos.
 
 Serve para quem vende milhas ou emite passagens?
 
-Sim. O Milheiro já tem vendas, clientes e fornecedores. A Agência soma titulares ilimitados, o CRM Passagens (pedidos, cotações e funil), o financeiro e a equipe com permissões.
+Sim. O Milheiro já tem vendas, clientes e fornecedores. A Agência soma o CRM Passagens (pedidos, cotações e funil), o financeiro e a equipe com permissões.
 
 Meus dados ficam seguros?
 
