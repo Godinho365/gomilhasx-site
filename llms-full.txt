@@ -1022,11 +1022,11 @@ Organize os seus pontos no plano Viajante do GO Manager, com 7 dias de teste sem
 
 ---
 
-# Calculadora de custo do milheiro grátis
+# Calculadora de custo do milheiro grátis (com bônus)
 
 Endereço: https://gonorte.com.br/calculadora-custo-do-milheiro/
 
-Calcule o custo do milheiro de uma compra de pontos ou milhas, com bônus de transferência, e veja o lucro se vender. Grátis, sem cadastro.
+Como calcular o custo do milheiro: valor pago ÷ milhas × 1.000. Calculadora com bônus de transferência, tabela de exemplos e lucro se vender. Grátis.
 
 Ferramenta grátis
 
@@ -1042,11 +1042,39 @@ Quer esse número atualizado sozinho a cada compra, transferência e venda, por 
 
 Acompanhar meu custo no GO Manager
 
+### Quanto o bônus baixa o custo do milheiro
+
+Custo do milheiro depois da transferência de 1 ponto para 1 milha, conforme o preço pago pelos pontos e o bônus. Exemplos de conta, não promoção.
+
+Pontos comprados a | Sem bônus | 50% de bônus | 80% de bônus | 100% de bônus |
+
+R$ 25,00 | R$ 25,00 | R$ 16,67 | R$ 13,89 | R$ 12,50 |
+
+R$ 30,00 | R$ 30,00 | R$ 20,00 | R$ 16,67 | R$ 15,00 |
+
+R$ 35,00 | R$ 35,00 | R$ 23,33 | R$ 19,44 | R$ 17,50 |
+
+R$ 40,00 | R$ 40,00 | R$ 26,67 | R$ 22,22 | R$ 20,00 |
+
+R$ 45,00 | R$ 45,00 | R$ 30,00 | R$ 25,00 | R$ 22,50 |
+
+R$ 70,00 | R$ 70,00 | R$ 46,67 | R$ 38,89 | R$ 35,00 |
+
+A conta é o preço pago pelo milheiro de pontos ÷ (1 + bônus). Para simular uma transferência com pointsback e o lucro da venda, use o simulador de transferência bonificada.
+
 ### Como a conta é feita
 
 O que é o custo do milheiro?
 
 É quanto você pagou, em média, por cada 1.000 milhas ou pontos. A fórmula é: valor pago ÷ milhas recebidas × 1.000. Exemplo: R$ 1.750,00 por 50.000 milhas dá R$ 35,00 o milheiro.
+
+Como calcular o custo médio com várias compras?
+
+Some tudo o que pagou e todas as milhas que recebeu no mesmo programa, e aplique a mesma fórmula: total pago ÷ total de milhas × 1.000. Exemplo: R$ 1.750,00 por 50.000 milhas e R$ 900,00 por 50.000 milhas dão R$ 2.650,00 por 100.000 milhas, um custo médio de R$ 26,50. A planilha de milhas faz essa conta por titular e programa.
+
+Qual custo do milheiro vale a pena?
+
+Não existe um número certo: vale a pena quando o custo fica abaixo do que as milhas rendem para você, numa passagem ou numa venda. Compare o resultado com a calculadora de milhas, que mostra quanto cada milheiro rende numa emissão.
 
 Como o bônus de transferência entra na conta?
 
