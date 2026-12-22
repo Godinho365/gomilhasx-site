@@ -45,3 +45,7 @@ Todas em domínio público (CC0), do Wikimedia Commons. Uso comercial livre, sem
 As telas em `assets/telas/` são do GO Manager com a conta de demonstração (dados fictícios).
 
 - viagem-cataratas-1.webp e viagem-cataratas-2.webp: fotos de viagem cedidas à GONORTE, com uso autorizado pelas pessoas fotografadas (18/12/2026). Não são fotos CC0.
+
+- `capa-*.webp` (capas de artigos do blog): artes próprias da GONORTE, geradas a partir de um modelo HTML (fundo, texto e
+  números do próprio artigo). Os logos de programas, bancos, companhias aéreas e aeroportos que aparecem nelas são marcas
+  dos respectivos donos, usados só para identificar de quem é a promoção ou a notícia. Não são fotos CC0.
