@@ -433,6 +433,10 @@ def montar(meta: dict[str, str], conteudo: str, extra_jsonld: list[dict] | None 
         saida = saida.replace("{{promocoes_json}}", json.dumps(json.loads(ler(FONTES / "dados" / "promocoes.json")), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
     if "{{cartoes_json}}" in saida:  # /cartoes/: os dados do comparador, de _fontes/dados/cartoes.json (fontes oficiais)
         saida = saida.replace("{{cartoes_json}}", json.dumps(json.loads(ler(FONTES / "dados" / "cartoes.json")), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
+    if "{{cartoes_lista}}" in saida:  # /cartoes/: os cartões por banco, com link, no HTML (o comparador em si é JavaScript)
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from cartoes_paginas import lista_cartoes
+        saida = saida.replace("{{cartoes_lista}}", lista_cartoes(json.loads(ler(FONTES / "dados" / "cartoes.json"))))
     saida = sem_comentarios(saida.replace("{{metodo_norte_oferta}}", metodo_norte_oferta()))
     resto = re.findall(r"\{\{\w+\}\}", saida)
     if resto:

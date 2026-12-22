@@ -1198,11 +1198,11 @@ Ler o guia: quanto vale uma milha em reais
 
 ---
 
-# Comparador de cartões de crédito para milhas
+# Comparador de cartões de crédito para milhas e pontos
 
 Endereço: https://gonorte.com.br/cartoes/
 
-Compare cartões de crédito para juntar milhas: pontos por dólar, anuidade, salas VIP e programa de cada um, com os dados dos sites oficiais.
+Compare cartões de crédito para milhas (Visa Infinite, Black e outros): pontos por dólar, anuidade e sala VIP, com dados dos sites oficiais.
 
 Ferramenta grátis
 
@@ -1223,6 +1223,10 @@ Dados conferidos nos sites oficiais dos bancos, das bandeiras e dos programas em
 0 cartões
 
 ### Cartões lado a lado
+
+### Todos os cartões do comparador, por banco
+
+Cada cartão tem uma página com anuidade, regra de isenção, pontos por dólar, sala VIP e os links das fontes oficiais.
 
 ### Como escolher um cartão para juntar milhas
 
@@ -1404,7 +1408,7 @@ No GO Manager cada compra, transferência e venda atualiza o saldo e o custo do 
 
 ---
 
-# LATAM Pass Itaú Mastercard Black: pontos e anuidade
+# LATAM Pass Itaú Mastercard Black: anuidade e pontos
 
 Endereço: https://gonorte.com.br/cartoes/latam-pass-itau-black/
 
@@ -1508,7 +1512,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# LATAM Pass Itaú Visa Infinite: pontos e anuidade
+# LATAM Pass Itaú Visa Infinite: anuidade, pontos e sala VIP
 
 Endereço: https://gonorte.com.br/cartoes/latam-pass-itau-infinite/
 
@@ -1612,7 +1616,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# LATAM Pass Itaú Mastercard Platinum: pontos e anuidade
+# LATAM Pass Itaú Mastercard Platinum: anuidade e pontos
 
 Endereço: https://gonorte.com.br/cartoes/latam-pass-itau-platinum/
 
@@ -1716,7 +1720,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Azul Itaú Visa Infinite: pontos e anuidade
+# Azul Itaú Visa Infinite: anuidade, pontos e sala VIP
 
 Endereço: https://gonorte.com.br/cartoes/azul-itau-infinite/
 
@@ -1818,7 +1822,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Azul Itaú Mastercard Skyline: pontos e anuidade
+# Azul Itaú Mastercard Skyline: anuidade, pontos e sala VIP
 
 Endereço: https://gonorte.com.br/cartoes/azul-itau-skyline/
 
@@ -1920,7 +1924,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Azul Itaú Visa Platinum: pontos e anuidade
+# Azul Itaú Visa Platinum: anuidade e pontos
 
 Endereço: https://gonorte.com.br/cartoes/azul-itau-platinum/
 
@@ -2124,7 +2128,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Itaú Personnalité The One Mastercard: pontos e anuidade
+# Itaú Personnalité The One Mastercard: anuidade e pontos
 
 Endereço: https://gonorte.com.br/cartoes/personnalite-the-one/
 
@@ -2226,7 +2230,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Itaú Uniclass Mastercard Black: pontos e anuidade
+# Itaú Uniclass Mastercard Black: anuidade, pontos e sala VIP
 
 Endereço: https://gonorte.com.br/cartoes/uniclass-black/
 
@@ -2328,7 +2332,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Itaú Uniclass Visa Signature Pontos: pontos e anuidade
+# Itaú Uniclass Visa Signature Pontos: anuidade e pontos
 
 Endereço: https://gonorte.com.br/cartoes/uniclass-signature-pontos/
 
@@ -2430,7 +2434,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# The Platinum Card American Express: pontos e anuidade
+# The Platinum Card American Express: anuidade e pontos
 
 Endereço: https://gonorte.com.br/cartoes/bradesco-amex-platinum/
 
@@ -2532,7 +2536,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# American Express Green Card: pontos e anuidade
+# American Express Green Card: anuidade e pontos
 
 Endereço: https://gonorte.com.br/cartoes/bradesco-amex-green/
 
@@ -2634,7 +2638,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# American Express Gold Card: pontos e anuidade
+# American Express Gold Card: anuidade e pontos
 
 Endereço: https://gonorte.com.br/cartoes/bradesco-amex-gold/
 
@@ -2736,7 +2740,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Bradesco Visa Infinite: pontos e anuidade
+# Bradesco Visa Infinite: anuidade, pontos e sala VIP
 
 Endereço: https://gonorte.com.br/cartoes/bradesco-visa-infinite/
 
@@ -2838,7 +2842,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Bradesco Visa Aeternum: pontos e anuidade
+# Bradesco Visa Aeternum: anuidade, pontos e sala VIP
 
 Endereço: https://gonorte.com.br/cartoes/bradesco-aeternum/
 
@@ -2940,7 +2944,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Bradesco GOL Smiles Visa Infinite: pontos e anuidade
+# Bradesco GOL Smiles Visa Infinite: anuidade e pontos
 
 Endereço: https://gonorte.com.br/cartoes/bradesco-smiles-infinite/
 
@@ -3042,7 +3046,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Santander Unlimited Visa Infinite: pontos e anuidade
+# Santander Unlimited Visa Infinite: anuidade e pontos
 
 Endereço: https://gonorte.com.br/cartoes/santander-unlimited/
 
@@ -3144,7 +3148,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Santander Unique Mastercard Black: pontos e anuidade
+# Santander Unique Mastercard Black: anuidade e pontos
 
 Endereço: https://gonorte.com.br/cartoes/santander-unique/
 
@@ -3246,7 +3250,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Santander / AAdvantage Mastercard Black: pontos e anuidade
+# Santander / AAdvantage Mastercard Black: anuidade e pontos
 
 Endereço: https://gonorte.com.br/cartoes/santander-aadvantage-black/
 
@@ -3348,7 +3352,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Santander Elite Pontos Visa Platinum: pontos e anuidade
+# Santander Elite Pontos Visa Platinum: anuidade e pontos
 
 Endereço: https://gonorte.com.br/cartoes/santander-elite/
 
@@ -3450,7 +3454,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Ourocard Visa Infinite: pontos e anuidade
+# Ourocard Visa Infinite: anuidade, pontos e sala VIP
 
 Endereço: https://gonorte.com.br/cartoes/bb-ourocard-visa-infinite/
 
@@ -3552,7 +3556,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Ourocard Altus Visa Infinite: pontos e anuidade
+# Ourocard Altus Visa Infinite: anuidade, pontos e sala VIP
 
 Endereço: https://gonorte.com.br/cartoes/bb-altus-visa-infinite/
 
@@ -3654,7 +3658,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Cartão GOL Smiles Visa Infinite: pontos e anuidade
+# Cartão GOL Smiles Visa Infinite: anuidade, pontos e sala VIP
 
 Endereço: https://gonorte.com.br/cartoes/bb-smiles-visa-infinite/
 
@@ -3756,7 +3760,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Cartão GOL Smiles Platinum: pontos e anuidade
+# Cartão GOL Smiles Platinum: anuidade e pontos
 
 Endereço: https://gonorte.com.br/cartoes/bb-smiles-platinum/
 
@@ -3858,7 +3862,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Cartão CAIXA Visa Infinite: pontos e anuidade
+# Cartão CAIXA Visa Infinite: anuidade, pontos e sala VIP
 
 Endereço: https://gonorte.com.br/cartoes/caixa-visa-infinite/
 
@@ -3960,7 +3964,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Cartão CAIXA Elo Nanquim: pontos e anuidade
+# Cartão CAIXA Elo Nanquim: anuidade, pontos e sala VIP
 
 Endereço: https://gonorte.com.br/cartoes/caixa-elo-nanquim/
 
@@ -4062,7 +4066,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Inter Prime Mastercard Black: pontos e anuidade
+# Inter Prime Mastercard Black: anuidade, pontos e sala VIP
 
 Endereço: https://gonorte.com.br/cartoes/inter-prime-black/
 
@@ -4156,7 +4160,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Inter Win Mastercard: pontos, anuidade e salas VIP
+# Inter Win Mastercard: anuidade, pontos e sala VIP
 
 Endereço: https://gonorte.com.br/cartoes/inter-win/
 
@@ -4250,7 +4254,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# C6 Carbon Mastercard Black: pontos e anuidade
+# C6 Carbon Mastercard Black: anuidade, pontos e sala VIP
 
 Endereço: https://gonorte.com.br/cartoes/c6-carbon/
 
@@ -4352,7 +4356,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# C6 Graphene Mastercard World Legend: pontos e anuidade
+# C6 Graphene Mastercard World Legend: anuidade e pontos
 
 Endereço: https://gonorte.com.br/cartoes/c6-graphene/
 
@@ -4454,7 +4458,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Cartão XP Visa Infinite: pontos e anuidade
+# Cartão XP Visa Infinite: anuidade, pontos e sala VIP
 
 Endereço: https://gonorte.com.br/cartoes/xp-visa-infinite/
 
@@ -4556,7 +4560,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Cartão XP Legacy: pontos, anuidade e salas VIP
+# Cartão XP Legacy: anuidade, pontos e sala VIP
 
 Endereço: https://gonorte.com.br/cartoes/xp-legacy/
 
@@ -4658,7 +4662,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Cartão de Crédito BTG Pactual Black: pontos e anuidade
+# Cartão de Crédito BTG Pactual Black: anuidade e pontos
 
 Endereço: https://gonorte.com.br/cartoes/btg-black/
 
@@ -4760,7 +4764,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Cartão Ultrablue BTG Pactual: pontos e anuidade
+# Cartão Ultrablue BTG Pactual: anuidade, pontos e sala VIP
 
 Endereço: https://gonorte.com.br/cartoes/btg-ultrablue/
 
@@ -4862,7 +4866,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Nubank Ultravioleta Mastercard Black: pontos e anuidade
+# Nubank Ultravioleta Mastercard Black: anuidade e pontos
 
 Endereço: https://gonorte.com.br/cartoes/nubank-ultravioleta/
 
@@ -4964,7 +4968,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Nubank Mastercard Gold: pontos e anuidade
+# Nubank Mastercard Gold: anuidade e pontos
 
 Endereço: https://gonorte.com.br/cartoes/nubank-gold/
 
@@ -5058,7 +5062,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Porto Bank Visa Infinite: pontos e anuidade
+# Porto Bank Visa Infinite: anuidade, pontos e sala VIP
 
 Endereço: https://gonorte.com.br/cartoes/porto-bank-visa-infinite/
 
@@ -5160,7 +5164,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Cartão Sicredi Visa Infinite: pontos e anuidade
+# Cartão Sicredi Visa Infinite: anuidade, pontos e sala VIP
 
 Endereço: https://gonorte.com.br/cartoes/sicredi-visa-infinite/
 
@@ -5262,7 +5266,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Cartão de Crédito Mercado Pago: pontos e anuidade
+# Cartão de Crédito Mercado Pago: anuidade e pontos
 
 Endereço: https://gonorte.com.br/cartoes/mercado-pago-visa/
 
@@ -5356,7 +5360,7 @@ Organizar meus pontos Ver o Módulo Viajante
 
 ---
 
-# Bradesco Elo Nanquim: pontos, anuidade e salas VIP
+# Bradesco Elo Nanquim: anuidade, pontos e sala VIP
 
 Endereço: https://gonorte.com.br/cartoes/bradesco-elo-nanquim/
 
