@@ -67,8 +67,10 @@
           <!--
             FORMULÁRIO
             - O destino (action) vem de formAction em config.js: um caminho do próprio gonorte.com.br (/api/...).
-            - Campos: email, aceita_emails_marketing ("sim" só se a caixa for marcada), texto_consentimento, pagina,
-              utm_source, utm_medium, utm_campaign, utm_content, utm_term e site (anti-robô: descartar se vier preenchido).
+            - Campos: nome, whatsapp, email, usa_milhas ("sim", "quero-comecar" ou "nao"), aceita_emails_marketing
+              ("sim" só se a caixa for marcada), texto_consentimento, pagina, utm_source, utm_medium, utm_campaign,
+              utm_content, utm_term e site (anti-robô: descartar se vier preenchido).
+            - O WhatsApp é só para atendimento (decisão de 23/12/2026): não recebe ofertas.
             - Depois de gravar, o destino responde com redirecionamento (303) para a página de obrigado.
           -->
           <form id="formulario" class="recibo formulario" method="post" accept-charset="utf-8" data-formulario data-revelar style="--atraso: 3">
@@ -76,8 +78,26 @@
               <span class="rotulo">Antes de comprar a passagem</span>
               <span class="carimbo rotulo">Grátis</span>
             </div>
-            <label for="email" class="rotulo">Seu e-mail</label>
-            <input id="email" name="email" type="email" required autocomplete="email" inputmode="email" spellcheck="false">
+            <div class="campo">
+              <label for="nome" class="rotulo">Seu nome</label>
+              <input id="nome" name="nome" type="text" required autocomplete="name" maxlength="120">
+            </div>
+            <div class="campo">
+              <label for="whatsapp" class="rotulo">Seu WhatsApp, com DDD</label>
+              <input id="whatsapp" name="whatsapp" type="tel" required autocomplete="tel" inputmode="tel" maxlength="20"
+                     pattern="[\d\s\(\)\+\.\-]{10,20}" title="Digite o DDD e o número, por exemplo (11) 91234-5678." aria-describedby="whatsapp-nota">
+              <p id="whatsapp-nota" class="campo-nota">Usamos só para atendimento, se você tiver dúvidas sobre o checklist.</p>
+            </div>
+            <div class="campo">
+              <label for="email" class="rotulo">Seu e-mail</label>
+              <input id="email" name="email" type="email" required autocomplete="email" inputmode="email" spellcheck="false">
+            </div>
+            <fieldset class="campo opcoes">
+              <legend class="rotulo">Você já usa milhas?</legend>
+              <label class="opcao"><input type="radio" name="usa_milhas" value="sim" required><span>Sim, já uso</span></label>
+              <label class="opcao"><input type="radio" name="usa_milhas" value="quero-comecar"><span>Ainda não, mas quero começar</span></label>
+              <label class="opcao"><input type="radio" name="usa_milhas" value="nao"><span>Não tenho interesse</span></label>
+            </fieldset>
             <label class="consentimento">
               <input type="checkbox" name="aceita_emails_marketing" value="sim">
               <span>Quero receber e-mails da GONORTE com dicas de viagem e novidades do guia VIAJE MELHOR. Posso cancelar quando quiser.</span>
@@ -400,7 +420,7 @@
       </div>
     </section>
 
-    <!-- ===== Faixa dourada com o segundo formulário ===== -->
+    <!-- ===== Faixa dourada: leva ao formulário do topo ===== -->
     <section class="faixa-ouro" data-tema="claro">
       <div class="container faixa-grid">
         <div class="livro-cena" aria-hidden="true">
@@ -410,29 +430,7 @@
           <p class="linha-de-cima rotulo" data-revelar>Checklist grátis da GONORTE</p>
           <h2 data-revelar style="--atraso: 1">Receba o checklist no seu e-mail</h2>
           <p data-revelar style="--atraso: 2">São 21 itens para quatro momentos da compra: antes de pesquisar, antes de escolher a tarifa, antes de pagar e depois de pagar. Em PDF, para ler no celular ou imprimir.</p>
-          <form id="formulario-2" method="post" accept-charset="utf-8" data-formulario data-revelar style="--atraso: 3">
-            <label for="email-2" class="rotulo">Seu e-mail</label>
-            <div class="form-linha" style="margin-top: 0.45rem">
-              <input id="email-2" name="email" type="email" required autocomplete="email" inputmode="email" spellcheck="false">
-              <button type="submit" class="botao botao-azul etiqueta">Quero o checklist grátis <span class="etiqueta-seta" aria-hidden="true">&#8594;</span></button>
-            </div>
-            <label class="consentimento">
-              <input type="checkbox" name="aceita_emails_marketing" value="sim">
-              <span>Quero receber e-mails da GONORTE com dicas de viagem e novidades do guia VIAJE MELHOR. Posso cancelar quando quiser.</span>
-            </label>
-            <input type="hidden" name="texto_consentimento" value="Quero receber e-mails da GONORTE com dicas de viagem e novidades do guia VIAJE MELHOR. Posso cancelar quando quiser.">
-            <input type="hidden" name="pagina" value="">
-            <input type="hidden" name="utm_source" value="">
-            <input type="hidden" name="utm_medium" value="">
-            <input type="hidden" name="utm_campaign" value="">
-            <input type="hidden" name="utm_content" value="">
-            <input type="hidden" name="utm_term" value="">
-            <div class="campo-robo" aria-hidden="true">
-              <label for="site-2">Deixe este campo em branco</label>
-              <input id="site-2" name="site" type="text" tabindex="-1" autocomplete="off">
-            </div>
-            <p class="nota-form">O link aparece na próxima tela e chega no seu e-mail. Veja como usamos seus dados na <a href="/checklist-passagem/politica-de-privacidade.html" data-href="politica" target="_blank" rel="noopener">política de privacidade</a>.</p>
-          </form>
+          <p data-revelar style="--atraso: 3"><a class="botao botao-azul etiqueta" href="#formulario" data-ir-formulario>Quero o checklist grátis <span class="etiqueta-seta" aria-hidden="true">&#8593;</span></a></p>
         </div>
       </div>
     </section>
@@ -448,11 +446,11 @@
         <div class="perguntas">
           <details open data-revelar>
             <summary><span class="rotulo">01</span><span>É grátis mesmo?</span></summary>
-            <p>É. Você só informa o seu e-mail.</p>
+            <p>É. Você só informa nome, WhatsApp e e-mail.</p>
           </details>
           <details data-revelar style="--atraso: 1">
             <summary><span class="rotulo">02</span><span>Vou receber spam?</span></summary>
-            <p>Você só recebe e-mails da GONORTE se marcar a caixa. Em qualquer e-mail dá para cancelar com um clique.</p>
+            <p>Você só recebe e-mails da GONORTE se marcar a caixa, e pode pedir para sair respondendo qualquer um deles. O WhatsApp é só para atendimento: não mandamos ofertas por lá.</p>
           </details>
           <details data-revelar style="--atraso: 2">
             <summary><span class="rotulo">03</span><span>Em que formato vem?</span></summary>

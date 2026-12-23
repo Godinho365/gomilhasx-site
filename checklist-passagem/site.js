@@ -49,10 +49,10 @@
   todos("[data-ir-formulario]").forEach(function (link) {
     link.addEventListener("click", function (evento) {
       var alvo = document.getElementById("formulario");
-      var email = document.getElementById("email");
-      if (!alvo || !email) return;
+      var primeiro = document.getElementById("nome") || document.getElementById("email");
+      if (!alvo || !primeiro) return;
       evento.preventDefault();
-      email.focus({ preventScroll: true });
+      primeiro.focus({ preventScroll: true });
       alvo.scrollIntoView({ behavior: semMovimento ? "auto" : "smooth", block: "start" });
     });
   });
