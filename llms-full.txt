@@ -1278,17 +1278,17 @@ Já tem cartão? Na Central de Cartões do GO Manager você vê quantos pontos c
 
 ---
 
-# Calculadora de preço de passagem com milhas
+# Quanto cobrar por passagem com milhas? Calculadora grátis
 
 Endereço: https://gonorte.com.br/calculadora-preco-passagem-milhas/
 
-Calcule o preço de uma passagem emitida com milhas: custo da emissão, preço com a sua margem, lucro e se vale mais emitir ou vender as milhas. Grátis.
+Quanto cobrar por uma passagem emitida com milhas: custo da emissão, taxas em reais ou dólar com IOF, preço com a sua margem e lucro. Tabela e calculadora grátis.
 
 Ferramenta grátis
 
 ## Calculadora de preço de passagem com milhas
 
-Informe as milhas da emissão, o seu custo do milheiro e as taxas. A calculadora mostra quanto a emissão custa para você, o preço com a sua margem e o lucro. Nada é enviado: o cálculo acontece no seu navegador.
+Quanto cobrar por uma passagem emitida com milhas? Informe as milhas da emissão, o seu custo do milheiro e as taxas, em reais ou em dólar. A calculadora mostra quanto a emissão custa para você, o preço com a sua margem e o lucro. Nada é enviado: o cálculo acontece no seu navegador.
 
 Custo da emissão (milhas + taxas) –
 
@@ -1298,7 +1298,31 @@ Não sabe o seu custo do milheiro? Calcule na calculadora do custo do milheiro. 
 
 Cotar com o meu custo real no GO Manager
 
+### Tabela: quanto cobrar por uma passagem com milhas
+
+Preço das milhas da emissão com o custo do milheiro a R$ 20,00 e três margens, sem as taxas de embarque (some as taxas ao preço). O custo de R$ 20,00 é só exemplo de conta: use o seu na calculadora acima.
+
+Milhas da emissão | Seu custo | Margem de 10% | Margem de 15% | Margem de 20% |
+
+10.000 | R$ 200,00 | R$ 220,00 | R$ 230,00 | R$ 240,00 |
+
+20.000 | R$ 400,00 | R$ 440,00 | R$ 460,00 | R$ 480,00 |
+
+35.000 | R$ 700,00 | R$ 770,00 | R$ 805,00 | R$ 840,00 |
+
+50.000 | R$ 1.000,00 | R$ 1.100,00 | R$ 1.150,00 | R$ 1.200,00 |
+
+80.000 | R$ 1.600,00 | R$ 1.760,00 | R$ 1.840,00 | R$ 1.920,00 |
+
+120.000 | R$ 2.400,00 | R$ 2.640,00 | R$ 2.760,00 | R$ 2.880,00 |
+
+Antes de fechar o preço, compare com a tarifa em dinheiro do mesmo voo: se o preço passar dela, o cliente compra direto na companhia.
+
 ### Como a conta é feita
+
+Quanto cobrar por uma passagem emitida com milhas?
+
+Parta do seu custo: milhas ÷ 1.000 × custo do milheiro. Aplique a sua margem sobre esse valor e some as taxas de embarque. O preço precisa ficar abaixo da tarifa em dinheiro do mesmo voo e, de preferência, acima do que as milhas renderiam numa venda. Exemplo: 50.000 milhas a R$ 20,00 o milheiro, com 15% de margem e R$ 120,00 de taxas, saem por R$ 1.270,00.
 
 Como é calculado o custo da emissão?
 
@@ -1315,6 +1339,14 @@ Para que serve a tarifa em dinheiro?
 Por que comparar com vender as milhas?
 
 As milhas usadas na emissão poderiam ser vendidas. Se o milheiro vale R$ 30,00 no mercado, 50.000 milhas valem R$ 1.500,00. Somando as taxas, emitir só vale mais que vender quando o preço ao cliente passa de R$ 1.620,00.
+
+Como cobrar as taxas quando a emissão é em dólar?
+
+Muitos programas estrangeiros cobram as taxas em dólar, no cartão. Informe o valor em US$ e a cotação do dólar no cartão: a calculadora soma o IOF de 3,5% e repassa o total ao cliente, sem margem. Exemplo: US$ 85,60 com o dólar a R$ 5,50 dão R$ 487,28. Para outras moedas, use o conversor de moedas com IOF e lance o resultado em reais.
+
+Qual margem usar?
+
+Não existe uma margem certa. Ela precisa cobrir o seu trabalho e os seus custos, e o preço final precisa caber entre dois limites: acima do que as milhas valem numa venda e abaixo da tarifa em dinheiro do mesmo voo. Preencha os dois campos opcionais e a calculadora mostra onde o seu preço fica.
 
 A conta inclui impostos e taxa de serviço?
 
