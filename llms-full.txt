@@ -1202,6 +1202,14 @@ Quanto vale a milha Smiles, LATAM Pass e Azul?
 
 Cada programa tem o seu preço, e ele muda com a oferta e a procura. Não existe tabela oficial: o preço é o que comprador e vendedor aceitam. Veja ofertas recentes, coloque o preço no conversor e, antes de vender, leia o regulamento do programa e o guia vender milhas com segurança.
 
+Quantas milhas eu preciso para ter R$ 1.000?
+
+Divida o valor pelo preço do milheiro e multiplique por 1.000. Com o milheiro a R$ 20,00, R$ 1.000,00 pedem 50.000 milhas; a R$ 25,00, 40.000 milhas. Use o campo "quanto você quer em reais" do conversor com o seu preço.
+
+Quanto vale 1 ponto Livelo ou Esfera em reais?
+
+Pontos de banco, como Livelo e Esfera, valem pelo que viram depois de transferidos para um programa aéreo. Se 1 ponto vira 1 milha, multiplique pelo valor da milha no destino; com bônus de transferência, cada ponto rende mais. Faça a conta no simulador de transferência bonificada.
+
 O que é o valor da milha numa emissão?
 
 É quanto você deixa de pagar em dinheiro para cada 1.000 milhas usadas. A fórmula é: (preço em dinheiro − taxas da emissão com milhas) ÷ milhas × 1.000. Exemplo: passagem de R$ 1.250,00 por 40.000 milhas e R$ 50,00 de taxas dá R$ 30,00 por milheiro.
