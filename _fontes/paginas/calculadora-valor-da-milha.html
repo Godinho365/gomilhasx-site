@@ -2,7 +2,7 @@
 titulo: Quanto vale 1 milha em reais? Calculadora de milhas
 descricao: Quanto valem 1 milha, 10 mil, 26 mil, 120 mil ou 235 mil milhas em reais: calculadora e tabela pelo preço do milheiro. Grátis e sem cadastro.
 caminho: /calculadora-valor-da-milha/
-atualizado: 2026-12-22
+atualizado: 2026-12-23
 menu: ferramentas
 migalha: Calculadora de milhas
 jsonld: aplicativo, faq-pagina
@@ -22,11 +22,15 @@ jsonld: aplicativo, faq-pagina
       <div class="fgrid">
         <label>Quantidade de milhas<input name="qtd" inputmode="numeric" autocomplete="off" placeholder="50.000"></label>
         <label>Preço do milheiro (R$)<input name="preco" inputmode="decimal" autocomplete="off" placeholder="20,00"></label>
+        <label class="full">Ou: quanto você quer em reais (R$)<input name="reais" inputmode="decimal" autocomplete="off" placeholder="Ex.: 1.000,00"></label>
       </div>
     </form>
     <div class="channels" aria-live="polite">
       <div class="contact gx-card calc-res">
         <span><small>Suas milhas valem</small><b data-out="conv">–</b><small data-out="conv-txt">Conta: milhas ÷ 1.000 × preço do milheiro.</small></span>
+      </div>
+      <div class="contact gx-card calc-res" data-reais hidden>
+        <span><small>Milhas para chegar ao valor</small><b data-out="conv-milhas">–</b><small>Conta: reais ÷ preço do milheiro × 1.000.</small></span>
       </div>
     </div>
   </div>
@@ -110,6 +114,8 @@ jsonld: aplicativo, faq-pagina
       <details class="gx-faq"><summary>Quanto valem 1.000 milhas em reais?</summary><p>1.000 milhas são um milheiro, então valem exatamente o preço do milheiro: R$ 20,00 se o milheiro estiver a R$ 20,00.</p></details>
       <details class="gx-faq"><summary>Quanto vale 1 milha em reais?</summary><p>Uma milha vale o preço do milheiro dividido por 1.000. Com o milheiro a R$ 20,00, cada milha vale R$ 0,02. Por isso o mercado sempre fala em milheiro, e não em milha.</p></details>
       <details class="gx-faq"><summary>Quanto vale a milha Smiles, LATAM Pass e Azul?</summary><p>Cada programa tem o seu preço, e ele muda com a oferta e a procura. Não existe tabela oficial: o preço é o que comprador e vendedor aceitam. Veja ofertas recentes, coloque o preço no conversor e, antes de vender, leia o regulamento do programa e o guia <a href="/vender-milhas/">vender milhas com segurança</a>.</p></details>
+      <details class="gx-faq"><summary>Quantas milhas eu preciso para ter R$ 1.000?</summary><p>Divida o valor pelo preço do milheiro e multiplique por 1.000. Com o milheiro a R$ 20,00, R$ 1.000,00 pedem 50.000 milhas; a R$ 25,00, 40.000 milhas. Use o campo "quanto você quer em reais" do conversor com o seu preço.</p></details>
+      <details class="gx-faq"><summary>Quanto vale 1 ponto Livelo ou Esfera em reais?</summary><p>Pontos de banco, como Livelo e Esfera, valem pelo que viram depois de transferidos para um programa aéreo. Se 1 ponto vira 1 milha, multiplique pelo valor da milha no destino; com bônus de transferência, cada ponto rende mais. Faça a conta no <a href="/simulador-transferencia-bonificada/">simulador de transferência bonificada</a>.</p></details>
       <details class="gx-faq"><summary>O que é o valor da milha numa emissão?</summary><p>É quanto você deixa de pagar em dinheiro para cada 1.000 milhas usadas. A fórmula é: (preço em dinheiro − taxas da emissão com milhas) ÷ milhas × 1.000. Exemplo: passagem de R$ 1.250,00 por 40.000 milhas e R$ 50,00 de taxas dá R$ 30,00 por milheiro.</p></details>
       <details class="gx-faq"><summary>Por que descontar as taxas?</summary><p>Na emissão com milhas, a companhia costuma cobrar taxas de embarque em dinheiro. Esse valor você paga de qualquer jeito, então ele não conta como economia das milhas. Se o preço em dinheiro já não inclui taxas, deixe o campo em zero.</p></details>
       <details class="gx-faq"><summary>Como sei se vale emitir com milhas?</summary><p>Compare o valor da emissão com o custo do seu milheiro. Se a emissão rende mais do que as milhas custaram, usar milhas sai mais barato do que pagar em dinheiro. Se rende menos, pagar em dinheiro e guardar as milhas pode ser melhor.</p></details>
@@ -132,11 +138,18 @@ jsonld: aplicativo, faq-pagina
   }
   var brl = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
   var c = document.getElementById("conv"); if (!c) return;
-  var usou = false;
+  var usou = false, int = new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 0 });
+  function reverso(preco) {
+    var reais = num(c.reais.value), box = document.querySelector("[data-reais]");
+    if (!(reais > 0) || !(preco > 0)) { box.hidden = true; return; }
+    document.querySelector('[data-out="conv-milhas"]').textContent = int.format(Math.ceil(reais / preco * 1000)) + " milhas";
+    box.hidden = false;
+  }
   function converter() {
     var qtd = num(c.qtd.value), preco = num(c.preco.value), el = document.querySelector('[data-out="conv"]');
-    if (!(qtd > 0) || !(preco > 0)) { el.textContent = "–"; return; }
+    if (!(qtd > 0) || !(preco > 0)) { el.textContent = "–"; reverso(preco); return; }
     el.textContent = brl.format(qtd / 1000 * preco);
+    reverso(preco);
     if (!usou && window.umami && umami.track) { usou = true; umami.track("usar_calculadora", { qual: "converter_milhas" }); } // Umami: só o nome da ferramenta
   }
   c.addEventListener("input", converter);
