@@ -1,0 +1,5 @@
+Fontes Source Serif Pro (Semibold e Bold) e Source Sans Pro (Regular e Bold), da Adobe.
+Licença: SIL Open Font License 1.1 (https://scripts.sil.org/OFL).
+Convertidas de TTF para WOFF2 em 23/12/2026, sem subconjunto nem outra alteração.
+O aviso de copyright e a licença continuam nos metadados de cada arquivo.
+Hospedar junto da página evita carregar fontes de servidores de terceiros.
