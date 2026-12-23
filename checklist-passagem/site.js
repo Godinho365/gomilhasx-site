@@ -1,8 +1,8 @@
 /* GONORTE · Teste 4 · Comportamento da página (versão 3)
    1. Aplica os endereços e dados de config.js.
    2. Formulários: destino, campos de origem do anúncio (utm_*) e o botão que leva ao formulário.
-   3. Efeitos da referência Shelfline: revelar ao rolar, linhas que escurecem, vitrine que cresce, pasta que se abre
-      e o topo que muda de cor. Ficam parados para quem pede menos movimento.
+   3. Menu do celular (o mesmo do gonorte.com.br) e os efeitos da referência Shelfline: revelar ao rolar, linhas que
+      escurecem, vitrine que cresce e pasta que se abre. Os efeitos ficam parados para quem pede menos movimento.
    4. Evento Lead do pixel da Meta, só na página de obrigado e só com a permissão de "Marketing" do aviso de cookies
       do gonorte.com.br (assets/consentimento.js, que é quem carrega o pixel).
    Nada aqui simula envio ou sucesso do formulário. */
@@ -57,7 +57,22 @@
     });
   });
 
-  /* 3. Efeitos */
+  /* 3. Menu do celular: abre e fecha (Esc e clique num item fecham) */
+  var menuBotao = document.querySelector(".menu-btn");
+  var menuPainel = document.getElementById("menu-site");
+  if (menuBotao && menuPainel) {
+    var abrirMenu = function (aberto) {
+      menuPainel.hidden = !aberto;
+      menuBotao.setAttribute("aria-expanded", String(aberto));
+      menuBotao.setAttribute("aria-label", aberto ? "Fechar menu" : "Abrir menu");
+      menuBotao.querySelector("use").setAttribute("href", aberto ? "#i-close" : "#i-menu");
+    };
+    menuBotao.addEventListener("click", function () { abrirMenu(menuPainel.hidden); });
+    menuPainel.addEventListener("click", function (e) { if (e.target.closest("a")) abrirMenu(false); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") abrirMenu(false); });
+  }
+
+  /* Efeitos */
   // Revelar ao rolar
   var revelar = todos("[data-revelar]");
   if (semMovimento || !("IntersectionObserver" in window)) {
@@ -71,10 +86,6 @@
     revelar.forEach(function (el) { observador.observe(el); });
   }
 
-  // Topo claro sobre as seções claras
-  var topo = document.querySelector(".topo");
-  var secoesClaras = todos("[data-tema='claro']");
-
   // Efeitos ligados à rolagem
   var linhas = todos(".corredor li");
   var vitrine = document.querySelector(".vitrine");
@@ -87,11 +98,6 @@
     pedido = false;
     var alto = window.innerHeight;
 
-    if (topo) {
-      var meio = (parseFloat(getComputedStyle(topo).height) || 64) / 2;
-      var claro = secoesClaras.some(function (s) { var r = s.getBoundingClientRect(); return r.top <= meio && r.bottom >= meio; });
-      topo.classList.toggle("claro", claro);
-    }
     if (semMovimento) return;
 
     linhas.forEach(function (li) {

@@ -41,22 +41,25 @@
 </head>
 <body>
 
+  <!-- Topo igual ao do gonorte.com.br: logo, páginas do site e o botão do checklist -->
   <header class="topo">
-    <div class="container">
-      <a class="marca" href="/checklist-passagem/">GONORTE</a>
-      <nav class="topo-nav" aria-label="Seções da página">
-        <a href="#o-que-tem-dentro">O que tem dentro</a>
-        <a href="#regras">Regras da Anac</a>
-        <a href="#fontes">Fontes</a>
-        <a href="#perguntas">Perguntas</a>
-      </nav>
-      <a class="botao botao-ouro etiqueta topo-acao" href="#formulario" data-ir-formulario>Quero o checklist grátis <span class="etiqueta-seta" aria-hidden="true">&#8595;</span></a>
+    <div class="topo-barra">
+      <a class="marca" href="/" aria-label="GONORTE, início"><img class="marca-icone" src="/assets/marca/icone.svg" alt="" width="34" height="34"><span class="marca-nome" aria-hidden="true"><b class="go">GO</b><b class="norte">NORTE</b></span></a>
+      <nav class="topo-nav" aria-label="Páginas"><a href="/recursos/">Recursos</a><a href="/para-viajantes/">Para viajantes</a><a href="/para-agencias/">Para agências</a><a href="/planos/">Planos</a><a href="/sobre/">Sobre</a><a href="/blog/">Blog</a><a href="/contato/">Contato</a></nav>
+      <div class="topo-direita">
+      <a class="topo-acao" href="#formulario" data-ir-formulario>Quero o checklist grátis</a>
+        <button type="button" class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-site"><svg><use href="#i-menu"/></svg></button>
+      </div>
+      <div class="menu-painel" id="menu-site" hidden>
+        <nav aria-label="Páginas"><a href="/recursos/">Recursos</a><a href="/para-viajantes/">Para viajantes</a><a href="/para-agencias/">Para agências</a><a href="/planos/">Planos</a><a href="/sobre/">Sobre</a><a href="/blog/">Blog</a><a href="/contato/">Contato</a></nav>
+      <a class="topo-acao" href="#formulario" data-ir-formulario>Quero o checklist grátis</a>
+      </div>
     </div>
   </header>
 
   <main>
 
-    <!-- ===== Topo: título, formulário em recibo e a estante em 3D ===== -->
+    <!-- ===== Topo: título, formulário em recibo e a estante ===== -->
     <section class="hero escuro" data-tema="escuro">
       <div class="container hero-grid">
         <div>
@@ -118,58 +121,16 @@
           </form>
         </div>
 
-        <!-- Estante: cada caixa é uma parte do checklist; a frente usa as páginas de verdade do PDF -->
-        <div class="estante" data-revelar style="--atraso: 2">
-          <div class="prateleira">
-            <a class="caixa caixa--capa caixa--alta" href="#o-que-tem-dentro" aria-label="O checklist completo: Antes de comprar a passagem">
-              <span class="caixa-frente"><img src="/checklist-passagem/img/capa.jpg" alt="" width="800" height="1200" decoding="async"></span>
-              <span class="caixa-lado"></span><span class="caixa-topo"></span>
-              <span class="caixa-adesivo rotulo">Grátis</span>
-            </a>
-            <a class="caixa caixa--ouro" href="#momento-1" aria-label="Seção 1: Antes de pesquisar, 6 itens">
-              <span class="caixa-frente">
-                <img src="/checklist-passagem/img/checklist-pagina.jpg" alt="" width="952" height="1348" decoding="async">
-                <span class="caixa-barras"></span>
-                <span class="caixa-texto"><span class="caixa-titulo">Antes de pesquisar</span><span class="caixa-tipo rotulo">01 · 6 itens</span></span>
-              </span>
-              <span class="caixa-lado"></span><span class="caixa-topo"></span>
-            </a>
-            <a class="caixa caixa--baixa" href="#momento-2" aria-label="Seção 2: Antes de escolher a tarifa, 5 itens">
-              <span class="caixa-frente">
-                <img src="/checklist-passagem/img/checklist-pagina-5.jpg" alt="" width="952" height="1348" decoding="async">
-                <span class="caixa-barras"></span>
-                <span class="caixa-texto"><span class="caixa-titulo">Antes de escolher a tarifa</span><span class="caixa-tipo rotulo">02 · 5 itens</span></span>
-              </span>
-              <span class="caixa-lado"></span><span class="caixa-topo"></span>
-              <span class="caixa-adesivo rotulo">Anac</span>
-            </a>
-          </div>
-          <div class="prateleira">
-            <a class="caixa caixa--branca" href="#momento-3" aria-label="Seção 3: Antes de pagar, 6 itens">
-              <span class="caixa-frente">
-                <img src="/checklist-passagem/img/checklist-pagina-6.jpg" alt="" width="952" height="1348" decoding="async">
-                <span class="caixa-barras"></span>
-                <span class="caixa-texto"><span class="caixa-titulo">Antes de pagar</span><span class="caixa-tipo rotulo">03 · 6 itens</span></span>
-              </span>
-              <span class="caixa-lado"></span><span class="caixa-topo"></span>
-            </a>
-            <a class="caixa caixa--clara caixa--alta" href="#momento-4" aria-label="Seção 4: Depois de pagar, 4 itens">
-              <span class="caixa-frente">
-                <img src="/checklist-passagem/img/checklist-pagina-6.jpg" alt="" width="952" height="1348" decoding="async" style="object-position: bottom center">
-                <span class="caixa-barras"></span>
-                <span class="caixa-texto"><span class="caixa-titulo">Depois de pagar</span><span class="caixa-tipo rotulo">04 · 4 itens</span></span>
-              </span>
-              <span class="caixa-lado"></span><span class="caixa-topo"></span>
-            </a>
-            <a class="caixa" href="#fontes" aria-label="As fontes do checklist">
-              <span class="caixa-frente">
-                <img src="/checklist-passagem/img/checklist-fontes.jpg" alt="" width="952" height="1348" decoding="async">
-                <span class="caixa-barras"></span>
-                <span class="caixa-texto"><span class="caixa-titulo">Fontes</span><span class="caixa-tipo rotulo">Anac · Melhores Destinos</span></span>
-              </span>
-              <span class="caixa-lado"></span><span class="caixa-topo"></span>
-            </a>
-          </div>
+        <!-- Estante: imagem do Codex (GPT) com as frentes reais das caixas, desenhadas pela página (origem em
+             marketing/teste-4-imagens-codex/). Cada caixa é um link para a parte do checklist. -->
+        <div class="estante-foto" data-revelar style="--atraso: 2">
+          <img src="/checklist-passagem/img/estante.jpg" alt="" width="1100" height="1375" decoding="async" fetchpriority="high">
+          <a class="estante-alvo" href="#o-que-tem-dentro" aria-label="O checklist completo: Antes de comprar a passagem" style="left: 8.02%; top: 9.13%; width: 24.6%; height: 34.17%"><span class="caixa-adesivo rotulo">Grátis</span></a>
+          <a class="estante-alvo" href="#momento-1" aria-label="Seção 1: Antes de pesquisar, 6 itens" style="left: 37.97%; top: 15.83%; width: 23.54%; height: 27.53%"></a>
+          <a class="estante-alvo" href="#momento-2" aria-label="Seção 2: Antes de escolher a tarifa, 5 itens" style="left: 67.0%; top: 15.83%; width: 23.84%; height: 27.49%"><span class="caixa-adesivo rotulo">Anac</span></a>
+          <a class="estante-alvo" href="#momento-3" aria-label="Seção 3: Antes de pagar, 6 itens" style="left: 7.93%; top: 60.84%; width: 23.53%; height: 25.89%"></a>
+          <a class="estante-alvo" href="#momento-4" aria-label="Seção 4: Depois de pagar, 4 itens" style="left: 36.36%; top: 53.42%; width: 25.13%; height: 33.38%"></a>
+          <a class="estante-alvo" href="#fontes" aria-label="As fontes do checklist" style="left: 67.47%; top: 60.91%; width: 23.53%; height: 25.82%"></a>
         </div>
       </div>
     </section>
@@ -195,6 +156,32 @@
         </div>
       </div>
     </div>
+
+    <!-- ===== Faixa tecnológica: o checklist no celular e no A4 (imagens do Codex/GPT com as páginas reais do PDF) ===== -->
+    <section class="tec-faixa escuro" id="aparelhos" data-tema="escuro">
+      <div class="container tec-layout">
+        <div class="tec-conteudo" data-revelar>
+          <h2>Em PDF, para ler <span class="destaque">no celular ou imprimir</span>.</h2>
+          <div class="tec-chips" role="list">
+            <span class="tec-chip" role="listitem">21, em 4 momentos</span>
+            <span class="tec-chip" role="listitem">PDF para celular e A4</span>
+            <span class="tec-chip" role="listitem">Grátis</span>
+          </div>
+          <a class="botao botao-ouro etiqueta" href="#formulario" data-ir-formulario>Quero o checklist grátis <span class="etiqueta-seta" aria-hidden="true">&#8595;</span></a>
+        </div>
+        <div class="tec-vitrine" data-revelar style="--atraso: 1">
+          <figure class="tec-dispositivo tec-celular">
+            <img src="/checklist-passagem/img/mockup-celular.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Mão segurando celular com uma página do checklist em PDF em um aeroporto à noite">
+            <figcaption class="tec-legenda"><span class="tec-ponto" aria-hidden="true"></span>Celular</figcaption>
+          </figure>
+          <figure class="tec-dispositivo tec-tablet">
+            <img src="/checklist-passagem/img/mockup-tablet.jpg" width="1400" height="933" loading="lazy" decoding="async" alt="Tablet sobre uma mesa exibindo duas páginas A4 do checklist em PDF">
+            <figcaption class="tec-legenda"><span class="tec-ponto" aria-hidden="true"></span>A4</figcaption>
+          </figure>
+        </div>
+      </div>
+      <span class="tec-orbita" aria-hidden="true"></span>
+    </section>
 
     <!-- ===== O que tem dentro: as linhas escurecem ao rolar ===== -->
     <section class="secao creme" id="o-que-tem-dentro" data-tema="claro">
@@ -475,41 +462,69 @@
 
   </main>
 
-  <!-- Rodapé que aparece por baixo da página -->
-  <footer class="rodape" data-tema="escuro">
-    <div class="container">
-      <div class="rodape-grid">
-        <div>
-          <a class="marca" href="https://gonorte.com.br/">GONORTE</a>
-          <p>Marca de viagens que também vende passagens e presta consultoria de viagem.</p>
-          <p><a href="mailto:contato@gonorte.com.br" data-config-email="emailContato">contato@gonorte.com.br</a></p>
-        </div>
-        <div>
-          <h4 class="rotulo">Checklist</h4>
-          <ul>
-            <li><a href="#o-que-tem-dentro">O que tem dentro</a></li>
-            <li><a href="#regras">Regras da Anac</a></li>
-            <li><a href="#fontes">Fontes</a></li>
-            <li><a href="#perguntas">Perguntas</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="rotulo">Legal</h4>
-          <ul>
-            <li><a href="/checklist-passagem/politica-de-privacidade.html" data-href="politica" target="_blank" rel="noopener">Política de privacidade</a></li>
-            <li><button type="button" class="link" data-cookies>Preferências de cookies</button></li>
-            <li>CNPJ <span data-config="cnpj">70.001.231/0001-03</span></li>
-          </ul>
-        </div>
-        <div>
-          <h4 class="rotulo">Instagram</h4>
-          <ul><li><a href="https://www.instagram.com/somosgonorte/" data-href="instagram" target="_blank" rel="noopener">@somosgonorte</a></li></ul>
-        </div>
+  <!-- Rodapé igual ao do gonorte.com.br -->
+  <footer class="rodape">
+    <div class="container rodape-colunas">
+      <div class="rodape-marca">
+        <a class="marca" href="/" aria-label="GONORTE, início"><img class="marca-icone" src="/assets/marca/icone.svg" alt="" width="34" height="34"><span class="marca-nome" aria-hidden="true"><b class="go">GO</b><b class="norte">NORTE</b></span></a>
+        <p>Tecnologia brasileira para viagens e para o mercado de milhas.</p>
+        <p><a href="mailto:contato@gonorte.com.br" data-config-email="emailContato">contato@gonorte.com.br</a></p>
+        <span class="rodape-social"><a href="https://www.instagram.com/somosgonorte/" data-href="instagram" target="_blank" rel="noopener noreferrer" aria-label="@somosgonorte, Instagram da GONORTE (abre em nova aba)"><svg><use href="#i-insta"/></svg>@somosgonorte</a><a href="https://www.youtube.com/@somosgonorte" target="_blank" rel="noopener noreferrer" aria-label="Canal da GONORTE no YouTube (abre em nova aba)"><svg><use href="#i-youtube"/></svg>YouTube</a><a href="https://www.tiktok.com/@gonorte" target="_blank" rel="noopener noreferrer" aria-label="@gonorte, TikTok da GONORTE (abre em nova aba)"><svg><use href="#i-tiktok"/></svg>TikTok</a><a href="https://www.pinterest.com/somosgonorte/" target="_blank" rel="noopener noreferrer" aria-label="somosgonorte, Pinterest da GONORTE (abre em nova aba)"><svg><use href="#i-pinterest"/></svg>Pinterest</a></span>
       </div>
-      <div class="rodape-base rotulo"><span>© 2026 GONORTE</span><span>Checklist grátis · Antes de comprar a passagem</span></div>
+      <nav aria-label="Produtos"><p class="rodape-titulo">Produtos</p><ul>
+        <li><a href="https://manager.gonorte.com.br/?utm_source=gonorte.com.br&amp;utm_medium=site&amp;utm_content=rodape_manager">GO Manager</a></li>
+        <li><a href="https://balcao.gonorte.com.br/?utm_source=gonorte.com.br&amp;utm_medium=site&amp;utm_content=rodape_balcao">GO Balcão</a></li>
+        <li><a href="https://educacao.gonorte.com.br/?utm_source=gonorte.com.br&amp;utm_medium=site&amp;utm_content=rodape_educacao">GO Educação</a></li>
+        <li><a href="/go-whats/">GO Whats</a></li>
+        <li><a href="/planos/">Planos</a></li>
+        <li><a href="/recursos/">Recursos</a></li>
+        <li><a href="https://manager.gonorte.com.br/register?utm_source=gonorte.com.br&amp;utm_medium=site&amp;utm_content=rodape_criar_conta_manager">Testar o GO Manager por 7 dias</a></li>
+      </ul></nav>
+      <nav aria-label="Para quem"><p class="rodape-titulo">Para quem</p><ul>
+        <li><a href="/para-viajantes/">Para viajantes</a></li>
+        <li><a href="/para-milheiros/">Para milheiros</a></li>
+        <li><a href="/para-agencias/">Para agências</a></li>
+        <li><a href="/viagens-em-grupo/">Viagens em grupo</a></li>
+        <li><a href="/comecar-com-milhas/">Para quem está começando</a></li>
+      </ul></nav>
+      <nav aria-label="Ferramentas"><p class="rodape-titulo">Ferramentas</p><ul>
+        <li><a href="/calculadora-custo-do-milheiro/">Calculadora do milheiro</a></li>
+        <li><a href="/calculadora-valor-da-milha/">Calculadora de milhas</a></li>
+        <li><a href="/cartoes/">Comparador de cartões</a></li>
+        <li><a href="/calculadora-preco-passagem-milhas/">Quanto cobrar na emissão</a></li>
+        <li><a href="/planilha-de-milhas/">Planilha de milhas</a></li>
+        <li><a href="/conversor-de-moedas/">Conversor de moedas com IOF</a></li>
+        <li><a href="/carteira-de-milhas/">Carteira de milhas</a></li>
+      </ul></nav>
+      <nav aria-label="Empresa"><p class="rodape-titulo">Empresa</p><ul>
+        <li><a href="/sobre/">Sobre</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/contato/">Contato</a></li>
+        <li><a href="/duvidas/">Dúvidas</a></li>
+        <li><a href="/seguranca/">Segurança</a></li>
+        <li><a href="https://www.reclameaqui.com.br/empresa/70-001-231-kamila-mendes-mota/" target="_blank" rel="noopener noreferrer" aria-label="Reclame Aqui (abre em nova aba)">Reclame Aqui</a></li>
+      </ul></nav>
+      <nav aria-label="Políticas"><p class="rodape-titulo">Políticas</p><ul>
+        <li><a href="/checklist-passagem/politica-de-privacidade.html" data-href="politica" target="_blank" rel="noopener">Privacidade do checklist</a></li>
+        <li><a href="https://manager.gonorte.com.br/termos">Termos de Serviço</a></li>
+        <li><a href="https://manager.gonorte.com.br/privacidade">Política de Privacidade</a></li>
+        <li><a href="https://manager.gonorte.com.br/privacidade/solicitacao">Pedidos sobre seus dados</a></li>
+        <li><button type="button" class="link" data-cookies>Preferências de cookies</button></li>
+      </ul></nav>
     </div>
-    <p class="marca-gigante" aria-hidden="true">GONORTE</p>
+    <p class="rodape-palavra" aria-hidden="true">Milhas, simplificadas.</p>
+    <p class="rodape-copia">© 2026 GONORTE · CNPJ <span data-config="cnpj">70.001.231/0001-03</span>. Todos os direitos reservados.</p>
   </footer>
+
+  <!-- Ícones (os mesmos do gonorte.com.br) -->
+  <svg class="icones" width="0" height="0" aria-hidden="true">
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-insta" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></symbol>
+    <symbol id="i-pinterest" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M11.4 13.4 9.8 21"/><path d="M9.3 15.3c.5.4 1.3.7 2.2.7 2.8 0 4.6-2.2 4.6-4.9 0-2.5-2-4.4-4.6-4.4-3 0-4.9 2.1-4.9 4.3 0 1 .4 1.9 1 2.3"/></symbol>
+  </svg>
 
 </body>
 </html>
