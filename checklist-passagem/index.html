@@ -59,7 +59,7 @@
 
   <main>
 
-    <!-- ===== Topo: título, formulário em recibo e a estante em 3D ===== -->
+    <!-- ===== Topo: título, formulário em recibo e a estante ===== -->
     <section class="hero escuro" data-tema="escuro">
       <div class="container hero-grid">
         <div>
@@ -121,58 +121,16 @@
           </form>
         </div>
 
-        <!-- Estante: cada caixa é uma parte do checklist; a frente usa as páginas de verdade do PDF -->
-        <div class="estante" data-revelar style="--atraso: 2">
-          <div class="prateleira">
-            <a class="caixa caixa--capa caixa--alta" href="#o-que-tem-dentro" aria-label="O checklist completo: Antes de comprar a passagem">
-              <span class="caixa-frente"><img src="/checklist-passagem/img/capa.jpg" alt="" width="800" height="1200" decoding="async"></span>
-              <span class="caixa-lado"></span><span class="caixa-topo"></span>
-              <span class="caixa-adesivo rotulo">Grátis</span>
-            </a>
-            <a class="caixa caixa--ouro" href="#momento-1" aria-label="Seção 1: Antes de pesquisar, 6 itens">
-              <span class="caixa-frente">
-                <img src="/checklist-passagem/img/checklist-pagina.jpg" alt="" width="952" height="1348" decoding="async">
-                <span class="caixa-barras"></span>
-                <span class="caixa-texto"><span class="caixa-titulo">Antes de pesquisar</span><span class="caixa-tipo rotulo">01 · 6 itens</span></span>
-              </span>
-              <span class="caixa-lado"></span><span class="caixa-topo"></span>
-            </a>
-            <a class="caixa caixa--baixa" href="#momento-2" aria-label="Seção 2: Antes de escolher a tarifa, 5 itens">
-              <span class="caixa-frente">
-                <img src="/checklist-passagem/img/checklist-pagina-5.jpg" alt="" width="952" height="1348" decoding="async">
-                <span class="caixa-barras"></span>
-                <span class="caixa-texto"><span class="caixa-titulo">Antes de escolher a tarifa</span><span class="caixa-tipo rotulo">02 · 5 itens</span></span>
-              </span>
-              <span class="caixa-lado"></span><span class="caixa-topo"></span>
-              <span class="caixa-adesivo rotulo">Anac</span>
-            </a>
-          </div>
-          <div class="prateleira">
-            <a class="caixa caixa--branca" href="#momento-3" aria-label="Seção 3: Antes de pagar, 6 itens">
-              <span class="caixa-frente">
-                <img src="/checklist-passagem/img/checklist-pagina-6.jpg" alt="" width="952" height="1348" decoding="async">
-                <span class="caixa-barras"></span>
-                <span class="caixa-texto"><span class="caixa-titulo">Antes de pagar</span><span class="caixa-tipo rotulo">03 · 6 itens</span></span>
-              </span>
-              <span class="caixa-lado"></span><span class="caixa-topo"></span>
-            </a>
-            <a class="caixa caixa--clara caixa--alta" href="#momento-4" aria-label="Seção 4: Depois de pagar, 4 itens">
-              <span class="caixa-frente">
-                <img src="/checklist-passagem/img/checklist-pagina-6.jpg" alt="" width="952" height="1348" decoding="async" style="object-position: bottom center">
-                <span class="caixa-barras"></span>
-                <span class="caixa-texto"><span class="caixa-titulo">Depois de pagar</span><span class="caixa-tipo rotulo">04 · 4 itens</span></span>
-              </span>
-              <span class="caixa-lado"></span><span class="caixa-topo"></span>
-            </a>
-            <a class="caixa" href="#fontes" aria-label="As fontes do checklist">
-              <span class="caixa-frente">
-                <img src="/checklist-passagem/img/checklist-fontes.jpg" alt="" width="952" height="1348" decoding="async">
-                <span class="caixa-barras"></span>
-                <span class="caixa-texto"><span class="caixa-titulo">Fontes</span><span class="caixa-tipo rotulo">Anac · Melhores Destinos</span></span>
-              </span>
-              <span class="caixa-lado"></span><span class="caixa-topo"></span>
-            </a>
-          </div>
+        <!-- Estante: imagem do Codex (GPT) com as frentes reais das caixas, desenhadas pela página (origem em
+             marketing/teste-4-imagens-codex/). Cada caixa é um link para a parte do checklist. -->
+        <div class="estante-foto" data-revelar style="--atraso: 2">
+          <img src="/checklist-passagem/img/estante.jpg" alt="" width="1100" height="1375" decoding="async" fetchpriority="high">
+          <a class="estante-alvo" href="#o-que-tem-dentro" aria-label="O checklist completo: Antes de comprar a passagem" style="left: 8.02%; top: 9.13%; width: 24.6%; height: 34.17%"><span class="caixa-adesivo rotulo">Grátis</span></a>
+          <a class="estante-alvo" href="#momento-1" aria-label="Seção 1: Antes de pesquisar, 6 itens" style="left: 37.97%; top: 15.83%; width: 23.54%; height: 27.53%"></a>
+          <a class="estante-alvo" href="#momento-2" aria-label="Seção 2: Antes de escolher a tarifa, 5 itens" style="left: 67.0%; top: 15.83%; width: 23.84%; height: 27.49%"><span class="caixa-adesivo rotulo">Anac</span></a>
+          <a class="estante-alvo" href="#momento-3" aria-label="Seção 3: Antes de pagar, 6 itens" style="left: 7.93%; top: 60.84%; width: 23.53%; height: 25.89%"></a>
+          <a class="estante-alvo" href="#momento-4" aria-label="Seção 4: Depois de pagar, 4 itens" style="left: 36.36%; top: 53.42%; width: 25.13%; height: 33.38%"></a>
+          <a class="estante-alvo" href="#fontes" aria-label="As fontes do checklist" style="left: 67.47%; top: 60.91%; width: 23.53%; height: 25.82%"></a>
         </div>
       </div>
     </section>

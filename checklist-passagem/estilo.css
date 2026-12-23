@@ -224,60 +224,12 @@ html.js [data-revelar].visivel { opacity: 1; transform: none; }
 .nota-form { font-size: 0.875rem; color: var(--gn-text-muted); margin: 1rem 0 0; }
 .campo-robo { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
 
-/* Estante com as caixas em 3D */
-.estante { position: relative; display: grid; gap: 2.75rem; padding: 1rem 0 0; perspective: 1200px; perspective-origin: 85% -20%; }
-.prateleira { position: relative; display: flex; align-items: flex-end; justify-content: center; gap: clamp(0.8rem, 3vw, 1.75rem); padding: 0 0.5rem 16px; transform-style: preserve-3d; }
-.prateleira::before {
-  content: "";
-  position: absolute;
-  left: -3%;
-  right: -3%;
-  bottom: 16px;
-  height: 56px;
-  background: linear-gradient(color-mix(in srgb, var(--gn-navy) 40%, transparent), var(--gn-navy));
-  transform-origin: bottom;
-  transform: rotateX(84deg);
-}
-.prateleira::after { content: ""; position: absolute; left: -3%; right: -3%; bottom: 0; height: 16px; background: var(--gn-navy); border-top: 1px solid color-mix(in srgb, var(--gn-navy-15) 35%, transparent); border-radius: 2px; }
-.caixa {
-  --l: clamp(5.6rem, 25vw, 8.4rem);
-  --a: calc(var(--l) * 1.36);
-  --p: calc(var(--l) * 0.24);
-  --cor: var(--gn-navy);
-  position: relative;
-  display: block;
-  width: var(--l);
-  height: var(--a);
-  color: var(--gn-white);
-  text-decoration: none;
-  transform-style: preserve-3d;
-  transform: rotateY(-16deg);
-  transition: transform 0.45s var(--curva);
-}
-.caixa:hover, .caixa:focus-visible { transform: translateY(-16px) rotateY(-8deg); outline: none; }
-.caixa:focus-visible .caixa-frente { box-shadow: inset 0 0 0 3px var(--gn-gold); }
-.caixa-frente, .caixa-lado, .caixa-topo { position: absolute; display: block; }
-.caixa-frente { inset: 0; overflow: hidden; background: var(--cor); border-radius: 2px; }
-.caixa-frente img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top center; filter: grayscale(1) contrast(1.1); mix-blend-mode: luminosity; opacity: 0.45; }
-.caixa-lado { top: 0; left: 100%; width: var(--p); height: 100%; transform-origin: left center; transform: rotateY(90deg); background: color-mix(in srgb, var(--cor) 72%, var(--gn-navy-deep)); }
-.caixa-topo { top: 0; left: 0; width: 100%; height: var(--p); transform-origin: center top; transform: rotateX(-90deg); background: color-mix(in srgb, var(--cor) 82%, var(--gn-white)); }
-.caixa-texto { position: absolute; left: 0.55rem; right: 0.55rem; bottom: 0.55rem; display: grid; gap: 0.2rem; }
-.caixa-titulo { font-family: var(--gn-font-display); font-weight: 700; font-size: clamp(0.78rem, 2.6vw, 0.98rem); line-height: 1.1; }
-.caixa-tipo { font-size: 0.56rem; letter-spacing: 0.18em; opacity: 0.85; }
-.caixa-barras { position: absolute; top: 0.5rem; right: 0.5rem; width: 1.6rem; height: 0.7rem; background: repeating-linear-gradient(90deg, currentColor 0 1px, transparent 1px 3px); opacity: 0.7; }
-.caixa-adesivo { position: absolute; top: 0.55rem; left: -0.3rem; padding: 0.15rem 0.45rem; background: var(--gn-gold); color: var(--gn-navy); font-size: 0.55rem; transform: rotate(-4deg); }
-.caixa--ouro { --cor: var(--gn-gold); color: var(--gn-navy); }
-.caixa--ouro .caixa-frente img { mix-blend-mode: multiply; opacity: 0.35; }
-.caixa--ouro .caixa-adesivo { background: var(--gn-navy); color: var(--gn-gold); }
-.caixa--branca { --cor: var(--gn-white); color: var(--gn-navy); }
-.caixa--branca .caixa-frente img { mix-blend-mode: normal; filter: none; opacity: 0.5; }
-.caixa--clara { --cor: var(--gn-navy-15); color: var(--gn-navy); }
-.caixa--clara .caixa-frente img { mix-blend-mode: multiply; opacity: 0.4; }
-.caixa--capa { --l: clamp(6.2rem, 28vw, 9.4rem); }
-.caixa--capa .caixa-frente img { filter: none; mix-blend-mode: normal; opacity: 1; }
-.caixa--alta { --a: calc(var(--l) * 1.5); }
-.caixa--baixa { --a: calc(var(--l) * 1.15); }
-.estante-dica { margin: 1.25rem 0 0; text-align: center; color: var(--gn-navy-15); }
+/* Estante: imagem do Codex (GPT) com as frentes reais; os links ficam por cima de cada caixa */
+.estante-foto { position: relative; width: 100%; max-width: 32rem; margin: 0 auto; border-radius: 18px; overflow: hidden; box-shadow: 0 32px 64px -32px color-mix(in srgb, var(--gn-navy-deep) 95%, transparent), 0 0 0 1px color-mix(in srgb, var(--gn-white) 8%, transparent); }
+.estante-foto img { display: block; width: 100%; height: auto; }
+.estante-alvo { position: absolute; display: block; border-radius: 3px; transition: box-shadow 0.35s var(--curva), background-color 0.35s var(--curva); }
+.estante-alvo:hover, .estante-alvo:focus-visible { outline: none; background: color-mix(in srgb, var(--gn-white) 10%, transparent); box-shadow: 0 0 0 2px var(--gn-gold), 0 0 32px color-mix(in srgb, var(--gn-gold) 45%, transparent); }
+.caixa-adesivo { position: absolute; top: 0.55rem; left: -0.35rem; padding: 0.15rem 0.45rem; background: var(--gn-gold); color: var(--gn-navy); font-size: 0.6rem; transform: rotate(-4deg); box-shadow: 0 4px 10px -4px color-mix(in srgb, var(--gn-navy-deep) 80%, transparent); }
 
 /* ---------- Faixa inclinada que roda (papel serrilhado em cima e embaixo) ---------- */
 .fita-envoltorio { position: relative; z-index: 3; overflow: hidden; margin: -3.4rem 0 -3rem; padding: 2.2rem 0; pointer-events: none; }
@@ -622,7 +574,7 @@ main { position: relative; background: var(--gn-bg); }
 @media (min-width: 56rem) {
   .hero { padding: calc(var(--topo-h) + 4.5rem) 0 8.5rem; }
   .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; align-items: center; }
-  .estante { gap: 3.25rem; }
+  .estante-foto { position: sticky; top: calc(var(--topo-h) + 2rem); align-self: start; }
   .cabecalho-dividido { grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); align-items: end; }
   html.js .vitrine-moldura { aspect-ratio: 16 / 10; }
   .pasta-grid { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 5rem; }
@@ -643,5 +595,5 @@ main { position: relative; background: var(--gn-bg); }
   html { scroll-behavior: auto; }
   .fita-trilho, .livro { animation: none; }
   html.js [data-revelar] { opacity: 1; transform: none; transition: none; }
-  .botao, .caixa, .mural .recibo { transition: none; }
+  .botao, .estante-alvo, .mural .recibo { transition: none; }
 }
