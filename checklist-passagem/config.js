@@ -5,10 +5,10 @@
    Campo vazio: nada é inventado. O formulário fica sem destino e o rodapé mostra [PREENCHER].
    O pixel da Meta não é configurado aqui: quem carrega é o aviso de cookies do site (assets/consentimento.js). */
 window.GN_CONFIG = {
-  /* Destino do formulário. A política de segurança do gonorte.com.br só aceita envio para o próprio domínio
-     (form-action 'self'), então o destino precisa ser um caminho como /api/... no Caddy.
-     O que o destino precisa fazer está em LEIA-ME.md, seção "Formulário". */
-  formAction: "",
+  /* Destino do formulário: rota pública do Manager (ramo feat/checklist-cadastro), que o Caddy do gonorte.com.br
+     repassa de /api/checklist-passagem para /api/public/checklist-passagem. Só funciona depois que a rota e o
+     Caddy forem publicados; antes disso o envio dá 404. Contrato em LEIA-ME.md, seção "Formulário". */
+  formAction: "/api/checklist-passagem",
 
   /* PDFs do checklist (entram com o build 1.0). */
   pdfCelular: "/checklist-passagem/pdf/antes-de-comprar-a-passagem-celular.pdf",
