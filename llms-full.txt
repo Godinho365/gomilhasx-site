@@ -1480,6 +1480,76 @@ No GO Manager cada compra, transferência e venda atualiza o saldo e o custo do 
 
 ---
 
+# Conversor de moedas com IOF: dólar e euro para real
+
+Endereço: https://gonorte.com.br/conversor-de-moedas/
+
+Converta dólar, euro e outras moedas para real com o IOF de 3,5% e a taxa do banco. Veja quanto fica uma compra no cartão ou a taxa de uma emissão. Grátis.
+
+Ferramenta grátis
+
+## Conversor de moedas com IOF
+
+Quanto uma compra em dólar ou euro custa em reais, já com o IOF e a taxa do banco. Serve para a fatura do cartão e para as taxas de uma emissão com milhas. Nada é enviado: o cálculo acontece no seu navegador.
+
+Valor convertido (sem IOF) –
+
+IOF –
+
+Total em reais –
+
+Emite passagens com milhas e cobra taxas em dólar? No GO Manager, o Comparador de Cotações converte as taxas com turismo + IOF e mostra o lucro de cada emissão. Toda conta nova tem 7 dias de teste, sem cartão.
+
+Testar o GO Manager por 7 dias
+
+### Quanto fica em reais uma compra em dólar com IOF
+
+Total em reais com IOF de 3,5%, sem taxa do banco, para três cotações. As cotações são só exemplos de conta: use a do dia no conversor acima.
+
+Compra | Dólar a R$ 5,00 | Dólar a R$ 5,50 | Dólar a R$ 6,00 |
+
+US$ 10 | R$ 51,75 | R$ 56,92 | R$ 62,10 |
+
+US$ 50 | R$ 258,75 | R$ 284,62 | R$ 310,50 |
+
+US$ 100 | R$ 517,50 | R$ 569,25 | R$ 621,00 |
+
+US$ 200 | R$ 1.035,00 | R$ 1.138,50 | R$ 1.242,00 |
+
+US$ 500 | R$ 2.587,50 | R$ 2.846,25 | R$ 3.105,00 |
+
+US$ 1.000 | R$ 5.175,00 | R$ 5.692,50 | R$ 6.210,00 |
+
+A conta é valor na moeda × cotação × (1 + IOF). A mesma fórmula vale para euro, libra ou qualquer outra moeda: muda só a cotação.
+
+### Como a conta é feita
+
+Qual é o IOF das compras no exterior?
+
+Desde julho de 2025, o IOF das compras internacionais com cartão de crédito, débito e pré-pago é de 3,5%, a mesma alíquota da compra de moeda em espécie (Decreto 12.499/2025). Se a alíquota mudar, troque o número no campo IOF.
+
+Quanto fica US$ 100 em reais com IOF?
+
+Com o dólar a R$ 6,00, US$ 100 viram R$ 600,00, mais R$ 21,00 de IOF (3,5%): R$ 621,00 no total. Com o dólar a R$ 5,50, o total é R$ 569,25.
+
+Quanto fica a taxa de embarque em dólar de uma emissão com milhas?
+
+Muitas emissões com milhas de programas estrangeiros cobram as taxas em dólar ou euro, no cartão. Exemplo: taxas de US$ 85,60 com o dólar a R$ 6,00 dão R$ 513,60, mais R$ 17,98 de IOF: R$ 531,58. Some esse valor ao custo das milhas para saber o preço real da passagem; a calculadora de preço de passagem com milhas faz essa conta.
+
+Qual cotação usar: comercial ou turismo?
+
+Use a cotação que o seu banco ou cartão informa, que costuma ficar acima do dólar comercial. Cada emissor publica a cotação do dia no site ou no aplicativo e informa se a fatura usa a cotação do dia da compra ou a do pagamento.
+
+Para que serve o campo "taxa ou spread do banco"?
+
+Alguns bancos e contas globais cobram uma taxa sobre a conversão, além do IOF. Se o seu cobra, informe o percentual: ele entra antes do IOF. Se você já digitou a cotação final do cartão, deixe 0.
+
+Os dados que eu digito ficam salvos?
+
+Não. A conta é feita no seu navegador e nada é enviado para a GONORTE.
+
+---
+
 # LATAM Pass Itaú Mastercard Black: anuidade e pontos
 
 Endereço: https://gonorte.com.br/cartoes/latam-pass-itau-black/
@@ -5620,6 +5690,8 @@ A planilha é grátis. No GO Manager não há plano grátis: toda conta nova tem
 
 - Planilha de controle de milhas: saldos, custo médio e vendas, para baixar.
 
+- Conversor de moedas com IOF: quanto uma taxa ou compra em dólar ou euro custa em reais.
+
 Se a ideia é vender as milhas que sobram, o próximo passo é o guia vender milhas com segurança.
 
 ### Perguntas sobre gestão de milhas
@@ -9536,7 +9608,7 @@ Blog
 
 Ver todos os artigos
 
-Ferramentas grátis, sem cadastro: calculadora de milhas em reais, calculadora do custo do milheiro, simulador de transferência bonificada e comparador de cartões para milhas.
+Ferramentas grátis, sem cadastro: calculadora de milhas em reais, calculadora do custo do milheiro, simulador de transferência bonificada, comparador de cartões para milhas e conversor de moedas com IOF.
 
 Dúvidas
 
