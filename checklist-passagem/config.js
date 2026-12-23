@@ -18,8 +18,7 @@ window.GN_CONFIG = {
   instagram: "https://www.instagram.com/somosgonorte/",
   politica: "/checklist-passagem/politica-de-privacidade.html",
 
-  /* Dados da empresa para o rodapé. O gonorte.com.br mostra CNPJ 70.001.231/0001-03 e contato@gonorte.com.br:
-     preencher depois que o usuário confirmar que é a mesma empresa. */
-  cnpj: "",
-  emailContato: ""
+  /* Dados da empresa para o rodapé: os mesmos do rodapé do gonorte.com.br (uso confirmado pelo usuário em 23/12/2026). */
+  cnpj: "70.001.231/0001-03",
+  emailContato: "contato@gonorte.com.br"
 };
