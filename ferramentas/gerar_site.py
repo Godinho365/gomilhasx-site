@@ -468,6 +468,7 @@ LEIA = {
     "/calculadora-preco-passagem-milhas/": ("Calculadora de preço de passagem com milhas", "Custo da emissão, preço com a sua margem e lucro, sem cadastro."),
     "/simulador-transferencia-bonificada/": ("Simulador de transferência bonificada", "Milhas que chegam, novo custo do milheiro e lucro se vender."),
     "/conversor-de-moedas/": ("Conversor de moedas com IOF", "Dólar e euro para real com IOF, para a fatura e as taxas da emissão."),
+    "/carteira-de-milhas/": ("Carteira de milhas", "Seus pontos como uma carteira de ações: custo, valor de hoje e peso de cada programa."),
     "/vender-milhas/": ("Vender milhas", "Regras dos programas, riscos e como vender com segurança."),
     "/comprar-milhas/": ("Comprar milhas", "Como a compra funciona e o que conferir antes de pagar."),
     "/golpes-de-milhas/": ("Golpes com milhas", "Os golpes mais comuns e como se proteger."),
@@ -534,7 +535,7 @@ LLMS_GRUPOS = [
     ("Páginas dos produtos", ["/recursos/", "/planos/", "/go-whats/", "/seguranca/", "/claude/"]),
     ("Por público", ["/para-viajantes/", "/para-milheiros/", "/para-agencias/", "/viagens-em-grupo/", "/comecar-com-milhas/"]),
     ("Ferramentas grátis (sem cadastro)", ["/calculadora-custo-do-milheiro/", "/calculadora-valor-da-milha/", "/cartoes/", "/calculadora-preco-passagem-milhas/",
-                                           "/simulador-transferencia-bonificada/", "/planilha-de-milhas/", "/conversor-de-moedas/"]),
+                                           "/simulador-transferencia-bonificada/", "/planilha-de-milhas/", "/conversor-de-moedas/", "/carteira-de-milhas/"]),
     ("Guias", ["/gestao-de-milhas/", "/controle-de-milhas/", "/comprar-milhas/", "/vender-milhas/", "/golpes-de-milhas/"]),
     ("Blog", ["/blog/"]),  # + cada artigo, do mais novo ao mais antigo
     ("Institucional", ["/", "/sobre/", "/duvidas/", "/contato/"]),
