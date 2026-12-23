@@ -1550,6 +1550,92 @@ Não. A conta é feita no seu navegador e nada é enviado para a GONORTE.
 
 ---
 
+# Carteira de milhas: acompanhe seus pontos como ações
+
+Endereço: https://gonorte.com.br/carteira-de-milhas/
+
+Monte sua carteira de milhas como uma carteira de ações: preço médio (CPM), valor de mercado, valorização e peso de cada programa. Simulador grátis.
+
+Ferramenta grátis
+
+## Carteira de milhas: seus pontos como uma carteira de ações
+
+Quem investe em ações sabe o preço médio, a cotação de hoje e quanto cada papel pesa na carteira. Com milhas dá para fazer a mesma conta: quanto você pagou, quanto vale hoje e onde está concentrado. Nada é enviado: o cálculo acontece no seu navegador.
+
+### De ações para milhas: o que é cada coisa
+
+Os termos da carteira de ações e o equivalente numa carteira de milhas.
+
+Na carteira de ações | Na carteira de milhas |
+
+Ação ou papel | Programa: Livelo, Esfera, Smiles, LATAM Pass, Azul Fidelidade e outros. |
+
+Quantidade de ações | Saldo de pontos ou milhas. |
+
+Preço médio | Custo do milheiro (CPM): quanto você pagou, em média, por cada 1.000 milhas. |
+
+Cotação de hoje | Valor do milheiro hoje: quanto 1.000 milhas rendem numa venda ou numa passagem. |
+
+Valorização | Valor de hoje − quanto você pagou. |
+
+Peso na carteira | Quanto de todo o seu valor está em cada programa. |
+
+Comprar na baixa | Comprar pontos em promoção ou transferir com bônus, quando o custo do milheiro cai. |
+
+Comprar, manter ou vender | Acumular agora, esperar a próxima promoção, ou vender e usar. |
+
+Risco da empresa | Risco do programa: desvalorização da milha, mudança de regra e prazo de validade. |
+
+### Simulador de carteira de milhas
+
+### O que o GO Invest mostra
+
+- Visão geral: pontos e milhas, custo da carteira, valor de mercado hoje e valorização, com o peso de cada programa.
+
+- Comprar hoje: o custo do milheiro de hoje em cada programa, com a melhor promoção ativa, e um selo ÓTIMO, BOM ou CARO.
+
+- Sugestão GONORTE: acumular agora, esperar promoção, ou vender e usar, da Carteira de milhas revisada pela equipe.
+
+- Esfera × Livelo: quem deu o melhor custo do milheiro no período, destino por destino.
+
+- Compra de pontos e clube: as campanhas pelo menor custo e quanto sai cada 1.000 pontos em cada plano de clube.
+
+- Histórico: as campanhas da Livelo e da Esfera para cada programa, com o custo que cada uma deu.
+
+A sugestão é uma referência para a sua decisão, não promessa de lucro.
+
+### Perguntas sobre carteira de milhas
+
+Milhas são um investimento?
+
+Não no sentido financeiro: milhas não rendem juros, não têm garantia e não são reguladas como ações. A comparação serve para organizar a conta: saber quanto você pagou, quanto vale hoje e não deixar tudo num programa só. Trate as milhas como um gasto que pode render uma viagem mais barata, não como poupança.
+
+Milhas valorizam ou desvalorizam?
+
+O preço do milheiro sobe e desce com a oferta e a procura, e as companhias podem aumentar quantas milhas cobram por uma passagem. Por isso o valor de hoje muda, e milhas paradas por muito tempo tendem a perder valor. A valorização da carteira só vira dinheiro, ou viagem, quando você usa ou vende.
+
+O que é o preço médio de uma carteira de milhas?
+
+É o custo do milheiro: total pago ÷ total de milhas × 1.000, somando compras, clubes e transferências. Calcule o de uma compra na calculadora de custo do milheiro e o de várias na planilha de milhas.
+
+Como diversificar uma carteira de milhas?
+
+Ter saldo em mais de um programa diminui o risco de uma mudança de regra ou de uma desvalorização atingir tudo de uma vez. Pontos de banco, como Livelo e Esfera, ficam mais flexíveis, porque podem ir para vários programas aéreos quando aparece uma transferência com bônus. O peso de cada programa no simulador mostra onde você está concentrado.
+
+Qual é o risco de uma carteira de milhas?
+
+Os principais são o prazo de validade dos pontos, a desvalorização (a passagem passa a custar mais milhas), a mudança de regras do programa e o bloqueio de conta por uso que o regulamento proíbe. Antes de vender, leia as regras do programa e o guia vender milhas com segurança.
+
+De onde vem o valor do milheiro hoje?
+
+No simulador, você mesmo informa: o preço que conseguiria numa venda ou o que o milheiro rende numa passagem, que a calculadora de milhas mostra. No GO Invest, o valor de referência de cada programa vem da Carteira GONORTE.
+
+Os dados que eu digito ficam salvos?
+
+Não. A conta é feita no seu navegador e nada é enviado para a GONORTE.
+
+---
+
 # LATAM Pass Itaú Mastercard Black: anuidade e pontos
 
 Endereço: https://gonorte.com.br/cartoes/latam-pass-itau-black/
@@ -5692,6 +5778,8 @@ A planilha é grátis. No GO Manager não há plano grátis: toda conta nova tem
 
 - Conversor de moedas com IOF: quanto uma taxa ou compra em dólar ou euro custa em reais.
 
+- Carteira de milhas: custo, valor de hoje, valorização e peso de cada programa, como numa carteira de ações.
+
 Se a ideia é vender as milhas que sobram, o próximo passo é o guia vender milhas com segurança.
 
 ### Perguntas sobre gestão de milhas
@@ -9608,7 +9696,7 @@ Blog
 
 Ver todos os artigos
 
-Ferramentas grátis, sem cadastro: calculadora de milhas em reais, calculadora do custo do milheiro, simulador de transferência bonificada, comparador de cartões para milhas e conversor de moedas com IOF.
+Ferramentas grátis, sem cadastro: calculadora de milhas em reais, calculadora do custo do milheiro, simulador de transferência bonificada, comparador de cartões para milhas, conversor de moedas com IOF e carteira de milhas.
 
 Dúvidas
 
