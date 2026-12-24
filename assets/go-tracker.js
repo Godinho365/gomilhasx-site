@@ -1,4 +1,5 @@
-// GO Tracker: a camada de eventos da GONORTE. Um script só, igual em todos os produtos (fonte: gomilhasx-site/assets/go-tracker.js).
+// GO Tracker: a camada de eventos da GONORTE. Um script só, igual em todos os produtos (fonte: gomilhasx-site/assets/go-tracker.js;
+// a GO Educação tem uma cópia em goeducacao-app/site/assets/go-tracker.js: mude aqui e copie para lá).
 // O que faz:
 // 1. gt("evento", {...}) valida o nome numa lista fechada, dá um event_id e completa os parâmetros comuns (página, tipo de
 //    página, origem, produto, lead_id). Nenhum dado pessoal entra: nada de nome, e-mail, telefone, texto digitado nem query.
@@ -124,7 +125,13 @@
     gravarOrigem(origem);
   })();
 
-  // Código do lead do GO Leads (assets/lead.js guarda por 30 dias)
+  // Código do lead do GO Leads (?glr= dos links das DMs): guardado por 30 dias, como faz o assets/lead.js do site
+  (function guardarGlr() {
+    try {
+      var g = (new URLSearchParams(location.search).get("glr") || "").toUpperCase();
+      if (/^[2-9A-HJ-NP-Z]{8}$/.test(g)) localStorage.setItem("gonorte_glr", JSON.stringify({ c: g, t: Date.now() }));
+    } catch (e) {}
+  })();
   function leadId() {
     try { var s = JSON.parse(localStorage.getItem("gonorte_glr") || "null"); return s && /^[2-9A-HJ-NP-Z]{8}$/.test(s.c) && Date.now() - s.t < 30 * 864e5 ? s.c : ""; } catch (e) { return ""; }
   }

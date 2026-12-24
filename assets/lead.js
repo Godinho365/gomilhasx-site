@@ -1,5 +1,5 @@
 // Código do lead do GO Leads (glr): o link mandado na DM do Instagram chega com ?glr=<código>. O site guarda o código
-// por 30 dias neste navegador e o repassa em todo link para o Manager e o Balcão, para o cadastro e a venda se ligarem
+// por 30 dias neste navegador e o repassa em todo link para o Manager, o Balcão e a GO Educação, para o cadastro e a venda se ligarem
 // sozinhos ao lead. O código é aleatório (8 letras e números), não é dado pessoal e não sai do site para mais ninguém.
 (function () {
   "use strict";
@@ -13,7 +13,7 @@
     }
   } catch (e) {}
   if (!code) return;
-  var HOSTS = /^(manager|balcao)\.(gonorte\.com\.br|gomilhasx\.com)$/;
+  var HOSTS = /^(manager|balcao|educacao)\.(gonorte\.com\.br|gomilhasx\.com)$/;
   function tag(a) {
     try {
       var u = new URL(a.href);
