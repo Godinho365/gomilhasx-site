@@ -73,11 +73,15 @@ header .bar { position: relative; max-width: 1040px; margin: 0 auto; display: fl
 .menu-btn { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--text); cursor: pointer; }
 .menu-btn svg { width: 19px; height: 19px; }
 @media (min-width: 1024px) { .menu-btn { display: none; } }
-@media (max-width: 479px) { .head-cta .btn-primary { display: none; } }
+.head-cta .entrar { padding: 8px 10px; font-size: 14px; font-weight: 600; color: var(--muted); text-decoration: none; white-space: nowrap; }
+.head-cta .entrar:hover { color: var(--text); }
+/* celular: o "Testar grátis" fica no topo, menor; o "Entrar" vai para o menu */
+@media (max-width: 479px) { .head-cta .entrar { display: none; } .head-cta .btn { height: 36px; padding: 0 12px; font-size: 13.5px; } }
 .menu-panel { position: absolute; left: 0; right: 0; top: calc(100% + 8px); background: #fff; border: 1px solid var(--line); border-radius: 22px; box-shadow: 0 24px 48px -20px rgba(0,0,0,.35); padding: 10px; }
 .menu-panel a { display: block; padding: 12px 14px; border-radius: 14px; color: var(--text); text-decoration: none; font-weight: 500; }
 .menu-panel a:hover, .menu-panel a.on { background: var(--off); }
 .menu-panel .btn { display: flex; margin-top: 8px; color: #fff; }
+.menu-panel a.entrar-menu { text-align: center; color: var(--muted); font-size: 14px; }
 @media (min-width: 1024px) { .menu-panel { display: none !important; } }
 
 /* 1. Abertura: foto de fundo inteira, título, botão, destaques rolando e celular saindo da foto */
