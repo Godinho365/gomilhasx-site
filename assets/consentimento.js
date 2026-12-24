@@ -8,7 +8,7 @@
 // cookie e não depende desta escolha. "Preferências de cookies" no rodapé ([data-cookies]) reabre as opções.
 (function () {
   "use strict";
-  var VERSAO = 3, CHAVE = "gn_consent", DIAS = 365, GTM = "GTM-N742HXVS", CLARITY = "zurtafjfl6", PIXEL = "1613056384177973"; // VERSAO 2: Clarity; 3: pixel da Meta
+  var VERSAO = 4, CHAVE = "gn_consent", DIAS = 365, GTM = "GTM-N742HXVS", CLARITY = "zurtafjfl6", PIXEL = "1613056384177973"; // VERSAO 2: Clarity; 3: pixel da Meta; 4: medição própria (GO Tracker)
   var POLITICA = "https://manager.gonorte.com.br/privacidade";
   var gtmCarregado = false, clarityCarregado = false, metaCarregado = false, box = null, abriuPor = null;
 
@@ -117,13 +117,13 @@
     box.innerHTML =
       '<div class="ck-opcoes" id="ck-opcoes" hidden>' +
         '<p class="ck-tit">Escolha o que permitir</p>' +
-        '<label class="ck-op"><input type="checkbox" name="ck-a"><span><b>Analíticos</b><small>Google Analytics, pelo Google Tag Manager: quantas pessoas visitam e quais páginas leem. Microsoft Clarity: como as páginas são usadas (cliques e rolagem), sem o que você digita.</small></span></label>' +
+        '<label class="ck-op"><input type="checkbox" name="ck-a"><span><b>Analíticos</b><small>Google Analytics, pelo Google Tag Manager: quantas pessoas visitam e quais páginas leem. Microsoft Clarity: como as páginas são usadas (cliques e rolagem), sem o que você digita. Medição própria da GONORTE, no nosso servidor: páginas, cliques e formulários, sem o que você digita.</small></span></label>' +
         '<label class="ck-op"><input type="checkbox" name="ck-m"><span><b>Marketing</b><small>Medir anúncios do Google e da Meta (Instagram e Facebook) e mostrar anúncios mais relevantes.</small></span></label>' +
         '<p class="ck-nota">Sem cookie e sempre ligada: a contagem de visitas no nosso próprio servidor, sem dado pessoal.</p>' +
         '<button type="button" class="ck-btn ck-salvar" data-ck="salvar">Salvar escolha</button>' +
       '</div>' +
       '<div class="ck-linha">' +
-        '<p class="ck-txt">Usamos cookies do Google, da Microsoft e da Meta para medir visitas e anúncios, só com a sua permissão. ' +
+        '<p class="ck-txt">Usamos cookies nossos e do Google, da Microsoft e da Meta para medir visitas e anúncios, só com a sua permissão. ' +
           '<a href="' + POLITICA + '">Saiba mais</a> · ' +
           '<button type="button" class="ck-link" data-ck="personalizar" aria-expanded="false" aria-controls="ck-opcoes">Personalizar</button></p>' +
         '<div class="ck-acoes">' +
