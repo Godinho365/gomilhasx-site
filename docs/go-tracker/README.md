@@ -10,7 +10,7 @@ O GO Tracker é a camada de eventos e de origem da GONORTE. A fase 1 cobre o sit
 | `assets/consentimento.js` | Aviso de cookies. Agora publica `window.gnConsent` e dispara `gn:consent`. Deixou de mandar `Lead` a cada clique |
 | `assets/lead.js` | Modal do Balcão. A origem vem do GO Tracker, o envio leva o `glr`, e `lead_form_submit` sai quando o Balcão responde |
 | `assets/site-motion.js` | O bloco que levava a origem ao Manager saiu: o GO Tracker faz isso para os 3 produtos |
-| `_fontes/base.html`, `ferramentas/gerar_site.py` | Carregam o `go-tracker.js?v=<hash>` depois do aviso de cookies |
+| `_fontes/base.html`, `ferramentas/gerar_site.py` | Carregam o `go-tracker.js?v=<hash>` só depois do evento `load` (sem disputar banda com a imagem principal). Os cliques antes disso não contam; o `page_view` e a origem, sim |
 | `_fontes/formulario-balcao.html`, `_fontes/paginas/contato.html`, `_fontes/paginas/viagens-em-grupo.html` | `data-gt-form` e os eventos de envio |
 | `checklist-passagem/*` | Script, `data-gt-form` e `data-gt-submit` na página de obrigado. O `Lead` antigo do `site.js` saiu |
 | `ferramentas/gerar_gtm_go_tracker.py` → `docs/go-tracker/gtm-go-tracker.json` | O que importar no GTM |

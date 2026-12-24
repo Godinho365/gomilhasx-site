@@ -91,6 +91,7 @@ function confere(ok, msg, extra) {
   console.log("5. WhatsApp, rolagem e modal do Balcão (resposta simulada)");
   ctx = await contexto(); page = await ctx.newPage();
   await page.goto(BASE + "/?glr=ABCD2345");
+  await page.waitForFunction(() => window.gt && window.gt.v);
   await page.click("[data-ck=aceitar]");
   await page.waitForTimeout(100);
   await page.$eval("a.wa-float", (a) => { a.removeAttribute("target"); a.addEventListener("click", (e) => e.preventDefault()); });
@@ -130,6 +131,7 @@ function confere(ok, msg, extra) {
   console.log("6. Recusa");
   ctx = await contexto(); page = await ctx.newPage();
   await page.goto(BASE + "/?utm_source=google&utm_medium=cpc&gclid=G1");
+  await page.waitForFunction(() => window.gt && window.gt.v);
   await page.click("[data-ck=recusar]");
   await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
   await page.waitForTimeout(300);
@@ -142,6 +144,7 @@ function confere(ok, msg, extra) {
   console.log("7. Busca orgânica e página de obrigado do checklist");
   ctx = await contexto(); page = await ctx.newPage();
   await page.goto(BASE + "/checklist-passagem/", { referer: "https://www.google.com.br/" });
+  await page.waitForFunction(() => window.gt && window.gt.v);
   await page.click("[data-ck=aceitar]").catch(() => {});
   await page.waitForTimeout(150);
   o = await page.evaluate(() => window.gt.origem());
@@ -149,9 +152,10 @@ function confere(ok, msg, extra) {
   confere(await page.$eval('input[name="utm_source"]', (i) => i.value) === "google", "campo oculto utm_source preenchido com a origem");
   const ob = fs.readdirSync(path.join(RAIZ, "checklist-passagem")).find((f) => /^obrigado-.*\.html$/.test(f));
   await page.goto(BASE + "/checklist-passagem/" + ob);
+  await page.waitForFunction(() => window.gt && window.gt.v);
   await page.waitForTimeout(200);
   confere((await doDL(page, "lead_form_submit")).length === 1, "lead_form_submit na página de obrigado");
-  await page.reload(); await page.waitForTimeout(200);
+  await page.reload(); await page.waitForFunction(() => window.gt && window.gt.v); await page.waitForTimeout(200);
   confere((await doDL(page, "lead_form_submit")).length === 0, "recarregar não conta de novo");
 
   await browser.close();
