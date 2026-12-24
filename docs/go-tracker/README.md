@@ -113,3 +113,24 @@ node ferramentas/testar_go_tracker.cjs
 - **Evento novo:** entra em `EVENTOS` (go-tracker.js), em `EVENTOS_GA4` (gerar_gtm_go_tracker.py, se for ao GA4), nesta tabela e, se fizer sentido, em `META`. Depois, gere e importe o JSON de novo.
 - **Parâmetro novo:** entra em `EXTRAS` e em `PARAMETROS` (gerador do GTM) e vira dimensão no GA4.
 - **Ferramenta nova** que precise de cookie: entra no aviso (`consentimento.js`, com a `VERSAO` subindo), na política de privacidade e na CSP.
+
+## Desempenho (medido em 24/12/2026)
+
+- **Como foi medido:** Lighthouse 12 no perfil de celular, com 5 execuções por página e mediana, num servidor local com gzip, como o Caddy.
+- **Diferença entre as versões:** o "antes" é o main de 23/12, sem o PR 170. O "final" é esta branch, já em cima do PR 170.
+- **Resultado:** o GO Tracker soma cerca de 7 KB transferidos (gzip).
+  - Com `defer`, o LCP da home subia cerca de 150 ms.
+  - Carregando depois do `load`, ficou igual.
+
+| Página | Versão | Nota | FCP (ms) | LCP (ms) | TBT (ms) | CLS | KB |
+|---|---|---|---|---|---|---|---|
+| home | antes | 99 | 800 | 1964 | 35 | 0 | 264 |
+| home | final | 99 | 755 | 1960 | 42 | 0 | 271 |
+| calculadora-valor-da-milha | antes | 100 | 774 | 1656 | 0 | 0 | 96 |
+| calculadora-valor-da-milha | final | 100 | 758 | 1655 | 9 | 0 | 103 |
+| contato | antes | 100 | 793 | 1657 | 0 | 0 | 112 |
+| contato | final | 100 | 755 | 1580 | 61 | 0 | 119 |
+| para-agencias | antes | 100 | 759 | 1658 | 28 | 0 | 94 |
+| para-agencias | final | 100 | 759 | 1654 | 0 | 0 | 101 |
+
+O GTM, o Clarity e o Pixel não entram na medição: eles só carregam depois do aceite, como antes.
