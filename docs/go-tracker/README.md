@@ -1,0 +1,136 @@
+# GO Tracker: manutenção (fase 1, site)
+
+O GO Tracker é a camada de eventos e de origem da GONORTE. A fase 1 cobre o site (gonorte.com.br e o checklist). Mais tarde, o mesmo script entra no Manager, no Balcão e na GO Educação. Diagnóstico e plano completo: `auditoria-gomilhasx/go-tracker/01-diagnostico.md`, no servidor.
+
+## Arquivos
+
+| Arquivo | Papel |
+|---|---|
+| `assets/go-tracker.js` | O script. Lista de eventos, parâmetros comuns, origem (`gn_src`), eventos automáticos e envio ao dataLayer e ao Pixel |
+| `assets/consentimento.js` | Aviso de cookies. Agora publica `window.gnConsent` e dispara `gn:consent`. Deixou de mandar `Lead` a cada clique |
+| `assets/lead.js` | Modal do Balcão. A origem vem do GO Tracker, o envio leva o `glr`, e `lead_form_submit` sai quando o Balcão responde |
+| `assets/site-motion.js` | O bloco que levava a origem ao Manager saiu: o GO Tracker faz isso para os 3 produtos |
+| `_fontes/base.html`, `ferramentas/gerar_site.py` | Carregam o `go-tracker.js?v=<hash>` só depois do evento `load` (sem disputar banda com a imagem principal). Os cliques antes disso não contam; o `page_view` e a origem, sim |
+| `_fontes/formulario-balcao.html`, `_fontes/paginas/contato.html`, `_fontes/paginas/viagens-em-grupo.html` | `data-gt-form` e os eventos de envio |
+| `checklist-passagem/*` | Script, `data-gt-form` e `data-gt-submit` na página de obrigado. O `Lead` antigo do `site.js` saiu |
+| `ferramentas/gerar_gtm_go_tracker.py` → `docs/go-tracker/gtm-go-tracker.json` | O que importar no GTM |
+| `ferramentas/testar_go_tracker.cjs` | Teste no navegador (veja "Testes") |
+
+## Como usar no HTML
+
+- **Formulário:** `<form data-gt-form="identificador">`. O `lead_form_view` sai quando 40% do formulário aparece na tela, e o `lead_form_start` no primeiro campo tocado, uma vez cada. Campos ocultos `utm_*` vazios recebem a origem.
+- **Envio do formulário:** o script do formulário chama `gt("lead_form_submit", { form_id: "identificador" })` **depois** que o servidor confirma.
+  - Formulário de página inteira: use `<body data-gt-submit="identificador">` na página de obrigado. O evento sai uma vez por aba.
+- **Evento específico num link:** `data-gt="consultation_interest"`, junto dos eventos automáticos.
+- **Tipo de página ou produto fora do padrão:** `<meta name="gt-page-type" content="landing">` e `<meta name="gt-product" content="manager|balcao|educacao|passagens">`.
+- **Em qualquer script:** `if (window.gt) gt("evento", { form_id, cta, product_name, product_category, value, currency })`. Um nome fora da lista é ignorado, e um parâmetro fora da lista é descartado.
+
+## Eventos
+
+| Evento | Quando | Meta Pixel |
+|---|---|---|
+| `page_view` | ao abrir a página (no dataLayer; o GA4 recebe pela tag do Google) | — (o PageView sai do aviso) |
+| `scroll` | 25, 50, 75 e 90% (`percent_scrolled`) | — |
+| `outbound_click` | link para fora da GONORTE | — |
+| `whatsapp_click` | `wa.me`, `api.whatsapp.com` e o formulário de contato | Contact |
+| `phone_click`, `email_click` | `tel:` e `mailto:` | Contact |
+| `lead_form_view`, `lead_form_start` | formulários com `data-gt-form` | — |
+| `lead_form_submit` | envio confirmado: modal do Balcão, cotação de grupo, checklist | Lead |
+| `manager_interest` | link para `manager…/register` | ViewContent |
+| `balcao_interest` | link para o Balcão (abre o modal) | ViewContent |
+| `course_interest` | link para a GO Educação | ViewContent |
+| `checkout_started` | link para a Kiwify | InitiateCheckout |
+| `supplier_interest`, `milheiro_interest` | clique em produto em /vender-milhas/ e /para-milheiros/ | — (já saiu o ViewContent) |
+| `consultation_interest` | formulário de contato | — (já saiu o Contact) |
+| `ticket_quote_request` | cotação de grupo enviada | — (já saiu o Lead) |
+| `lead_created`, `lead_qualified`, `manager_signup`, `product_interest`, `purchase`, `subscription_started`, `booking_completed` | já aceitos pelo script; disparados nas fases 2 a 4 (GO Leads, produtos e servidor) | Lead / CompleteRegistration / … |
+
+**Parâmetros de todo evento:** `event_id`, `page_location` (sem query), `page_title`, `page_type`, `utm_source`, `utm_medium`, `utm_campaign`, `utm_content`, `utm_term` (último toque), `traffic_type` (direta, orgânica, paga ou referência), `first_source`, `first_medium`, `product_name`, `product_category` e `lead_id` (o glr; `null` quando não há).
+
+**Extras:** `form_id`, `cta`, `link_url` (sem query), `link_domain`, `link_type`, `percent_scrolled`, `value`, `currency` e `tool_name`. Todo parâmetro vai sempre presente (`null` quando vazio), para o GTM não herdar o valor do evento anterior.
+
+**Nunca entram:** nome, e-mail, telefone, texto digitado, query da URL nem o texto da mensagem do WhatsApp.
+
+## Origem (cookie `gn_src`)
+
+- **Toque desta visita:**
+  - utm_* da URL;
+  - sem utm: o domínio de quem mandou (busca = `organic`, rede social = `social`, outro site = `referral`);
+  - com gclid, fbclid ou ttclid sem utm: `google`, `meta` ou `tiktok` / `cpc`.
+  - Os links internos (`utm_source=gonorte.com.br`) e os domínios da GONORTE não contam.
+- **Tipo do toque:**
+  - **paga:** id de clique ou `utm_medium` cpc, ppc, paid, paid_social, cpm, display ou ads;
+  - **referência:** referral, parceria, afiliado ou indicacao;
+  - **orgânica:** o resto que tem origem;
+  - **direta:** nenhuma origem.
+- **Primeiro toque:** o do primeiro registro. **Último toque:** o mais recente que não seja direto (uma visita direta não apaga a origem).
+- **Onde fica:**
+  - Sem permissão no aviso, fica só nesta aba (sessionStorage), como antes.
+  - Com "Analíticos" ou "Marketing", vai para o cookie first-party `gn_src` em `.gonorte.com.br`, por 90 dias, `SameSite=Lax` e `Secure`.
+  - Os ids de clique só entram com "Marketing".
+  - Ao recusar, o cookie é apagado.
+- **Links do site para o Manager, o Balcão e a GO Educação** (que o gerador marca com `utm_source=gonorte.com.br`):
+  - quando a pessoa chegou de fora, os cinco utm_* viram os do último toque;
+  - com "Marketing", o id de clique vai junto.
+  - O botão clicado continua no Umami (`clique_produto`) e no evento (`cta`).
+
+## Consentimento e entrega
+
+- Antes da escolha, os eventos ficam numa fila (até 40). Ao aceitar, entram no dataLayer **depois** do Consent Mode. Ao recusar, a fila é descartada.
+- **Meta Pixel:** recebe `fbq("track", …, { eventID: event_id })` só com "Marketing". O mesmo `event_id` serve para a API de Conversões não contar em dobro.
+- **Coletor próprio:** `<script src="/assets/go-tracker.js" data-endpoint="/api/t">` ou `window.GT_CONFIG = { endpoint }` manda cada evento por `sendBeacon`. Fica **desligado** até a fase 2 (coletor no GO Leads).
+
+## GTM (manual, uma vez)
+
+1. GTM › Administrador › **Importar contêiner** › `docs/go-tracker/gtm-go-tracker.json` › espaço de trabalho novo › **Mesclar** › **Renomear em conflito**.
+2. Confira a variável `GT - GA4 ID` = `G-XMEFCF2MKW` (o ID que já está no contêiner).
+3. **Visualizar** (Preview) em `https://gonorte.com.br/?gt_debug=1` e aceite o aviso. A tag `GT - GA4 - Eventos do GO Tracker` deve disparar em cliques, formulários e rolagem 25/50/75.
+4. **Publicar.**
+5. **GA4:**
+   - Administrador › Definições personalizadas › crie as **dimensões de evento** `page_type`, `traffic_type`, `product_name`, `product_category`, `form_id`, `cta`, `lead_id`, `first_source` e `link_type`;
+   - em Eventos, marque como **evento-chave** `lead_form_submit`, `manager_interest`, `whatsapp_click` e `checkout_started`.
+   - As conversões antigas de 18/12 (`cadastro_manager`, `inicio_pagamento_balcao`, `lead_educacao`, `compra_curso`) continuam; não apague.
+6. Deixe a **medição otimizada** como está: o GA4 já manda `scroll` em 90% e `click` para fora. O GO Tracker não repete o 90%.
+
+Durante o Preview, a CSP do site (no `docker/Caddyfile` do Manager) pode bloquear o painel do Tag Assistant: a liberação entra na fase 4, junto do TikTok.
+
+## Testes
+
+```bash
+python3 ferramentas/gerar_site.py && python3 .github/scripts/checar_site.py
+PW=/home/deploy/manager_gomilhasx-app/MilhasX/node_modules/playwright-core \
+CHROME=/home/deploy/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell \
+node ferramentas/testar_go_tracker.cjs
+```
+
+- O teste sobe um servidor local e bloqueia tudo de fora (nada vai ao Google nem à Meta).
+- O envio do modal do Balcão é simulado: não grava lead.
+- Confere a fila antes do aceite, a origem, o cookie, os ids de clique, os links dos produtos, o WhatsApp, a rolagem, o modal, a recusa, a busca orgânica e a página de obrigado.
+- Para conferir à mão no site publicado, abra `?gt_debug=1`: cada evento aparece no console.
+
+## Mudou algo?
+
+- **Evento novo:** entra em `EVENTOS` (go-tracker.js), em `EVENTOS_GA4` (gerar_gtm_go_tracker.py, se for ao GA4), nesta tabela e, se fizer sentido, em `META`. Depois, gere e importe o JSON de novo.
+- **Parâmetro novo:** entra em `EXTRAS` e em `PARAMETROS` (gerador do GTM) e vira dimensão no GA4.
+- **Ferramenta nova** que precise de cookie: entra no aviso (`consentimento.js`, com a `VERSAO` subindo), na política de privacidade e na CSP.
+
+## Desempenho (medido em 24/12/2026)
+
+- **Como foi medido:** Lighthouse 12 no perfil de celular, com 5 execuções por página e mediana, num servidor local com gzip, como o Caddy.
+- **Diferença entre as versões:** o "antes" é o main de 23/12, sem o PR 170. O "final" é esta branch, já em cima do PR 170.
+- **Resultado:** o GO Tracker soma cerca de 7 KB transferidos (gzip).
+  - Com `defer`, o LCP da home subia cerca de 150 ms.
+  - Carregando depois do `load`, ficou igual.
+
+| Página | Versão | Nota | FCP (ms) | LCP (ms) | TBT (ms) | CLS | KB |
+|---|---|---|---|---|---|---|---|
+| home | antes | 99 | 800 | 1964 | 35 | 0 | 264 |
+| home | final | 99 | 755 | 1960 | 42 | 0 | 271 |
+| calculadora-valor-da-milha | antes | 100 | 774 | 1656 | 0 | 0 | 96 |
+| calculadora-valor-da-milha | final | 100 | 758 | 1655 | 9 | 0 | 103 |
+| contato | antes | 100 | 793 | 1657 | 0 | 0 | 112 |
+| contato | final | 100 | 755 | 1580 | 61 | 0 | 119 |
+| para-agencias | antes | 100 | 759 | 1658 | 28 | 0 | 94 |
+| para-agencias | final | 100 | 759 | 1654 | 0 | 0 | 101 |
+
+O GTM, o Clarity e o Pixel não entram na medição: eles só carregam depois do aceite, como antes.

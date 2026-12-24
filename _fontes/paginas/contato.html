@@ -16,7 +16,7 @@ jsonld: contato
 </section>
 <section class="sec" style="padding-top:24px" aria-label="Formas de contato">
   <div class="wrap contact-wrap">
-    <form class="cform gx-reveal" id="fale" novalidate>
+    <form class="cform gx-reveal" id="fale" data-gt-form="contato" novalidate>
       <h2>Mande uma mensagem</h2>
       <p class="hint">Nada fica guardado no site: ao enviar, o WhatsApp abre com a sua mensagem pronta, e você confere antes de mandar.</p>
       <div class="fgrid">
@@ -51,6 +51,7 @@ jsonld: contato
     err.textContent = "";
     var texto = "Olá! Sou " + nome + ". Assunto: " + f.assunto.value + ".\n\n" + msg;
     if (window.umami && umami.track) umami.track("clique_contato", { canal: "whatsapp", origem: "formulario" }); // Umami: sem o texto da mensagem
+    if (window.gt) { window.gt("consultation_interest", { form_id: "contato" }); window.gt("whatsapp_click", { form_id: "contato", link_type: "formulario" }); } // GO Tracker: sem nome nem mensagem
     window.open("https://wa.me/556131993455?text=" + encodeURIComponent(texto), "_blank", "noopener");
   });
 })();

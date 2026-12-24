@@ -1,6 +1,8 @@
 // Aviso de cookies: Google Tag Manager e Microsoft Clarity só com permissão (LGPD). Sem escolha guardada, nada do Google
 // nem da Microsoft é pedido. Clarity (gravação de sessão, textos digitados mascarados) só com "Analíticos".
-// Pixel da Meta (GONORTE, um só para todos os produtos) só com "Marketing": PageView e os cliques para assinar.
+// Pixel da Meta (GONORTE, um só para todos os produtos) só com "Marketing": aqui só o PageView; os eventos de negócio
+// (Lead, Contact, ViewContent, InitiateCheckout) saem do GO Tracker (assets/go-tracker.js), com event_id.
+// A escolha vale em window.gnConsent ({a, m}) e cada mudança dispara o evento "gn:consent" no document (GO Tracker).
 // A escolha fica neste navegador (localStorage "gn_consent" e cookie first-party "gn_consent", 12 meses, SameSite=Lax),
 // com versão: se o texto ou as categorias mudarem, VERSAO sobe e o aviso aparece de novo. O Umami (/stats/) não usa
 // cookie e não depende desta escolha. "Preferências de cookies" no rodapé ([data-cookies]) reabre as opções.
@@ -67,8 +69,8 @@
     window.clarity("consent");
   }
 
-  // Pixel da Meta: carrega uma vez, só com "Marketing"; marca a visita e os cliques que levam a assinar (Manager, Balcão,
-  // GO Educação). Sem o <noscript> com imagem: ele mandaria a visita sem a permissão.
+  // Pixel da Meta: carrega uma vez, só com "Marketing", e marca a visita. Sem o <noscript> com imagem: ele mandaria a
+  // visita sem a permissão. Cliques e formulários: GO Tracker (antes, todo clique para um produto virava "Lead").
   function carregarMeta() {
     if (metaCarregado) { window.fbq("consent", "grant"); return; }
     metaCarregado = true;
@@ -80,15 +82,6 @@
     window.fbq("consent", "grant");
     window.fbq("init", PIXEL);
     window.fbq("track", "PageView");
-    document.addEventListener("click", function (ev) {
-      var a = ev.target.closest && ev.target.closest("a[href]");
-      if (!a || !window.fbq) return;
-      var h = a.href || "";
-      if (/manager\.gonorte\.com\.br\/register/.test(h)) window.fbq("track", "Lead", { content_name: "manager" });
-      else if (/balcao\.gonorte\.com\.br/.test(h)) window.fbq("track", "Lead", { content_name: "balcao" });
-      else if (/educacao\.gonorte\.com\.br|pay\.kiwify\.com\.br/.test(h)) window.fbq("track", "Lead", { content_name: "educacao" });
-      else if (/gonorte\.gonorte\.com\.br/.test(h)) window.fbq("track", "Lead", { content_name: "agencia" });
-    }, true);
   }
 
   // Permissão retirada: o Google é avisado (consent update denied) e os cookies dele neste site são apagados
@@ -110,6 +103,8 @@
     if (c.a) carregarClarity(); else if (clarityCarregado) window.clarity("consent", false);
     if (c.m) carregarMeta(); else if (metaCarregado) window.fbq("consent", "revoke");
     if (antes && ((antes.a && !c.a) || (antes.m && !c.m))) apagarCookiesGoogle();
+    window.gnConsent = { a: c.a, m: c.m };
+    try { document.dispatchEvent(new CustomEvent("gn:consent", { detail: window.gnConsent })); } catch (e) {}
   }
 
   function montar() {

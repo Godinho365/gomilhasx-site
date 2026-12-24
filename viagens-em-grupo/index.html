@@ -41,9 +41,10 @@
 <link rel="stylesheet" href="/assets/lead.css?v=f95dc6b082" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="/assets/lead.css?v=f95dc6b082"></noscript>
 <script src="/assets/motion/gomilhasx-motion.js?v=81e4729acb" defer></script>
-<script src="/assets/site-motion.js?v=d71b205b7f" defer></script>
-<script src="/assets/lead.js?v=c96b456f18" defer></script>
-<script src="/assets/consentimento.js?v=464678adff" defer></script>
+<script src="/assets/site-motion.js?v=a08bb7f455" defer></script>
+<script src="/assets/lead.js?v=22521e7863" defer></script>
+<script src="/assets/consentimento.js?v=3b72339bc1" defer></script>
+<script>addEventListener("load", function () { var s = document.createElement("script"); s.src = "/assets/go-tracker.js?v=83d91d498c"; document.head.appendChild(s); });</script>
 <script defer src="/stats/script.js" data-website-id="35a98baa-31ee-4aa0-b2e8-d56b581d0caa" data-host-url="https://gonorte.com.br/stats" data-domains="gonorte.com.br"></script>
 </head>
 <body class="pagina">
@@ -127,7 +128,7 @@
 </section>
 <section class="sec off" aria-labelledby="cotar-titulo">
   <div class="wrap contact-wrap">
-    <form class="cform gx-reveal" id="cotacao" novalidate>
+    <form class="cform gx-reveal" id="cotacao" data-gt-form="cotacao_grupo" novalidate>
       <h2 id="cotar-titulo">Peça a cotação do grupo</h2>
       <p class="hint">Leva 1 minuto. Os dados servem só para a equipe responder sobre esta viagem.</p>
       <div class="fgrid">
@@ -243,6 +244,7 @@
   var f = document.getElementById("cotacao"); if (!f || !window.fetch) return;
   var t0 = Date.now(), err = f.querySelector(".err"), ok = f.querySelector(".ok"), btn = f.querySelector("button[type=submit]");
   var utm = {}; try { var q = new URLSearchParams(location.search); ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"].forEach(function (k) { if (q.get(k)) utm[k] = q.get(k).slice(0, 200); }); } catch (e) {}
+  if (!Object.keys(utm).length && window.gt && window.gt.utm) { var o = window.gt.utm(); Object.keys(o).forEach(function (k) { utm["utm_" + k] = o[k]; }); } // GO Tracker: último toque
   f.addEventListener("submit", function (e) {
     e.preventDefault();
     var v = function (n) { return (f[n].value || "").trim(); };
@@ -262,6 +264,7 @@
         f.querySelectorAll("input,select,textarea,button").forEach(function (el) { if (el !== btn) el.disabled = true; });
         btn.hidden = true; ok.hidden = false;
         if (window.umami && umami.track) umami.track("cotacao_grupo", { tipo: body.groupType });
+        if (window.gt) { var p = { form_id: "cotacao_grupo", product_name: "GO Passagens", product_category: "viagem" }; window.gt("lead_form_submit", p); window.gt("ticket_quote_request", p); }
       })
       .catch(function () { btn.disabled = false; err.textContent = "Sem conexão. Tente de novo ou chame no WhatsApp."; });
   });
@@ -328,7 +331,7 @@
         <div id="lead-title" class="lead-t">Acessar o GO Balcão</div>
         <p id="lead-sub">Cadastre-se para entrar no GO Balcão, no Telegram. A verificação de identidade vale para todos os membros.</p>
       </div>
-      <form id="lead-form" class="lead-f" novalidate>
+      <form id="lead-form" class="lead-f" data-gt-form="balcao_modal" novalidate>
         <div class="lead-fd"><label for="lead-nome">Nome completo</label>
           <input id="lead-nome" name="nome" autocomplete="name" maxlength="120" required aria-describedby="lead-err-nome">
           <span class="lead-err" id="lead-err-nome" aria-live="polite"></span></div>
