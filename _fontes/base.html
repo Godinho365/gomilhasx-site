@@ -42,7 +42,7 @@
 <script src="/assets/consentimento.js?v={{v_consentimento_js}}" defer></script>
 <!-- GO Tracker (eventos e origem; docs/go-tracker/README.md): só depois do "load", para não disputar banda com a imagem principal
      (medido: com defer, o LCP da home subia ~150 ms no Lighthouse do celular; assim fica igual ao de antes) -->
-<script>addEventListener("load", function () { var s = document.createElement("script"); s.src = "/assets/go-tracker.js?v={{v_go_tracker_js}}"; document.head.appendChild(s); });</script>
+<script>addEventListener("load", function () { var s = document.createElement("script"); s.src = "/assets/go-tracker.js?v={{v_go_tracker_js}}"; s.setAttribute("data-endpoint", "/api/t"); document.head.appendChild(s); });</script>
 <!-- Umami (analytics sem cookie, no próprio servidor; não depende do aviso de cookies): script e coleta em /stats/, painel em stats.gonorte.com.br.
      Eventos: clique_produto (botão), clique_contato (canal), baixar_planilha e usar_calculadora (qual); nenhum leva dado pessoal -->
 <script defer src="/stats/script.js" data-website-id="35a98baa-31ee-4aa0-b2e8-d56b581d0caa" data-host-url="https://gonorte.com.br/stats" data-domains="gonorte.com.br"></script>

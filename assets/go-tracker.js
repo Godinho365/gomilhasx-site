@@ -112,6 +112,9 @@
   }
 
   var origem = lerCookie() || lerSessao() || { v: V };
+  // Visitante: id aleatório (sem relação com a pessoa) para o GO Leads juntar as visitas de um mesmo navegador. Fica junto
+  // da origem (cookie com permissão; sem ela, só na aba) e vai só ao coletor próprio, nunca ao dataLayer nem aos pixels.
+  if (!origem.vid) origem.vid = id();
   (function atualizar() {
     var t = toqueAtual(), c = consentimento();
     if (t) { if (!origem.ft) origem.ft = t; origem.lt = t; }
@@ -183,8 +186,10 @@
       window.fbq("track", nome, dados, { eventID: ev.event_id });
     }
     var url = cfg("endpoint");
-    if (url && navigator.sendBeacon) { // coletor próprio (GO Leads): só nome, página, origem e produto
-      try { navigator.sendBeacon(url, new Blob([JSON.stringify(ev)], { type: "text/plain" })); } catch (e) {}
+    if (url && navigator.sendBeacon) { // coletor próprio (GO Leads, POST /api/t): só nome, página, origem, produto e visitante
+      var corpo = {}; Object.keys(ev).forEach(function (k) { if (k !== "page_title" && k !== "link_url") corpo[k] = ev[k]; });
+      corpo.visitor_id = origem.vid;
+      try { navigator.sendBeacon(url, new Blob([JSON.stringify(corpo)], { type: "text/plain" })); } catch (e) {}
     }
   }
   function cfg(k) { return (window.GT_CONFIG && window.GT_CONFIG[k]) || (SCRIPT && SCRIPT.getAttribute("data-" + k)) || ""; }
@@ -216,7 +221,7 @@
     return ev.event_id;
   }
   gt.v = V;
-  gt.origem = function () { return JSON.parse(JSON.stringify(origem)); };
+  gt.origem = function () { var o = JSON.parse(JSON.stringify(origem)); delete o.vid; return o; };
   // Origem para gravar com um formulário: último toque em utm_* (o mesmo formato que o resto do site já manda)
   gt.utm = function () {
     var lt = origem.lt || {}, u = {};

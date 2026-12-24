@@ -31,10 +31,12 @@ function confere(ok, msg, extra) {
   const BASE = "http://127.0.0.1:" + servidor.address().port;
   const browser = await chromium.launch({ executablePath: process.env.CHROME, args: ["--no-sandbox"] });
 
+  const beacons = []; // corpos que chegariam ao coletor do GO Leads (/api/t), respondidos aqui
   async function contexto() {
     const ctx = await browser.newContext({ viewport: { width: 390, height: 800 } });
     await ctx.route(/^https?:\/\/(?!127\.0\.0\.1)/, (r) => r.abort()); // nada de fora
     await ctx.route(/\/stats\//, (r) => r.abort());
+    await ctx.route(/\/api\/t$/, (r) => { beacons.push(JSON.parse(r.request().postData() || "{}")); return r.fulfill({ status: 204, body: "" }); });
     return ctx;
   }
   const eventos = (page) => page.evaluate(() => (window.dataLayer || []).filter((e) => e && e.event_id).map((e) => e.event));
@@ -49,6 +51,8 @@ function confere(ok, msg, extra) {
   confere(!o.ck, "fbclid não é guardado sem a permissão de Marketing", o.ck);
   confere((await eventos(page)).length === 0, "nenhum evento no dataLayer antes da escolha (ficam na fila)");
   confere(!(await ctx.cookies()).some((c) => c.name === "gn_src"), "sem cookie gn_src antes da escolha");
+  await page.waitForTimeout(200);
+  confere(beacons.length === 0, "nada vai ao coletor antes da escolha", beacons.length);
 
   console.log("2. Aceita tudo");
   await page.click("[data-ck=aceitar]");
@@ -63,6 +67,10 @@ function confere(ok, msg, extra) {
   confere(!!ck, "cookie gn_src gravado depois do aceite");
   o = await page.evaluate(() => window.gt.origem());
   confere(o.ck && o.ck.fbclid === "TESTE123", "fbclid guardado depois do aceite de Marketing", o.ck);
+  await page.waitForTimeout(300);
+  const bpv = beacons.find((b) => b.event === "page_view") || {};
+  confere(bpv.utm_campaign === "natal_2026" && /^[0-9a-f-]{20,}$/.test(bpv.visitor_id || "") && !("page_title" in bpv) && !("link_url" in bpv), "coletor recebe page_view com visitante e sem título", bpv);
+  confere(!JSON.stringify(await page.evaluate(() => window.dataLayer)).includes(bpv.visitor_id), "visitor_id não vai ao dataLayer");
 
   console.log("3. Volta direto (sem utm) e navega: o último toque continua o do anúncio");
   await page.goto(BASE + "/para-agencias/");

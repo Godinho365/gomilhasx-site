@@ -78,7 +78,12 @@ O GO Tracker é a camada de eventos e de origem da GONORTE. A fase 1 cobre o sit
 
 - Antes da escolha, os eventos ficam numa fila (até 40). Ao aceitar, entram no dataLayer **depois** do Consent Mode. Ao recusar, a fila é descartada.
 - **Meta Pixel:** recebe `fbq("track", …, { eventID: event_id })` só com "Marketing". O mesmo `event_id` serve para a API de Conversões não contar em dobro.
-- **Coletor próprio:** `<script src="/assets/go-tracker.js" data-endpoint="/api/t">` ou `window.GT_CONFIG = { endpoint }` manda cada evento por `sendBeacon`. Fica **desligado** até a fase 2 (coletor no GO Leads).
+- **Coletor próprio (GO Leads, D-047):**
+  - O `data-endpoint="/api/t"` (no carregador da `base.html` e no checklist) manda cada evento por `sendBeacon`, também só depois do aceite.
+  - O Caddy do gonorte.com.br repassa `/api/t` ao GO Leads.
+  - O corpo é o evento sem `page_title` e sem `link_url`, mais `visitor_id`.
+  - `visitor_id` é um id aleatório guardado junto da origem (`gn_src`). Vai **só** ao coletor, nunca ao dataLayer nem aos pixels. O GO Leads usa esse id para juntar as visitas do mesmo navegador e, quando a pessoa chega com o código do lead, ligar as visitas anteriores ao lead.
+  - Sem `data-endpoint`, nada é enviado.
 
 ## GTM (manual, uma vez)
 
