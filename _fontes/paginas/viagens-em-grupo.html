@@ -27,7 +27,7 @@ jsonld: faq-pagina
 
 <section class="sec off" aria-labelledby="cotar-titulo">
   <div class="wrap contact-wrap">
-    <form class="cform gx-reveal" id="cotacao" novalidate>
+    <form class="cform gx-reveal" id="cotacao" data-gt-form="cotacao_grupo" novalidate>
       <h2 id="cotar-titulo">Peça a cotação do grupo</h2>
       <p class="hint">Leva 1 minuto. Os dados servem só para a equipe responder sobre esta viagem.</p>
       <div class="fgrid">
@@ -127,6 +127,7 @@ jsonld: faq-pagina
   var f = document.getElementById("cotacao"); if (!f || !window.fetch) return;
   var t0 = Date.now(), err = f.querySelector(".err"), ok = f.querySelector(".ok"), btn = f.querySelector("button[type=submit]");
   var utm = {}; try { var q = new URLSearchParams(location.search); ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"].forEach(function (k) { if (q.get(k)) utm[k] = q.get(k).slice(0, 200); }); } catch (e) {}
+  if (!Object.keys(utm).length && window.gt && window.gt.utm) { var o = window.gt.utm(); Object.keys(o).forEach(function (k) { utm["utm_" + k] = o[k]; }); } // GO Tracker: último toque
   f.addEventListener("submit", function (e) {
     e.preventDefault();
     var v = function (n) { return (f[n].value || "").trim(); };
@@ -146,6 +147,7 @@ jsonld: faq-pagina
         f.querySelectorAll("input,select,textarea,button").forEach(function (el) { if (el !== btn) el.disabled = true; });
         btn.hidden = true; ok.hidden = false;
         if (window.umami && umami.track) umami.track("cotacao_grupo", { tipo: body.groupType });
+        if (window.gt) { var p = { form_id: "cotacao_grupo", product_name: "GO Passagens", product_category: "viagem" }; window.gt("lead_form_submit", p); window.gt("ticket_quote_request", p); }
       })
       .catch(function () { btn.disabled = false; err.textContent = "Sem conexão. Tente de novo ou chame no WhatsApp."; });
   });

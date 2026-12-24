@@ -31,6 +31,7 @@
 // Modal "Acessar o Balcão": qualquer link com data-lead abre o formulário (sem JavaScript, o link segue para o Balcão).
 // Os dados vão para /api/lead (o Caddy repassa ao GO Balcão, no mesmo domínio): nada de cookie, nada de dado
 // pessoal em URL ou em evento. Eventos de métrica: só o nome do evento, o botão clicado e a origem da campanha.
+// Origem (utm_*, referrer) e código do lead: do GO Tracker (assets/go-tracker.js), que guarda o primeiro e o último toque.
 (function () {
   "use strict";
   var dlg = document.getElementById("lead-dlg");
@@ -40,21 +41,16 @@
   var phone = form.elements.whatsapp, badge = document.getElementById("lead-badge"), sub = document.getElementById("lead-sub");
   var openedAt = 0, cta = "", lastFocus = null, sending = false;
 
-  // Origem: utm_* da primeira página vista nesta aba e o domínio de quem mandou a pessoa ao site
-  var KEY = "gmx_origem", origin = {};
-  try { origin = JSON.parse(sessionStorage.getItem(KEY) || "{}"); } catch (e) { origin = {}; }
-  var q = new URLSearchParams(location.search), utm = {};
-  ["source", "medium", "campaign", "term", "content"].forEach(function (k) { var v = q.get("utm_" + k); if (v) utm[k] = v.slice(0, 80); });
-  if (Object.keys(utm).length) origin.utm = utm;
-  if (!origin.referrer && document.referrer) {
-    try { var host = new URL(document.referrer).hostname; if (host && host !== location.hostname) origin.referrer = "https://" + host; } catch (e) {}
-  }
-  try { sessionStorage.setItem(KEY, JSON.stringify(origin)); } catch (e) {}
-  var source = (origin.utm && origin.utm.source) || "";
+  // Origem do último toque (GO Tracker); sem ele, segue sem origem
+  function utm() { return window.gt && window.gt.utm ? window.gt.utm() : {}; }
+  function referrer() { return window.gt && window.gt.referrer ? window.gt.referrer() : ""; }
+  function glr() { try { var s = JSON.parse(localStorage.getItem("gonorte_glr") || "null"); return s && s.c ? s.c : ""; } catch (e) { return ""; } }
+  function gt(nome, extra) { if (window.gt) window.gt(nome, extra); }
+  var BALCAO = { product_name: "GO Balcão", product_category: "marketplace" };
 
   function track(e) {
     try {
-      fetch("/api/lead/evento", { method: "POST", body: JSON.stringify({ e: e, cta: cta, utm: source }), keepalive: true,
+      fetch("/api/lead/evento", { method: "POST", body: JSON.stringify({ e: e, cta: cta, utm: (utm().source || "").slice(0, 80) }), keepalive: true,
         headers: { "Content-Type": "text/plain" }, credentials: "omit" }).catch(function () {});
     } catch (x) {}
   }
@@ -137,7 +133,7 @@
     var body = {
       nome: form.elements.nome.value, whatsapp: phone.value, email: form.elements.email.value, perfil: form.elements.perfil.value,
       marketing: form.elements.marketing.checked, empresa_site: form.elements.empresa_site.value, t: Date.now() - openedAt,
-      cta: cta, pagina: location.pathname, referrer: origin.referrer || "", utm: origin.utm || {}
+      cta: cta, pagina: location.pathname, referrer: referrer(), utm: utm(), glr: glr()
     };
     fetch("/api/lead", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body), credentials: "omit" })
       .then(function (r) { return r.json().catch(function () { return { ok: false }; }).then(function (j) { j.status = r.status; return j; }); })
@@ -154,12 +150,16 @@
       .then(function () { sending = false; btn.disabled = false; btn.textContent = "Receber meu acesso"; });
   });
 
-  // Links para o Balcão (convite, pedido, planos) levam a origem do clique; os do Telegram (t.me) ficam como vieram
+  // Links para o Balcão (convite, pedido, planos) levam a origem real da pessoa (último toque) e o botão em utm_content;
+  // sem origem de fora, gonorte.com.br / site. Os do Telegram (t.me) ficam como vieram.
   function withUtm(link, content) {
     try {
-      var u = new URL(link);
+      var u = new URL(link), o = utm();
       if (!/^balcao\.(gonorte\.com\.br|gomilhasx\.com)$/.test(u.hostname) || u.searchParams.has("utm_source")) return link;
-      u.searchParams.set("utm_source", "gonorte.com.br"); u.searchParams.set("utm_medium", "site"); u.searchParams.set("utm_content", content);
+      u.searchParams.set("utm_source", o.source || "gonorte.com.br"); u.searchParams.set("utm_medium", o.medium || "site");
+      if (o.campaign) u.searchParams.set("utm_campaign", o.campaign);
+      u.searchParams.set("utm_content", content);
+      if (glr() && !u.searchParams.has("glr")) u.searchParams.set("glr", glr());
       return u.toString();
     } catch (e) { return link; }
   }
@@ -181,6 +181,7 @@
       t.textContent = "Cadastro recebido"; p.textContent = "Obrigado! Em breve você recebe novidades do Balcão."; go.textContent = "Conhecer o Balcão"; steps.hidden = true;
     }
     step1.hidden = true; step2.hidden = false;
+    gt("lead_form_submit", { form_id: "balcao_modal", cta: cta, product_name: BALCAO.product_name, product_category: BALCAO.product_category });
     go.focus();
   }
 

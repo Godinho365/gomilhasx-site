@@ -3,7 +3,7 @@
    2. Formulários: destino, campos de origem do anúncio (utm_*) e o botão que leva ao formulário.
    3. Menu do celular (o mesmo do gonorte.com.br) e os efeitos da referência Shelfline: revelar ao rolar, linhas que
       escurecem, vitrine que cresce e pasta que se abre. Os efeitos ficam parados para quem pede menos movimento.
-   4. Evento Lead do pixel da Meta, só na página de obrigado e só com a permissão de "Marketing" do aviso de cookies
+   4. Evento Lead: agora é do GO Tracker (data-gt-submit no <body> da página de obrigado), com a permissão do aviso de cookies
       do gonorte.com.br (assets/consentimento.js, que é quem carrega o pixel).
    Nada aqui simula envio ou sucesso do formulário. */
 (function () {
@@ -123,32 +123,6 @@
   window.addEventListener("resize", pedirQuadro);
   quadro();
 
-  /* 4. Evento Lead (página de obrigado) */
-  if (document.body.getAttribute("data-evento") === "Lead") {
-    var CHAVE_LEAD = "gn-lead-checklist-passagem";
-    var tentativas = 0;
-    var marketing = function () {
-      try {
-        var c = JSON.parse(localStorage.getItem("gn_consent") || "null");
-        return !!(c && c.m === true);
-      } catch (e) { return false; }
-    };
-    var jaEnviado = function () { try { return sessionStorage.getItem(CHAVE_LEAD) === "1"; } catch (e) { return false; } };
-    var enviarLead = function () {
-      if (jaEnviado() || !marketing()) return;
-      if (typeof window.fbq !== "function") {
-        // O consentimento.js carrega o pixel logo depois do aceite; espera um pouco por ele
-        if (tentativas++ < 20) window.setTimeout(enviarLead, 250);
-        return;
-      }
-      window.fbq("track", "Lead", { content_name: "checklist_passagem" });
-      try { sessionStorage.setItem(CHAVE_LEAD, "1"); } catch (e) { /* sem armazenamento */ }
-    };
-    enviarLead();
-    // Se a pessoa aceitar o aviso nesta página, tenta de novo
-    document.addEventListener("click", function (ev) {
-      var b = ev.target.closest && ev.target.closest("[data-ck]");
-      if (b) { tentativas = 0; window.setTimeout(enviarLead, 60); }
-    });
-  }
+  /* 4. Evento Lead (página de obrigado): sai do GO Tracker (/assets/go-tracker.js) pelo atributo data-gt-submit do <body>,
+     como lead_form_submit, uma vez por aba e só com a permissão do aviso de cookies; o Pixel recebe "Lead" com event_id. */
 })();
