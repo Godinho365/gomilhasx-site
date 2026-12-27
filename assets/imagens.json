@@ -541,6 +541,32 @@
    ]
   ]
  },
+ "/assets/fotos/capa-uber-pontos-milhas-cashback.webp": {
+  "w": 1440,
+  "h": 960,
+  "versoes": [
+   [
+    "/assets/r/fotos-capa-uber-pontos-milhas-cashback-360.webp",
+    360
+   ],
+   [
+    "/assets/r/fotos-capa-uber-pontos-milhas-cashback-480.webp",
+    480
+   ],
+   [
+    "/assets/r/fotos-capa-uber-pontos-milhas-cashback-640.webp",
+    640
+   ],
+   [
+    "/assets/r/fotos-capa-uber-pontos-milhas-cashback-720.webp",
+    720
+   ],
+   [
+    "/assets/r/fotos-capa-uber-pontos-milhas-cashback-960.webp",
+    960
+   ]
+  ]
+ },
  "/assets/fotos/carnaval-bloco.webp": {
   "w": 1440,
   "h": 960,
