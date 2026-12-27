@@ -50,3 +50,4 @@ As telas em `assets/telas/` são do GO Manager com a conta de demonstração (da
 - `capa-*.webp` (capas de artigos do blog): artes próprias da GONORTE, geradas a partir de um modelo HTML (fundo, texto e
   números do próprio artigo). Os logos de programas, bancos, companhias aéreas e aeroportos que aparecem nelas são marcas
   dos respectivos donos, usados só para identificar de quem é a promoção ou a notícia. Não são fotos CC0.
+- `capa-uber-pontos-milhas-cashback.webp`: a foto do celular com o app da Uber é CC0, de https://commons.wikimedia.org/wiki/File:Uber_app_(23707913564).jpg (freestocks.org). O logo da Uber é marca da empresa e aparece só para identificar o serviço.
