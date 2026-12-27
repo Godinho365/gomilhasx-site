@@ -1,8 +1,41 @@
-# GO Tracker: manutenção (fase 1, site)
+# GO Tracker: manutenção
 
-O GO Tracker é a camada de eventos e de origem da GONORTE. A fase 1 cobre o site (gonorte.com.br e o checklist). Mais tarde, o mesmo script entra no Manager, no Balcão e na GO Educação. Diagnóstico e plano completo: `auditoria-gomilhasx/go-tracker/01-diagnostico.md`, no servidor.
+O GO Tracker é a camada de eventos e de origem da GONORTE: de onde a pessoa veio, o que ela fez nos sites e quanto isso
+virou de receita, só com ferramentas grátis (GTM, GA4, Clarity, Pixel da Meta, Umami e o coletor próprio do GO Leads).
+As 5 fases estão no ar desde 27/12/2026. Diagnóstico e plano: `auditoria-gomilhasx/go-tracker/01-diagnostico.md`, no servidor.
 
-## Arquivos
+## Mapa: onde fica cada peça
+
+| Peça | Repositório | Onde |
+|---|---|---|
+| Script dos eventos e da origem (`gn_src`) | site | `assets/go-tracker.js` (este documento, abaixo) |
+| Mesmo script na GO Educação, com aviso próprio (`ge_consent`) | goeducacao | `site/assets/go-tracker.js`, `site/assets/consentimento.js` |
+| Contêiner do GTM `GTM-N742HXVS` | site | `ferramentas/gerar_gtm_go_tracker.py` → `docs/go-tracker/gtm-go-tracker.json` (versão 2 publicada em 27/12) |
+| Coletor `/api/t`, origem no lead, painel | GO Leads | D-047 a D-050; `POST /api/t`, `track_events`; painel em `track.gonorte.com.br` (só `/login` e `/marketing`) |
+| Origem no cadastro | Manager | `gn_src` → `signupUtm.gt`; Balcão: `SiteLead.goleads_ref` → `leadRef` |
+| Cadastro e compra pelo servidor | Manager | `src/server/server-events.ts` (GA4 Measurement Protocol, TikTok Events API, receita no Umami) |
+| Compra pelo servidor | Balcão | `bot/server_events.py` (o mesmo, com `event_id` = `order-<id>`) |
+| Pixel pelo servidor (API de Conversões) | Manager e Balcão | já existia; o mesmo `event_id` do navegador evita contar em dobro |
+| CSP do site e da GO Educação | Manager | `docker/Caddyfile` (blocos do gonorte.com.br e do educacao) |
+| CSP das páginas públicas do Manager | Manager | `src/lib/csp.ts` (`GOOGLE_TAG`, `META_TAG`, `TIKTOK_TAG`, `GOOGLE_ADS_TAG`, `TAG_ASSISTANT`) |
+| CSP do Balcão | Balcão | `bot/csp.py` (`GA4_*`, `GTM_*`, `META_*`) |
+
+## Variáveis do servidor (fase 4)
+
+Ficam no `.env` do Manager (`MilhasX/.env`) e do Balcão (`.env` da pasta do Balcão). Sem a chave, o envio daquele destino
+fica desligado e nada quebra.
+
+| Variável | Para quê |
+|---|---|
+| `GA4_MP_API_SECRET` | Chave "GO Tracker servidor" do Measurement Protocol (GA4 › Administrador › Fluxos de dados › GONORTE). Criada em 27/12 |
+| `GA4_MEASUREMENT_ID` | Opcional; o padrão é `G-XMEFCF2MKW` |
+| `TIKTOK_PIXEL_ID`, `TIKTOK_EVENTS_TOKEN` | Desligado até existir conta no TikTok Ads. Ao ligar: tag no GTM, `VERSAO` do aviso de cookies sobe e a política cita o TikTok |
+| `UMAMI_COLLECT_URL`, `UMAMI_WEBSITE_ID` | Receita das compras no Umami (evento `compra`); o padrão é `http://umami:3000/api/send` |
+
+O cadastro e a compra só vão ao GA4 quando a pessoa aceitou "Analíticos", e ao TikTok só com "Marketing" (o consentimento
+fica guardado na conta e no pedido).
+
+## Arquivos do site
 
 | Arquivo | Papel |
 |---|---|
@@ -98,9 +131,11 @@ O GO Tracker é a camada de eventos e de origem da GONORTE. A fase 1 cobre o sit
    - As conversões antigas de 18/12 (`cadastro_manager`, `inicio_pagamento_balcao`, `lead_educacao`, `compra_curso`) continuam; não apague.
 6. Deixe a **medição otimizada** como está: o GA4 já manda `scroll` em 90% e `click` para fora. O GO Tracker não repete o 90%.
 
-Durante o Preview, a CSP do site (no `docker/Caddyfile` do Manager) pode bloquear o painel do Tag Assistant: a liberação entra na fase 4, junto do TikTok.
+O Preview funciona no site publicado: a CSP libera o Tag Assistant desde a fase 4.
 
 ## Testes
+
+**Antes de publicar (local, nada sai do computador):**
 
 ```bash
 python3 ferramentas/gerar_site.py && python3 .github/scripts/checar_site.py
@@ -113,6 +148,49 @@ node ferramentas/testar_go_tracker.cjs
 - O envio do modal do Balcão é simulado: não grava lead.
 - Confere a fila antes do aceite, a origem, o cookie, os ids de clique, os links dos produtos, o WhatsApp, a rolagem, o modal, a recusa, a busca orgânica e a página de obrigado.
 - Para conferir à mão no site publicado, abra `?gt_debug=1`: cada evento aparece no console.
+
+**Depois de publicar (nos 4 sites no ar, fase 5):**
+
+```bash
+PW=/home/deploy/manager_gomilhasx-app/MilhasX/node_modules/playwright-core \
+CHROME=/home/deploy/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell \
+node ferramentas/testar_go_tracker_ao_vivo.cjs
+```
+
+- Abre gonorte.com.br, o Manager, o Balcão e a GO Educação como quem chega por um anúncio de teste (`utm_source=teste_gt`).
+- O GTM publicado, o Pixel e o Clarity carregam de verdade, mas todo hit é interceptado e respondido pelo teste: nada chega
+  ao GA4, à Meta, ao Clarity, ao Umami nem ao coletor, e o registro do aviso de cookies do Balcão não é gravado. Nenhum
+  formulário é enviado.
+- Confere: fila antes do aceite, Consent Mode, `page_view` e eventos do GO Tracker no GA4 (com os parâmetros e sem dado
+  pessoal), Pixel com `eventID`, `gn_src` em `.gonorte.com.br` lido pelo Manager e pelo Balcão, UTMs nos links dos
+  produtos, rolagem, WhatsApp e recusa (só a visita anônima vai ao coletor).
+- Para testar uma liberação de CSP antes de publicar: `GT_SIMULAR_CSP="https://dominio1 https://dominio2"` acrescenta os
+  domínios em `connect-src` só no navegador do teste.
+- O que este teste substitui: o modo Visualizar do GTM, a DebugView do GA4 e o Pixel Helper, que pedem uma pessoa no
+  navegador. Para olhar à mão, eles continuam valendo (a CSP já libera o Tag Assistant).
+
+## Conferência mensal (10 minutos)
+
+1. Rode o teste ao vivo acima.
+2. GA4 › Relatórios › Tempo real: chegam `page_view` e eventos do GO Tracker? Admin › Fluxos de dados não pode dizer
+   "Nenhum dado recebido nas últimas 48 horas".
+3. GA4 › Admin › Eventos: `lead_form_submit`, `manager_interest`, `whatsapp_click` e `checkout_started` marcados como
+   evento-chave (o GA4 só deixa marcar depois que o evento chegou uma vez).
+4. Painel `track.gonorte.com.br/marketing`: visitas, origem dos leads e receita do período batem com o Umami e com as vendas?
+5. GTM: algum aviso novo em "Qualidade do contêiner"? Versão publicada continua a 2 (ou a que você publicou depois)?
+
+## Problemas conhecidos e como foram resolvidos
+
+- **GA4 sem dados (achado na fase 5, 27/12):** o GA4 passou a mandar os hits para `https://analytics.google.com/g/collect`
+  e, com os sinais do Google, para `stats.g.doubleclick.net`. O curinga `https://*.analytics.google.com` da CSP não cobre o
+  domínio sem prefixo, então o hit principal era bloqueado no site, no Manager, no Balcão e na GO Educação. A correção
+  libera os dois domínios em `connect-src` nas três CSPs. Se o GA4 voltar a ficar sem dados, procure no console do
+  navegador "violates the following Content Security Policy directive".
+- **Pixel no teste automático:** o Pixel da Meta não manda nada quando o navegador se identifica como "HeadlessChrome".
+  O teste usa o nome do Chrome comum.
+- **`traffic_type` no GA4:** é um nome que o GA4 também usa nos filtros de tráfego interno (vai abreviado como `tt`). Os
+  valores do GO Tracker (`direta`, `organica`, `paga`, `referencia`) não batem com `internal` nem `developer`, então nenhum
+  filtro descarta os eventos. Não crie filtro de dados com esses valores.
 
 ## Mudou algo?
 
