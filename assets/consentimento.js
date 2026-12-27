@@ -117,9 +117,9 @@
     box.innerHTML =
       '<div class="ck-opcoes" id="ck-opcoes" hidden>' +
         '<p class="ck-tit">Escolha o que permitir</p>' +
-        '<label class="ck-op"><input type="checkbox" name="ck-a"><span><b>Analíticos</b><small>Google Analytics, pelo Google Tag Manager: quantas pessoas visitam e quais páginas leem. Microsoft Clarity: como as páginas são usadas (cliques e rolagem), sem o que você digita. Medição própria da GONORTE, no nosso servidor: páginas, cliques e formulários, sem o que você digita.</small></span></label>' +
+        '<label class="ck-op"><input type="checkbox" name="ck-a"><span><b>Analíticos</b><small>Google Analytics, pelo Google Tag Manager: quantas pessoas visitam e quais páginas leem. Microsoft Clarity: como as páginas são usadas (cliques e rolagem), sem o que você digita. Medição própria da GONORTE, no nosso servidor: páginas, cliques e formulários, sem o que você digita, juntando as visitas do mesmo navegador.</small></span></label>' +
         '<label class="ck-op"><input type="checkbox" name="ck-m"><span><b>Marketing</b><small>Medir anúncios do Google e da Meta (Instagram e Facebook) e mostrar anúncios mais relevantes.</small></span></label>' +
-        '<p class="ck-nota">Sem cookie e sempre ligada: a contagem de visitas no nosso próprio servidor, sem dado pessoal.</p>' +
+        '<p class="ck-nota">Sem cookie e sempre ligada: a contagem anônima de visitas, páginas e cliques no nosso próprio servidor, sem dado pessoal e sem ligar uma visita a outra.</p>' +
         '<button type="button" class="ck-btn ck-salvar" data-ck="salvar">Salvar escolha</button>' +
       '</div>' +
       '<div class="ck-linha">' +

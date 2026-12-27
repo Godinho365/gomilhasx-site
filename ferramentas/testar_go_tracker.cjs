@@ -136,8 +136,25 @@ function confere(ok, msg, extra) {
   confere(fbq2 === 1, "um só Lead no Pixel", fbq2);
   await ctx.close();
 
+  console.log("5b. Sai da página sem escolher: a fila vai anônima ao coletor (D-050 do GO Leads)");
+  ctx = await contexto(); page = await ctx.newPage();
+  let antes = beacons.length;
+  await page.goto(BASE + "/?utm_source=instagram&utm_medium=social&glr=ABCD2345");
+  await page.waitForFunction(() => window.gt && window.gt.v);
+  await page.waitForTimeout(200);
+  confere(beacons.length === antes, "nada sai enquanto o aviso está aberto", beacons.length - antes);
+  // Aba escondida (trocou de aba ou fechou): o mesmo caminho do pagehide
+  await page.evaluate(() => { Object.defineProperty(document, "visibilityState", { get: () => "hidden", configurable: true }); document.dispatchEvent(new Event("visibilitychange")); });
+  await page.waitForTimeout(300);
+  let anon = beacons.slice(antes);
+  confere(anon.some((b) => b.event === "page_view"), "page_view anônimo chegou ao coletor", anon.map((b) => b.event));
+  confere(anon.every((b) => /^s-/.test(b.visitor_id) && !b.lead_id && !b.first_source && !b.first_medium), "anônimo: visitante s-…, sem lead_id e sem primeiro toque", anon[0]);
+  confere(anon.every((b) => b.utm_source === "instagram"), "a origem desta visita vai junto", anon[0] && anon[0].utm_source);
+  await ctx.close();
+
   console.log("6. Recusa");
   ctx = await contexto(); page = await ctx.newPage();
+  antes = beacons.length;
   await page.goto(BASE + "/?utm_source=google&utm_medium=cpc&gclid=G1");
   await page.waitForFunction(() => window.gt && window.gt.v);
   await page.click("[data-ck=recusar]");
@@ -147,6 +164,9 @@ function confere(ok, msg, extra) {
   confere(!(await ctx.cookies()).some((c) => c.name === "gn_src"), "sem cookie gn_src depois de recusar");
   o = await page.evaluate(() => window.gt.origem());
   confere(o.lt.s === "google" && o.lt.ty === "paga" && !o.ck, "origem só na aba (sessionStorage), sem gclid", o);
+  anon = beacons.slice(antes);
+  confere(anon.some((b) => b.event === "page_view") && anon.some((b) => b.event === "scroll"), "depois de recusar, page_view e rolagem vão anônimos", anon.map((b) => b.event));
+  confere(anon.every((b) => /^s-/.test(b.visitor_id) && !JSON.stringify(b).includes("G1")), "anônimo e sem gclid", anon[0]);
   await ctx.close();
 
   console.log("7. Busca orgânica e página de obrigado do checklist");
