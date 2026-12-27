@@ -57,7 +57,10 @@ function eventosGA4(url, corpo) {
     await ctx.route(/googleads\.g\.doubleclick\.net|google\.com(\.br)?\/(ads|pagead)|googleadservices\.com\/pagead\/conversion/, ok204);
     await ctx.route(/facebook\.com\/tr/, (r) => {
       const u = new URL(r.request().url()); const p = Object.fromEntries(u.searchParams);
-      const corpo = r.request().postData(); if (corpo && !p.ev) Object.assign(p, Object.fromEntries(new URLSearchParams(corpo)));
+      const corpo = r.request().postData() || "";
+      if (!p.ev && corpo.includes("Content-Disposition")) { // às vezes o Pixel manda em multipart/form-data
+        for (const m of corpo.matchAll(/name="([^"]+)"\r?\n\r?\n([^\r\n]*)/g)) p[m[1]] = m[2];
+      } else if (!p.ev && corpo) Object.assign(p, Object.fromEntries(new URLSearchParams(corpo)));
       reg.meta.push({ ev: p.ev, eid: p.eid }); return ok204(r);
     });
     await ctx.route(/clarity\.ms\/collect/, (r) => { reg.clarity++; return ok204(r); });
@@ -126,6 +129,7 @@ function eventosGA4(url, corpo) {
     a.click();
   });
   await esperarGA(page, "whatsapp_click");
+  for (let i = 0; i < 20 && !reg.meta.some((m) => m.ev === "Contact"); i++) await page.waitForTimeout(500); // o Pixel também pode atrasar
   const wz = reg.ga4.find((e) => e.en === "whatsapp_click");
   confere(nomesGA().includes("scroll"), "GA4 recebeu scroll", nomesGA());
   confere(!!wz, "GA4 recebeu whatsapp_click", nomesGA());
