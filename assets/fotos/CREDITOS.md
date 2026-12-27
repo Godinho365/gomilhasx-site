@@ -41,6 +41,7 @@ Todas em domínio público (CC0), do Wikimedia Commons. Uso comercial livre, sem
 | terminal-janela-sol.webp | https://commons.wikimedia.org/wiki/File:Airport_terminal_window_sun_(Unsplash).jpg |
 | mapa-planejamento-viagem.webp | https://commons.wikimedia.org/wiki/File:Planning_a_trip_over_coffee_(Unsplash).jpg |
 | painel-cabine-aviao.webp | https://commons.wikimedia.org/wiki/File:Ready_for_Takeoff_(Unsplash).jpg |
+| notebook-mesa-madeira.webp | https://commons.wikimedia.org/wiki/File:Laptop_and_coffee_on_a_desk.jpg |
 
 As telas em `assets/telas/` são do GO Manager com a conta de demonstração (dados fictícios).
 

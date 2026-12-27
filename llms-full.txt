@@ -664,6 +664,8 @@ Preciso pagar para organizar meus pontos?
 
 No GO Manager, sim: o plano Viajante custa R$ 9,90 por mês, e toda conta nova começa com 7 dias de teste, sem cartão de crédito. A planilha de milhas e as calculadoras do site são grátis.
 
+Leia também: como viajar pagando menos, em dinheiro, com pontos ou com milhas compradas.
+
 ---
 
 # Sistema para milheiros: custo e venda de milhas
@@ -741,6 +743,8 @@ Não. Cada produto tem a própria conta e os próprios planos. O GO Manager orga
 Preciso conhecer as regras do meu programa?
 
 Sim. Cada programa de fidelidade tem as próprias regras. Leia o regulamento do programa antes de negociar: a responsabilidade pelo uso da conta é do titular.
+
+Leia também: trabalhar como milheiro: a rotina, a conta e os limites e as regras de cada programa para vender milhas.
 
 ---
 
@@ -6038,7 +6042,27 @@ As milhas não passam de uma conta para outra. Quem "vende milhas" emite uma pas
 
 ### Antes de tudo: o regulamento do seu programa
 
-Cada programa de fidelidade tem regras próprias sobre emissões para terceiros. Leia o regulamento do seu programa antes de negociar: a responsabilidade pelo uso da conta é do titular.
+Cada programa de fidelidade tem regras próprias sobre emissões para terceiros. Emitir para outra pessoa é permitido, com limite. Já a venda contraria o regulamento dos três programas nacionais: LATAM Pass, Smiles e Azul Fidelidade preveem suspensão da conta de quem negocia milhas com terceiros fora das regras deles, e a LATAM e a Smiles preveem também a exclusão. Quem vende assume esse risco, com ou sem intermediário.
+
+As regras que mais pesam para quem vende, conferidas nos regulamentos em 27 de dezembro de 2026
+
+Programa | Para quantas pessoas dá para emitir | Quando a vaga volta |
+
+LATAM Pass | 25 terceiros distintos | A cada período de 12 meses |
+
+Smiles | Você e mais 25 pessoas distintas | Em 1º de janeiro |
+
+Azul Fidelidade | De 7 a 15 beneficiários, conforme o nível | Ao trocar o nome, com 30 dias de carência |
+
+Cada programa tem um guia próprio, com os itens do regulamento, a conta do lucro e o passo a passo:
+
+- Como vender milhas LATAM Pass
+
+- Como vender milhas Smiles
+
+- Como vender milhas Azul
+
+- Como vender pontos Livelo: a Livelo não permite ceder pontos, e o caminho passa por um programa aéreo
 
 ### Os riscos de quem vende
 
@@ -6089,6 +6113,10 @@ Do outro lado da negociação, veja o guia comprar milhas. Para organizar custo 
 Como recebo pela venda no GO Balcão?
 
 Por PIX. Com intermediação, você recebe depois da emissão: quando o comprador confirma ou em até 3 dias, se não houver reclamação. Sem intermediação, o comprador paga direto a você em até 20 horas depois da emissão; nesse caso a GONORTE não segura o dinheiro.
+
+É permitido vender milhas?
+
+Os regulamentos da LATAM Pass, da Smiles e do Azul Fidelidade permitem emitir para outras pessoas, dentro de um limite, mas preveem punição para quem negocia milhas com terceiros fora das regras. A conta pode ser suspensa. A decisão e o risco são do titular.
 
 Quanto se paga pelo milheiro?
 
@@ -6247,6 +6275,236 @@ No levantamento de 2025 e 2026, setembro, outubro e novembro concentraram o maio
 De onde vêm as promoções do calendário?
 
 Das notícias de promoções publicadas pelos blogs Passageiro de Primeira e Pontos pra Voar, lidas pelo robô do GO Manager. Cada promoção leva o link da matéria de onde saiu.
+
+---
+
+# Como viajar pagando menos na passagem aérea
+
+Endereço: https://gonorte.com.br/blog/como-viajar-pagando-menos/
+
+Como viajar pagando menos: compare a tarifa em dinheiro, os pontos que você já tem e as milhas de um balcão, com um exemplo da conta e os cuidados.
+
+## Como viajar pagando menos: dinheiro, pontos ou milhas compradas
+
+A mesma passagem pode custar preços bem diferentes em dinheiro, com os seus pontos ou com milhas compradas. Veja como comparar os três caminhos e quando cada um ganha.
+
+Dá para pagar uma passagem aérea de três jeitos: em dinheiro, com os pontos que você já tem ou com milhas compradas de outra pessoa. Nenhum deles é sempre o mais barato. Para viajar pagando menos, compare os três para o mesmo voo, com as taxas incluídas.
+
+### A mesma passagem, três preços
+
+Os números são ilustrativos. O voo de ida e volta custa R$ 1.400,00 em dinheiro ou 40.000 milhas mais R$ 90,00 de taxas.
+
+Como pagar | Conta | Total |
+
+Dinheiro | Tarifa do site da companhia | R$ 1.400,00 |
+
+Seus pontos, que custaram R$ 15,00 o milheiro | 40 × R$ 15,00 + R$ 90,00 | R$ 690,00 |
+
+Milhas compradas a R$ 22,00 o milheiro, com intermediação de R$ 0,75 | 40 × R$ 22,75 + R$ 90,00 | R$ 1.000,00 |
+
+Se o balcão cobra assinatura, some o valor dela à terceira linha.
+
+Agora suponha que a companhia faça uma promoção e a tarifa caia para R$ 820,00. Comprar milhas passa a ser o pior negócio dos três. Por isso a comparação vale para um voo e um dia, e não como regra. A calculadora de preço de passagem com milhas faz essa conta com os seus números.
+
+### Caminho 1: pagar menos em dinheiro
+
+- Mude a data antes de mudar o destino. Compare a semana inteira. Sair um dia antes ou depois do feriado pode mudar bastante o preço.
+
+- Olhe os aeroportos vizinhos. Some o transporte até lá antes de comemorar.
+
+- Compare o preço com a bagagem. A tarifa mais barata costuma ir sem mala despachada.
+
+- Pesquise ida e volta separadas. Às vezes duas companhias saem mais barato que uma.
+
+- Termine no site da companhia. Use o buscador para achar o voo e confira lá o preço final e as regras de cancelamento.
+
+### Caminho 2: usar os pontos que você já tem
+
+Muita gente tem pontos no cartão e não sabe. Antes de gastar dinheiro:
+
+- Junte os saldos da família numa lista, com a data de validade de cada um. No plano Viajante do GO Manager, isso fica num lugar só, com 7 dias de teste sem cartão.
+
+- Não transfira sem motivo. Pontos do banco servem para vários programas, e a transferência normalmente não tem volta. Espere um bônus ou uma viagem definida. O simulador de transferência bonificada mostra quanto chega.
+
+- Veja quanto cada milheiro economiza. Divida a economia pela quantidade de milhas usadas. A calculadora de milhas dá o valor em reais.
+
+Se os pontos rendem pouco no voo que você quer, pague em dinheiro e guarde o saldo para uma viagem em que eles valham mais.
+
+### Caminho 3: comprar milhas num balcão
+
+Não tem saldo? Num balcão de milhas, quem tem milhas sobrando negocia com quem quer viajar. Você não recebe milhas na conta: o vendedor emite a passagem no seu nome, e você paga o valor combinado por milheiro. Veja como funciona um balcão de milhas.
+
+Costuma compensar quando a tarifa em dinheiro está alta e o preço em milhas não subiu junto. Antes de fechar, confira:
+
+- Quem vende: identidade conferida e reputação que você consegue consultar.
+
+- Para onde vai o dinheiro: prefira pagamento intermediado, que só chega ao vendedor depois da emissão.
+
+- O localizador: abra a reserva no site da companhia e confira nome, data e trecho.
+
+- O que acontece se a passagem cair: ela fica ligada à conta do vendedor. Os programas não permitem a venda de milhas e podem cancelar emissões, então a regra de reembolso precisa estar escrita.
+
+No GO Balcão, o PIX intermediado é obrigatório no Módulo Viajante, e o comprador é reembolsado integralmente se a emissão for cancelada, bloqueada ou perdida. As regras completas estão em segurança no GO Balcão.
+
+### Qual caminho escolher
+
+Sua situação | Comece por |
+
+Tem datas flexíveis e meses pela frente | Dinheiro, acompanhando promoções |
+
+Tem pontos parados no cartão | Seus pontos, comparando com a tarifa |
+
+Tem data fixa, tarifa alta e nenhum saldo | Milhas compradas, com intermediação |
+
+Pode precisar remarcar | Dinheiro, numa tarifa que permita mudança |
+
+Vai viajar com um grupo grande | Cotação para grupos |
+
+### Erros que acabam com a economia
+
+- Esquecer as taxas. Taxa de embarque, bagagem, marcação de assento e taxa de resgate entram na conta.
+
+- Comprar pontos sem viagem marcada. O preço em milhas muda, e os pontos vencem.
+
+- Pagar antes da emissão a um desconhecido. Um preço muito abaixo do normal é isca frequente. Veja os golpes com milhas.
+
+### Perguntas frequentes
+
+Comprar milhas sai mais barato que comprar a passagem?
+
+Depende do voo. Multiplique os milheiros pelo preço de cada um, some as taxas e compare com a tarifa em dinheiro do mesmo voo. Quando há promoção em dinheiro, comprar milhas costuma perder.
+
+Dá para viajar pagando menos sem cartão de crédito?
+
+Dá. Você pode aproveitar promoções em dinheiro, acumular pontos em programas de fidelidade ao voar e em lojas parceiras, ou comprar milhas por PIX num balcão com pagamento intermediado.
+
+É seguro viajar com passagem emitida com milhas de outra pessoa?
+
+A reserva sai no seu nome e pode ser conferida no site da companhia. O risco é a passagem ficar ligada à conta do vendedor, que está sujeita às regras do programa. Por isso, negocie com identidade conferida, pagamento intermediado e regra de reembolso escrita.
+
+Os valores dos exemplos são ilustrativos. Tarifas, taxas e regras mudam: confira tudo antes de comprar.
+
+---
+
+# Trabalhar como milheiro: rotina, conta e limites
+
+Endereço: https://gonorte.com.br/blog/trabalhar-como-milheiro/
+
+O que faz um milheiro, como é a rotina de quem compra e vende milhas, um exemplo da conta do mês e por que o limite de CPFs pesa mais que o saldo.
+
+## Trabalhar como milheiro: a rotina, a conta e o que limita o ganho
+
+Milheiro é quem compra, acumula e vende milhas com frequência. Veja a rotina, um exemplo da conta do mês, o limite de CPFs que trava as vendas e os riscos da atividade.
+
+Milheiro é a pessoa que compra, acumula e vende milhas com frequência. A palavra também é a unidade de preço do mercado: um milheiro são mil milhas. O ganho dele é a diferença entre o que cada milheiro custou e o que alguém pagou por ele.
+
+Três pontos resumem a atividade:
+
+- A margem por milheiro é de poucos reais. O resultado vem de custo baixo e volume.
+
+- O limite de CPFs costuma acabar antes das milhas. Cada programa só deixa emitir para um número de pessoas.
+
+- Os programas não permitem a venda. LATAM Pass, Smiles e Azul Fidelidade preveem suspensão da conta de quem negocia milhas com terceiros fora das regras deles.
+
+Quer comparar com as outras formas de atuar, como emitir para clientes ou ter uma agência? Veja como trabalhar com milhas. Aqui o assunto é só o milheiro.
+
+### O que um milheiro faz no dia a dia
+
+- Compra barato. Acompanha promoções de pontos e espera o bônus de transferência, que é o que mais derruba o custo. O calendário das transferências bonificadas mostra quando elas costumam aparecer.
+
+- Registra o custo. Cada compra muda o custo médio da conta. Sem esse número, não dá para saber se uma oferta é boa.
+
+- Procura comprador. Responde a ofertas de compra, faz contraproposta e combina o prazo, as taxas e a bagagem.
+
+- Emite e confere. A passagem sai da conta dele, no nome do passageiro indicado. Um nome errado vira prejuízo.
+
+- Acompanha até o embarque. Mudança de voo e cancelamento chegam no e-mail do dono da conta.
+
+### A conta do mês, com um exemplo
+
+Os números abaixo são inventados para mostrar o cálculo. Não são cotação nem promessa de ganho.
+
+Milhas vendidas no mês: 500.000, ou 500 milheiros.
+
+Custo médio: R$ 16,00 o milheiro. Dinheiro parado: 500 × R$ 16,00 = R$ 8.000,00.
+
+Preço de venda: R$ 18,50 o milheiro. Recebido: 500 × R$ 18,50 = R$ 9.250,00.
+
+Diferença: R$ 1.250,00.
+
+Ferramentas: R$ 79,90 do Módulo Milheiro do GO Balcão e R$ 39,90 do plano Milheiro do GO Manager.
+
+Sobra: R$ 1.130,20, antes de impostos e de taxas que ficarem com você.
+
+Agora mude um número só. Se o preço cair R$ 2,00 e a venda sair a R$ 16,50, a diferença vira R$ 250,00 e, depois das ferramentas, sobram R$ 130,20. O preço do milheiro muda de semana para semana, então quem compra caro fica sem margem para esperar.
+
+### O que trava o milheiro: os CPFs, e não o saldo
+
+Quem começa olha para o saldo. Quem já vende olha para as vagas de passageiro. Estas são as regras dos três programas nacionais, consultadas em 27 de dezembro de 2026:
+
+Programa | Pessoas por conta | Quando a vaga volta |
+
+LATAM Pass | 25 | A cada período de 12 meses |
+
+Smiles | 25, além do titular | Em 1º de janeiro |
+
+Azul Fidelidade | 7 no nível inicial, até 15 no mais alto | Ao trocar o nome, com 30 dias de carência |
+
+Uma conta em cada programa, no nível inicial, soma 57 pessoas. No exemplo acima, se cada passageiro usar 25.000 milhas, são 20 passageiros por mês. As 57 vagas acabam antes do fim do terceiro mês, mesmo com saldo sobrando.
+
+Duas escolhas fazem as vagas renderem mais: dar preferência a compradores que viajam sempre com as mesmas pessoas e aceitar primeiro as emissões com mais milhas por passageiro.
+
+### Os riscos de trabalhar como milheiro
+
+- Conta suspensa ou excluída. É o maior risco, porque pode levar junto o saldo que você pagou. Os itens de cada regulamento estão no guia vender milhas.
+
+- Calote. Emitir antes de o pagamento estar garantido, para quem você não conhece. Veja os golpes mais comuns.
+
+- Milhas vencendo. Comprar mais do que consegue vender obriga a aceitar preço ruim perto do prazo.
+
+- Contas de outras pessoas. Os programas vedam o compartilhamento de senha. Usar a conta de um parente ou amigo põe o saldo dele em risco também.
+
+- Imposto. Ganho frequente pede orientação de um contador, inclusive sobre abrir CNPJ.
+
+### Como começar pequeno
+
+- Use os pontos que você já tem. Não compre pontos para a primeira venda.
+
+- Descubra o custo do seu milheiro na calculadora grátis.
+
+- Leia o regulamento do programa e decida se aceita o risco.
+
+- Faça uma venda pequena, com pagamento intermediado.
+
+- Anote custo, preço, taxa e passageiro na planilha de milhas. Só aumente o volume depois de alguns meses fechando no positivo.
+
+### Ferramentas da GONORTE para o milheiro
+
+No GO Manager, cada conta mostra o custo médio, os CPFs usados e livres e o lucro de cada venda. No GO Balcão, um balcão de milhas no Telegram, você recebe alertas das ofertas de compra dos seus programas e negocia com pessoas que passaram por verificação de identidade. Com intermediação, o comprador paga à GONORTE, e você recebe por PIX depois da emissão. Os preços estão na página para milheiros.
+
+### Perguntas frequentes
+
+O que é ser milheiro?
+
+É comprar, acumular e vender milhas com frequência, ganhando a diferença entre o custo e o preço de venda de cada mil milhas. Na venda, o milheiro emite a passagem na própria conta, no nome do passageiro indicado pelo comprador.
+
+Quanto ganha um milheiro?
+
+Não há valor padrão. Depende do custo das milhas, do preço de venda, do volume e das vagas de passageiro de cada conta. Desconfie de quem promete uma renda fixa por mês.
+
+Ser milheiro é permitido?
+
+Os regulamentos da LATAM Pass, da Smiles e do Azul Fidelidade preveem suspensão da conta de quem negocia milhas com terceiros fora das regras deles. Quem atua assume esse risco.
+
+Precisa de CNPJ para trabalhar como milheiro?
+
+Depende do volume e de como você opera. Converse com um contador antes de vender com frequência.
+
+Qual a diferença entre milheiro e emissor de passagens?
+
+O milheiro vende as milhas e recebe por milheiro. O emissor vende a passagem pronta ao cliente final, cota o voo e atende até o fim da viagem.
+
+Exemplos com números ilustrativos. Regras dos programas consultadas em 27 de dezembro de 2026: confira o regulamento atual antes de negociar. Este texto não substitui orientação jurídica ou contábil.
 
 ---
 
@@ -6692,19 +6950,25 @@ Este guia é informativo e não substitui a orientação de um contador. Regras 
 
 ---
 
-# Como vender milhas Azul: regras e passo a passo
+# Vender milhas Azul: beneficiários, regras e lucro
 
 Endereço: https://gonorte.com.br/blog/como-vender-milhas-azul/
 
-Como vender pontos Azul Fidelidade: a regra dos beneficiários que limita a venda, como saber se dá lucro e o passo a passo para vender com segurança.
+Vender milhas Azul: quantos beneficiários cada nível tem (7 a 15), a carência de 30 dias, o que o regulamento proíbe e a conta para saber se dá lucro.
 
-## Como vender milhas Azul (pontos Azul Fidelidade) com segurança
+## Como vender milhas Azul: a lista de beneficiários, as regras e o lucro
 
 Na Azul, vender pontos é emitir a passagem de outra pessoa, e a lista de beneficiários limita quantas vendas você faz. Veja as regras, a conta do lucro e o passo a passo.
 
 Na Azul, o que se acumula são pontos do Azul Fidelidade, o programa que antes se chamava TudoAzul. Quando alguém diz que vai "vender milhas Azul", na prática vai emitir uma passagem com os próprios pontos para outra pessoa e receber por isso. Os pontos não mudam de conta.
 
-Antes de negociar, vale entender a regra que mais limita quem vende pontos Azul, a lista de beneficiários, e fazer a conta para saber se a venda dá lucro.
+Antes de negociar, três pontos do regulamento de 2026 do Azul Fidelidade (consultado em 27 de dezembro de 2026) decidem quase tudo:
+
+- Venda: negociar pontos com terceiros fora das regras do programa pode levar à suspensão da conta. Quem vende assume esse risco.
+
+- Beneficiários: você só emite voos da Azul para quem está na sua lista, de 7 a 15 pessoas conforme o nível.
+
+- Troca de nome: 30 dias de carência antes de emitir para o novo beneficiário.
 
 ### Como funciona a venda de pontos Azul
 
@@ -6718,19 +6982,55 @@ Antes de negociar, vale entender a regra que mais limita quem vende pontos Azul,
 
 Quem paga a taxa de embarque e quem fica com a bagagem incluída também entra na combinação: na emissão com pontos, a taxa de embarque é cobrada à parte, em dinheiro.
 
+Coloque também a taxa de resgate na conta. O site da Azul informa cobrança a partir de R$ 39,90 por passageiro e por trecho nos voos nacionais e de R$ 118,90 nos internacionais, em emissões pelo site ou app. Segundo a mesma página, voos com 120 dias ou mais de antecedência são isentos, e o nível no programa pode dar desconto (valores consultados em 27 de dezembro de 2026).
+
 ### A regra que mais pesa: a lista de beneficiários
 
-A Azul só deixa emitir passagens com os seus pontos para um número limitado de pessoas, os beneficiários, além de você mesmo. Esse limite varia com o seu nível no programa, e trocar um beneficiário por outro tem um prazo de espera antes da nova emissão. Segundo o Passageiro de Primeira, a regra começou com 5 beneficiários em 2020 e foi ampliada por nível em 2024.
+Para emitir um voo da Azul com os seus pontos no nome de outra pessoa, ela precisa estar cadastrada antes na sua lista de beneficiários. O tamanho da lista depende do seu nível, segundo as regras dos benefícios dos níveis:
 
-Para quem vende, isso muda tudo:
+Beneficiários por nível no Azul Fidelidade, em 27 de dezembro de 2026
 
-- Cada passageiro novo ocupa uma vaga. Com poucas vagas, você faz poucas vendas para pessoas diferentes.
+Nível | Beneficiários |
 
-- A vaga não volta na hora. Trocar um nome exige esperar o prazo de carência do programa.
+Azul Fidelidade (inicial) | até 7 |
 
-- Prefira vendas maiores. Uma família ou um grupo no mesmo pedido aproveita melhor as vagas que várias vendas avulsas.
+Topázio | até 8 |
 
-As regras do Azul Fidelidade mudam com frequência. Confira o regulamento atual no site ou no app da Azul antes de fechar qualquer venda: a responsabilidade pelo uso da conta é sempre do titular.
+Safira | até 9 |
+
+Diamante | até 10 |
+
+Diamante Unique | até 15 |
+
+O que isso muda para quem vende:
+
+- A vaga não volta sozinha. Na Smiles a contagem zera em janeiro. Na Azul, o nome fica na lista até você trocar.
+
+- Trocar leva 30 dias. Com a lista cheia, a emissão para o novo beneficiário só é liberada depois da carência. Quem compra para viajar na semana que vem não pode esperar.
+
+- Para quem já está na lista, não há limite de emissões. Um comprador que viaja sempre com as mesmas pessoas gasta a vaga uma vez só.
+
+- Cair de nível corta a lista. Saem os últimos nomes cadastrados, até caber no limite do nível novo.
+
+- Azul pelo Mundo fica fora da lista. A regra vale para voos da Azul, e não para resgates em outras companhias aéreas.
+
+### Pode vender pontos Azul? O que diz o regulamento
+
+Emitir para um beneficiário cadastrado faz parte das regras. Vender os pontos, não:
+
+- Item 4.2.1: a Azul pode suspender, por um tempo ou de vez, a conta de quem negocia pontos com terceiros fora do regulamento, incluindo a comercialização de passagens.
+
+- Item 4.2.4: passar login, senha ou código de validação a outra pessoa também é motivo de suspensão.
+
+- Item 4.6: quem é identificado negociando pontos perde o acesso às promoções de bônus e desconto.
+
+- Item 4.7: em caso de irregularidade ou fraude, a Azul pode cancelar os pontos obtidos dessa forma e o bilhete.
+
+Um intermediário protege o pagamento, mas não muda a sua relação com a Azul. A responsabilidade pelas emissões é sempre do titular (item 8.4).
+
+### Transferir pontos Azul para outra conta: quando faz sentido
+
+A Azul tem um produto oficial, a transferência de pontos entre contas. O preço é de R$ 0,06 por ponto, ou R$ 60,00 por milheiro, com limite de 100.000 pontos em 12 meses. Esse custo costuma inviabilizar a transferência paga como forma de venda. Existe uma modalidade sem taxa, com cotas por ano e limite de 50.000 pontos, mas só pode receber quem assina o Clube Azul e já pagou pelo menos 6 mensalidades.
 
 ### Quanto vale o milheiro Azul e como saber se dá lucro
 
@@ -6743,6 +7043,18 @@ Não existe tabela oficial. O preço do milheiro Azul é combinado entre comprad
 - Desconte o que for seu na combinação, como taxa de embarque ou tarifa de serviço.
 
 - Considere a vaga de beneficiário que a venda vai ocupar. Às vezes vale esperar uma venda maior.
+
+Um exemplo, só para mostrar a conta (não é cotação nem promessa):
+
+Você tem 80.000 pontos Azul, com custo de R$ 13,00 o milheiro: 80 × R$ 13,00 = R$ 1.040,00.
+
+O comprador paga R$ 16,00 o milheiro: 80 × R$ 16,00 = R$ 1.280,00. Diferença: R$ 240,00.
+
+A emissão é de ida e volta nacional para 1 passageiro, com taxa de resgate de R$ 39,90 por trecho. Se ela ficar com você, são R$ 79,80.
+
+Lucro: R$ 160,20.
+
+A taxa de resgate levou um terço do ganho. Combine antes quem paga.
 
 No GO Balcão, a referência do milheiro de cada programa aparece quando há negociações suficientes nos últimos 30 dias. Para entender o que faz o preço subir ou cair, veja quanto vale uma milha em reais.
 
@@ -6758,7 +7070,7 @@ No GO Balcão, a referência do milheiro de cada programa aparece quando há neg
 
 - Com intermediação, o comprador paga à GONORTE e você recebe por PIX depois da emissão: quando o comprador confirma ou em até 3 dias, se não houver reclamação.
 
-O guia vender milhas compara as outras formas de vender e os riscos de cada uma.
+O guia vender milhas compara as outras formas de vender e os riscos de cada uma. Tem saldo em outros programas? Veja como vender milhas LATAM Pass, milhas Smiles e pontos Livelo.
 
 ### Cuidados para não cair em golpe
 
@@ -6774,17 +7086,25 @@ Os golpes mais comuns estão no guia golpes com milhas.
 
 ### Perguntas frequentes
 
+É permitido vender milhas Azul?
+
+O regulamento permite emitir para beneficiários cadastrados, mas prevê suspensão temporária ou permanente da conta de quem negocia pontos com terceiros fora das regras (item 4.2.1). Quem vende assume esse risco.
+
+Quanto tempo valem os pontos Azul?
+
+No mínimo 24 meses a partir do acúmulo, com prazo maior conforme o nível no programa. Pontos de promoções podem ter validade própria.
+
 Azul tem milhas ou pontos?
 
 Pontos. O programa de fidelidade da Azul se chama Azul Fidelidade (antes TudoAzul) e acumula pontos, mas no mercado é comum falar em "milhas Azul".
 
 Dá para transferir pontos Azul para a conta de outra pessoa?
 
-Na venda, os pontos não mudam de conta: você emite a passagem com os seus pontos no nome do passageiro. Para outras formas de movimentar pontos, confira o regulamento atual do Azul Fidelidade.
+Dá, pelo produto oficial de transferência entre contas, que custa R$ 0,06 por ponto (R$ 60,00 por milheiro) e tem limite de 100.000 pontos em 12 meses. Por causa do custo, na venda o usual é emitir a passagem no nome do passageiro.
 
 Quantas pessoas posso cadastrar como beneficiárias?
 
-Depende do seu nível no programa, e a regra já mudou algumas vezes. Confira o número atual na sua conta Azul Fidelidade antes de vender.
+Até 7 no nível inicial, 8 no Topázio, 9 no Safira, 10 no Diamante e 15 no Diamante Unique, segundo as regras consultadas em 27 de dezembro de 2026. Com a lista cheia, trocar um nome exige 30 dias de carência.
 
 Preciso informar a minha senha ao comprador?
 
@@ -6794,19 +7114,25 @@ Regras de beneficiários, taxas e prazos do Azul Fidelidade mudam com frequênci
 
 ---
 
-# Como vender milhas LATAM Pass com segurança
+# Vender milhas LATAM Pass: regras, limite e lucro
 
 Endereço: https://gonorte.com.br/blog/como-vender-milhas-latam/
 
-Como vender milhas LATAM Pass: o limite de 25 terceiros a cada 12 meses, a validade das milhas, a conta para saber se dá lucro e o passo a passo.
+Vender milhas LATAM Pass: o que os Termos proíbem, o limite de 25 terceiros em 12 meses, um exemplo da conta do lucro e o passo a passo da venda.
 
-## Como vender milhas LATAM Pass: o limite de 25 terceiros, a validade e o lucro
+## Como vender milhas LATAM Pass: regras, limite de 25 terceiros e lucro
 
-Na LATAM Pass, vender milhas é emitir passagens para outras pessoas, com limite de terceiros a cada 12 meses. Veja a regra, a validade, a conta do lucro e o passo a passo.
+Na LATAM Pass, vender milhas é emitir passagens para outras pessoas. Veja o que os Termos dizem sobre a venda, o limite de terceiros, a conta do lucro e o passo a passo.
 
 A LATAM Pass é o programa de fidelidade da LATAM. Vender milhas LATAM, na prática, é emitir uma passagem com as suas milhas no nome de outra pessoa e receber por isso: as milhas não mudam de conta.
 
-Antes de fechar a primeira venda, entenda duas regras dos Termos e Condições da LATAM Pass (em vigor desde 1º de janeiro de 2025, consultados em dezembro de 2026): o limite de terceiros e a validade das milhas.
+Antes de fechar a primeira venda, entenda três pontos dos Termos e Condições da LATAM Pass (em vigor desde 1º de janeiro de 2025, consultados em 27 de dezembro de 2026):
+
+- Venda: os Termos tratam a negociação de passagens-prêmio com terceiros como infração. Quem vende assume o risco de suspensão ou exclusão.
+
+- Limite: até 25 terceiros distintos a cada 12 meses.
+
+- Validade: 36 meses, com renovação ao voar LATAM em passagem paga.
 
 ### Como funciona a venda de milhas LATAM
 
@@ -6819,6 +7145,22 @@ Antes de fechar a primeira venda, entenda duas regras dos Termos e Condições d
 - O comprador confere o localizador no site da LATAM e o pagamento é liberado.
 
 Combine também quem paga as taxas cobradas em dinheiro na emissão e a bagagem.
+
+### Pode vender milhas LATAM Pass? O que dizem os Termos
+
+Emitir passagem para outra pessoa é permitido: o item 4.7 diz que o passageiro pode ser o titular ou um terceiro indicado por ele. Vender é outra coisa. Veja o que está escrito:
+
+- Item 2.12: as milhas são pessoais e intransferíveis e não podem ser cedidas a terceiros, salvo em produtos da própria LATAM para transferir milhas.
+
+- Item 2.16, letra (d): a compra e venda de passagens-prêmio com terceiros está na lista de condutas vedadas.
+
+- Item 2.16, letra (h): fornecer o número LATAM Pass e a senha a outra pessoa também é infração.
+
+- Item 2.16.1: a LATAM pode suspender a conta por 6 meses ou, conforme a gravidade, excluir o cliente do programa. Durante a suspensão, o prazo das milhas continua correndo.
+
+- Item 2.16.6: a exclusão é definitiva e cancela o saldo de milhas.
+
+Nenhum intermediário elimina esse risco, nem o GO Balcão: ele protege o pagamento e confere a identidade das pessoas, mas não muda a relação entre você e a LATAM. Decida sabendo disso e não coloque na operação um saldo que você não pode perder.
 
 ### O limite: 25 terceiros a cada 12 meses
 
@@ -6847,6 +7189,18 @@ Não há tabela oficial. O preço é combinado entre comprador e vendedor e vari
 - Desconte taxas que forem suas.
 
 - Considere a vaga de terceiro que a venda usa: ela só volta 12 meses depois.
+
+Um exemplo, só para mostrar a conta (não é cotação nem promessa):
+
+Você tem 60.000 milhas LATAM, com custo de R$ 19,00 o milheiro: 60 × R$ 19,00 = R$ 1.140,00.
+
+O comprador paga R$ 23,00 o milheiro: 60 × R$ 23,00 = R$ 1.380,00.
+
+Lucro: R$ 240,00, antes de taxas que forem suas.
+
+Se a emissão for para 1 passageiro, são R$ 240,00 por vaga usada. Se for para 4 passageiros novos, são R$ 60,00 por vaga.
+
+Por isso, duas ofertas com o mesmo preço por milheiro podem valer coisas diferentes: a que usa menos vagas deixa espaço para as próximas vendas.
 
 Muitas milhas LATAM chegam por transferência de pontos de bancos, como a Livelo. Veja como vender pontos Livelo e quando a transferência bonificada vale a pena. No GO Balcão, a referência do milheiro de cada programa aparece quando há negociações suficientes nos últimos 30 dias.
 
@@ -6878,6 +7232,14 @@ Mais exemplos no guia golpes com milhas.
 
 ### Perguntas frequentes
 
+É permitido vender milhas LATAM Pass?
+
+Os Termos e Condições permitem emitir passagens para terceiros, mas listam a compra e venda de passagens-prêmio entre as condutas vedadas (item 2.16, letra d). A LATAM pode suspender a conta por 6 meses ou excluir o cliente do programa. Quem vende assume esse risco.
+
+Dá para transferir milhas LATAM para a conta do comprador?
+
+Só por produtos da própria LATAM Pass para transferência de milhas. Fora deles, os Termos vedam a cessão a terceiros. Na venda, o usual é emitir a passagem no nome do passageiro.
+
 Para quantas pessoas posso emitir com milhas LATAM Pass?
 
 Os Termos e Condições da LATAM Pass limitam as emissões a 25 terceiros distintos a cada período de 12 meses. A regra fala em período de 12 meses, e não em ano civil.
@@ -6894,19 +7256,33 @@ Limites, regras e prazos da LATAM Pass mudam: confira sempre os Termos e Condiç
 
 ---
 
-# Como vender milhas Smiles com segurança
+# Onde e como vender milhas Smiles com segurança
 
 Endereço: https://gonorte.com.br/blog/como-vender-milhas-smiles/
 
-Como vender milhas Smiles: o limite de 25 pessoas por ano, o que diz o regulamento, como saber se dá lucro e o passo a passo para vender com segurança.
+Onde vender milhas Smiles, o limite de 25 pessoas por ano que zera em janeiro, o que o regulamento proíbe e a conta para saber se a venda dá lucro.
 
-## Como vender milhas Smiles: o limite de CPFs, o lucro e o passo a passo
+## Onde e como vender milhas Smiles com segurança
 
 Na Smiles, vender milhas é emitir passagens para outras pessoas, com limite de pessoas diferentes por ano. Veja a regra, o risco, a conta do lucro e o passo a passo.
 
 A Smiles é o programa de fidelidade ligado à GOL. Vender milhas Smiles, na prática, é emitir uma passagem com as suas milhas no nome de outra pessoa e receber por isso: as milhas não mudam de conta.
 
-Duas regras pesam para quem vende: o limite de pessoas diferentes para quem você pode emitir por ano e o que o regulamento diz sobre negociar milhas. Entenda as duas antes de fechar a primeira venda.
+Duas regras do regulamento da Smiles (versão válida desde 17 de junho, consultada em 27 de dezembro de 2026) pesam para quem vende:
+
+- Limite: você pode emitir para si e para até 25 pessoas distintas por ano. A contagem zera em 1º de janeiro.
+
+- Venda: negociar milhas com terceiros fora das regras do programa pode levar à suspensão ou exclusão da conta. Quem vende assume esse risco.
+
+### Onde vender milhas Smiles: as três opções
+
+Onde | Como funciona | O que conferir |
+
+Empresa que compra milhas | Você recebe uma cotação pronta e aceita ou não. | Prazo de pagamento, reputação e o que ela pede de acesso. Nunca passe a senha: o regulamento veda. |
+
+Grupo aberto de mensagens | Você negocia direto com quem anuncia. | Não há garantia de pagamento nem conferência de identidade. É onde os golpes com milhas mais aparecem. |
+
+Balcão com regras | O comprador publica a oferta, e você aceita ou faz contraproposta. | Se há verificação de identidade, pagamento intermediado e regras de cancelamento escritas. Veja como avaliar um balcão de milhas. |
 
 ### Como funciona a venda de milhas Smiles
 
@@ -6922,11 +7298,11 @@ Combine também quem paga a taxa de embarque, cobrada à parte em dinheiro, e a 
 
 ### O limite: até 25 pessoas diferentes por ano
 
-A Smiles limita as emissões a até 25 pessoas diferentes por ano civil, além do titular da conta, segundo o regulamento citado pelo Passageiro de Primeira. A contagem recomeça em 1º de janeiro.
+O item 13.3.1 do regulamento permite emitir para o titular e para até 25 pessoas distintas por ano civil, com ou sem parentesco. A contagem recomeça em 1º de janeiro. A versão já publicada para valer a partir de 5 de abril de 2027 mantém o mesmo limite.
 
 - Cada passageiro novo usa uma vaga. Emitir de novo para a mesma pessoa no mesmo ano não gasta outra.
 
-- Não há contador oficial no site da Smiles. Quem vende precisa controlar quantas pessoas já recebeu emissões no ano.
+- Quem vende precisa controlar. Anote cada passageiro e a data da emissão para saber quantas vagas a conta ainda tem no ano.
 
 - Janeiro libera as vagas. Com a contagem zerada, o começo do ano é quando a conta tem mais espaço para vender.
 
@@ -6934,9 +7310,15 @@ No GO Manager, cada conta mostra os CPFs já usados e quantos ainda estão livre
 
 ### O que o regulamento diz sobre negociar milhas
 
-O regulamento da Smiles prevê a suspensão ou exclusão da conta em caso de comercialização de milhas. Ou seja, vender milhas Smiles tem risco para o titular, e esse risco não desaparece ao usar um intermediário.
+O item 5.3 do regulamento permite à Gol suspender ou excluir quem negocia milhas com terceiros fora das regras do programa, o que inclui a compra e venda irregular de passagens. Fornecer o número e a senha da conta a outra pessoa está na mesma lista. O item 5.4 acrescenta que os prêmios de quem cometeu a irregularidade podem ser cancelados.
+
+Ou seja, vender milhas Smiles tem risco para o titular, e esse risco não desaparece ao usar um intermediário.
 
 Por isso, quem decide vender deve ler o regulamento atual no site da Smiles, respeitar o limite de pessoas por ano e saber que a responsabilidade pelo uso da conta é sempre do titular. O guia vender milhas explica os riscos de cada forma de venda.
+
+### Validade das milhas Smiles
+
+O prazo depende da sua categoria no momento em que as milhas entram na conta: 36 meses nas categorias Smiles e Prata, 48 meses na Ouro e 120 meses na Diamante. Milhas de promoções e bônus podem ter prazo próprio, muitas vezes menor. Se o saldo está perto do fim, veja o que fazer com milhas vencendo antes de aceitar qualquer preço.
 
 ### Quanto vale o milheiro Smiles e como saber se dá lucro
 
@@ -6948,7 +7330,17 @@ Não há tabela oficial. O preço é combinado entre comprador e vendedor e vari
 
 - Desconte taxas que forem suas.
 
-- Considere a vaga de passageiro que a venda usa: no fim do ano, ela vale mais.
+- Considere a vaga de passageiro que a venda usa. Em dezembro, uma vaga sobrando está prestes a zerar; em fevereiro, ela ainda precisa durar o ano todo.
+
+Um exemplo, só para mostrar a conta (não é cotação nem promessa):
+
+Você tem 100.000 milhas Smiles, com custo de R$ 14,00 o milheiro: 100 × R$ 14,00 = R$ 1.400,00.
+
+O comprador paga R$ 17,00 o milheiro: 100 × R$ 17,00 = R$ 1.700,00.
+
+Lucro: R$ 300,00, antes de taxas que forem suas.
+
+Se as suas milhas vêm de transferência de pontos, o simulador de transferência bonificada mostra o novo custo do milheiro com o bônus.
 
 No GO Balcão, a referência do milheiro de cada programa aparece quando há negociações suficientes nos últimos 30 dias.
 
@@ -6964,7 +7356,7 @@ No GO Balcão, a referência do milheiro de cada programa aparece quando há neg
 
 - Com intermediação, o comprador paga à GONORTE e você recebe por PIX depois da emissão: quando o comprador confirma ou em até 3 dias, se não houver reclamação.
 
-Vende milhas de outros programas? Veja também como vender milhas Azul.
+Vende milhas de outros programas? Veja também como vender milhas LATAM Pass, pontos Azul e pontos Livelo.
 
 ### Cuidados para não cair em golpe
 
@@ -6982,15 +7374,15 @@ Mais exemplos no guia golpes com milhas.
 
 Para quantas pessoas posso emitir com milhas Smiles?
 
-Até 25 pessoas diferentes por ano civil, além do titular, segundo o regulamento citado por blogs especializados. A contagem recomeça em 1º de janeiro. Confira a regra atual no site da Smiles.
+Até 25 pessoas diferentes por ano civil, além do titular, pelo item 13.3.1 do regulamento. A contagem recomeça em 1º de janeiro.
 
 É permitido vender milhas Smiles?
 
-O regulamento da Smiles prevê suspensão ou exclusão da conta em caso de comercialização de milhas. Quem vende assume esse risco; leia o regulamento atual antes de negociar.
+O regulamento prevê suspensão ou exclusão de quem negocia milhas com terceiros fora das regras do programa (item 5.3). Quem vende assume esse risco; leia o texto atual antes de negociar.
 
 Como saber quantos CPFs já usei no ano?
 
-A Smiles não mostra um contador oficial. Dá para conferir pelo histórico de emissões ou acompanhar no GO Manager, que mostra os CPFs usados e livres em cada conta.
+Dá para conferir pelo histórico de emissões da conta ou acompanhar no GO Manager, que mostra os CPFs usados e livres em cada conta.
 
 Preciso informar a minha senha ao comprador?
 
@@ -7034,7 +7426,7 @@ Pontos Livelo parados não emitem passagem: eles ganham valor quando viram milha
 
 - Espera uma transferência bonificada, quando o programa aéreo dá um bônus sobre os pontos recebidos. Em novembro de 2026, por exemplo, houve bônus de até 130% da Livelo para a Azul Fidelidade (veja o resumo de novembro).
 
-- Vende as milhas seguindo as regras do programa aéreo, emitindo passagens no nome dos passageiros indicados pelo comprador. Cada programa tem limites e regras próprias: veja os guias de milhas Smiles e de pontos Azul.
+- Vende as milhas seguindo as regras do programa aéreo, emitindo passagens no nome dos passageiros indicados pelo comprador. Cada programa tem limites e regras próprias: veja os guias de milhas LATAM Pass, milhas Smiles e de pontos Azul.
 
 A transferência é feita no site ou no app da Livelo, em Trocar pontos, Transferir pontos. Os programas pedem uma quantidade mínima por transferência e o crédito não é imediato. A Livelo oferece uma "transferência imediata" paga, com crédito em até 24 horas.
 
@@ -7560,7 +7952,7 @@ O número que decide tudo é o custo do seu milheiro (quanto você pagou por cad
 
 #### 1. Vender milhas
 
-Você emite passagens com as suas milhas para passageiros indicados por um comprador e recebe por milheiro. É a forma mais simples de começar, mas cada programa tem limites de pessoas para quem você pode emitir e regras sobre negociação. Os detalhes estão nos guias de milhas Smiles, pontos Azul e em vender milhas com segurança.
+Você emite passagens com as suas milhas para passageiros indicados por um comprador e recebe por milheiro. É a forma mais simples de começar, mas cada programa tem limites de pessoas para quem você pode emitir e regras sobre negociação. Os detalhes estão nos guias de milhas LATAM Pass, milhas Smiles, pontos Azul e em vender milhas com segurança.
 
 #### 2. Emitir passagens para clientes
 
@@ -7568,7 +7960,7 @@ Em vez de vender as milhas, você vende a passagem pronta: o cliente diz o desti
 
 #### 3. Comprar e revender (operar como milheiro)
 
-Quem já entende o mercado compra pontos e milhas para revender ou emitir com lucro. É a forma que mais exige capital, controle de custo e atenção às regras, porque o dinheiro fica parado até a venda. Não é por onde começar.
+Quem já entende o mercado compra pontos e milhas para revender ou emitir com lucro. É a forma que mais exige capital, controle de custo e atenção às regras, porque o dinheiro fica parado até a venda. Não é por onde começar. Veja como é trabalhar como milheiro.
 
 ### A conta do lucro, com um exemplo
 
@@ -7791,6 +8183,8 @@ Exemplo ilustrativo: a passagem pede 30.000 milhas, o milheiro custa R$ 22,00 e 
 (30 × R$ 22,00) + R$ 90,00 = R$ 750,00, contra R$ 1.150,00 em dinheiro: R$ 400,00 de economia
 
 Se o resultado ficar perto da tarifa em dinheiro, pagar em dinheiro costuma ser melhor: você não depende de outra pessoa e ainda pode acumular pontos com a compra. A calculadora de preço de passagem com milhas faz essa conta para você.
+
+Quer comparar também com os pontos que você já tem? Veja como viajar pagando menos.
 
 ### Quanto pagar pelo milheiro
 
@@ -8848,7 +9242,29 @@ Este artigo explica como uma negociação funciona e o que avaliar antes de conf
 
 - A conferência. O comprador confere a reserva no site da companhia. Com intermediação, só então o vendedor recebe.
 
-As milhas não mudam de conta: o que se negocia é a emissão. Por isso a passagem fica ligada à conta do vendedor, e problemas nessa conta podem afetar a viagem.
+As milhas não mudam de conta: o que se negocia é a emissão. Por isso a passagem fica ligada à conta do vendedor, e problemas nessa conta podem afetar a viagem. LATAM Pass, Smiles e Azul Fidelidade não permitem negociar milhas com terceiros fora das regras deles e podem suspender a conta de quem vende. Os detalhes de cada programa estão no guia vender milhas.
+
+### Quem usa um balcão de milhas
+
+- Quem quer viajar pagando menos. Compara a tarifa em dinheiro com o preço das milhas e compra só quando a conta fecha. O guia como viajar pagando menos mostra a comparação com números.
+
+- O milheiro. Compra e acumula milhas para vender com margem. Veja como é trabalhar como milheiro.
+
+- O agente de viagens. Busca milhas de fornecedores para emitir as passagens dos clientes. Veja como emitir com milhas para clientes.
+
+### Quanto custa negociar num balcão de milhas
+
+O valor tem até três partes: o preço do milheiro, as taxas da passagem e o que o balcão cobra, por assinatura ou por negociação. Um exemplo com números ilustrativos, usando a taxa de intermediação do GO Balcão (R$ 0,75 por milheiro):
+
+30.000 milhas a R$ 21,00 o milheiro: 30 × R$ 21,00 = R$ 630,00.
+
+Intermediação: 30 × R$ 0,75 = R$ 22,50.
+
+Taxas da passagem: R$ 80,00.
+
+Total para o comprador: R$ 732,50.
+
+Compare esse total, mais a assinatura, com a tarifa em dinheiro do mesmo voo. Os preços do GO Balcão estão em planos.
 
 ### Qual a diferença entre um grupo aberto e um balcão com regras?
 
@@ -8895,6 +9311,10 @@ O que é um balcão de milhas?
 As milhas passam para a conta de quem compra?
 
 Não. O que se negocia é a emissão: o vendedor emite a passagem com as milhas da conta dele, em nome dos passageiros do comprador. Por isso a passagem fica ligada à conta do vendedor.
+
+Dá para viajar pagando menos com um balcão de milhas?
+
+Dá, quando o preço das milhas, mais as taxas e o custo do balcão, fica abaixo da tarifa em dinheiro do mesmo voo. Em promoção da companhia aérea, o dinheiro costuma ganhar.
 
 Como saber se um balcão é confiável?
 
@@ -9124,7 +9544,7 @@ Valor de resgate | Quanto cada milheiro economiza numa passagem | comparação c
 
 ### Milheiro
 
-Cada 1.000 milhas ou pontos. É a unidade usada para falar de preço: "o milheiro está a R$ 20,00" quer dizer que 1.000 milhas custam R$ 20,00. A palavra também é usada para a pessoa que compra, acumula e vende milhas com frequência ("ele é milheiro"). Veja o que faz quem decide trabalhar com milhas.
+Cada 1.000 milhas ou pontos. É a unidade usada para falar de preço: "o milheiro está a R$ 20,00" quer dizer que 1.000 milhas custam R$ 20,00. A palavra também é usada para a pessoa que compra, acumula e vende milhas com frequência ("ele é milheiro"). Veja como é trabalhar como milheiro e o que faz quem decide trabalhar com milhas.
 
 ### Balcão de milhas
 
