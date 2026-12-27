@@ -76,13 +76,14 @@ O GO Tracker é a camada de eventos e de origem da GONORTE. A fase 1 cobre o sit
 
 ## Consentimento e entrega
 
-- Antes da escolha, os eventos ficam numa fila (até 40). Ao aceitar, entram no dataLayer **depois** do Consent Mode. Ao recusar, a fila é descartada.
+- Antes da escolha, os eventos ficam numa fila (até 40). Ao aceitar, entram no dataLayer **depois** do Consent Mode. Ao recusar, ou ao sair da página (aba escondida ou `pagehide`) sem escolher, a fila vai só ao coletor próprio como **visita anônima** (veja abaixo); nada vai ao dataLayer nem aos pixels.
 - **Meta Pixel:** recebe `fbq("track", …, { eventID: event_id })` só com "Marketing". O mesmo `event_id` serve para a API de Conversões não contar em dobro.
 - **Coletor próprio (GO Leads, D-047):**
   - O `data-endpoint="/api/t"` (no carregador da `base.html` e no checklist) manda cada evento por `sendBeacon`, também só depois do aceite.
   - O Caddy do gonorte.com.br repassa `/api/t` ao GO Leads.
   - O corpo é o evento sem `page_title` e sem `link_url`, mais `visitor_id`.
   - `visitor_id` é um id aleatório guardado junto da origem (`gn_src`). Vai **só** ao coletor, nunca ao dataLayer nem aos pixels. O GO Leads usa esse id para juntar as visitas do mesmo navegador e, quando a pessoa chega com o código do lead, ligar as visitas anteriores ao lead.
+  - **Visita anônima (D-050 do GO Leads, 27/12/2026):** sem o aceite, o corpo vai sem `lead_id`, `first_source`, `first_medium` e ids de clique, e o `visitor_id` vira `s-` + o id que só vale nesta aba (sessionStorage). O GO Leads nunca liga um visitante `s-…` a lead. Depois de recusar, os eventos seguintes da página vão anônimos na hora.
   - Sem `data-endpoint`, nada é enviado.
 
 ## GTM (manual, uma vez)
