@@ -38,6 +38,7 @@ function eventosGA4(url, corpo) {
   const browser = await chromium.launch({ executablePath: process.env.CHROME, args: ["--no-sandbox"] });
   const reg = { ga4: [], meta: [], coletor: [], umami: 0, clarity: 0, tiktok: 0, consentimento: 0, fora: [] };
 
+  const vazou = [];
   async function contexto() {
     // O Pixel da Meta não manda nada quando o navegador se identifica como "HeadlessChrome": usa o nome do Chrome comum.
     const ctx = await browser.newContext({ viewport: { width: 390, height: 800 }, locale: "pt-BR", userAgent: UA });
@@ -51,13 +52,19 @@ function eventosGA4(url, corpo) {
       });
     }
     const ok204 = (r) => r.fulfill({ status: 204, body: "" });
-    await ctx.route(/google-analytics\.com\/(g|mp)\/collect|analytics\.google\.com\/g\/collect/, (r) => {
+    // Rede de segurança, registrada primeiro (o Playwright tenta as regras da última para a primeira): um pedido de medição
+    // que nenhuma regra abaixo reconheceu é segurado aqui e conta como falha no fim.
+    await ctx.route(/\/(g|mp|j)\/collect|\/collect\?|facebook\.com\/tr|\/api\/send|\/api\/t(\?|$)/, (r) => { vazou.push(r.request().url().slice(0, 90)); return ok204(r); });
+    await ctx.route(/google-analytics\.com\/(g|mp)\/collect|analytics\.google\.com\/g\/collect|google\.com(\.br)?\/g\/collect|g\.doubleclick\.net\/g\/collect/, (r) => {
       reg.ga4.push(...eventosGA4(r.request().url(), r.request().postData())); return ok204(r);
     });
-    await ctx.route(/googleads\.g\.doubleclick\.net|google\.com(\.br)?\/(ads|pagead)|googleadservices\.com\/pagead\/conversion/, ok204);
+    await ctx.route(/googleads\.g\.doubleclick\.net|google\.com(\.br)?\/(ads|pagead|ccm)|googleadservices\.com\/pagead\/conversion/, ok204);
     await ctx.route(/facebook\.com\/tr/, (r) => {
       const u = new URL(r.request().url()); const p = Object.fromEntries(u.searchParams);
-      const corpo = r.request().postData(); if (corpo && !p.ev) Object.assign(p, Object.fromEntries(new URLSearchParams(corpo)));
+      const corpo = r.request().postData() || "";
+      if (!p.ev && corpo.includes("Content-Disposition")) { // às vezes o Pixel manda em multipart/form-data
+        for (const m of corpo.matchAll(/name="([^"]+)"\r?\n\r?\n([^\r\n]*)/g)) p[m[1]] = m[2];
+      } else if (!p.ev && corpo) Object.assign(p, Object.fromEntries(new URLSearchParams(corpo)));
       reg.meta.push({ ev: p.ev, eid: p.eid }); return ok204(r);
     });
     await ctx.route(/clarity\.ms\/collect/, (r) => { reg.clarity++; return ok204(r); });
@@ -126,6 +133,7 @@ function eventosGA4(url, corpo) {
     a.click();
   });
   await esperarGA(page, "whatsapp_click");
+  for (let i = 0; i < 20 && !reg.meta.some((m) => m.ev === "Contact"); i++) await page.waitForTimeout(500); // o Pixel também pode atrasar
   const wz = reg.ga4.find((e) => e.en === "whatsapp_click");
   confere(nomesGA().includes("scroll"), "GA4 recebeu scroll", nomesGA());
   confere(!!wz, "GA4 recebeu whatsapp_click", nomesGA());
@@ -190,6 +198,7 @@ function eventosGA4(url, corpo) {
   await ctx.close();
 
   confere(reg.tiktok === 0, "TikTok desligado (ainda sem conta)", reg.tiktok);
+  confere(vazou.length === 0, "nenhum hit de medição saiu do teste", vazou.slice(0, 3));
   console.log(reg.fora.length ? "  (links externos bloqueados: " + reg.fora.length + ")" : "");
   await browser.close();
   console.log(falhas ? `\n${falhas} falha(s)` : "\nTudo certo");
