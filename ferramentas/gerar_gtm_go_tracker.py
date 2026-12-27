@@ -28,7 +28,7 @@ PARAMETROS = ["event_id", "page_type", "utm_source", "utm_medium", "utm_campaign
 EVENTOS_GA4 = ["outbound_click", "whatsapp_click", "phone_click", "email_click", "lead_form_view", "lead_form_start", "lead_form_submit",
                "lead_created", "lead_qualified", "balcao_interest", "manager_interest", "manager_signup", "supplier_interest",
                "milheiro_interest", "consultation_interest", "ticket_quote_request", "course_interest", "product_interest",
-               "checkout_started", "subscription_started", "booking_completed"]
+               "checkout_started", "subscription_started", "booking_completed", "engaged_minute", "video_play"]
 # purchase fica fora de propósito: a compra é confirmada no servidor (Measurement Protocol, fase 4), não no navegador.
 
 A, C = "0", "0"  # ids do arquivo; o GTM troca pelos do contêiner na importação

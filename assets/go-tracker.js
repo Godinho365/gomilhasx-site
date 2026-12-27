@@ -23,7 +23,7 @@
     "lead_form_view lead_form_start lead_form_submit lead_created lead_qualified " +
     "balcao_interest manager_interest manager_signup supplier_interest milheiro_interest consultation_interest " +
     "ticket_quote_request course_interest product_interest " +
-    "checkout_started purchase subscription_started booking_completed").split(" ");
+    "checkout_started purchase subscription_started booking_completed engaged_minute video_play").split(" ");
   // Parâmetros extras aceitos além dos comuns (o resto é descartado)
   var EXTRAS = ["form_id", "cta", "link_url", "link_domain", "link_type", "percent_scrolled", "value", "currency", "tool_name"];
   // Pixel da Meta: só os eventos de negócio (o PageView já sai do aviso de cookies)
@@ -328,6 +328,26 @@
   }
   function aoRolar() { if (!pedido) { pedido = true; window.requestAnimationFrame(medirRolagem); } }
   window.addEventListener("scroll", aoRolar, { passive: true });
+
+  // ---------- 1 minuto na página (fase 6) ----------
+  // Conta só o tempo com a aba visível; aos 60 s sai engaged_minute, uma vez por página.
+  var visivel = 0, relogio = setInterval(function () {
+    if (document.visibilityState !== "visible") return;
+    if (++visivel >= 60) { clearInterval(relogio); gt("engaged_minute"); }
+  }, 1000);
+
+  // ---------- vídeo (fase 6) ----------
+  // <video> da própria página (evento play) e botões que carregam um vídeo só no clique (data-gt-video="nome").
+  // Uma vez por vídeo por página. Nada do vídeo (tempo assistido, título) é enviado além do nome.
+  function nomeVideo(el) { return el.getAttribute("data-gt-video") || el.id || "video"; }
+  document.addEventListener("play", function (e) {
+    var v = e.target;
+    if (v && v.tagName === "VIDEO") gt("video_play", { cta: nomeVideo(v) }, { once: "video:" + nomeVideo(v) });
+  }, true);
+  document.addEventListener("click", function (e) {
+    var el = e.target && e.target.closest ? e.target.closest("[data-gt-video]") : null;
+    if (el && el.tagName !== "VIDEO") gt("video_play", { cta: nomeVideo(el) }, { once: "video:" + nomeVideo(el) });
+  }, true);
 
   // ---------- formulários com data-gt-form="identificador" ----------
   function nomeForm(f) { return f.getAttribute("data-gt-form") || f.id || "formulario"; }

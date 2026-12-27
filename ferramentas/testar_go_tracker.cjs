@@ -186,6 +186,26 @@ function confere(ok, msg, extra) {
   await page.reload(); await page.waitForFunction(() => window.gt && window.gt.v); await page.waitForTimeout(200);
   confere((await doDL(page, "lead_form_submit")).length === 0, "recarregar não conta de novo");
 
+  console.log("8. Vídeo e 1 minuto na página (fase 6)");
+  ctx = await contexto(); page = await ctx.newPage();
+  await page.clock.install(); // relógio controlado: o minuto passa na hora
+  await page.goto(BASE + "/");
+  await page.waitForFunction(() => window.gt && window.gt.v);
+  await page.click("[data-ck=aceitar]");
+  await page.clock.runFor(30_000);
+  confere((await doDL(page, "engaged_minute")).length === 0, "30 s ainda não contam");
+  await page.clock.runFor(31_000);
+  confere((await doDL(page, "engaged_minute")).length === 1, "engaged_minute aos 60 s de aba visível");
+  await page.clock.runFor(120_000);
+  confere((await doDL(page, "engaged_minute")).length === 1, "uma vez por página");
+  await page.evaluate(() => {
+    const v = document.createElement("video"); v.setAttribute("data-gt-video", "apresentacao"); document.body.appendChild(v);
+    v.dispatchEvent(new Event("play")); v.dispatchEvent(new Event("play"));
+    const b = document.createElement("button"); b.setAttribute("data-gt-video", "youtube_home"); b.textContent = "Ver"; document.body.appendChild(b); b.click();
+  });
+  const vids = (await doDL(page, "video_play")).map((e) => e.cta);
+  confere(vids.length === 2 && vids.includes("apresentacao") && vids.includes("youtube_home"), "video_play do <video> e do botão, uma vez cada", vids);
+
   await browser.close();
   servidor.close();
   console.log(falhas ? `\n${falhas} falha(s)` : "\nTudo certo");

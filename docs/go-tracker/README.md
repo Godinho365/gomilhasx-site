@@ -2,7 +2,7 @@
 
 O GO Tracker é a camada de eventos e de origem da GONORTE: de onde a pessoa veio, o que ela fez nos sites e quanto isso
 virou de receita, só com ferramentas grátis (GTM, GA4, Clarity, Pixel da Meta, Umami e o coletor próprio do GO Leads).
-As 5 fases estão no ar desde 27/12/2026. Diagnóstico e plano: `auditoria-gomilhasx/go-tracker/01-diagnostico.md`, no servidor.
+As 5 fases estão no ar desde 27/12/2026; a fase 6 (ficha do cliente e painel em abas) veio depois. Diagnóstico e plano: `auditoria-gomilhasx/go-tracker/01-diagnostico.md`, no servidor.
 
 ## Mapa: onde fica cada peça
 
@@ -11,7 +11,8 @@ As 5 fases estão no ar desde 27/12/2026. Diagnóstico e plano: `auditoria-gomil
 | Script dos eventos e da origem (`gn_src`) | site | `assets/go-tracker.js` (este documento, abaixo) |
 | Mesmo script na GO Educação, com aviso próprio (`ge_consent`) | goeducacao | `site/assets/go-tracker.js`, `site/assets/consentimento.js` |
 | Contêiner do GTM `GTM-N742HXVS` | site | `ferramentas/gerar_gtm_go_tracker.py` → `docs/go-tracker/gtm-go-tracker.json` (versão 2 publicada em 27/12) |
-| Coletor `/api/t`, origem no lead, painel | GO Leads | D-047 a D-050; `POST /api/t`, `track_events`; painel em `track.gonorte.com.br` (só `/login` e `/marketing`) |
+| Coletor `/api/t`, origem no lead, painel | GO Leads | D-047 a D-051; `POST /api/t`, `track_events`; painel em `track.gonorte.com.br` (só `/login` e `/marketing`), com as abas Visão geral, Origens, Campanhas, Vendas, Clientes e Investimento |
+| Ficha do cliente | GO Leads | aba Clientes do painel e botão "Abrir a ficha" no lead: LTV, tempo até a compra, visitas, checkouts, selo "provavelmente humano", jornada, conversas, dados e origem (D-051) |
 | Origem no cadastro | Manager | `gn_src` → `signupUtm.gt`; Balcão: `SiteLead.goleads_ref` → `leadRef` |
 | Cadastro e compra pelo servidor | Manager | `src/server/server-events.ts` (GA4 Measurement Protocol, TikTok Events API, receita no Umami) |
 | Compra pelo servidor | Balcão | `bot/server_events.py` (o mesmo, com `event_id` = `order-<id>`) |
@@ -55,6 +56,7 @@ fica guardado na conta e no pedido).
 - **Envio do formulário:** o script do formulário chama `gt("lead_form_submit", { form_id: "identificador" })` **depois** que o servidor confirma.
   - Formulário de página inteira: use `<body data-gt-submit="identificador">` na página de obrigado. O evento sai uma vez por aba.
 - **Evento específico num link:** `data-gt="consultation_interest"`, junto dos eventos automáticos.
+- **Vídeo que só carrega no clique** (capa com botão de play): `data-gt-video="nome_do_video"` no botão. Um `<video>` da página conta sozinho; use o mesmo atributo para dar nome.
 - **Tipo de página ou produto fora do padrão:** `<meta name="gt-page-type" content="landing">` e `<meta name="gt-product" content="manager|balcao|educacao|passagens">`.
 - **Em qualquer script:** `if (window.gt) gt("evento", { form_id, cta, product_name, product_category, value, currency })`. Um nome fora da lista é ignorado, e um parâmetro fora da lista é descartado.
 
@@ -76,6 +78,8 @@ fica guardado na conta e no pedido).
 | `supplier_interest`, `milheiro_interest` | clique em produto em /vender-milhas/ e /para-milheiros/ | — (já saiu o ViewContent) |
 | `consultation_interest` | formulário de contato | — (já saiu o Contact) |
 | `ticket_quote_request` | cotação de grupo enviada | — (já saiu o Lead) |
+| `engaged_minute` | 60 s com a aba visível, uma vez por página (fase 6) | — |
+| `video_play` | play num `<video>` ou clique em `[data-gt-video="nome"]` (vídeo que carrega no clique), uma vez por vídeo; `cta` = nome | — |
 | `lead_created`, `lead_qualified`, `manager_signup`, `product_interest`, `purchase`, `subscription_started`, `booking_completed` | já aceitos pelo script; disparados nas fases 2 a 4 (GO Leads, produtos e servidor) | Lead / CompleteRegistration / … |
 
 **Parâmetros de todo evento:** `event_id`, `page_location` (sem query), `page_title`, `page_type`, `utm_source`, `utm_medium`, `utm_campaign`, `utm_content`, `utm_term` (último toque), `traffic_type` (direta, orgânica, paga ou referência), `first_source`, `first_medium`, `product_name`, `product_category` e `lead_id` (o glr; `null` quando não há).
