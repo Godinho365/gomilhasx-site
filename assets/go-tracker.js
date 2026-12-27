@@ -9,8 +9,10 @@
 //    referência). Sem permissão no aviso de cookies, fica só nesta aba (sessionStorage), como antes. Com "Analíticos" ou
 //    "Marketing", vai para o cookie first-party gn_src em .gonorte.com.br por 90 dias, para valer no Manager, no Balcão e
 //    na GO Educação e em visitas futuras. fbclid, gclid e ttclid só com "Marketing".
-// 4. Entrega: os eventos entram no dataLayer só depois da permissão (até lá ficam numa fila curta, descartada se a pessoa
-//    recusar), para o GTM receber primeiro o Consent Mode. O Pixel da Meta, quando a pessoa permitiu "Marketing", recebe
+// 4. Entrega: os eventos entram no dataLayer só depois da permissão (até lá ficam numa fila curta), para o GTM receber
+//    primeiro o Consent Mode. Sem permissão (recusou, ou saiu da página sem escolher), a fila vai só ao coletor próprio
+//    como visita anônima: sem visitante do navegador, sem lead_id, sem primeiro toque e sem ids de clique; o visitante
+//    vira "s-" + um id que só vale nesta aba, e o GO Leads nunca liga esses eventos a um lead (como o Umami). O Pixel da Meta, quando a pessoa permitiu "Marketing", recebe
 //    os eventos de negócio com o mesmo event_id (eventID), para não contar duas vezes com a API de Conversões.
 // Depuração: ?gt_debug=1 (fica ligado nesta aba) mostra cada evento no console.
 (function () {
@@ -182,7 +184,17 @@
   }
 
   // ---------- entrega ----------
-  var fila = [], liberado = false;
+  var fila = [], liberado = false, recusou = false;
+  // Sem permissão: só ao coletor próprio, anônimo (veja o item 4 do cabeçalho). Nada vai ao dataLayer nem aos pixels.
+  var ANONIMO_FORA = ["visitor_id", "lead_id", "first_source", "first_medium", "page_title", "link_url"];
+  function entregarAnonimo(ev) {
+    var url = cfg("endpoint");
+    if (!url || !navigator.sendBeacon) return;
+    var corpo = {}; Object.keys(ev).forEach(function (k) { if (ANONIMO_FORA.indexOf(k) < 0) corpo[k] = ev[k]; });
+    corpo.visitor_id = "s-" + origem.vid;
+    try { navigator.sendBeacon(url, new Blob([JSON.stringify(corpo)], { type: "text/plain" })); } catch (e) {}
+  }
+  function esvaziarAnonimo() { if (!liberado) while (fila.length) entregarAnonimo(fila.shift()); }
   function entregar(ev) {
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push(ev);
@@ -208,13 +220,17 @@
       if (ck) { ck.ts = Math.floor(Date.now() / 1000); origem.ck = ck; }
       gravarOrigem(origem);
       while (fila.length) entregar(fila.shift());
-    } else if (window.gnConsent || c.conhecido) { // recusou (escolha conhecida): a fila e o cookie somem
+    } else if (window.gnConsent || c.conhecido) { // recusou (escolha conhecida): o cookie some e a fila vai anônima
       liberado = false;
-      fila.length = 0;
+      recusou = true;
       apagarCookie();
+      esvaziarAnonimo();
     }
   }
   document.addEventListener("gn:consent", liberar);
+  // Saiu da página (ou trocou de aba) sem escolher: o que está na fila vai anônimo; se aceitar depois, o resto vai completo
+  document.addEventListener("visibilitychange", function () { if (document.visibilityState === "hidden") esvaziarAnonimo(); });
+  addEventListener("pagehide", esvaziarAnonimo);
 
   var jaEnviado = {};
   function gt(nome, params, opcoes) {
@@ -224,7 +240,7 @@
     var ev = comuns(params);
     ev.event = nome;
     log(nome, ev);
-    if (liberado) entregar(ev); else if (fila.length < MAX_FILA) fila.push(ev);
+    if (liberado) entregar(ev); else if (recusou) entregarAnonimo(ev); else if (fila.length < MAX_FILA) fila.push(ev);
     return ev.event_id;
   }
   gt.v = V;
