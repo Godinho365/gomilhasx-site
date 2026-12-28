@@ -14,6 +14,9 @@
 //    como visita anônima: sem visitante do navegador, sem lead_id, sem primeiro toque e sem ids de clique; o visitante
 //    vira "s-" + um id que só vale nesta aba, e o GO Leads nunca liga esses eventos a um lead (como o Umami). O Pixel da Meta, quando a pessoa permitiu "Marketing", recebe
 //    os eventos de negócio com o mesmo event_id (eventID), para não contar duas vezes com a API de Conversões.
+// 5. Medição pelo servidor (D-053 do GO Leads): com permissão, o corpo do coletor leva também o client id do GA
+//    (Analíticos) e os cookies _fbp/_fbc e ids de clique (Marketing), para o GO Leads avisar o GA4 e a Meta quando o lead
+//    fica qualificado ou compra. Nunca vão ao dataLayer nem aos pixels, e a visita anônima não leva nenhum.
 // Depuração: ?gt_debug=1 (fica ligado nesta aba) mostra cada evento no console.
 (function () {
   "use strict";
@@ -208,8 +211,26 @@
     if (url && navigator.sendBeacon) { // coletor próprio (GO Leads, POST /api/t): só nome, página, origem, produto e visitante
       var corpo = {}; Object.keys(ev).forEach(function (k) { if (k !== "page_title" && k !== "link_url") corpo[k] = ev[k]; });
       corpo.visitor_id = origem.vid;
+      var ids = idsParaServidor();
+      if (ids) corpo.ids = ids;
       try { navigator.sendBeacon(url, new Blob([JSON.stringify(corpo)], { type: "text/plain" })); } catch (e) {}
     }
+  }
+  // D-053 do GO Leads: identificadores para avisar o GA4 e a Meta pelo servidor quando o lead fica qualificado ou compra.
+  // Só ao coletor próprio e só com permissão: o client id do GA (cookie _ga) com "Analíticos"; os cookies _fbp/_fbc da
+  // Meta e os ids de clique (gclid, ttclid) com "Marketing". Nenhum dado pessoal.
+  function lerCookie(n) { var m = document.cookie.match(new RegExp("(?:^|; )" + n + "=([^;]*)")); return m ? decodeURIComponent(m[1]) : ""; }
+  function idsParaServidor() {
+    var c = consentimento(), ids = {};
+    if (c.a) { var ga = lerCookie("_ga").match(/^GA\d\.\d\.(\d+\.\d+)$/); if (ga) ids.ga = ga[1]; }
+    if (c.m) {
+      var fbp = lerCookie("_fbp"), fbc = lerCookie("_fbc"), ck = origem.ck || {};
+      if (fbp) ids.fbp = fbp;
+      if (fbc) ids.fbc = fbc; else if (ck.fbclid) ids.fbc = "fb.1." + ((ck.ts || Math.floor(Date.now() / 1000)) * 1000) + "." + ck.fbclid;
+      if (ck.gclid) ids.gclid = ck.gclid;
+      if (ck.ttclid) ids.ttclid = ck.ttclid;
+    }
+    return Object.keys(ids).length ? ids : null;
   }
   function cfg(k) { return (window.GT_CONFIG && window.GT_CONFIG[k]) || (SCRIPT && SCRIPT.getAttribute("data-" + k)) || ""; }
   function liberar() {

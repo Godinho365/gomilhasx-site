@@ -121,6 +121,7 @@ fica guardado na conta e no pedido).
   - O corpo é o evento sem `page_title` e sem `link_url`, mais `visitor_id`.
   - `visitor_id` é um id aleatório guardado junto da origem (`gn_src`). Vai **só** ao coletor, nunca ao dataLayer nem aos pixels. O GO Leads usa esse id para juntar as visitas do mesmo navegador e, quando a pessoa chega com o código do lead, ligar as visitas anteriores ao lead.
   - **Visita anônima (D-050 do GO Leads, 27/12/2026):** sem o aceite, o corpo vai sem `lead_id`, `first_source`, `first_medium` e ids de clique, e o `visitor_id` vira `s-` + o id que só vale nesta aba (sessionStorage). O GO Leads nunca liga um visitante `s-…` a lead. Depois de recusar, os eventos seguintes da página vão anônimos na hora.
+  - **Identificadores para o servidor (D-053 do GO Leads):** com permissão, o corpo leva `ids`: o client id do GA (cookie `_ga`, com "Analíticos") e os cookies `_fbp`/`_fbc` e os ids de clique `gclid`/`ttclid` (com "Marketing"; o `_fbc` sai do fbclid quando o cookie ainda não existe). O GO Leads usa esses ids para avisar o GA4 (`qualify_lead`, `close_convert_lead`) e a Meta (`QualifiedLead`, `ConvertedLead`) quando o lead fica qualificado ou é convertido. Nunca vão ao dataLayer nem aos pixels; a visita anônima não leva nenhum.
   - Sem `data-endpoint`, nada é enviado.
 
 ## GTM (manual, uma vez)
