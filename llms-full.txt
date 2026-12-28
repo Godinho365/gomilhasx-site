@@ -104,11 +104,11 @@ GO Balcão · a partir de R$ 19,90 por 30 dias
 
 ### Compre e venda milhas sabendo com quem está negociando
 
-No Telegram, com identidade conferida de todos os membros e o PIX intermediado até a emissão. Módulos Viajante, Agentes e Milheiro, conforme o seu objetivo.
+No Telegram, com vendedores de identidade conferida e o PIX intermediado até a emissão. Módulos Viajante, Agentes e Milheiro, conforme o seu objetivo.
 
 A oferta sai com programa, quantidade e preço do milheiro. Vendedores aceitam ou fazem contraproposta pelo bot, e a negociação fecha ali mesmo.
 
-Para entrar, cada membro envia documento, selfie e vídeo curto e assina o termo com a conta GOV.BR. A equipe confere tudo antes de liberar o acesso.
+Na verificação, a pessoa envia documento, selfie e vídeo curto e assina o termo com a conta GOV.BR. A equipe confere tudo, e o selo de verificação no perfil mostra quem já passou.
 
 Com intermediação, o PIX fica com o balcão e o vendedor recebe quando o comprador confirma ou em até 3 dias, se não houver reclamação. Obrigatória no Módulo Viajante, opcional no Agentes e no Milheiro. Taxa de R$ 0,75 por milheiro.
 
@@ -302,7 +302,7 @@ A lista completa está em recursos do GO Manager e do GO Balcão.
 
 #### Identidade conferida
 
-A entrada no Balcão exige documento, selfie, vídeo curto e termo assinado com a conta GOV.BR, conferidos pela equipe.
+Documento, selfie, vídeo curto e termo assinado com a conta GOV.BR, conferidos pela equipe. Quem já passou tem o selo de verificação no perfil.
 
 #### PIX com intermediação
 
@@ -478,7 +478,7 @@ O risco de cada negociação e o que o GO Balcão faz
 
 Risco | O que o GO Balcão faz |
 
-Não saber quem está do outro lado | Confere a identidade de todo membro: documento, selfie, vídeo curto e termo assinado com a conta GOV.BR |
+Não saber quem está do outro lado | Confere a identidade dos vendedores (documento, selfie, vídeo curto e termo assinado com a conta GOV.BR) e mostra um selo de verificação no perfil de quem já passou |
 
 Pagar antes e não receber | Com intermediação, o PIX fica com o balcão e o vendedor recebe depois da emissão |
 
@@ -490,7 +490,7 @@ Passagem cancelada depois | Se a emissão for cancelada, bloqueada ou perdida, o
 
 ### Na negociação, no GO Balcão
 
-1. Identidade conferida A entrada no balcão exige conferência de identidade: documento (frente e verso), selfie com o documento, um vídeo curto e um termo assinado com a conta GOV.BR. A equipe confere antes de liberar o acesso.
+1. Identidade conferida A equipe confere documento (frente e verso), selfie com o documento, um vídeo curto e um termo assinado com a conta GOV.BR. Todo vendedor passa por isso. Convidados do Módulo Agentes, que só compram, podem entrar antes da verificação: confira o selo de verificação no perfil.
 
 2. PIX intermediado até a emissão Com intermediação, você paga ao balcão por PIX. O vendedor recebe depois da emissão: quando você confirma ou em até 3 dias, se não houver reclamação. É obrigatória no Módulo Viajante e opcional no Agentes e no Milheiro. Taxa: R$ 0,75 por milheiro, somada ao valor que o comprador paga.
 
@@ -998,7 +998,7 @@ Também conta o tempo: acompanhar promoções, controlar vencimentos e CPFs, ate
 
 - Se quiser aprender o processo do zero, com exercícios e aulas ao vivo, o Método Norte, da GO Educação. Pré-venda: R$ 297 até 31/12/2026 (depois, R$ 497). Aulas a partir de 15/01/2027. Antes de pagar qualquer curso, veja se um curso de milhas vale a pena.
 
-- Quando for negociar, use o GO Balcão: todos os membros têm identidade conferida e, com intermediação, o PIX fica retido até a emissão. Veja como funciona a segurança.
+- Quando for negociar, use o GO Balcão: os vendedores têm identidade conferida e, com intermediação, o PIX fica retido até a emissão. Veja como funciona a segurança.
 
 Esta página explica como o mercado de milhas funciona e não é promessa de ganho, consultoria jurídica nem contábil. Regras conferidas em 25 de novembro de 2026; confira sempre o regulamento do seu programa.
 
@@ -6102,7 +6102,7 @@ Em qualquer opção, saiba o seu custo do milheiro antes de fechar: é ele que d
 
 ### Como funciona a venda no GO Balcão
 
-No GO Balcão, quem quer comprar publica a oferta (programa, quantidade e preço do milheiro) e você aceita ou faz contraproposta pelo bot no Telegram, com alertas dos programas em que tem milhas. Todos os membros passam por verificação de identidade conferida pela equipe. Com intermediação, o comprador paga à GONORTE e você recebe por PIX depois da emissão: quando o comprador confirma ou em até 3 dias, se não houver reclamação. A venda faz parte do Módulo Milheiro (veja os planos).
+No GO Balcão, quem quer comprar publica a oferta (programa, quantidade e preço do milheiro) e você aceita ou faz contraproposta pelo bot no Telegram, com alertas dos programas em que tem milhas. A sua identidade é conferida pela equipe, e o perfil do comprador mostra a reputação e o selo de verificação de quem também já passou pela verificação. Com intermediação, o comprador paga à GONORTE e você recebe por PIX depois da emissão: quando o comprador confirma ou em até 3 dias, se não houver reclamação. A venda faz parte do Módulo Milheiro (veja os planos).
 
 O GO Balcão não muda as regras dos programas: a responsabilidade pelo uso da conta continua sendo do titular.
 
@@ -6208,7 +6208,7 @@ Como se proteger: entre no programa digitando o endereço, nunca pelo link da me
 
 ### Como o GO Balcão trata esses riscos
 
-No GO Balcão, todos os membros passam por verificação de identidade conferida pela equipe, e o PIX pode ser intermediado até a emissão. Cada membro tem reputação pública. Pelo termo que todo membro assina, se a emissão for cancelada, o comprador deve ser reembolsado. Veja os detalhes em segurança no GO Balcão e os guias comprar milhas e vender milhas.
+No GO Balcão, os vendedores passam por verificação de identidade conferida pela equipe, e o PIX pode ser intermediado até a emissão. Cada membro tem reputação pública. Pelas regras do balcão, se a emissão for cancelada, o comprador deve ser reembolsado. Veja os detalhes em segurança no GO Balcão e os guias comprar milhas e vender milhas.
 
 Negociar com identidade conferida
 
@@ -7208,7 +7208,7 @@ No GO Balcão, a referência do milheiro de cada programa aparece quando há neg
 
 ### Passo a passo para vender pontos Azul no GO Balcão
 
-- Assine o Módulo Milheiro e passe pela verificação de identidade (todos os membros passam).
+- Assine o Módulo Milheiro e passe pela verificação de identidade.
 
 - Ative os alertas do Azul Fidelidade no bot do Telegram para ver as ofertas de compra assim que forem publicadas.
 
@@ -7354,7 +7354,7 @@ Muitas milhas LATAM chegam por transferência de pontos de bancos, como a Livelo
 
 ### Passo a passo para vender milhas LATAM no GO Balcão
 
-- Assine o Módulo Milheiro e passe pela verificação de identidade (todos os membros passam).
+- Assine o Módulo Milheiro e passe pela verificação de identidade.
 
 - Ative os alertas da LATAM Pass no bot do Telegram para ver as ofertas de compra assim que forem publicadas.
 
@@ -7494,7 +7494,7 @@ No GO Balcão, a referência do milheiro de cada programa aparece quando há neg
 
 ### Passo a passo para vender milhas Smiles no GO Balcão
 
-- Assine o Módulo Milheiro e passe pela verificação de identidade (todos os membros passam).
+- Assine o Módulo Milheiro e passe pela verificação de identidade.
 
 - Ative os alertas da Smiles no bot do Telegram para ver as ofertas de compra assim que forem publicadas.
 
@@ -8028,7 +8028,7 @@ A calculadora de preço de passagem com milhas faz essa conta para você. Para s
 
 ### Sem milhas suficientes? Comprar a passagem emitida com milhas
 
-Se a passagem em milhas está boa mas falta saldo, outra opção é comprar a emissão de quem tem milhas. No GO Balcão você publica o trecho que precisa e recebe propostas de membros verificados, com reputação pública e pagamento intermediado, que só chega ao vendedor depois da emissão. O guia comprar milhas para emitir passagem mostra a conta para saber se compensa.
+Se a passagem em milhas está boa mas falta saldo, outra opção é comprar a emissão de quem tem milhas. No GO Balcão você publica o trecho que precisa e recebe propostas de vendedores com identidade conferida, com reputação pública e pagamento intermediado, que só chega ao vendedor depois da emissão. O guia comprar milhas para emitir passagem mostra a conta para saber se compensa.
 
 ### Vai viajar em grupo no Carnaval?
 
@@ -9446,7 +9446,7 @@ Custo | Em geral grátis | Assinatura e/ou taxa |
 
 ### Como o GO Balcão funciona
 
-O GO Balcão é um balcão de milhas no Telegram, da GONORTE. Quem quer comprar publica a oferta pelo bot; vendedores aceitam ou fazem contraproposta. Todos os membros passam por uma verificação única (documento, selfie, vídeo curto e termo assinado com a conta GOV.BR, conferidos pela equipe). Com intermediação, o PIX é recebido pela GONORTE e repassado ao vendedor depois da emissão. Cada membro tem reputação pública.
+O GO Balcão é um balcão de milhas no Telegram, da GONORTE. Quem quer comprar publica a oferta pelo bot; vendedores aceitam ou fazem contraproposta. Os vendedores passam por uma verificação única (documento, selfie, vídeo curto e termo assinado com a conta GOV.BR, conferidos pela equipe). Com intermediação, o PIX é recebido pela GONORTE e repassado ao vendedor depois da emissão. Cada membro tem reputação pública.
 
 Os detalhes, incluindo o que acontece se a emissão for cancelada, estão em segurança no GO Balcão. Se você costuma comprar direto em grupos, leia antes os riscos de comprar milhas em grupos de WhatsApp.
 
@@ -10052,7 +10052,7 @@ Dados dos passageiros | Nome completo e documento, como no documento oficial |
 
 O GO Balcão foi criado para resolver esses pontos:
 
-- Todos os membros fazem uma verificação única: dados pessoais, CPF e/ou CNPJ, documento (frente e verso), selfie com o documento, vídeo curto e termo assinado com a conta GOV.BR, conferidos pela equipe.
+- Os vendedores fazem uma verificação única: dados pessoais, CPF e/ou CNPJ, documento (frente e verso), selfie com o documento, vídeo curto e termo assinado com a conta GOV.BR, conferidos pela equipe.
 
 - Com intermediação, você paga ao balcão por PIX e o vendedor recebe depois da emissão: quando você confirma ou em até 3 dias, se não houver reclamação. Ela é obrigatória no Módulo Viajante e opcional no Agentes e no Milheiro, com taxa de R$ 0,75 por milheiro.
 
@@ -10238,7 +10238,7 @@ Quem quer comprar publica a oferta no Telegram, com programa, quantidade e preç
 
 Vendedores aceitam a oferta ou fazem contraproposta pelo bot, e a reputação pública mostra quem entrega.
 
-Para entrar, cada membro envia documento, selfie e vídeo curto e assina o termo com a conta GOV.BR. A equipe confere tudo antes de liberar o acesso.
+Na verificação, a pessoa envia documento, selfie e vídeo curto e assina o termo com a conta GOV.BR. A equipe confere tudo, e o selo de verificação no perfil mostra quem já passou.
 
 Com intermediação, você paga o PIX ao balcão e o vendedor só recebe depois da emissão: quando você confirma ou em até 3 dias, se não houver reclamação. Obrigatória no Viajante, opcional no Agentes e no Milheiro.
 
@@ -10312,7 +10312,7 @@ Dúvidas
 
 O que é a GONORTE?
 
-A GONORTE é uma empresa de tecnologia para o mercado de viagens, com três frentes para quem trabalha com milhas: o GO Manager, para organizar e acompanhar a operação, o GO Balcão, para negociar milhas com membros de identidade conferida, e a GO Educação, com cursos sobre o mercado de milhas.
+A GONORTE é uma empresa de tecnologia para o mercado de viagens, com três frentes para quem trabalha com milhas: o GO Manager, para organizar e acompanhar a operação, o GO Balcão, para negociar milhas com vendedores de identidade conferida, e a GO Educação, com cursos sobre o mercado de milhas.
 
 Sou viajante, serve para mim?
 
@@ -10434,7 +10434,7 @@ Não achou a resposta? Fale com a gente.
 
 O que é a GONORTE?
 
-A GONORTE é uma empresa de tecnologia para o mercado de viagens, com três frentes para quem trabalha com milhas: o GO Manager, para organizar e acompanhar a operação, o GO Balcão, para negociar milhas com membros de identidade conferida, e a GO Educação, com cursos sobre o mercado de milhas.
+A GONORTE é uma empresa de tecnologia para o mercado de viagens, com três frentes para quem trabalha com milhas: o GO Manager, para organizar e acompanhar a operação, o GO Balcão, para negociar milhas com vendedores de identidade conferida, e a GO Educação, com cursos sobre o mercado de milhas.
 
 A GONORTE tem cursos?
 
@@ -10502,7 +10502,7 @@ Nas negociações intermediadas, o PIX é recebido pela GONORTE (CNPJ 70.001.231
 
 Como é feita a verificação dos usuários?
 
-Uma única vez, por uma página de cadastro: dados pessoais, CPF e/ou CNPJ, documento (frente e verso), selfie com o documento, um vídeo curto e um termo assinado com a conta GOV.BR. A equipe confere antes de liberar o acesso.
+Uma única vez, por uma página de cadastro: dados pessoais, CPF e/ou CNPJ, documento (frente e verso), selfie com o documento, um vídeo curto e um termo assinado com a conta GOV.BR. A equipe confere tudo, e o selo de verificação no perfil mostra quem já passou. Convidados do Módulo Agentes podem entrar antes da verificação.
 
 Posso cancelar depois que a passagem foi emitida?
 

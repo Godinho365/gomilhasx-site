@@ -64,7 +64,7 @@
       if (o && o.ativa) {
         badge.querySelector("span").textContent = "Grátis: " + o.plano + " · " + o.periodo;
         badge.hidden = false;
-        sub.textContent = "Cadastre-se e receba agora o seu convite para o Telegram. A verificação de identidade do Balcão continua valendo para todos.";
+        sub.textContent = "Cadastre-se e receba agora o seu convite para o Telegram. Depois do cadastro, você faz a verificação de identidade.";
       }
     }).catch(function () {});
   }
