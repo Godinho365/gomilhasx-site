@@ -157,7 +157,7 @@
         done(j, body.nome.trim().split(/\s+/)[0]);
       })
       .catch(function () { alertBox.textContent = "Sem conexão com o servidor. Confira a internet e tente de novo."; track("lead_error"); })
-      .then(function () { sending = false; btn.disabled = false; btn.textContent = "Receber meu acesso"; });
+      .then(function () { sending = false; btn.disabled = false; btn.textContent = "Quero fazer parte"; });
   });
 
   // Links para o Balcão (convite, pedido, planos) levam a origem real da pessoa (último toque) e o botão em utm_content;
