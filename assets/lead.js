@@ -97,6 +97,16 @@
     return errs;
   }
 
+  // O script do Umami captura o clique em todo <a data-umami-event>, cancela e navega sozinho: o formulário não abria.
+  // Nestes links o atributo sai, e o mesmo evento (com o mesmo nome e botão) é enviado daqui.
+  Array.prototype.forEach.call(document.querySelectorAll("a[data-lead][data-umami-event]"), function (a) {
+    var nome = a.getAttribute("data-umami-event"), botao = a.getAttribute("data-umami-event-botao");
+    a.removeAttribute("data-umami-event");
+    a.addEventListener("click", function () {
+      try { if (window.umami) window.umami.track(nome, botao ? { botao: botao } : {}); } catch (e) {}
+    });
+  });
+
   function open(ev) {
     var a = ev.target.closest("[data-lead]");
     if (!a || ev.defaultPrevented || ev.button > 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey) return;
