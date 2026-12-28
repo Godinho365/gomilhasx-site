@@ -1,86 +1,167 @@
 <!--
 titulo: Sistema de milhas para agências de viagens | GONORTE
-descricao: Para agências e agentes: clientes, fornecedores, lucro por emissão e equipe com permissões no GO Manager; compra de milhas com CNPJ conferido no GO Balcão.
+descricao: Veja quanto sobrou em cada passagem emitida com milhas. Pedidos, cotação, vendas, comissão e resultado da agência no GO Manager, por R$ 149 por mês.
 caminho: /para-agencias/
-atualizado: 2026-11-25
 menu: agencias
 migalha: Para agências
 -->
-<section class="page-hero" aria-labelledby="titulo">
+<!-- Página da VSL do GO Manager. Enquanto não há vídeo, o topo mostra a tela real de Vendas. Quando a VSL for aprovada, ela
+     entra no lugar da <figure class="ag-tela"> do topo, num <video data-gt-video="vsl_manager">.
+     Números do exemplo: conta de demonstração (venda GRU-LIS de 20/10/2026). Não prometer: teste grátis da Agência, aviso de
+     vencimento de milhas, busca de saldo no site do programa, emissão de nota fiscal nem importação de planilha. -->
+<style>
+.ag-h2{font-size:clamp(26px,3.4vw,38px)}
+.ag-ctas{margin-top:24px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.ag-nota{margin-top:12px;color:var(--muted);font-size:15px}
+.ag-tela{margin:36px auto 0;max-width:980px}
+.ag-tela img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:18px;box-shadow:0 30px 60px -40px rgba(16,36,66,.45)}
+.ag-tela figcaption{margin-top:10px;text-align:center;font-size:14px;color:var(--muted)}
+.ag-sec{padding:72px 0 0}
+.ag-dores{margin:28px auto 0;max-width:820px;display:grid;gap:12px;padding:0;list-style:none}
+.ag-dores li{padding:18px 20px;border-radius:18px;background:var(--off)}
+.ag-passo{margin-top:36px;display:grid;gap:24px;align-items:center}
+.ag-passo .ag-tela{margin:0}
+.ag-passo h3{font-size:22px;font-weight:500;letter-spacing:-.02em}
+.ag-passo p{margin-top:8px;color:var(--muted)}
+.ag-cel{max-width:270px;justify-self:center}
+.ag-conta{margin:20px 0 0;max-width:560px;padding:24px;border:1px solid var(--line);border-radius:20px;background:#fff}
+.ag-conta dl{margin:0}
+.ag-conta dl>div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.ag-conta dt,.ag-conta dd{margin:0}
+.ag-conta dd{white-space:nowrap}
+.ag-conta .ag-total{border-bottom:0;padding-bottom:0;font-size:22px;font-weight:600}
+.ag-grade{margin-top:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.ag-preco{font-size:44px;letter-spacing:-.04em;font-weight:500}
+.ag-preco small{font-size:16px;letter-spacing:0;color:var(--muted)}
+.ag-fim{margin-top:72px;padding:72px 0;background:var(--ink);color:#fff;text-align:center}
+.ag-ofertas{display:grid;gap:14px}
+@media(max-width:767px){.ag-corta{object-fit:cover;object-position:left top;aspect-ratio:1.28;height:auto}.ag-corta.meio{object-position:46% top;aspect-ratio:1.45}}
+@media(min-width:768px){.ag-ofertas{grid-template-columns:1fr 1fr;align-items:start}}
+@media(min-width:860px){.ag-passo.cel .ag-cel{grid-column:2;grid-row:1/span 3}.ag-passo{grid-template-columns:2fr 3fr;gap:44px}.ag-passo.cel{grid-template-columns:3fr 2fr}.ag-dores{grid-template-columns:1fr 1fr}}
+</style>
+<section class="page-hero" style="padding-bottom:0" aria-labelledby="titulo">
   <div class="wrap center">
-    <span class="kicker">Para agências e agentes</span>
-    <h1 id="titulo" data-split="100">Sistema de milhas para agências: lucro, equipe e pedidos num lugar só</h1>
-    <p class="lead-p gx-reveal" style="--gx-delay:400ms">Administre as contas dos clientes e fornecedores, registre cada emissão com o lucro e dê acesso à equipe no GO Manager. Compre milhas para vários CPFs no GO Balcão, com o CNPJ conferido no seu perfil.</p>
-    <p class="gx-reveal" style="--gx-delay:550ms;margin-top:24px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
-      <a class="btn btn-gold" href="https://wa.me/556131993455?text=Ol%C3%A1!%20Quero%20ver%20o%20plano%20Ag%C3%AAncia%20do%20GO%20Manager." target="_blank" rel="noopener noreferrer">Ver a Agência funcionando</a>
-      <a class="btn btn-ghost" href="https://manager.gonorte.com.br/register" data-utm="agencias_hero_manager">Criar conta (7 dias do Viajante)</a>
+    <span class="kicker">GO Manager para agências e agentes</span>
+    <h1 id="titulo" data-split="100">Saiba quanto sobrou em cada passagem emitida com milhas</h1>
+    <p class="lead-p gx-reveal">O GO Manager junta milhas, pedidos, vendas, comissões e o resultado da agência. Você lança a venda e vê o lucro pelo custo real das milhas.</p>
+    <p class="ag-ctas gx-reveal">
+      <a class="btn btn-gold" href="https://manager.gonorte.com.br/register?plano=gestor&amp;periodo=mensal" data-utm="agencias_hero_assinar">Assinar o plano Agência</a>
+      <a class="btn btn-ghost" href="#demonstracao">Ver a demonstração</a>
     </p>
+    <p class="ag-nota">R$ 149 por mês, com 3 logins da equipe além do dono. Login extra: R$ 19 por mês.</p>
+    <figure class="ag-tela"><img sizes="(max-width: 767px) 280vw, 980px" src="/assets/telas-pc/agencia-lucro-vendas.webp" alt="Tela de Vendas do GO Manager com lucro total de R$ 1.102,35, total de vendas de R$ 4.840,00 e custo total de R$ 3.737,65" class="ag-corta" width="1178" height="326" fetchpriority="high" decoding="async"><figcaption>Tela de Vendas de um mês com duas vendas. Dados de demonstração.</figcaption></figure>
   </div>
 </section>
-<section class="sec" style="padding-top:24px" aria-labelledby="gestor-titulo">
+
+<section class="ag-sec" aria-labelledby="dores-titulo">
+  <div class="wrap">
+    <h2 id="dores-titulo" class="h2 center ag-h2">A sua agência emite. E a conta, quem faz?</h2>
+    <ul class="ag-dores">
+      <li>O saldo está na planilha, e o pedido está no WhatsApp.</li>
+      <li>A margem só aparece depois da emissão.</li>
+      <li>A mesma milha é prometida a dois clientes.</li>
+      <li>A comissão vira conversa no fim do mês.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="ag-sec" id="demonstracao" aria-labelledby="demo-titulo">
   <div class="wrap" style="max-width:1040px">
-    <h2 id="gestor-titulo" class="h2 center" style="font-size:clamp(24px,3vw,32px)">O plano Agência do GO Manager</h2>
-    <div class="channels" style="margin-top:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))">
-      <div class="contact gx-card"><span><b>Clientes e fornecedores</b><small>Clientes ilimitados, contas de clientes e de fornecedores, e o milheiro e o saldo de cada fornecedor.</small></span></div>
-      <div class="contact gx-card"><span><b>Emissões com lucro</b><small>Cada emissão registrada com o lucro, no CRM de pedidos, clientes, passageiros e fornecedores. Veja <a href="/blog/organizar-pedidos-de-passagem-da-agencia/">como organizar os pedidos de passagem da agência</a>.</small></span></div>
-      <div class="contact gx-card"><span><b>GO Whats: o WhatsApp da agência com IA</b><small>A IA responde o cliente na hora, pergunta trecho, datas e passageiros e passa o pedido para a equipe fechar no CRM Passagens. Incluído no plano Agência. <a href="/go-whats/">Veja como funciona o GO Whats</a>.</small></span></div>
-      <div class="contact gx-card"><span><b>Equipe com permissões</b><small>Login próprio para cada pessoa, permissões por função, metas, comissões e financeiro. O plano inclui 3 logins da equipe, além do dono; cada login a mais custa R$ 19 por mês.</small></span></div>
-      <div class="contact gx-card"><span><b>Página do titular</b><small>O titular recebe por e-mail um link para ver, só para leitura, os saldos e movimentos dele, sem acesso ao resto da operação.</small></span></div>
+    <h2 id="demo-titulo" class="h2 center ag-h2">Uma venda, do pedido ao resultado</h2>
+    <div class="ag-passo">
+      <div><h3>1. Receba o pedido</h3><p>Cada cliente aparece no funil, na etapa em que está. A equipe vê o trecho, a data e quantos passageiros são.</p></div>
+      <figure class="ag-tela"><img class="ag-corta meio" sizes="(max-width: 767px) 170vw, 600px" src="/assets/telas-pc/agencia-funil-pedidos.webp" alt="Funil de pedidos do CRM Passagens com clientes nas etapas de cotação e negociação" width="1180" height="380" loading="lazy" decoding="async"><figcaption>CRM Passagens. Dados de demonstração.</figcaption></figure>
+    </div>
+    <div class="ag-passo cel">
+      <div class="p2"><h3>2. Mande a cotação</h3><p>O cliente abre um link no celular e vê os voos, as regras e o preço. As suas milhas e o seu custo não aparecem.</p></div>
+      <figure class="ag-tela ag-cel"><img sizes="270px" src="/assets/telas-pc/agencia-cotacao-cliente.webp" alt="Cotação aberta no celular do cliente, com o voo, as regras e o valor total de R$ 1.860,00" width="780" height="2160" loading="lazy" decoding="async"><figcaption>O que o cliente vê. Dados de demonstração.</figcaption></figure>
+      <div class="p3"><h3>3. Lance a venda e veja o que sobrou</h3><p>O sistema usa o custo do milheiro da conta que emitiu.</p>
+        <div class="ag-conta">
+          <dl>
+            <div><dt>O cliente pagou</dt><dd>R$ 3.660,00</dd></div>
+            <div><dt>120.000 milhas e taxas custaram</dt><dd>R$ 2.792,20</dd></div>
+            <div class="ag-total"><dt>Lucro</dt><dd>R$ 867,80</dd></div>
+          </dl>
+        </div>
+        <p class="ag-nota">É uma das duas vendas da tela do topo. Dados de demonstração.</p></div>
+      <div class="p4"><h3>4. Acompanhe o resultado</h3><p>A mesma venda calcula a comissão de quem emitiu, pela regra que você criou, e entra no resultado do mês com o custo das milhas separado.</p></div>
     </div>
   </div>
 </section>
-<section class="sec" style="padding-top:0" aria-labelledby="balcao-titulo">
+
+<section class="ag-sec" aria-labelledby="gestor-titulo">
   <div class="wrap" style="max-width:1040px">
-    <h2 id="balcao-titulo" class="h2 center" style="font-size:clamp(24px,3vw,32px)">Compre milhas no GO Balcão com o Módulo Agentes</h2>
-    <div class="channels" style="margin-top:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))">
-      <div class="contact gx-card"><span><b>Vários CPFs</b><small>Compre milhas para emitir para os seus clientes.</small></span></div>
-      <div class="contact gx-card"><span><b>CNPJ conferido</b><small>Seu perfil mostra aos vendedores o CNPJ conferido no perfil.</small></span></div>
-      <div class="contact gx-card"><span><b>Vendedores com identidade conferida</b><small>Documento, selfie, vídeo curto e termo assinado com a conta GOV.BR, conferidos pela equipe. Cada um tem reputação pública.</small></span></div>
-      <div class="contact gx-card"><span><b>Intermediação quando quiser</b><small>No Módulo Agentes a intermediação é opcional: com ela, você paga ao balcão por PIX e o vendedor recebe depois da emissão, quando você confirma ou em até 3 dias, se não houver reclamação. Taxa de R$ 0,75 por milheiro, só quando usada.</small></span></div>
+    <h2 id="gestor-titulo" class="h2 center ag-h2">O que muda na rotina da agência</h2>
+    <div class="channels ag-grade">
+      <div class="contact gx-card"><span><b>Saldo livre, não só saldo</b><small>As milhas prometidas numa negociação saem do que está disponível para a próxima venda.</small></span></div>
+      <div class="contact gx-card"><span><b>Login por pessoa</b><small>As permissões são por função. Quem só emite não abre o Financeiro nem as comissões.</small></span></div>
+      <div class="contact gx-card"><span><b>Clientes e fornecedores</b><small>Titulares ilimitados, com o saldo e o custo do milheiro de cada conta. Veja <a href="/blog/organizar-pedidos-de-passagem-da-agencia/">como organizar os pedidos da agência</a>.</small></span></div>
+      <div class="contact gx-card"><span><b>GO Whats: WhatsApp com IA</b><small>A IA pergunta trecho, datas e passageiros e passa a conversa para a equipe. Incluído no plano Agência. <a href="/go-whats/">Veja como funciona o GO Whats</a>.</small></span></div>
+      <div class="contact gx-card"><span><b>Página do titular</b><small>O titular recebe um link por e-mail para ver os próprios saldos e movimentos, sem acesso ao resto da operação.</small></span></div>
+      <div class="contact gx-card"><span><b>Site e vitrine da agência</b><small>A agência publica o próprio site pelo GO Manager, sem contratar outra ferramenta.</small></span></div>
     </div>
-    <p class="center" style="margin-top:24px"><a class="btn btn-primary" href="https://balcao.gonorte.com.br/?para=agencias" data-utm="agencias_secao_balcao">Abrir o GO Balcão</a> <a class="btn btn-ghost" href="/planos/">Ver planos e preços</a></p>
-    <p class="center" style="margin-top:16px;color:var(--muted)">Vai cotar uma emissão agora? Veja o custo, o preço com a sua margem e o lucro na <a href="/calculadora-preco-passagem-milhas/">calculadora de preço de passagem com milhas</a>, grátis e sem cadastro.</p>
   </div>
 </section>
-<section class="sec" style="padding-top:0" aria-labelledby="gestor-preco-titulo">
+
+<section class="ag-sec" aria-labelledby="balcao-titulo">
+  <div class="wrap" style="max-width:1040px">
+    <h2 id="balcao-titulo" class="h2 center ag-h2">Lucro ou prejuízo? Veja antes de aceitar</h2>
+    <p class="center" style="margin:12px auto 0;max-width:640px;color:var(--muted)">As ofertas de compra do GO Balcão aparecem dentro do GO Manager, com o resultado calculado pelo seu custo. Aqui, uma dá R$ 108 de lucro. A outra, R$ 30 de prejuízo.</p>
+    <figure class="ag-tela"><div class="ag-ofertas"><img sizes="(max-width: 767px) 100vw, 484px" src="/assets/telas-pc/agencia-oferta-lucro.webp" alt="Oferta de 45.000 milhas Azul Fidelidade a R$ 18,00 o milheiro, com lucro de R$ 108,00" width="584" height="244" loading="lazy" decoding="async"><img sizes="(max-width: 767px) 100vw, 484px" src="/assets/telas-pc/agencia-oferta-prejuizo.webp" alt="Oferta de 60.000 milhas Smiles a R$ 19,50 o milheiro, com prejuízo estimado de R$ 30,00" width="592" height="244" loading="lazy" decoding="async"></div><figcaption>Dados de demonstração. O GO Balcão é assinado à parte.</figcaption></figure>
+    <p class="center" style="margin:28px auto 0;max-width:680px;color:var(--muted)">Precisa comprar milhas para emitir? No Módulo Agentes do GO Balcão, você publica o pedido para vários CPFs e recebe propostas de vendedores com identidade conferida. A intermediação do pagamento é opcional e custa R$ 0,75 por milheiro, só quando usada.</p>
+    <p class="ag-ctas"><a class="btn btn-ghost" href="https://balcao.gonorte.com.br/?para=agencias" data-utm="agencias_secao_balcao">Conhecer o GO Balcão</a></p>
+  </div>
+</section>
+
+<section class="ag-sec" id="plano" aria-labelledby="gestor-preco-titulo">
   <div class="wrap porque">
-    <h2 id="gestor-preco-titulo" class="h2 center" style="font-size:clamp(24px,3vw,32px)">Por que a Agência custa R$ 149</h2>
-    <div class="gx-reveal">
-      <p>Numa agência, a conta que importa é o lucro de cada emissão depois de pagar milhas, fornecedor e equipe. A Agência junta isso num lugar só. Nela, a equipe, o financeiro e os clientes ficam no mesmo sistema em que você controla as milhas, sem plano “sob consulta”. O preço já inclui 3 logins da equipe, além do dono; cada login a mais custa R$ 19 por mês.</p>
-      <p>E ela conversa com o mercado: você vê as ofertas do GO Balcão com o lucro calculado pelo seu custo do milheiro, propõe sem sair do app e, se quiser, pede ao Claude para preparar a proposta, que só sai com a sua confirmação.</p>
-      <p>Se você trabalha sozinho, com as suas milhas e as de quantos titulares quiser, o Milheiro (R$ 39,90) resolve. Toda conta nova começa com 7 dias de teste do Viajante, sem cartão de crédito.</p>
-    </div>
-    <table class="cmp gx-reveal">
+    <h2 id="gestor-preco-titulo" class="h2 center ag-h2">Escolha o plano</h2>
+    <p class="center ag-preco" style="color:var(--ink)">R$ 149 <small>por mês no plano Agência</small></p>
+    <p class="center">Ou R$ 125,16 por mês no plano anual (R$ 1.501,92 por ano). Trabalha sem equipe e só compra e vende milhas? O Milheiro resolve.</p>
+    <p class="ag-ctas"><a class="btn btn-gold" href="https://manager.gonorte.com.br/register?plano=gestor&amp;periodo=mensal" data-utm="agencias_plano_assinar">Assinar o plano Agência</a><a class="btn btn-ghost" href="/planos/">Comparar todos os planos</a></p>
+    <table class="cmp">
       <caption class="center" style="caption-side:top;padding-bottom:4px;font-weight:600">Milheiro × Agência</caption>
       <thead><tr><th scope="col">Recurso</th><th scope="col">Milheiro</th><th scope="col">Agência</th></tr></thead>
       <tbody>
         <tr><th scope="row" style="font-weight:400">Preço por mês</th><td>R$ 39,90</td><td>R$ 149</td></tr>
         <tr><th scope="row" style="font-weight:400">Titulares</th><td>Ilimitados</td><td>Ilimitados</td></tr>
-        <tr><th scope="row" style="font-weight:400">Contas do Telegram no Chat Balcões</th><td>1</td><td>Até 5</td></tr>
         <tr><th scope="row" style="font-weight:400">Vendas, clientes e fornecedores</th><td>Incluído</td><td>Incluído</td></tr>
         <tr><th scope="row" style="font-weight:400">CRM Milhas e Dropshipping</th><td>Incluído</td><td>Incluído</td></tr>
-        <tr><th scope="row" style="font-weight:400">GO Balcão dentro do app: ver ofertas, propor e comprar</th><td>Incluído</td><td>Incluído</td></tr>
+        <tr><th scope="row" style="font-weight:400">Ofertas do GO Balcão dentro do app</th><td>Incluído</td><td>Incluído</td></tr>
         <tr><th scope="row" style="font-weight:400">Conector do Claude</th><td>Incluído</td><td>Incluído</td></tr>
+        <tr><th scope="row" style="font-weight:400">Contas do Telegram no Chat Balcões</th><td>1</td><td>Até 5</td></tr>
         <tr><th scope="row" style="font-weight:400">CRM Passagens: pedidos, cotações e funil</th><td>Não</td><td>Incluído</td></tr>
         <tr><th scope="row" style="font-weight:400">Financeiro, metas e GO Parceiros</th><td>Não</td><td>Incluído</td></tr>
-        <tr><th scope="row" style="font-weight:400">Equipe com permissões</th><td>Não</td><td>3 logins incluídos, +R$ 19/mês por login a mais</td></tr>
+        <tr><th scope="row" style="font-weight:400">Equipe com permissões</th><td>Não</td><td>3 logins, além do dono</td></tr>
+        <tr><th scope="row" style="font-weight:400">GO Whats</th><td>Não</td><td>Incluído</td></tr>
         <tr><th scope="row" style="font-weight:400">Site, vitrine e tráfego da agência</th><td>Não</td><td>Incluído</td></tr>
         <tr><th scope="row" style="font-weight:400">Página do titular para o seu cliente</th><td>Não</td><td>Incluído</td></tr>
       </tbody>
     </table>
   </div>
 </section>
-<section class="sec" style="padding-top:0" aria-labelledby="duvidas-titulo">
+{{depoimentos_manager}}
+<section class="ag-sec" aria-labelledby="duvidas-titulo">
   <div class="wrap" style="max-width:820px">
-    <h2 id="duvidas-titulo" class="h2 center" style="font-size:clamp(24px,3vw,32px)">Dúvidas de agências e agentes</h2>
+    <h2 id="duvidas-titulo" class="h2 center ag-h2">Dúvidas de agências e agentes</h2>
     <div class="faq" style="margin-top:28px">
-      <details class="gx-faq"><summary>Quanto custa o plano Agência?</summary><p>R$ 149 por mês, ou R$ 125,16 por mês no plano anual (R$ 1.501,92 por ano), com 3 logins da equipe incluídos além do dono; cada login a mais custa R$ 19 por mês. Inclui titulares ilimitados, CRM Passagens, financeiro, metas e GO Parceiros, site, vitrine e tráfego da agência e a página do titular, além de tudo do Milheiro. Toda conta nova começa com 7 dias de teste do Viajante, sem cartão de crédito.</p></details>
-      <details class="gx-faq"><summary>Preciso do Milheiro ou da Agência?</summary><p>Se você trabalha sozinho, o Milheiro resolve: ele já tem vendas, clientes e fornecedores. Se você administra contas de terceiros, tem equipe ou precisa do CRM Passagens e do financeiro, é a Agência.</p></details>
-      <details class="gx-faq"><summary>E o Módulo Agentes do GO Balcão?</summary><p>R$ 49,90 por mês, com opções anual e vitalícia (R$ 997,00 em pagamento único). Renovação automática só no cartão, se você quiser, e 7 dias para desistir da assinatura.</p></details>
-      <details class="gx-faq"><summary>Minha equipe vê tudo?</summary><p>Não. Cada pessoa tem login próprio, e as permissões são definidas por função.</p></details>
-      <details class="gx-faq"><summary>Como funciona a emissão com milhas compradas?</summary><p>Os programas não permitem transferir milhas entre contas de pessoas diferentes: o vendedor emite a passagem com as milhas dele, em nome dos passageiros que você informar.</p></details>
+      <details class="gx-faq"><summary>Preciso abandonar a planilha de uma vez?</summary><p>Não. Comece por uma conta e uma venda. Traga o resto aos poucos.</p></details>
+      <details class="gx-faq"><summary>O teste de 7 dias inclui o plano Agência?</summary><p>Não. O teste grátis é do plano Viajante. O plano Agência vale a partir da assinatura, e por isso esta página mostra as telas dele.</p></details>
+      <details class="gx-faq"><summary>O sistema busca o saldo no site do programa?</summary><p>Não. Você lança compras, transferências e emissões, e ele faz as contas.</p></details>
+      <details class="gx-faq"><summary>Ele avisa quando as milhas vencem?</summary><p>Ainda não.</p></details>
+      <details class="gx-faq"><summary>Ele emite nota fiscal?</summary><p>Não. Você pode registrar as notas no sistema, mas a emissão é feita fora dele.</p></details>
+      <details class="gx-faq"><summary>Minha equipe vê tudo?</summary><p>Não. Cada pessoa tem login próprio, e as permissões são definidas por função. Quem só emite não abre o Financeiro nem as comissões, mas vê o lucro na tela de Vendas.</p></details>
+      <details class="gx-faq"><summary>O que acontece se eu parar de assinar?</summary><p>A conta fica para consulta. Nada é apagado.</p></details>
+      <details class="gx-faq"><summary>Funciona no celular?</summary><p>Sim, pelo navegador, sem instalar.</p></details>
+      <details class="gx-faq"><summary>Quanto custa o Módulo Agentes do GO Balcão?</summary><p>R$ 49,90 por mês, com opções anual e vitalícia (R$ 997,00 em pagamento único). Ele é assinado à parte do GO Manager, com 7 dias para desistir da assinatura.</p></details>
+      <details class="gx-faq"><summary>Como funciona a emissão com milhas compradas?</summary><p>O vendedor emite a passagem com as milhas dele, em nome dos passageiros que você informar. Leia antes o regulamento do programa: vários têm regras contra negociar milhas com terceiros e podem punir a conta.</p></details>
     </div>
+    <p class="center" style="margin-top:24px;color:var(--muted)">Vai cotar uma emissão agora? Use a <a href="/calculadora-preco-passagem-milhas/">calculadora de preço de passagem com milhas</a>, grátis e sem cadastro.</p>
   </div>
 </section>
-{{depoimentos_manager}}
-{{cta_b2b}}
+<section class="ag-fim" aria-labelledby="final-titulo">
+  <div class="wrap">
+    <h2 id="final-titulo" class="h2" style="color:#fff;max-width:760px;margin:0 auto">Pegue a última passagem que você vendeu e descubra quanto sobrou</h2>
+    <p class="ag-ctas"><a class="btn btn-gold" href="https://manager.gonorte.com.br/register?plano=gestor&amp;periodo=mensal" data-utm="agencias_final_assinar">Assinar o plano Agência</a><a class="btn btn-line" href="https://wa.me/556131993455?text=Ol%C3%A1!%20Quero%20ver%20o%20plano%20Ag%C3%AAncia%20do%20GO%20Manager." target="_blank" rel="noopener noreferrer">Tirar dúvidas no WhatsApp</a></p>
+  </div>
+</section>

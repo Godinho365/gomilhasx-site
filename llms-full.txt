@@ -752,51 +752,107 @@ Leia também: trabalhar como milheiro: a rotina, a conta e os limites e as regra
 
 Endereço: https://gonorte.com.br/para-agencias/
 
-Para agências e agentes: clientes, fornecedores, lucro por emissão e equipe com permissões no GO Manager; compra de milhas com CNPJ conferido no GO Balcão.
+Veja quanto sobrou em cada passagem emitida com milhas. Pedidos, cotação, vendas, comissão e resultado da agência no GO Manager, por R$ 149 por mês.
 
-Para agências e agentes
+GO Manager para agências e agentes
 
-## Sistema de milhas para agências: lucro, equipe e pedidos num lugar só
+## Saiba quanto sobrou em cada passagem emitida com milhas
 
-Administre as contas dos clientes e fornecedores, registre cada emissão com o lucro e dê acesso à equipe no GO Manager. Compre milhas para vários CPFs no GO Balcão, com o CNPJ conferido no seu perfil.
+O GO Manager junta milhas, pedidos, vendas, comissões e o resultado da agência. Você lança a venda e vê o lucro pelo custo real das milhas.
 
-Ver a Agência funcionando
+Assinar o plano Agência
 
-Criar conta (7 dias do Viajante)
+Ver a demonstração
 
-### O plano Agência do GO Manager
+R$ 149 por mês, com 3 logins da equipe além do dono. Login extra: R$ 19 por mês.
 
-Clientes e fornecedores Clientes ilimitados, contas de clientes e de fornecedores, e o milheiro e o saldo de cada fornecedor.
+[Tela de Vendas do GO Manager com lucro total de R$ 1.102,35, total de vendas de R$ 4.840,00 e custo total de R$ 3.737,65]
 
-Emissões com lucro Cada emissão registrada com o lucro, no CRM de pedidos, clientes, passageiros e fornecedores. Veja como organizar os pedidos de passagem da agência.
+Tela de Vendas de um mês com duas vendas. Dados de demonstração.
 
-GO Whats: o WhatsApp da agência com IA A IA responde o cliente na hora, pergunta trecho, datas e passageiros e passa o pedido para a equipe fechar no CRM Passagens. Incluído no plano Agência. Veja como funciona o GO Whats.
+### A sua agência emite. E a conta, quem faz?
 
-Equipe com permissões Login próprio para cada pessoa, permissões por função, metas, comissões e financeiro. O plano inclui 3 logins da equipe, além do dono; cada login a mais custa R$ 19 por mês.
+- O saldo está na planilha, e o pedido está no WhatsApp.
 
-Página do titular O titular recebe por e-mail um link para ver, só para leitura, os saldos e movimentos dele, sem acesso ao resto da operação.
+- A margem só aparece depois da emissão.
 
-### Compre milhas no GO Balcão com o Módulo Agentes
+- A mesma milha é prometida a dois clientes.
 
-Vários CPFs Compre milhas para emitir para os seus clientes.
+- A comissão vira conversa no fim do mês.
 
-CNPJ conferido Seu perfil mostra aos vendedores o CNPJ conferido no perfil.
+### Uma venda, do pedido ao resultado
 
-Vendedores com identidade conferida Documento, selfie, vídeo curto e termo assinado com a conta GOV.BR, conferidos pela equipe. Cada um tem reputação pública.
+#### 1. Receba o pedido
 
-Intermediação quando quiser No Módulo Agentes a intermediação é opcional: com ela, você paga ao balcão por PIX e o vendedor recebe depois da emissão, quando você confirma ou em até 3 dias, se não houver reclamação. Taxa de R$ 0,75 por milheiro, só quando usada.
+Cada cliente aparece no funil, na etapa em que está. A equipe vê o trecho, a data e quantos passageiros são.
 
-Abrir o GO Balcão Ver planos e preços
+[Funil de pedidos do CRM Passagens com clientes nas etapas de cotação e negociação]
 
-Vai cotar uma emissão agora? Veja o custo, o preço com a sua margem e o lucro na calculadora de preço de passagem com milhas, grátis e sem cadastro.
+CRM Passagens. Dados de demonstração.
 
-### Por que a Agência custa R$ 149
+#### 2. Mande a cotação
 
-Numa agência, a conta que importa é o lucro de cada emissão depois de pagar milhas, fornecedor e equipe. A Agência junta isso num lugar só. Nela, a equipe, o financeiro e os clientes ficam no mesmo sistema em que você controla as milhas, sem plano “sob consulta”. O preço já inclui 3 logins da equipe, além do dono; cada login a mais custa R$ 19 por mês.
+O cliente abre um link no celular e vê os voos, as regras e o preço. As suas milhas e o seu custo não aparecem.
 
-E ela conversa com o mercado: você vê as ofertas do GO Balcão com o lucro calculado pelo seu custo do milheiro, propõe sem sair do app e, se quiser, pede ao Claude para preparar a proposta, que só sai com a sua confirmação.
+[Cotação aberta no celular do cliente, com o voo, as regras e o valor total de R$ 1.860,00]
 
-Se você trabalha sozinho, com as suas milhas e as de quantos titulares quiser, o Milheiro (R$ 39,90) resolve. Toda conta nova começa com 7 dias de teste do Viajante, sem cartão de crédito.
+O que o cliente vê. Dados de demonstração.
+
+#### 3. Lance a venda e veja o que sobrou
+
+O sistema usa o custo do milheiro da conta que emitiu.
+
+O cliente pagou
+
+R$ 3.660,00
+
+120.000 milhas e taxas custaram
+
+R$ 2.792,20
+
+Lucro
+
+R$ 867,80
+
+É uma das duas vendas da tela do topo. Dados de demonstração.
+
+#### 4. Acompanhe o resultado
+
+A mesma venda calcula a comissão de quem emitiu, pela regra que você criou, e entra no resultado do mês com o custo das milhas separado.
+
+### O que muda na rotina da agência
+
+Saldo livre, não só saldo As milhas prometidas numa negociação saem do que está disponível para a próxima venda.
+
+Login por pessoa As permissões são por função. Quem só emite não abre o Financeiro nem as comissões.
+
+Clientes e fornecedores Titulares ilimitados, com o saldo e o custo do milheiro de cada conta. Veja como organizar os pedidos da agência.
+
+GO Whats: WhatsApp com IA A IA pergunta trecho, datas e passageiros e passa a conversa para a equipe. Incluído no plano Agência. Veja como funciona o GO Whats.
+
+Página do titular O titular recebe um link por e-mail para ver os próprios saldos e movimentos, sem acesso ao resto da operação.
+
+Site e vitrine da agência A agência publica o próprio site pelo GO Manager, sem contratar outra ferramenta.
+
+### Lucro ou prejuízo? Veja antes de aceitar
+
+As ofertas de compra do GO Balcão aparecem dentro do GO Manager, com o resultado calculado pelo seu custo. Aqui, uma dá R$ 108 de lucro. A outra, R$ 30 de prejuízo.
+
+[Oferta de 45.000 milhas Azul Fidelidade a R$ 18,00 o milheiro, com lucro de R$ 108,00][Oferta de 60.000 milhas Smiles a R$ 19,50 o milheiro, com prejuízo estimado de R$ 30,00]
+
+Dados de demonstração. O GO Balcão é assinado à parte.
+
+Precisa comprar milhas para emitir? No Módulo Agentes do GO Balcão, você publica o pedido para vários CPFs e recebe propostas de vendedores com identidade conferida. A intermediação do pagamento é opcional e custa R$ 0,75 por milheiro, só quando usada.
+
+Conhecer o GO Balcão
+
+### Escolha o plano
+
+R$ 149 por mês no plano Agência
+
+Ou R$ 125,16 por mês no plano anual (R$ 1.501,92 por ano). Trabalha sem equipe e só compra e vende milhas? O Milheiro resolve.
+
+Assinar o plano Agência Comparar todos os planos
 
 Milheiro × Agência
 
@@ -806,21 +862,23 @@ Preço por mês | R$ 39,90 | R$ 149 |
 
 Titulares | Ilimitados | Ilimitados |
 
-Contas do Telegram no Chat Balcões | 1 | Até 5 |
-
 Vendas, clientes e fornecedores | Incluído | Incluído |
 
 CRM Milhas e Dropshipping | Incluído | Incluído |
 
-GO Balcão dentro do app: ver ofertas, propor e comprar | Incluído | Incluído |
+Ofertas do GO Balcão dentro do app | Incluído | Incluído |
 
 Conector do Claude | Incluído | Incluído |
+
+Contas do Telegram no Chat Balcões | 1 | Até 5 |
 
 CRM Passagens: pedidos, cotações e funil | Não | Incluído |
 
 Financeiro, metas e GO Parceiros | Não | Incluído |
 
-Equipe com permissões | Não | 3 logins incluídos, +R$ 19/mês por login a mais |
+Equipe com permissões | Não | 3 logins, além do dono |
+
+GO Whats | Não | Incluído |
 
 Site, vitrine e tráfego da agência | Não | Incluído |
 
@@ -828,25 +886,51 @@ Página do titular para o seu cliente | Não | Incluído |
 
 ### Dúvidas de agências e agentes
 
-Quanto custa o plano Agência?
+Preciso abandonar a planilha de uma vez?
 
-R$ 149 por mês, ou R$ 125,16 por mês no plano anual (R$ 1.501,92 por ano), com 3 logins da equipe incluídos além do dono; cada login a mais custa R$ 19 por mês. Inclui titulares ilimitados, CRM Passagens, financeiro, metas e GO Parceiros, site, vitrine e tráfego da agência e a página do titular, além de tudo do Milheiro. Toda conta nova começa com 7 dias de teste do Viajante, sem cartão de crédito.
+Não. Comece por uma conta e uma venda. Traga o resto aos poucos.
 
-Preciso do Milheiro ou da Agência?
+O teste de 7 dias inclui o plano Agência?
 
-Se você trabalha sozinho, o Milheiro resolve: ele já tem vendas, clientes e fornecedores. Se você administra contas de terceiros, tem equipe ou precisa do CRM Passagens e do financeiro, é a Agência.
+Não. O teste grátis é do plano Viajante. O plano Agência vale a partir da assinatura, e por isso esta página mostra as telas dele.
 
-E o Módulo Agentes do GO Balcão?
+O sistema busca o saldo no site do programa?
 
-R$ 49,90 por mês, com opções anual e vitalícia (R$ 997,00 em pagamento único). Renovação automática só no cartão, se você quiser, e 7 dias para desistir da assinatura.
+Não. Você lança compras, transferências e emissões, e ele faz as contas.
+
+Ele avisa quando as milhas vencem?
+
+Ainda não.
+
+Ele emite nota fiscal?
+
+Não. Você pode registrar as notas no sistema, mas a emissão é feita fora dele.
 
 Minha equipe vê tudo?
 
-Não. Cada pessoa tem login próprio, e as permissões são definidas por função.
+Não. Cada pessoa tem login próprio, e as permissões são definidas por função. Quem só emite não abre o Financeiro nem as comissões, mas vê o lucro na tela de Vendas.
+
+O que acontece se eu parar de assinar?
+
+A conta fica para consulta. Nada é apagado.
+
+Funciona no celular?
+
+Sim, pelo navegador, sem instalar.
+
+Quanto custa o Módulo Agentes do GO Balcão?
+
+R$ 49,90 por mês, com opções anual e vitalícia (R$ 997,00 em pagamento único). Ele é assinado à parte do GO Manager, com 7 dias para desistir da assinatura.
 
 Como funciona a emissão com milhas compradas?
 
-Os programas não permitem transferir milhas entre contas de pessoas diferentes: o vendedor emite a passagem com as milhas dele, em nome dos passageiros que você informar.
+O vendedor emite a passagem com as milhas dele, em nome dos passageiros que você informar. Leia antes o regulamento do programa: vários têm regras contra negociar milhas com terceiros e podem punir a conta.
+
+Vai cotar uma emissão agora? Use a calculadora de preço de passagem com milhas, grátis e sem cadastro.
+
+### Pegue a última passagem que você vendeu e descubra quanto sobrou
+
+Assinar o plano Agência Tirar dúvidas no WhatsApp
 
 ---
 
