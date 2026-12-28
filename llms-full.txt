@@ -6008,53 +6008,97 @@ Sim. O GO Manager funciona no navegador, no computador e no celular.
 
 ---
 
-# Comprar milhas com segurança: como funciona
+# Comprar milhas: onde, quanto custa e se vale a pena
 
 Endereço: https://gonorte.com.br/comprar-milhas/
 
-Como comprar milhas de outra pessoa: o que você recebe, onde estão os riscos, o que conferir antes de pagar e como o GO Balcão intermedia o PIX até a emissão.
+Quanto custa comprar milhas na LATAM, Smiles e Azul, quando a compra compensa e como pagar menos num balcão. Simule e compare com a passagem em dinheiro.
 
 Guia
 
-## Comprar milhas com segurança e pagar menos na passagem
+## Comprar milhas: quanto custa e quando vale a pena
 
-Comprar as milhas que faltam pode deixar a passagem bem mais barata que a tarifa em dinheiro. Para não levar calote, compare o total antes e só pague com identidade conferida e o PIX retido até a emissão. Veja como a compra funciona, onde estão os riscos e o que conferir antes de pagar.
+Dá para comprar do próprio programa ou de quem tem milhas sobrando. O preço muda muito entre um e outro. Simule a sua passagem, compare com a tarifa em dinheiro e veja como pagar sem cair em golpe.
 
 Comprar milhas com PIX intermediado
 
-Como funciona a segurança
+Simular a compra
 
-### O que você recebe ao comprar milhas
+Total comprando milhas, com as taxas –
 
-Na prática, ninguém transfere milhas de uma conta para outra. Quem vende emite a passagem com as milhas da própria conta, em nome dos passageiros que você informa. Você paga pelo milheiro combinado e recebe a reserva emitida, com o localizador.
+Diferença para o dinheiro –
 
-Por isso, os nomes e documentos precisam estar exatamente como nos documentos oficiais, e você depende de o vendedor emitir o que foi combinado.
+Preço máximo do milheiro para empatar – Acima disso, pagar em dinheiro sai melhor
 
-### Quanto custa
+Some todos os passageiros, ida e volta, nos dois lados da conta. Comprando no GO Balcão com intermediação, acrescente R$ 0,75 ao preço do milheiro. A assinatura do módulo é à parte.
 
-O preço é combinado por milheiro (cada 1.000 milhas). Para saber se a compra compensa, compare o total com o preço da passagem em dinheiro. A calculadora de milhas em reais faz essa conta, e o guia comprar milhas para emitir passagem mostra o passo a passo.
+### Onde comprar milhas: os dois caminhos
+
+Ponto | Do próprio programa | De outra pessoa, num balcão |
+
+O que você recebe | Milhas na sua conta | A passagem emitida no nome do passageiro |
+
+Preço | Tabela alta, com promoções | Combinado com o vendedor, em geral bem abaixo da tabela |
+
+Quando faz sentido | Faltam poucas milhas ou há uma promoção forte | Você não tem saldo e já escolheu o voo |
+
+Principal risco | As milhas vencerem ou o voo subir de preço | Quem está do outro lado e a conta usada na emissão |
+
+### Quanto custa comprar milhas direto do programa
+
+Preços oficiais sem promoção, consultados em 28 de dezembro de 2026:
+
+Programa | 1.000 milhas | Limite por ano |
+
+LATAM Pass | R$ 70,00 | 999.000 milhas |
+
+Smiles (Gol) | R$ 80,00 | 300.000 milhas |
+
+Azul Fidelidade | R$ 70,00 | 100.000 pontos em 12 meses |
+
+Quase ninguém deveria pagar esse valor cheio. Os descontos vêm de clubes, cartões e campanhas:
+
+- LATAM Pass: 30% de desconto para quem assina o Clube ou tem o cartão LATAM Pass Itaú (R$ 49,00 o milheiro) e 35% para quem tem os dois (R$ 45,50).
+
+- Smiles: até 4 de janeiro de 2027, assinantes do Clube recebem de 290% a 350% de bônus. Com 290%, o milheiro sai por R$ 20,51; com 350%, por R$ 17,78, sem contar a mensalidade. Quem não assina paga os R$ 80,00. As milhas compradas e o bônus valem 12 meses.
+
+- Azul: quem assina o Clube Azul tem ofertas exclusivas de compra. O cartão de crédito precisa ser do mesmo CPF da conta.
+
+Outro caminho é comprar pontos de banco, como os da Livelo, e esperar uma transferência com bônus. O simulador de transferência bonificada mostra o custo final, e as promoções do blog avisam quando aparece uma.
+
+### Quanto custa comprar milhas de outra pessoa
+
+O preço é combinado por milheiro e muda com o programa, a quantidade e a urgência. Aqui as milhas não vão para a sua conta: quem vende emite a passagem com as milhas dele, no nome dos passageiros que você informa, e envia o localizador.
 
 Total da compra = milhas da passagem ÷ 1.000 × preço do milheiro + taxas de embarque
 
-O que entra no preço de uma compra de milhas
+Um exemplo com números ilustrativos, para um voo de 40.000 milhas, com R$ 90,00 de taxas, que custa R$ 1.400,00 em dinheiro:
 
-Parte da conta | O que é | Onde conferir |
+Como comprar | Total | Compensa? |
 
-Milhas da passagem | Quantas milhas o programa pede pelo voo, na data e classe escolhidas | No site ou app do programa de fidelidade |
+Do programa, a R$ 70,00 o milheiro | R$ 2.890,00 | Não: custa mais que o dobro do dinheiro |
 
-Preço do milheiro | O valor combinado por cada 1.000 milhas | Na oferta do vendedor |
+Num balcão, a R$ 22,00, com intermediação de R$ 0,75 | R$ 1.000,00 | Sim: economia de R$ 400,00, menos a assinatura |
 
-Taxas de embarque | Valor em dinheiro cobrado mesmo na emissão com milhas | Na tela de emissão do programa |
+O guia comprar milhas para emitir passagem mostra a conta passo a passo. Para comparar também com os pontos que você já tem, veja como viajar pagando menos.
 
-Tarifa em dinheiro | O preço do mesmo voo pago em reais, para comparar | No site da companhia aérea |
+### Quando comprar milhas não vale a pena
 
-### Onde estão os riscos
+- Sem viagem definida. O preço dos voos em milhas muda, e as milhas vencem.
+
+- Tarifa em dinheiro em promoção. Ela costuma ganhar de qualquer milheiro.
+
+- Economia pequena. Se a diferença é de poucos reais, pague em dinheiro e evite o risco.
+
+- Viagem que pode mudar. Remarcar uma passagem emitida por outra pessoa depende dela e das regras do programa.
+
+### Os riscos de comprar de outra pessoa
 
 - Pagar antes, a desconhecidos. Em grupos e conversas diretas, o comprador costuma pagar primeiro e só depois descobre se a emissão acontece.
 
 - Identidade não confirmada. Qualquer pessoa pode se apresentar como vendedor.
 
-- Emissão cancelada depois. A passagem pode ser cancelada pela companhia ou pelo dono da conta depois de emitida.
+- Emissão cancelada depois. A passagem fica ligada à conta do vendedor. LATAM Pass, Smiles e Azul Fidelidade não permitem negociar milhas com terceiros fora das regras deles, e a emissão pode ser cancelada pela companhia ou pelo dono da conta.
 
 - Sem regra para desistência. Se o voo mudar ou você desistir, não há nada escrito sobre o que acontece.
 
@@ -6072,11 +6116,13 @@ Os golpes mais comuns estão em golpes com milhas: como reconhecer e se proteger
 
 - Os dados dos passageiros estão iguais aos documentos?
 
+- Você sabe quem resolve, e como, se a passagem for cancelada?
+
 ### Como comprar no GO Balcão
 
-- Assine o módulo. O Módulo Viajante é para as suas viagens; o Módulo Agentes, para agentes e agências que emitem para clientes. Preços em planos.
+- Assine o módulo. O Módulo Viajante, para as suas viagens, custa R$ 19,90 por mês; o Módulo Agentes é para agentes e agências que emitem para clientes. Preços em planos.
 
-- Faça a verificação única. Documento, selfie com o documento, vídeo curto e termo assinado com a conta GOV.BR, conferidos pela equipe.
+- Faça a verificação única. Você pode entrar e ver as ofertas antes; ela é exigida só para a primeira negociação. Documento, selfie com o documento, vídeo curto e termo assinado com a conta GOV.BR, conferidos pela equipe.
 
 - Publique a oferta de compra. Programa, quantidade e preço do milheiro. Vendedores aceitam ou fazem contraproposta pelo bot no Telegram.
 
@@ -6084,7 +6130,7 @@ Os golpes mais comuns estão em golpes com milhas: como reconhecer e se proteger
 
 - Confira e avalie. Abra a reserva no site da companhia com o localizador, confira tudo e avalie o vendedor.
 
-Vai negociar direto num grupo? Leia antes os riscos de comprar milhas em grupos de WhatsApp e Telegram. Do outro lado da negociação, veja o guia vender milhas.
+Vai negociar direto num grupo? Leia antes os riscos de comprar milhas em grupos de WhatsApp e Telegram. As regras de proteção estão em segurança no GO Balcão. Tem milhas sobrando? Veja a venda de milhas.
 
 ### Dúvidas de quem compra milhas
 
@@ -6092,9 +6138,21 @@ Comprar milhas é seguro?
 
 Depende de como a negociação é feita. O risco cai quando a identidade do vendedor é conferida, o pagamento é intermediado até a emissão e há reputação pública. Nenhum sistema elimina o risco por completo.
 
+Quanto custam 1.000 milhas?
+
+Direto do programa e sem promoção, R$ 70,00 na LATAM Pass e na Azul e R$ 80,00 na Smiles, em 28 de dezembro de 2026. De outra pessoa, o preço é combinado e costuma ser bem menor.
+
+Onde comprar milhas baratas?
+
+Nas promoções do próprio programa, na transferência de pontos com bônus ou num balcão, de quem tem milhas sobrando. Compare sempre o total com as taxas e a tarifa em dinheiro do mesmo voo.
+
 As milhas vão para a minha conta?
 
-Não. O vendedor emite a passagem com as milhas da conta dele, em nome dos passageiros que você informar.
+Comprando do programa, sim. Comprando de outra pessoa, não: o vendedor emite a passagem com as milhas da conta dele, em nome dos passageiros que você informar.
+
+Dá para comprar só as milhas que faltam?
+
+Do programa, sim: LATAM Pass e Smiles vendem a partir de 1.000 milhas. Confira o prazo de crédito antes, porque o voo pode mudar de preço: na Smiles, é de até 72 horas depois da confirmação do pagamento.
 
 E se a passagem for cancelada depois da emissão?
 
