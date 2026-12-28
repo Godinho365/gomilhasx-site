@@ -478,7 +478,7 @@ O risco de cada negociação e o que o GO Balcão faz
 
 Risco | O que o GO Balcão faz |
 
-Não saber quem está do outro lado | Confere a identidade dos vendedores (documento, selfie, vídeo curto e termo assinado com a conta GOV.BR) e mostra um selo de verificação no perfil de quem já passou |
+Não saber quem está do outro lado | Só deixa negociar quem teve a identidade conferida: documento, selfie, vídeo curto e termo assinado com a conta GOV.BR |
 
 Pagar antes e não receber | Com intermediação, o PIX fica com o balcão e o vendedor recebe depois da emissão |
 
@@ -490,7 +490,7 @@ Passagem cancelada depois | Se a emissão for cancelada, bloqueada ou perdida, o
 
 ### Na negociação, no GO Balcão
 
-1. Identidade conferida A equipe confere documento (frente e verso), selfie com o documento, um vídeo curto e um termo assinado com a conta GOV.BR. Todo vendedor passa por isso. Convidados do Módulo Agentes, que só compram, podem entrar antes da verificação: confira o selo de verificação no perfil.
+1. Identidade conferida A equipe confere documento (frente e verso), selfie com o documento, um vídeo curto e um termo assinado com a conta GOV.BR. Dá para entrar e ver as ofertas antes, mas ninguém publica oferta nem envia proposta sem a identidade conferida.
 
 2. PIX intermediado até a emissão Com intermediação, você paga ao balcão por PIX. O vendedor recebe depois da emissão: quando você confirma ou em até 3 dias, se não houver reclamação. É obrigatória no Módulo Viajante e opcional no Agentes e no Milheiro. Taxa: R$ 0,75 por milheiro, somada ao valor que o comprador paga.
 
@@ -658,7 +658,7 @@ No Módulo Viajante, toda compra é intermediada: o vendedor só recebe depois d
 
 Quem são os vendedores?
 
-Membros com identidade conferida: documento (frente e verso), selfie com o documento, vídeo curto e termo assinado com a conta GOV.BR, conferidos pela equipe antes de liberar o acesso. Cada um tem reputação pública, que você pode consultar.
+Membros com identidade conferida: documento (frente e verso), selfie com o documento, vídeo curto e termo assinado com a conta GOV.BR, conferidos pela equipe antes da primeira negociação. Cada um tem reputação pública, que você pode consultar.
 
 Preciso pagar para organizar meus pontos?
 
@@ -10502,7 +10502,7 @@ Nas negociações intermediadas, o PIX é recebido pela GONORTE (CNPJ 70.001.231
 
 Como é feita a verificação dos usuários?
 
-Uma única vez, por uma página de cadastro: dados pessoais, CPF e/ou CNPJ, documento (frente e verso), selfie com o documento, um vídeo curto e um termo assinado com a conta GOV.BR. A equipe confere tudo, e o selo de verificação no perfil mostra quem já passou. Convidados do Módulo Agentes podem entrar antes da verificação.
+Uma única vez, por uma página de cadastro: dados pessoais, CPF e/ou CNPJ, documento (frente e verso), selfie com o documento, um vídeo curto e um termo assinado com a conta GOV.BR. A equipe confere tudo, e o selo de verificação no perfil mostra quem já passou. Dá para entrar e ver as ofertas antes; para negociar, a identidade precisa estar conferida.
 
 Posso cancelar depois que a passagem foi emitida?
 
