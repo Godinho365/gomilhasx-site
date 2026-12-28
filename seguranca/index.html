@@ -39,7 +39,7 @@
 <noscript><link rel="stylesheet" href="/assets/lead.css?v=f95dc6b082"></noscript>
 <script src="/assets/motion/gomilhasx-motion.js?v=81e4729acb" defer></script>
 <script src="/assets/site-motion.js?v=a08bb7f455" defer></script>
-<script src="/assets/lead.js?v=46d90a3081" defer></script>
+<script src="/assets/lead.js?v=278494a906" defer></script>
 <script src="/assets/consentimento.js?v=534714f35d" defer></script>
 <script>addEventListener("load", function () { var s = document.createElement("script"); s.src = "/assets/go-tracker.js?v=2236f48668"; s.setAttribute("data-endpoint", "/api/t"); document.head.appendChild(s); });</script>
 <script defer src="/stats/script.js" data-website-id="35a98baa-31ee-4aa0-b2e8-d56b581d0caa" data-host-url="https://gonorte.com.br/stats" data-domains="gonorte.com.br"></script>
@@ -120,7 +120,7 @@
       <caption>O risco de cada negociação e o que o GO Balcão faz</caption>
       <thead><tr><th scope="col">Risco</th><th scope="col">O que o GO Balcão faz</th></tr></thead>
       <tbody>
-        <tr><th scope="row">Não saber quem está do outro lado</th><td>Confere a identidade dos vendedores (documento, selfie, vídeo curto e termo assinado com a conta GOV.BR) e mostra um selo de verificação no perfil de quem já passou</td></tr>
+        <tr><th scope="row">Não saber quem está do outro lado</th><td>Só deixa negociar quem teve a identidade conferida: documento, selfie, vídeo curto e termo assinado com a conta GOV.BR</td></tr>
         <tr><th scope="row">Pagar antes e não receber</th><td>Com intermediação, o PIX fica com o balcão e o vendedor recebe depois da emissão</td></tr>
         <tr><th scope="row">Negociar com quem não tem histórico</th><td>Reputação, avaliações e histórico públicos de cada membro</td></tr>
         <tr><th scope="row">Desistir da compra</th><td>Antes da emissão, a desistência tem estorno</td></tr>
@@ -133,7 +133,7 @@
   <div class="wrap" style="max-width:1040px">
     <h2 id="balcao-titulo" class="h2 center" style="font-size:clamp(24px,3vw,32px)">Na negociação, no GO Balcão</h2>
     <div class="channels" style="margin-top:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))">
-      <div class="contact gx-card"><span><b>1. Identidade conferida</b><small>A equipe confere documento (frente e verso), selfie com o documento, um vídeo curto e um termo assinado com a conta GOV.BR. Todo vendedor passa por isso. Convidados do Módulo Agentes, que só compram, podem entrar antes da verificação: confira o selo de verificação no perfil.</small></span></div>
+      <div class="contact gx-card"><span><b>1. Identidade conferida</b><small>A equipe confere documento (frente e verso), selfie com o documento, um vídeo curto e um termo assinado com a conta GOV.BR. Dá para entrar e ver as ofertas antes, mas ninguém publica oferta nem envia proposta sem a identidade conferida.</small></span></div>
       <div class="contact gx-card"><span><b>2. PIX intermediado até a emissão</b><small>Com intermediação, você paga ao balcão por PIX. O vendedor recebe depois da emissão: quando você confirma ou em até 3 dias, se não houver reclamação. É obrigatória no Módulo Viajante e opcional no Agentes e no Milheiro. Taxa: R$ 0,75 por milheiro, somada ao valor que o comprador paga.</small></span></div>
       <div class="contact gx-card"><span><b>3. Onde fica o dinheiro</b><small>Nas negociações intermediadas, o PIX é recebido pela GONORTE (CNPJ 70.001.231/0001-03) pelo Mercado Pago e repassado ao vendedor depois da emissão: quando o comprador confirma ou em até 3 dias, se não houver reclamação.</small></span></div>
       <div class="contact gx-card"><span><b>4. Reputação pública</b><small>Reputação, avaliações e histórico de cada membro. Qualquer pessoa pode <a href="https://balcao.gonorte.com.br/membros?utm_source=gonorte.com.br&amp;utm_medium=site&amp;utm_content=seguranca_membros" data-umami-event="clique_produto" data-umami-event-botao="seguranca_membros">consultar a reputação</a> pelo @ do Telegram.</small></span></div>
@@ -247,7 +247,7 @@
       <div class="lead-h">
         <span id="lead-badge" class="lead-badge" hidden><svg><use href="#i-gift"/></svg><span></span></span>
         <div id="lead-title" class="lead-t">Acessar o GO Balcão</div>
-        <p id="lead-sub">Cadastre-se para entrar no GO Balcão, no Telegram. Depois do cadastro, você faz a verificação de identidade.</p>
+        <p id="lead-sub">Cadastre-se para entrar no GO Balcão, no Telegram. A verificação de identidade é feita uma vez só, antes da sua primeira negociação.</p>
       </div>
       <form id="lead-form" class="lead-f" data-gt-form="balcao_modal" novalidate>
         <div class="lead-fd"><label for="lead-nome">Nome completo</label>
@@ -282,8 +282,8 @@
       <a id="lead-go" class="btn btn-primary gx-btn" href="https://balcao.gonorte.com.br/?utm_source=gonorte.com.br&amp;utm_medium=site&amp;utm_content=modal_lead_balcao" data-umami-event="clique_produto" data-umami-event-botao="modal_lead_balcao" target="_blank" rel="noopener">Abrir no Telegram</a>
       <ol class="lead-steps" id="lead-steps" hidden>
         <li><b>1</b><span>Abra o convite e toque em <strong>Iniciar</strong> no bot do Balcão.</span></li>
-        <li><b>2</b><span>Envie a verificação pelo link do bot: documento (frente e verso), selfie com o documento, um vídeo curto e o termo assinado com a sua conta GOV.BR.</span></li>
-        <li><b>3</b><span>Com a verificação aprovada, o acesso é liberado.</span></li>
+        <li><b>2</b><span>O acesso abre na hora: veja o canal de ofertas e as cotações.</span></li>
+        <li><b>3</b><span>Antes de negociar, faça a verificação pelo bot: documento (frente e verso), selfie com o documento, um vídeo curto e o termo assinado com a sua conta GOV.BR.</span></li>
       </ol>
       <div class="lead-mgr">
         <div class="icon"><svg><use href="#i-chart"/></svg></div>
