@@ -6288,99 +6288,155 @@ A Receita Federal não publicou orientação específica sobre a venda de milhas
 
 ---
 
-# Golpes com milhas: como reconhecer e se proteger
+# Golpe das milhas: como reconhecer e o que fazer
 
 Endereço: https://gonorte.com.br/golpes-de-milhas/
 
-Os golpes mais comuns na compra e venda de milhas e passagens com milhas, com casos noticiados pela polícia e pelos programas, e como se proteger de cada um.
+Mensagem de milhas expirando, passagem barata que some, comprovante de Pix falso: veja os golpes com milhas, teste uma oferta e saiba o que fazer se caiu.
 
 Segurança
 
-## Golpes com milhas: como reconhecer e se proteger
+## Golpe das milhas: como reconhecer e se proteger
 
-Quase todo golpe com milhas tem uma de duas causas: o dinheiro vai antes da passagem, ou alguém consegue acesso à sua conta. Veja os golpes que a polícia e os programas já noticiaram e como evitar cada um.
+Recebeu um aviso de milhas vencendo ou uma passagem barata demais? Quase todo golpe com milhas faz uma de duas coisas: pega o seu dinheiro antes da passagem ou pega o acesso à sua conta. Veja os sinais, teste a oferta e saiba o que fazer se já caiu.
 
-Os 5 golpes mais comuns, em resumo
+Testar uma oferta
 
-Golpe | Como acontece | Como se proteger |
+Já caí no golpe
 
-Pagamento antecipado | Recebe o PIX e some, ou envia uma reserva falsa | Não pagar antes da emissão sem intermediação; conferir a reserva no site da companhia |
+Resultado – Marque os sinais e toque em “Ver o risco”.
 
-Passagem cancelada antes do voo | A passagem é emitida e cancelada perto da viagem | Negociar com quem tem identidade conferida e regra escrita para cancelamento |
+O que fazer agora Enquanto tiver dúvida, não pague, não clique e não passe nenhum código.
 
-Milhas de terceiros | O dono da conta usada na emissão cancela a passagem | Saber quem é o dono da conta e como o vendedor responde se cancelarem |
+O teste mostra sinais conhecidos, mas não garante que uma oferta é segura.
 
-Conta invadida e "desistência" | Passagens emitidas com dados vazados e revendidas | Senha única, verificação em duas etapas e desconfiança de "desistência" barata |
+### Os golpes com milhas mais comuns
 
-Site falso e falso atendente | Pedem login, senha ou o código de confirmação | Entrar digitando o endereço e nunca passar senha ou código |
+Golpe | Quem é o alvo | Regra que evita |
 
-### 1. Pagamento antecipado por uma passagem que não existe
+Milhas expirando | Quem tem conta em programa ou banco | Nunca entrar pelo link da mensagem |
+
+Falso atendente | Quem tem conta em programa ou banco | Nunca passar código nem mostrar a tela |
+
+Passagem que não existe | Quem compra | Não pagar antes da emissão sem intermediação |
+
+Passagem cancelada depois | Quem compra | Exigir identidade conferida e regra escrita |
+
+Passagem de “desistência” | Quem compra | Desconfiar de preço muito baixo |
+
+Comprovante de Pix falso | Quem vende | Emitir só com o dinheiro no extrato |
+
+Pix de outra pessoa | Quem vende | Aceitar Pix só de quem está comprando |
+
+### Golpes contra quem tem milhas na conta
+
+#### “Suas milhas vão expirar hoje”
+
+Chega um SMS, e-mail ou WhatsApp avisando que muitos pontos vencem naquele dia, com um link para resgatar. A página imita a do programa ou do banco e pede CPF, senha ou cartão. Em maio de 2026, uma empresária de Barretos (SP) disse ao g1 ter perdido R$ 140 mil depois de clicar num aviso assim e atender uma falsa gerente do banco.
+
+Como se proteger: não toque no link. Abra o aplicativo do programa, ou digite o endereço, e veja o vencimento no extrato. Se não estiver lá, o aviso é falso.
+
+#### Falso atendente e pedido de código
+
+Alguém liga dizendo ser do programa ou do banco e pede a senha, o código que chegou no celular ou para você compartilhar a tela. A LATAM Pass avisa que os programas não entram em contato para pedir login e senha.
+
+Como se proteger: desligue e ligue você para o número oficial. Use uma senha só para o programa e outra só para o e-mail ligado a ele.
+
+### Golpes contra quem compra passagem com milhas
+
+#### Pagamento antecipado por uma passagem que não existe
 
 O golpista anuncia passagens com milhas muito abaixo do preço, recebe o PIX e some, ou envia uma reserva falsa. A Polícia Civil do Piauí prendeu um suspeito desse golpe em 2023.
 
 Como se proteger: desconfie de preço bom demais, não pague antes da emissão sem intermediação e confira a reserva no site da companhia com o localizador.
 
-### 2. Passagem cancelada dias antes do voo
+#### Passagem cancelada dias antes do voo
 
 A passagem é emitida de verdade, mas cancelada perto da viagem, e o dinheiro não volta. Em outubro de 2026, a Polícia Civil do Ceará prendeu uma suspeita em Fortaleza por esse tipo de golpe.
 
 Como se proteger: negocie com quem tem identidade conferida e reputação, e prefira plataformas com regra escrita para cancelamento depois da emissão.
 
-### 3. Emissão com milhas de terceiros, cancelada pelo dono da conta
+#### Emissão com milhas de terceiros, cancelada pelo dono da conta
 
 O intermediário emite com milhas de outra pessoa, que depois cancela a passagem. Em agosto de 2026, a Polícia Civil de Santa Catarina investigou um caso com prejuízo de mais de R$ 500 mil.
 
 Como se proteger: saiba quem é o dono da conta que vai emitir e como o vendedor responde se a emissão for cancelada.
 
-### 4. Invasão de contas e "passagens de desistência"
+#### Contas invadidas e “passagens de desistência”
 
 Criminosos usam dados vazados para entrar em contas de programas e de agências e emitir passagens, revendidas como "desistência". Em 2024, a polícia do Distrito Federal desarticulou uma quadrilha que fazia isso.
 
 Como se proteger: use senha única no programa, ative a verificação em duas etapas quando houver e desconfie de passagem "de desistência" barata.
 
-### 5. Sites falsos e falso atendente
+### Golpes contra quem vende milhas
 
-Mensagens dizendo que as suas milhas vão expirar levam a sites falsos que pedem login e senha. Outra variação é o falso atendente, que pede o código de confirmação. A LATAM tem uma página oficial sobre esses golpes.
+#### Comprovante de Pix falso ou agendado
 
-Como se proteger: entre no programa digitando o endereço, nunca pelo link da mensagem, e nunca passe senha ou código para ninguém.
+O comprador manda um comprovante editado, ou de um Pix só agendado, e tem pressa para receber o localizador. Quando você percebe que o dinheiro não entrou, a passagem já foi emitida.
 
-### Os 6 sinais de alerta
+Como se proteger: comprovante não é pagamento. Emita só depois de ver o valor no extrato da sua conta.
 
-- Preço muito abaixo do que se vê em outros lugares.
+#### Pix feito por outra pessoa
 
-- Pressa: "só hoje", "último lugar".
+O golpista vende uma passagem a alguém, passa a sua chave Pix para essa pessoa pagar e pede que você emita. Quando a vítima contesta o pagamento, o dinheiro pode ficar bloqueado na sua conta enquanto o banco analisa.
 
-- Pagamento antes da emissão, direto para uma pessoa que você não conhece.
+Como se proteger: confira se o nome de quem pagou é o de quem está comprando. Se não for, devolva pela função de devolução do próprio Pix e não emita. Guarde as conversas.
 
-- Perfil sem histórico ou sem identidade conferida.
+#### Pedido da sua senha “para agilizar a emissão”
 
-- Pedido de login, senha ou código da sua conta.
+Com o seu login, a pessoa pode usar todo o saldo e trocar os dados da conta. Além disso, as regras dos programas deixam a conta sob a sua responsabilidade.
 
-- Reserva que você não consegue abrir no site da companhia.
+Como se proteger: emita você mesmo e mande só o localizador. Veja mais em venda de milhas e grupo de venda de milhas.
 
-### Caiu num golpe?
+### Caí no golpe das milhas: o que fazer
 
-- Registre um boletim de ocorrência (em muitos estados dá para fazer pela internet).
+- Conteste o Pix agora. Use a opção de contestação no aplicativo do seu banco ou fale com ele e peça o Mecanismo Especial de Devolução (MED). O prazo é de 80 dias, mas quanto antes, maior a chance de ainda haver dinheiro na conta do golpista.
 
-- Fale com o seu banco e peça a contestação do PIX pelo Mecanismo Especial de Devolução (MED).
+- Pagou no cartão? Peça à operadora o bloqueio do cartão e a contestação da compra.
 
-- Se a sua conta no programa foi invadida, fale com a central do programa e troque a senha.
+- Troque as senhas. Primeiro a do e-mail, depois a do programa e a do banco. Se você instalou algo ou compartilhou a tela, faça isso em outro aparelho.
+
+- Avise o programa de milhas pelo canal oficial e confira no extrato as emissões que você não reconhece.
+
+- Guarde as provas: conversas, números, links, comprovantes, chave Pix e localizador.
+
+- Registre o boletim de ocorrência. Em muitos estados, dá para fazer pela internet.
+
+- Vai viajar com essa passagem? Confira a reserva na companhia todos os dias e tenha um plano B.
+
+#### O MED devolve o dinheiro sempre?
+
+Não. Pelas regras do Banco Central, os bancos bloqueiam o que ainda houver nas contas suspeitas e avaliam o caso em até 7 dias. Se a fraude for confirmada, a devolução pode ser total ou parcial, conforme o saldo encontrado. O MED não vale para desacordo comercial nem para Pix enviado por engano.
+
+Depois da perda, cuidado com quem promete recuperar o dinheiro mediante uma taxa: costuma ser um segundo golpe.
 
 ### Como o GO Balcão trata esses riscos
 
-No GO Balcão, os vendedores passam por verificação de identidade conferida pela equipe, e o PIX pode ser intermediado até a emissão. Cada membro tem reputação pública. Pelas regras do balcão, se a emissão for cancelada, o comprador deve ser reembolsado. Veja os detalhes em segurança no GO Balcão e os guias comprar milhas e vender milhas.
+No GO Balcão, os vendedores passam por verificação de identidade conferida pela equipe, e o PIX pode ser intermediado até a emissão. Cada membro tem reputação pública. Pelas regras do balcão, se a emissão for cancelada, o comprador é reembolsado integralmente. Veja os detalhes em segurança no GO Balcão e os guias comprar milhas e vender milhas.
 
 Negociar com identidade conferida
 
 Está começando com milhas? Veja por onde começar, com as regras dos programas e os riscos.
 
-Casos conferidos em 18 de novembro de 2026, nas fontes indicadas. Nenhum sistema elimina o risco por completo.
+Regras do Pix e caso de Barretos conferidos em 28 de dezembro de 2026; demais casos, em 18 de novembro de 2026, nas fontes indicadas. Nenhum sistema elimina o risco por completo.
 
 ### Dúvidas sobre golpes com milhas
 
-Qual é o golpe mais comum com milhas?
+O que é o golpe das milhas?
 
-Pedir o pagamento antes da emissão e não entregar a passagem, ou entregar uma reserva falsa. Por isso, a intermediação do pagamento até a emissão é a proteção mais importante.
+É a fraude que usa milhas ou pontos como isca. Pode ser um aviso falso de milhas vencendo, para roubar dados, ou a venda de uma passagem com milhas que não existe ou é cancelada depois.
+
+Recebi um SMS dizendo que minhas milhas vão expirar. É golpe?
+
+Trate como golpe se houver link. Não clique: abra o aplicativo do programa e veja o vencimento no extrato. Se nada aparecer lá, apague e bloqueie a mensagem.
+
+Cliquei no link, e agora?
+
+Se você só abriu a página, feche e não preencha nada. Se digitou senha, troque-a já, no programa e onde mais a usar. Se informou cartão ou dados do banco, avise o banco pelo número oficial e desconfie de ligações nos dias seguintes.
+
+Comprar passagem com milhas de outra pessoa é golpe?
+
+Não por si só, mas tem riscos: o vendedor pode não entregar, e o programa pode cancelar uma emissão que contraria o regulamento. Só pague com identidade conferida, pagamento intermediado e regra escrita para cancelamento.
 
 Como confiro se a passagem é verdadeira?
 
