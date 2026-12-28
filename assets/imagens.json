@@ -125,6 +125,32 @@
    ]
   ]
  },
+ "/assets/fotos/bussola-na-mao.webp": {
+  "w": 1600,
+  "h": 1111,
+  "versoes": [
+   [
+    "/assets/r/fotos-bussola-na-mao-360.webp",
+    360
+   ],
+   [
+    "/assets/r/fotos-bussola-na-mao-480.webp",
+    480
+   ],
+   [
+    "/assets/r/fotos-bussola-na-mao-640.webp",
+    640
+   ],
+   [
+    "/assets/r/fotos-bussola-na-mao-720.webp",
+    720
+   ],
+   [
+    "/assets/r/fotos-bussola-na-mao-960.webp",
+    960
+   ]
+  ]
+ },
  "/assets/fotos/caderno-mesa.webp": {
   "w": 1440,
   "h": 960,
@@ -619,6 +645,32 @@
    ]
   ]
  },
+ "/assets/fotos/celular-mensagens.webp": {
+  "w": 1600,
+  "h": 1067,
+  "versoes": [
+   [
+    "/assets/r/fotos-celular-mensagens-360.webp",
+    360
+   ],
+   [
+    "/assets/r/fotos-celular-mensagens-480.webp",
+    480
+   ],
+   [
+    "/assets/r/fotos-celular-mensagens-640.webp",
+    640
+   ],
+   [
+    "/assets/r/fotos-celular-mensagens-720.webp",
+    720
+   ],
+   [
+    "/assets/r/fotos-celular-mensagens-960.webp",
+    960
+   ]
+  ]
+ },
  "/assets/fotos/ceu-avioes.webp": {
   "w": 1920,
   "h": 1280,
@@ -850,6 +902,32 @@
    [
     "/assets/r/fotos-janela-aviao-720.webp",
     720
+   ]
+  ]
+ },
+ "/assets/fotos/lisboa-ladeira.webp": {
+  "w": 1600,
+  "h": 899,
+  "versoes": [
+   [
+    "/assets/r/fotos-lisboa-ladeira-360.webp",
+    360
+   ],
+   [
+    "/assets/r/fotos-lisboa-ladeira-480.webp",
+    480
+   ],
+   [
+    "/assets/r/fotos-lisboa-ladeira-640.webp",
+    640
+   ],
+   [
+    "/assets/r/fotos-lisboa-ladeira-720.webp",
+    720
+   ],
+   [
+    "/assets/r/fotos-lisboa-ladeira-960.webp",
+    960
    ]
   ]
  },

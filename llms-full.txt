@@ -6106,29 +6106,37 @@ Antes da emissão, a desistência tem estorno. Depois, o cancelamento segue o pr
 
 ---
 
-# Onde vender milhas com segurança: como funciona
+# Venda de milhas: simule o lucro e veja onde vender
 
 Endereço: https://gonorte.com.br/vender-milhas/
 
-Onde vender milhas, como funciona a negociação de milhas, os riscos de negociar com desconhecidos e como saber se a venda dá lucro antes de fechar.
+Simule a venda de milhas: quanto você recebe e o lucro por milheiro. Veja onde vender Smiles, LATAM, Azul e TAP, as regras de cada programa e os riscos.
 
 Guia
 
-## Vender milhas com segurança: receba por PIX e saiba o lucro antes
+## Venda de milhas: simule o lucro e venda com segurança
 
 Como a venda de milhas funciona, como saber se ela dá lucro e o que fazer para não levar calote nem cair em golpe.
 
-Ver ofertas de compra no GO Balcão Calcular o lucro da venda
+Ver ofertas de compra no GO Balcão Simular a venda
+
+Você recebe, já sem as taxas –
+
+Lucro da venda – Informe o seu custo para ver o lucro
+
+Não sabe o seu custo? Descubra na calculadora de custo do milheiro. O simulador não dá cotação: o preço é o da oferta que você tem em mãos.
 
 ### Como a venda de milhas funciona
 
 As milhas não passam de uma conta para outra. Quem "vende milhas" emite uma passagem com as milhas da própria conta, em nome de um passageiro indicado pelo comprador, e recebe por isso um valor combinado por milheiro (cada 1.000 milhas). O comprador pode ser uma pessoa, uma agência ou uma empresa que compra milhas.
 
+Na compra e venda de milhas, cada lado cuida de uma parte. Quem compra informa o voo e os passageiros, paga e confere a reserva. Quem vende emite, envia o localizador e responde pela conta usada. Se você está do lado de quem viaja, veja o guia comprar milhas.
+
 ### Antes de tudo: o regulamento do seu programa
 
 Cada programa de fidelidade tem regras próprias sobre emissões para terceiros. Emitir para outra pessoa é permitido, com limite. Já a venda contraria o regulamento dos três programas nacionais: LATAM Pass, Smiles e Azul Fidelidade preveem suspensão da conta de quem negocia milhas com terceiros fora das regras deles, e a LATAM e a Smiles preveem também a exclusão. Quem vende assume esse risco, com ou sem intermediário.
 
-As regras que mais pesam para quem vende, conferidas nos regulamentos em 27 de dezembro de 2026
+As regras que mais pesam para quem vende, conferidas nos regulamentos em 27 e 28 de dezembro de 2026
 
 Programa | Para quantas pessoas dá para emitir | Quando a vaga volta |
 
@@ -6138,13 +6146,17 @@ Smiles | Você e mais 25 pessoas distintas | Em 1º de janeiro |
 
 Azul Fidelidade | De 7 a 15 beneficiários, conforme o nível | Ao trocar o nome, com 30 dias de carência |
 
+TAP Miles&Go | Até 10 beneficiários distintos | Em 1º de janeiro |
+
 Cada programa tem um guia próprio, com os itens do regulamento, a conta do lucro e o passo a passo:
 
 - Como vender milhas LATAM Pass
 
-- Como vender milhas Smiles
+- Como vender milhas Smiles, o programa da Gol
 
 - Como vender milhas Azul
+
+- Como vender milhas TAP Miles&Go
 
 - Como vender pontos Livelo: a Livelo não permite ceder pontos, e o caminho passa por um programa aéreo
 
@@ -6182,6 +6194,8 @@ Negociação de milhas entre pessoas (um balcão de milhas) | O comprador diz qu
 
 Usar as milhas | Emitir passagens para você ou para a família. | Muitas vezes é o melhor valor por milha. Compare com a calculadora de milhas. |
 
+Para comparar as empresas pelo nome, com prazo, mínimo e pedido de senha, veja como escolher o melhor site para vender milhas. Se a oferta veio de WhatsApp ou Telegram, leia antes sobre grupos de venda de milhas.
+
 Em qualquer opção, saiba o seu custo do milheiro antes de fechar: é ele que diz se a venda deu lucro.
 
 ### Como funciona a venda no GO Balcão
@@ -6190,7 +6204,7 @@ No GO Balcão, quem quer comprar publica a oferta (programa, quantidade e preço
 
 O GO Balcão não muda as regras dos programas: a responsabilidade pelo uso da conta continua sendo do titular.
 
-Do outro lado da negociação, veja o guia comprar milhas. Para organizar custo e lucro antes de vender, veja o guia de gestão de milhas.
+Para organizar custo e lucro antes de vender, veja o guia de gestão de milhas.
 
 ### Dúvidas de quem quer vender milhas
 
@@ -6201,6 +6215,10 @@ Por PIX. Com intermediação, você recebe depois da emissão: quando o comprado
 É permitido vender milhas?
 
 Os regulamentos da LATAM Pass, da Smiles e do Azul Fidelidade permitem emitir para outras pessoas, dentro de um limite, mas preveem punição para quem negocia milhas com terceiros fora das regras. A conta pode ser suspensa. A decisão e o risco são do titular.
+
+Como simular a venda de milhas?
+
+Divida as milhas por 1.000 e multiplique pelo preço do milheiro. Depois, tire as taxas que ficam com você e o que as milhas custaram. Exemplo: 50.000 milhas a R$ 18,50 dão R$ 925,00; com custo de R$ 15,00 por milheiro (R$ 750,00), sobram R$ 175,00.
 
 Quanto se paga pelo milheiro?
 
@@ -6359,6 +6377,306 @@ No levantamento de 2025 e 2026, setembro, outubro e novembro concentraram o maio
 De onde vêm as promoções do calendário?
 
 Das notícias de promoções publicadas pelos blogs Passageiro de Primeira e Pontos pra Voar, lidas pelo robô do GO Manager. Cada promoção leva o link da matéria de onde saiu.
+
+---
+
+# Vender milhas TAP Miles&Go: regras, limite e lucro
+
+Endereço: https://gonorte.com.br/blog/como-vender-milhas-tap/
+
+Vender milhas TAP Miles&Go: o que os termos proíbem, o limite de 10 beneficiários por ano, a validade de 3 anos e a conta para saber se a venda dá lucro.
+
+## Como vender milhas TAP Miles&Go: o limite de 10 pessoas, as regras e o lucro
+
+Na TAP, vender milhas é emitir passagens para outras pessoas, com limite de 10 beneficiários por ano. Veja o que os termos dizem, a validade e a conta do lucro.
+
+O TAP Miles&Go é o programa de fidelidade da TAP Air Portugal. Quem procura "venda de milhas TAP" costuma ter pontos de cartão transferidos para lá ou saldo de viagens à Europa. Como nos outros programas, vender significa emitir a passagem de outra pessoa com as suas milhas.
+
+Três regras publicadas pela TAP, consultadas em 28 de dezembro de 2026, decidem quase tudo:
+
+- Venda: os termos classificam como fraude negociar milhas com terceiros fora das regras do programa. Quem vende assume o risco de perder a conta.
+
+- Limite: até 10 beneficiários diferentes por ano civil.
+
+- Validade: 3 anos, em regra. Algumas milhas bônus valem só 1 ano.
+
+### Pode vender milhas TAP? O que dizem os termos
+
+Emitir para outra pessoa é permitido, pela lista de beneficiários. Vender, não. Os Termos e Condições do TAP Miles&Go e a página da lista de beneficiários dizem que:
+
+- negociar passagens com milhas é uma violação, com suspensão da conta por 6 meses ou exclusão, conforme a gravidade;
+
+- se houver nova violação depois da suspensão, a exclusão é definitiva;
+
+- com fraude confirmada, a TAP cancela a conta e anula as milhas e as reservas ligadas a ela;
+
+- o titular não pode passar o número da conta e a senha a terceiros, nem a familiares.
+
+Repare no terceiro ponto: a anulação atinge também as reservas. O passageiro pode ficar sem o voo, e o comprador vai cobrar de você. Nenhum intermediário muda essa regra.
+
+### O limite de 10 beneficiários
+
+- A lista se forma sozinha. Cada pessoa nova para quem você emite ocupa uma vaga. Não dá para cadastrar nomes antes.
+
+- Zera em janeiro. A contagem vale de 1º de janeiro a 31 de dezembro.
+
+- Emissões ilimitadas para quem já está na lista. Dentro do ano, o mesmo passageiro não gasta outra vaga.
+
+- O nome precisa ser igual. A TAP avisa que pequenas variações podem contar como duas pessoas.
+
+- O reembolso libera a vaga, se aquela era a única passagem do beneficiário.
+
+São menos vagas do que na LATAM Pass e na Smiles, que permitem 25 pessoas. Por isso, uma emissão com muitas milhas para um só passageiro aproveita melhor a conta.
+
+### Quanto vale o milheiro TAP e como saber se dá lucro
+
+Não há tabela oficial. O preço é combinado e muda com a quantidade e o prazo. O que você controla é o custo. Se comprou pontos em euro ou em dólar, converta para reais com o câmbio do dia da compra e some o IOF, se houve.
+
+Um exemplo, só para mostrar a conta (não é cotação nem promessa):
+
+Você tem 60.000 milhas TAP, com custo de R$ 27,00 o milheiro: 60 × R$ 27,00 = R$ 1.620,00.
+
+O comprador paga R$ 32,00 o milheiro: 60 × R$ 32,00 = R$ 1.920,00.
+
+Lucro: R$ 300,00, antes de taxas que forem suas.
+
+As passagens com milhas da TAP têm taxas e podem ter sobretaxa da companhia, cobradas em dinheiro. Combine antes quem paga e coloque o valor no simulador de venda de milhas.
+
+### Como vender com menos risco
+
+- Confira o saldo e a data de validade na sua conta.
+
+- Veja quantas vagas de beneficiário ainda tem no ano.
+
+- Peça o voo, as datas e os nomes iguais aos dos passaportes.
+
+- Combine por escrito preço, taxas e o que acontece se o voo mudar.
+
+- Só emita com o pagamento garantido, de preferência com intermediação.
+
+- Nunca passe a senha. Se o site de compra pede acesso à conta, lembre que isso contraria os termos da TAP.
+
+Para escolher onde vender, veja como comparar os sites que compram milhas. Se a proposta veio de um grupo, leia sobre grupos de venda de milhas.
+
+### Vender ou usar as milhas TAP?
+
+Faça as duas contas. Compare o que receberia na venda com o preço em dinheiro da passagem que você emitiria. A calculadora de milhas mostra quanto cada milheiro rende numa emissão. Se render mais do que o comprador paga e você pretende viajar, use as milhas.
+
+### Perguntas frequentes
+
+Para quantas pessoas posso emitir com milhas TAP?
+
+Até 10 beneficiários diferentes por ano civil. Para quem já está na lista, as emissões são ilimitadas dentro do ano.
+
+Quanto tempo valem as milhas TAP Miles&Go?
+
+3 anos a partir da atividade, em regra. Algumas milhas bônus, como as de certas promoções, valem 1 ano.
+
+É permitido vender milhas TAP?
+
+Não. Os termos tratam a negociação de milhas com terceiros fora das regras como fraude, com suspensão ou cancelamento da conta. Quem vende assume esse risco.
+
+Dá para transferir milhas TAP para outra pessoa?
+
+A TAP tem um serviço pago de transferência entre contas Miles&Go. Quem transfere paga a taxa. Confira o custo no site antes: ele pode consumir o lucro.
+
+Exemplo com números ilustrativos. Regras consultadas em 28 de dezembro de 2026: confira os termos atuais da TAP antes de negociar.
+
+---
+
+# Grupo de venda de milhas: como funciona e riscos
+
+Endereço: https://gonorte.com.br/blog/grupo-de-venda-de-milhas/
+
+Como funciona um grupo de venda de milhas no WhatsApp ou Telegram, os golpes contra quem vende e um roteiro seguro para emitir só com o pagamento garantido.
+
+## Grupo de venda de milhas: como funciona, os riscos e como se proteger
+
+Em grupos de WhatsApp e Telegram dá para achar comprador rápido, mas ninguém confere quem está do outro lado. Veja os golpes contra quem vende e como negociar.
+
+Um grupo de venda de milhas é uma conversa de WhatsApp, Telegram ou Facebook em que compradores e vendedores publicam ofertas. Quem quer comprar escreve o programa, a quantidade e o preço por milheiro. Quem tem milhas chama no privado, e os dois combinam o resto.
+
+É de graça e rápido. O problema é que, num grupo aberto, ninguém confere a identidade, segura o pagamento ou resolve a briga. Este guia é para quem vende. Se você quer comprar, veja os riscos de comprar milhas em grupos.
+
+### Como ler uma oferta
+
+As mensagens costumam ser curtas. Um exemplo inventado:
+
+"Compro 80k Smiles, 17,50, 2 CPFs, emissão hoje, PIX após emissão"
+
+80k: 80.000 milhas. 17,50: preço por milheiro, ou seja, R$ 1.400,00 no total.
+
+2 CPFs: a emissão usa 2 vagas de passageiro da sua conta.
+
+PIX após emissão: você emite antes de receber. O risco é seu.
+
+Antes de responder, veja se dá lucro no simulador de venda de milhas.
+
+### Os golpes contra quem vende
+
+- Emitiu e não recebeu. O comprador some depois do localizador ou diz que o PIX "está em análise". Confira o saldo no seu banco, nunca pela imagem do comprovante.
+
+- PIX contestado. O dinheiro vem da conta de outra vítima, que pede a devolução. Desconfie quando o nome de quem paga não é o de quem negocia.
+
+- Pedido de senha ou código. "Só para emitir mais rápido." Com o acesso, a pessoa leva o saldo inteiro.
+
+- Falso intermediário. Alguém se apresenta como administrador do grupo e oferece segurar o pagamento. Fale com o administrador pelo contato que está no grupo, e não pelo que chamou você.
+
+- Grupo copiado. Mesmo nome e mesma foto de um grupo conhecido, com outra pessoa por trás.
+
+Veja casos reais no guia de golpes com milhas.
+
+### Roteiro para vender num grupo com menos risco
+
+- Confirme quem é a pessoa. Nome completo, há quanto tempo está no grupo e referências de vendedores que você consiga chamar.
+
+- Escreva o combinado. Voo, passageiros, preço, quem paga as taxas, prazo do PIX e o que acontece se o voo mudar.
+
+- Garanta o pagamento antes de emitir. Com intermediação de alguém que os dois conheçam, ou em partes.
+
+- Confira os nomes com o documento antes de confirmar a emissão.
+
+- Guarde tudo. Conversa, comprovante e localizador.
+
+- Anote a vaga usada. Cada passageiro novo conta no limite do programa.
+
+### Grupo aberto ou balcão com regras
+
+Ponto | Grupo aberto | GO Balcão |
+
+Quem negocia | Qualquer pessoa que entrar | Só quem teve a identidade conferida |
+
+Pagamento | Combinado entre vocês | PIX direto ou intermediado pela GONORTE |
+
+Reputação | O que contarem no grupo | Avaliações e histórico públicos |
+
+Se der problema | Você resolve com a pessoa | Regras escritas e suporte |
+
+Custo | Normalmente grátis | Assinatura e taxa de intermediação |
+
+O GO Balcão também funciona no Telegram: o comprador publica a oferta, e você aceita ou faz contraproposta pelo bot. Os preços estão em planos. Para comparar com empresas que compram milhas, veja como escolher o melhor site para vender milhas.
+
+Em qualquer um dos dois, os programas não permitem negociar milhas com terceiros fora das regras deles, e a conta de quem vende pode ser suspensa. Os detalhes estão no guia de venda de milhas.
+
+### Perguntas frequentes
+
+Grupo de venda de milhas é confiável?
+
+Depende de quem administra e das regras. Num grupo aberto, qualquer pessoa entra e ninguém garante o pagamento. Só negocie com identidade confirmada e pagamento garantido antes da emissão.
+
+Devo emitir antes de receber o PIX?
+
+Não para quem você não conhece. Combine intermediação ou receba antes. Depois de emitida, a passagem pode ser usada mesmo que o pagamento não chegue.
+
+Grupo pago é mais seguro que grupo grátis?
+
+Pagar para entrar não garante nada. Veja se há conferência de identidade, regra escrita para problemas e alguém que responda por ela.
+
+Este texto é informativo. Leia o regulamento do seu programa antes de negociar.
+
+---
+
+# Melhor site para vender milhas: como comparar
+
+Endereço: https://gonorte.com.br/blog/melhor-site-para-vender-milhas/
+
+Qual o melhor site para vender milhas? Compare MaxMilhas, HotMilhas, Bankmilhas, FlipMilhas e outros por preço, prazo, mínimo e pedido de senha.
+
+## Melhor site para vender milhas: como comparar preço, prazo e risco
+
+O melhor site depende de quanto você tem, de quando quer receber e de quanto risco aceita. Veja o que cada um publica e as cinco perguntas para fazer antes de vender.
+
+Não existe um melhor site para vender milhas para todo mundo. Existe o melhor para a sua situação:
+
+- Quer resolver rápido e vender uma vez: uma empresa que compra milhas, com pagamento por PIX em prazo curto.
+
+- Vende sempre e quer discutir o preço: um balcão ou marketplace, onde o comprador publica a oferta ou você anuncia.
+
+- Não aceita passar a senha da conta: um lugar onde você mesmo emite a passagem.
+
+Um aviso de transparência: a GONORTE tem o GO Balcão, que é uma das opções desta página. Por isso, os dados das outras empresas vêm do que elas mesmas publicam, com a data da consulta.
+
+### O que cada site publica
+
+Consulta feita em 28 de dezembro de 2026. Prazos e mínimos mudam: confirme antes de fechar.
+
+Site | Modelo | Prazo e condições |
+
+MaxMilhas | Você faz uma oferta, e ela é usada quando alguém compra uma passagem | A partir de 5 dias depois da emissão, conforme a modalidade |
+
+HotMilhas | Cotação para Smiles, LATAM Pass e Azul | A página inicial não informa o prazo: confira na cotação |
+
+Bankmilhas | Cotação e compra direta | PIX em até 7 dias depois da aprovação do pedido. Você disponibiliza o acesso à conta |
+
+FlipMilhas | Cotação e compra direta | Anuncia PIX em até 1 minuto. Mínimo de 30.000 milhas |
+
+Mais Milhas | Cotação e compra direta, com contrato digital | PIX até o dia seguinte ou, por um valor maior, em até 30 dias |
+
+Compro Milhas | Marketplace: você anuncia pelo seu preço ou pede cotação | Confira no anúncio ou na cotação |
+
+GO Balcão (nosso) | O comprador publica a oferta no Telegram, e você aceita ou faz contraproposta | Com intermediação, PIX quando o comprador confirma a emissão ou em até 3 dias. Você emite, sem passar a senha. Vender exige assinatura do Módulo Milheiro |
+
+### Venda de milhas: cotação publicada pelos sites
+
+Dois sites mostram valores médios na página de venda. Convertemos para o preço do milheiro, para dar uma ordem de grandeza:
+
+Programa | MaxMilhas | FlipMilhas |
+
+Smiles | R$ 17,40 | R$ 18,50 |
+
+LATAM Pass | R$ 27,32 | R$ 29,00 |
+
+Azul | R$ 16,66 | R$ 16,25 |
+
+São médias divulgadas pelas empresas em 28 de dezembro de 2026, e não ofertas garantidas. A sua cotação muda com a quantidade, o prazo e o dia. Coloque o valor que receber no simulador de venda de milhas e veja se sobra lucro.
+
+### Cinco perguntas antes de escolher
+
+- Quanto cai na conta, e quando? Um preço maior para receber em 30 dias pode ser pior que um menor para receber amanhã. Enquanto você espera, o risco é seu.
+
+- O site pede a senha do programa? É comum em empresas que emitem por você. Os regulamentos de LATAM Pass, Smiles, Azul Fidelidade e TAP Miles&Go vedam passar a senha a terceiros. Quem aceita perde o controle das emissões e das vagas de passageiro.
+
+- Quantas vagas de CPF a venda vai usar? Se o site decide os passageiros, uma venda de 100.000 milhas pode ocupar várias vagas do seu limite.
+
+- Qual é a situação financeira da empresa? Pesa principalmente quando ela paga depois de usar as suas milhas.
+
+- O que acontece se a emissão for cancelada? A regra precisa estar escrita no contrato ou nos termos.
+
+### 123milhas, MaxMilhas e HotMilhas: o que saber
+
+As três empresas são do mesmo grupo. Em fevereiro de 2026, o Panrotas informou que a 123milhas seguia em recuperação judicial, num processo que envolve também a HotMilhas e a MaxMilhas, com dívidas estimadas em R$ 2,4 bilhões. Em 28 de dezembro de 2026, os sites da MaxMilhas e da HotMilhas seguiam recebendo cotações.
+
+Recuperação judicial não é falência. Ainda assim, quem vende a prazo para qualquer empresa fica na posição de credor até receber. Consulte a situação atual do processo e prefira prazos curtos.
+
+### Site que compra ou balcão: qual paga mais?
+
+A empresa que compra as suas milhas precisa revender com margem, e essa margem sai do preço que ela paga a você. No balcão, você negocia com quem vai usar as milhas e pode pedir mais. Em troca, cuida da conversa, da emissão e do pós-venda, e pode haver assinatura.
+
+Faça a conta com o custo fixo. O Módulo Milheiro do GO Balcão custa R$ 79,90 por mês. Se o balcão render R$ 1,00 a mais por milheiro, a assinatura só se paga a partir de 80.000 milhas vendidas no mês. Para uma venda única e pequena, a empresa que compra tende a ser mais prática. Veja como funciona um balcão de milhas.
+
+### O risco que nenhum site elimina
+
+Os programas punem a negociação de milhas com terceiros fora das regras deles, com suspensão ou até exclusão da conta. Isso vale para qualquer site desta página, inclusive o nosso. Os itens de cada regulamento estão nos guias de LATAM Pass, Smiles, Azul e TAP.
+
+### Perguntas frequentes
+
+Qual é o melhor site para vender milhas?
+
+Depende da quantidade, do prazo e do risco que você aceita. Para uma venda única, compare empresas que pagam por PIX em prazo curto. Para vender com frequência e discutir preço, veja um balcão ou marketplace. Peça cotação em pelo menos dois lugares no mesmo dia.
+
+É seguro passar a senha do programa para vender milhas?
+
+Os regulamentos dos principais programas vedam passar a senha a terceiros. Com ela, outra pessoa pode emitir para quem quiser e usar as suas vagas de passageiro. Prefira emitir você mesmo.
+
+Qual site paga mais pelas milhas?
+
+Muda conforme o programa, a quantidade, o prazo e o dia. Compare o valor por milheiro, já sem taxas, e o prazo de pagamento de cada proposta.
+
+Qual a quantidade mínima para vender milhas?
+
+Cada site define a sua. A FlipMilhas, por exemplo, informava mínimo de 30.000 milhas em 28 de dezembro de 2026. No balcão, vale o que comprador e vendedor combinarem.
+
+MaxMilhas, HotMilhas, 123milhas, Bankmilhas, FlipMilhas, Mais Milhas e Compro Milhas são marcas dos respectivos donos, sem relação com a GONORTE. As informações foram consultadas em 28 de dezembro de 2026 e podem ter mudado.
 
 ---
 
@@ -7342,6 +7660,10 @@ Preciso informar a minha senha ao comprador?
 
 Não. Quem emite a passagem é você, na sua conta. Quem pede a senha está tentando aplicar um golpe.
 
+Qual o melhor site para a venda de milhas Azul?
+
+Depende da quantidade e do prazo. Compare o valor por milheiro, quando o dinheiro cai e se o site pede a sua senha, o que o regulamento veda. Veja como comparar os sites.
+
 Regras de beneficiários, taxas e prazos do Azul Fidelidade mudam com frequência: confira sempre no site ou no app da Azul antes de vender.
 
 ---
@@ -7484,6 +7806,10 @@ Preciso informar a minha senha ao comprador?
 
 Não. Quem emite é você, na sua conta. Login e senha são de uso pessoal, e pedido de senha é sinal de golpe.
 
+Qual o melhor site para a venda de milhas LATAM?
+
+Depende da quantidade e do prazo. Compare o valor por milheiro, quando o dinheiro cai e se o site pede a sua senha, o que os Termos vedam. Veja como comparar os sites.
+
 Limites, regras e prazos da LATAM Pass mudam: confira sempre os Termos e Condições atuais no site da LATAM Pass antes de vender.
 
 ---
@@ -7588,7 +7914,7 @@ No GO Balcão, a referência do milheiro de cada programa aparece quando há neg
 
 - Com intermediação, o comprador paga à GONORTE e você recebe por PIX depois da emissão: quando o comprador confirma ou em até 3 dias, se não houver reclamação.
 
-Vende milhas de outros programas? Veja também como vender milhas LATAM Pass, pontos Azul e pontos Livelo.
+Vende milhas de outros programas? Veja também como vender milhas LATAM Pass, pontos Azul, milhas TAP e pontos Livelo.
 
 ### Cuidados para não cair em golpe
 
@@ -7603,6 +7929,14 @@ Vende milhas de outros programas? Veja também como vender milhas LATAM Pass, po
 Mais exemplos no guia golpes com milhas.
 
 ### Perguntas frequentes
+
+Vender milhas da Gol é o mesmo que vender milhas Smiles?
+
+Sim. A Smiles é o programa de fidelidade da Gol, então quem procura vender milhas da Gol está falando das milhas Smiles.
+
+Como ver a cotação da venda de milhas Smiles?
+
+Peça proposta em pelo menos dois lugares no mesmo dia e compare o valor por milheiro e o prazo. O guia melhor site para vender milhas mostra médias publicadas por dois sites, com a data da consulta.
 
 Para quantas pessoas posso emitir com milhas Smiles?
 
@@ -10098,7 +10432,7 @@ Os riscos de comprar milhas direto em grupos de WhatsApp e Telegram e um checkli
 
 Em grupos abertos, qualquer pessoa pode se apresentar como vendedor. Veja onde estão os riscos e o que conferir antes de pagar.
 
-Muita gente compra milhas em grupos de WhatsApp e Telegram, direto com quem anuncia. Pode deixar uma viagem bem mais barata. Mas, como o dinheiro e a passagem passam por pessoas que muitas vezes não se conhecem, vale entender onde estão os riscos antes de pagar. O guia completo, com o que você recebe e quanto custa, está em comprar milhas.
+Muita gente compra milhas em grupos de WhatsApp e Telegram, direto com quem anuncia. Pode deixar uma viagem bem mais barata. (Se você está do lado de quem vende, veja grupo de venda de milhas.) Mas, como o dinheiro e a passagem passam por pessoas que muitas vezes não se conhecem, vale entender onde estão os riscos antes de pagar. O guia completo, com o que você recebe e quanto custa, está em comprar milhas.
 
 ### Como funciona a compra de milhas em grupos?
 

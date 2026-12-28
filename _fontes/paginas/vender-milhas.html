@@ -1,40 +1,67 @@
 <!--
-titulo: Onde vender milhas com segurança: como funciona | GONORTE
-descricao: Onde vender milhas, como funciona a negociação de milhas, os riscos de negociar com desconhecidos e como saber se a venda dá lucro antes de fechar.
+titulo: Venda de milhas: simule o lucro e veja onde vender | GONORTE
+descricao: Simule a venda de milhas: quanto você recebe e o lucro por milheiro. Veja onde vender Smiles, LATAM, Azul e TAP, as regras de cada programa e os riscos.
 caminho: /vender-milhas/
-atualizado: 2026-12-27
+atualizado: 2026-12-28
 menu: recursos
-migalha: Vender milhas
+migalha: Venda de milhas
+jsonld: faq-pagina
 -->
 <section class="page-hero" aria-labelledby="titulo">
   <div class="wrap center">
     <span class="kicker">Guia</span>
-    <h1 id="titulo" data-split="100">Vender milhas com segurança: receba por PIX e saiba o lucro antes</h1>
+    <h1 id="titulo" data-split="100">Venda de milhas: simule o lucro e venda com segurança</h1>
     <p class="lead-p gx-reveal" style="--gx-delay:400ms">Como a venda de milhas funciona, como saber se ela dá lucro e o que fazer para não levar calote nem cair em golpe.</p>
-    <div class="ctas gx-reveal" style="--gx-delay:550ms"><a class="btn btn-gold" href="https://balcao.gonorte.com.br/" data-utm="vender_hero_balcao">Ver ofertas de compra no GO Balcão</a><a class="btn btn-ghost" href="/calculadora-custo-do-milheiro/">Calcular o lucro da venda</a></div>
+    <div class="ctas gx-reveal" style="--gx-delay:550ms"><a class="btn btn-gold" href="https://balcao.gonorte.com.br/" data-utm="vender_hero_balcao">Ver ofertas de compra no GO Balcão</a><a class="btn btn-ghost" href="#simular">Simular a venda</a></div>
+  </div>
+</section>
+<section class="sec" id="simular" style="padding-top:24px;scroll-margin-top:90px" aria-label="Simulador de venda de milhas">
+  <div class="wrap contact-wrap">
+    <form class="cform gx-reveal" id="simvenda" novalidate>
+      <h2>Simular a venda de milhas</h2>
+      <p class="hint">Preencha com a oferta que você recebeu. Nada é enviado: a conta acontece no seu navegador. Campos com * são obrigatórios.</p>
+      <div class="fgrid">
+        <label>Milhas que vai vender *<input name="milhas" inputmode="numeric" autocomplete="off" placeholder="50.000" required></label>
+        <label>Preço por milheiro (R$) *<input name="preco" inputmode="decimal" autocomplete="off" placeholder="Ex.: 18,50" required></label>
+        <label>Seu custo por milheiro (R$)<input name="custo" inputmode="decimal" autocomplete="off" placeholder="Ex.: 15,00"></label>
+        <label>Taxas que ficam com você (R$)<input name="taxas" inputmode="decimal" autocomplete="off" placeholder="0"></label>
+        <label class="full">Passageiros novos na emissão<input name="pax" inputmode="numeric" autocomplete="off" placeholder="1"></label>
+      </div>
+      <p class="err" role="alert" aria-live="polite"></p>
+      <button class="btn btn-primary" type="submit">Simular</button>
+    </form>
+    <div class="channels" id="resultado" aria-live="polite">
+      <div class="contact gx-card calc-res"><span><small>Você recebe, já sem as taxas</small><b data-out="recebe">–</b></span></div>
+      <div class="contact gx-card calc-res"><span><small>Lucro da venda</small><b data-out="lucro">–</b><small data-out="lucro-milheiro">Informe o seu custo para ver o lucro</small></span></div>
+      <div class="contact gx-card calc-res" data-vaga hidden><span><small>Lucro por vaga de passageiro usada</small><b data-out="vaga">–</b></span></div>
+      <p class="note">Não sabe o seu custo? Descubra na <a href="/calculadora-custo-do-milheiro/">calculadora de custo do milheiro</a>. O simulador não dá cotação: o preço é o da oferta que você tem em mãos.</p>
+    </div>
   </div>
 </section>
 <section class="sec" style="padding-top:0" aria-label="Guia para vender milhas">
   <div class="post-corpo wrap" style="padding-top:8px;padding-bottom:24px">
     <h2>Como a venda de milhas funciona</h2>
     <p>As milhas não passam de uma conta para outra. Quem "vende milhas" <strong>emite uma passagem com as milhas da própria conta, em nome de um passageiro indicado pelo comprador</strong>, e recebe por isso um valor combinado por milheiro (cada 1.000 milhas). O comprador pode ser uma pessoa, uma agência ou uma empresa que compra milhas.</p>
+    <p>Na <strong>compra e venda de milhas</strong>, cada lado cuida de uma parte. Quem compra informa o voo e os passageiros, paga e confere a reserva. Quem vende emite, envia o localizador e responde pela conta usada. Se você está do lado de quem viaja, veja o guia <a href="/comprar-milhas/">comprar milhas</a>.</p>
 
     <h2>Antes de tudo: o regulamento do seu programa</h2>
     <p>Cada programa de fidelidade tem regras próprias sobre emissões para terceiros. Emitir para outra pessoa é permitido, com limite. Já a venda contraria o regulamento dos três programas nacionais: LATAM Pass, Smiles e Azul Fidelidade preveem suspensão da conta de quem negocia milhas com terceiros fora das regras deles, e a LATAM e a Smiles preveem também a exclusão. Quem vende assume esse risco, com ou sem intermediário.</p>
     <table>
-      <caption>As regras que mais pesam para quem vende, conferidas nos regulamentos em 27 de dezembro de 2026</caption>
+      <caption>As regras que mais pesam para quem vende, conferidas nos regulamentos em 27 e 28 de dezembro de 2026</caption>
       <thead><tr><th scope="col">Programa</th><th scope="col">Para quantas pessoas dá para emitir</th><th scope="col">Quando a vaga volta</th></tr></thead>
       <tbody>
         <tr><th scope="row">LATAM Pass</th><td>25 terceiros distintos</td><td>A cada período de 12 meses</td></tr>
         <tr><th scope="row">Smiles</th><td>Você e mais 25 pessoas distintas</td><td>Em 1º de janeiro</td></tr>
         <tr><th scope="row">Azul Fidelidade</th><td>De 7 a 15 beneficiários, conforme o nível</td><td>Ao trocar o nome, com 30 dias de carência</td></tr>
+        <tr><th scope="row">TAP Miles&amp;Go</th><td>Até 10 beneficiários distintos</td><td>Em 1º de janeiro</td></tr>
       </tbody>
     </table>
     <p>Cada programa tem um guia próprio, com os itens do regulamento, a conta do lucro e o passo a passo:</p>
     <ul>
       <li><a href="/blog/como-vender-milhas-latam/">Como vender milhas LATAM Pass</a></li>
-      <li><a href="/blog/como-vender-milhas-smiles/">Como vender milhas Smiles</a></li>
+      <li><a href="/blog/como-vender-milhas-smiles/">Como vender milhas Smiles</a>, o programa da Gol</li>
       <li><a href="/blog/como-vender-milhas-azul/">Como vender milhas Azul</a></li>
+      <li><a href="/blog/como-vender-milhas-tap/">Como vender milhas TAP Miles&amp;Go</a></li>
       <li><a href="/blog/como-vender-pontos-livelo/">Como vender pontos Livelo</a>: a Livelo não permite ceder pontos, e o caminho passa por um programa aéreo</li>
     </ul>
 
@@ -65,12 +92,13 @@ migalha: Vender milhas
         <tr><td>Usar as milhas</td><td>Emitir passagens para você ou para a família.</td><td>Muitas vezes é o melhor valor por milha. Compare com a <a href="/calculadora-valor-da-milha/">calculadora de milhas</a>.</td></tr>
       </tbody>
     </table>
+    <p>Para comparar as empresas pelo nome, com prazo, mínimo e pedido de senha, veja <a href="/blog/melhor-site-para-vender-milhas/">como escolher o melhor site para vender milhas</a>. Se a oferta veio de WhatsApp ou Telegram, leia antes sobre <a href="/blog/grupo-de-venda-de-milhas/">grupos de venda de milhas</a>.</p>
     <p>Em qualquer opção, saiba o seu custo do milheiro antes de fechar: é ele que diz se a venda deu lucro.</p>
 
     <h2>Como funciona a venda no GO Balcão</h2>
     <p>No <a href="https://balcao.gonorte.com.br/" data-utm="vender_hub_balcao">GO Balcão</a>, quem quer comprar publica a oferta (programa, quantidade e preço do milheiro) e você aceita ou faz contraproposta pelo bot no Telegram, com alertas dos programas em que tem milhas. A sua identidade é conferida pela equipe, e o perfil do comprador mostra a reputação e o selo de verificação de quem também já passou pela verificação. Com intermediação, o comprador paga à GONORTE e você recebe por PIX depois da emissão: quando o comprador confirma ou em até 3 dias, se não houver reclamação. A venda faz parte do Módulo Milheiro (veja os <a href="/planos/">planos</a>).</p>
     <p>O GO Balcão não muda as regras dos programas: a responsabilidade pelo uso da conta continua sendo do titular.</p>
-    <p>Do outro lado da negociação, veja o guia <a href="/comprar-milhas/">comprar milhas</a>. Para organizar custo e lucro antes de vender, veja o guia de <a href="/gestao-de-milhas/">gestão de milhas</a>.</p>
+    <p>Para organizar custo e lucro antes de vender, veja o guia de <a href="/gestao-de-milhas/">gestão de milhas</a>.</p>
   </div>
 </section>
 <section class="sec" style="padding-top:0" aria-labelledby="duvidas-titulo">
@@ -79,9 +107,51 @@ migalha: Vender milhas
     <div class="faq" style="margin-top:28px">
       <details class="gx-faq"><summary>Como recebo pela venda no GO Balcão?</summary><p>Por PIX. Com intermediação, você recebe depois da emissão: quando o comprador confirma ou em até 3 dias, se não houver reclamação. Sem intermediação, o comprador paga direto a você em até 20 horas depois da emissão; nesse caso a GONORTE não segura o dinheiro.</p></details>
       <details class="gx-faq"><summary>É permitido vender milhas?</summary><p>Os regulamentos da LATAM Pass, da Smiles e do Azul Fidelidade permitem emitir para outras pessoas, dentro de um limite, mas preveem punição para quem negocia milhas com terceiros fora das regras. A conta pode ser suspensa. A decisão e o risco são do titular.</p></details>
+      <details class="gx-faq"><summary>Como simular a venda de milhas?</summary><p>Divida as milhas por 1.000 e multiplique pelo preço do milheiro. Depois, tire as taxas que ficam com você e o que as milhas custaram. Exemplo: 50.000 milhas a R$ 18,50 dão R$ 925,00; com custo de R$ 15,00 por milheiro (R$ 750,00), sobram R$ 175,00.</p></details>
       <details class="gx-faq"><summary>Quanto se paga pelo milheiro?</summary><p>Não há tabela oficial. O preço é combinado entre comprador e vendedor e varia por programa, quantidade e prazo de emissão.</p></details>
       <details class="gx-faq"><summary>Preciso declarar no imposto de renda?</summary><p>A Receita Federal não publicou orientação específica sobre a venda de milhas por pessoa física. Converse com um contador.</p></details>
     </div>
   </div>
 </section>
 {{cta_b2b}}
+<script>
+// Simulador de venda de milhas: tudo no navegador, nada é enviado
+(function () {
+  var f = document.getElementById("simvenda"); if (!f) return;
+  var err = f.querySelector(".err");
+  function num(v) {
+    v = String(v || "").trim().replace(/\s|R\$/g, "");
+    if (!v) return NaN;
+    if (v.indexOf(",") >= 0) v = v.replace(/\./g, "").replace(",", ".");
+    else if (/^\d{1,3}(\.\d{3})+$/.test(v)) v = v.replace(/\./g, "");
+    return Number(v);
+  }
+  var brl = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
+  function out(k, t) { var el = document.querySelector('[data-out="' + k + '"]'); if (el) el.textContent = t; }
+  function erro(t, campo) { err.textContent = t; campo.focus(); }
+  f.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var milhas = num(f.milhas.value), preco = num(f.preco.value), taxas = num(f.taxas.value || "0"), pax = num(f.pax.value || "1");
+    var temCusto = f.custo.value.trim() !== "", custo = num(f.custo.value);
+    if (!(milhas > 0)) return erro("Informe quantas milhas vai vender.", f.milhas);
+    if (!(preco > 0)) return erro("Informe o preço por milheiro.", f.preco);
+    if (temCusto && !(custo >= 0)) return erro("O custo por milheiro precisa ser 0 ou mais.", f.custo);
+    if (!(taxas >= 0)) return erro("As taxas precisam ser 0 ou mais.", f.taxas);
+    if (!(pax >= 1 && pax % 1 === 0)) return erro("Os passageiros precisam ser 1 ou mais.", f.pax);
+    err.textContent = "";
+    var recebe = milhas / 1000 * preco - taxas, vaga = document.querySelector("[data-vaga]");
+    out("recebe", brl.format(recebe));
+    if (temCusto) {
+      var lucro = recebe - milhas / 1000 * custo;
+      out("lucro", brl.format(lucro));
+      out("lucro-milheiro", (lucro >= 0 ? "Lucro de " : "Prejuízo de ") + brl.format(Math.abs(lucro) / (milhas / 1000)) + " por milheiro");
+      out("vaga", brl.format(lucro / pax));
+      vaga.hidden = false;
+    } else {
+      out("lucro", "–"); out("lucro-milheiro", "Informe o seu custo para ver o lucro"); vaga.hidden = true;
+    }
+    if (window.umami && umami.track) umami.track("usar_calculadora", { qual: "venda_de_milhas" }); // Umami: só o nome da ferramenta, nenhum valor digitado
+    if (window.innerWidth < 900) document.getElementById("resultado").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+})();
+</script>
