@@ -42,6 +42,9 @@ Todas em domínio público (CC0), do Wikimedia Commons. Uso comercial livre, sem
 | mapa-planejamento-viagem.webp | https://commons.wikimedia.org/wiki/File:Planning_a_trip_over_coffee_(Unsplash).jpg |
 | painel-cabine-aviao.webp | https://commons.wikimedia.org/wiki/File:Ready_for_Takeoff_(Unsplash).jpg |
 | notebook-mesa-madeira.webp | https://commons.wikimedia.org/wiki/File:Laptop_and_coffee_on_a_desk.jpg |
+| bussola-na-mao.webp | https://commons.wikimedia.org/wiki/File:Sense_of_direction_(Unsplash).jpg |
+| celular-mensagens.webp | https://commons.wikimedia.org/wiki/File:Messaging_on_smartphone_(22389367255).jpg |
+| lisboa-ladeira.webp | https://commons.wikimedia.org/wiki/File:Lisbon_alley_staircase_(Unsplash).jpg |
 
 As telas em `assets/telas/` são do GO Manager com a conta de demonstração (dados fictícios).
 
