@@ -71,6 +71,14 @@ function confere(ok, msg, extra) {
   const bpv = beacons.find((b) => b.event === "page_view") || {};
   confere(bpv.utm_campaign === "natal_2026" && /^[0-9a-f-]{20,}$/.test(bpv.visitor_id || "") && !("page_title" in bpv) && !("link_url" in bpv), "coletor recebe page_view com visitante e sem título", bpv);
   confere(!JSON.stringify(await page.evaluate(() => window.dataLayer)).includes(bpv.visitor_id), "visitor_id não vai ao dataLayer");
+  // D-053: com permissão, o coletor recebe o client id do GA e os cookies da Meta (o fbc sai do fbclid da URL)
+  await ctx.addCookies([{ name: "_ga", value: "GA1.1.123456789.1798400000", url: BASE }, { name: "_fbp", value: "fb.1.1798400000000.987654321", url: BASE }]);
+  beacons.length = 0;
+  await page.evaluate(() => window.gt("lead_form_view", { form_id: "teste_ids" }));
+  await page.waitForTimeout(200);
+  const bids = (beacons.find((b) => b.event === "lead_form_view") || {}).ids || {};
+  confere(bids.ga === "123456789.1798400000" && bids.fbp === "fb.1.1798400000000.987654321" && /^fb\.1\.\d+\.TESTE123$/.test(bids.fbc || ""), "coletor recebe ga, fbp e fbc com permissão", bids);
+  confere(!JSON.stringify(await page.evaluate(() => window.dataLayer)).includes("987654321"), "os identificadores não vão ao dataLayer");
 
   console.log("3. Volta direto (sem utm) e navega: o último toque continua o do anúncio");
   await page.goto(BASE + "/para-agencias/");
@@ -167,6 +175,7 @@ function confere(ok, msg, extra) {
   anon = beacons.slice(antes);
   confere(anon.some((b) => b.event === "page_view") && anon.some((b) => b.event === "scroll"), "depois de recusar, page_view e rolagem vão anônimos", anon.map((b) => b.event));
   confere(anon.every((b) => /^s-/.test(b.visitor_id) && !JSON.stringify(b).includes("G1")), "anônimo e sem gclid", anon[0]);
+  confere(anon.every((b) => !("ids" in b)), "visita anônima não leva identificadores (D-053)");
   await ctx.close();
 
   console.log("7. Busca orgânica e página de obrigado do checklist");
