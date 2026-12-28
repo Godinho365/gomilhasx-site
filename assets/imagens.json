@@ -1505,6 +1505,16 @@
    ]
   ]
  },
+ "/assets/telas-pc/agencia-cotacao-cliente.webp": {
+  "w": 780,
+  "h": 2160,
+  "versoes": [
+   [
+    "/assets/r/telas-pc-agencia-cotacao-cliente-480.webp",
+    480
+   ]
+  ]
+ },
  "/assets/telas-pc/agencia-crm-passagens.webp": {
   "w": 1440,
   "h": 900,
@@ -1559,6 +1569,24 @@
    ]
   ]
  },
+ "/assets/telas-pc/agencia-funil-pedidos.webp": {
+  "w": 1180,
+  "h": 380,
+  "versoes": [
+   [
+    "/assets/r/telas-pc-agencia-funil-pedidos-480.webp",
+    480
+   ],
+   [
+    "/assets/r/telas-pc-agencia-funil-pedidos-720.webp",
+    720
+   ],
+   [
+    "/assets/r/telas-pc-agencia-funil-pedidos-960.webp",
+    960
+   ]
+  ]
+ },
  "/assets/telas-pc/agencia-go-whats.webp": {
   "w": 1440,
   "h": 900,
@@ -1574,6 +1602,44 @@
    [
     "/assets/r/telas-pc-agencia-go-whats-960.webp",
     960
+   ]
+  ]
+ },
+ "/assets/telas-pc/agencia-lucro-vendas.webp": {
+  "w": 1178,
+  "h": 326,
+  "versoes": [
+   [
+    "/assets/r/telas-pc-agencia-lucro-vendas-480.webp",
+    480
+   ],
+   [
+    "/assets/r/telas-pc-agencia-lucro-vendas-720.webp",
+    720
+   ],
+   [
+    "/assets/r/telas-pc-agencia-lucro-vendas-960.webp",
+    960
+   ]
+  ]
+ },
+ "/assets/telas-pc/agencia-oferta-lucro.webp": {
+  "w": 584,
+  "h": 244,
+  "versoes": [
+   [
+    "/assets/r/telas-pc-agencia-oferta-lucro-480.webp",
+    480
+   ]
+  ]
+ },
+ "/assets/telas-pc/agencia-oferta-prejuizo.webp": {
+  "w": 592,
+  "h": 244,
+  "versoes": [
+   [
+    "/assets/r/telas-pc-agencia-oferta-prejuizo-480.webp",
+    480
    ]
   ]
  },
