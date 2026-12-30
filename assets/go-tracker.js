@@ -403,7 +403,19 @@
     }
   }
 
-  gt("page_view");
+  // page_view só quando a página aparece na tela: o Instagram e o Facebook carregam a página do anúncio por trás antes
+  // do clique (e o navegador pode pré-renderizar). Sem isso, cada carregamento escondido virava um visitante a mais.
+  function quandoVisivel(fn) {
+    if (document.prerendering) { document.addEventListener("prerenderingchange", function () { quandoVisivel(fn); }, { once: true }); return; }
+    if (document.visibilityState === "visible") { fn(); return; }
+    var aoMostrar = function () {
+      if (document.visibilityState !== "visible") return;
+      document.removeEventListener("visibilitychange", aoMostrar);
+      fn();
+    };
+    document.addEventListener("visibilitychange", aoMostrar);
+  }
+  quandoVisivel(function () { gt("page_view"); });
   liberar();
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", iniciar); else iniciar();
 })();

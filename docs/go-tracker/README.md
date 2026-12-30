@@ -64,7 +64,7 @@ fica guardado na conta e no pedido).
 
 | Evento | Quando | Meta Pixel |
 |---|---|---|
-| `page_view` | ao abrir a página (no dataLayer; o GA4 recebe pela tag do Google) | — (o PageView sai do aviso) |
+| `page_view` | quando a página aparece na tela (no dataLayer; o GA4 recebe pela tag do Google). Página carregada por trás (pré-carregamento do anúncio no Instagram/Facebook, pré-renderização do navegador) só conta se for mostrada | — (o PageView sai do aviso) |
 | `scroll` | 25, 50, 75 e 90% (`percent_scrolled`) | — |
 | `outbound_click` | link para fora da GONORTE | — |
 | `whatsapp_click` | `wa.me`, `api.whatsapp.com` e o formulário de contato | Contact |
