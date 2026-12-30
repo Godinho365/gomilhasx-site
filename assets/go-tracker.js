@@ -324,6 +324,9 @@
       gt("whatsapp_click", { cta: cta || (a.classList.contains("wa-float") ? "botao_flutuante" : null), link_domain: u.hostname, link_type: "whatsapp" });
     } else {
       var prod = produtoDoLink(u);
+      // Dentro do próprio produto (ex.: a página de vendas do Balcão), link para a mesma página (#planos, #como) ou para
+      // outra página que não é o pagamento (/membros, /privacidade) não é interesse: só conta o clique que abre o pagamento.
+      if (prod && u.hostname === location.hostname && !/^\/(assinar|checkout)(\/|$)/.test(u.pathname)) prod = null;
       if (prod) {
         levarOrigem(a);
         var info = PRODUTOS[prod[1]];

@@ -82,6 +82,8 @@ fica guardado na conta e no pedido).
 | `video_play` | play num `<video>` ou clique em `[data-gt-video="nome"]` (vídeo que carrega no clique), uma vez por vídeo; `cta` = nome | — |
 | `lead_created`, `lead_qualified`, `manager_signup`, `product_interest`, `purchase`, `subscription_started`, `booking_completed` | já aceitos pelo script; disparados nas fases 2 a 4 (GO Leads, produtos e servidor) | Lead / CompleteRegistration / … |
 
+> Interesse por produto (`balcao_interest`, `manager_interest`, `course_interest`): dentro do próprio produto, só conta o clique que abre o pagamento (`/assinar`, `/checkout`). Âncoras da mesma página (`#planos`) e outras páginas (`/membros`) não contam.
+
 **Parâmetros de todo evento:** `event_id`, `page_location` (sem query), `page_title`, `page_type`, `utm_source`, `utm_medium`, `utm_campaign`, `utm_content`, `utm_term` (último toque), `traffic_type` (direta, orgânica, paga ou referência), `first_source`, `first_medium`, `product_name`, `product_category` e `lead_id` (o glr; `null` quando não há).
 
 **Extras:** `form_id`, `cta`, `link_url` (sem query), `link_domain`, `link_type`, `percent_scrolled`, `value`, `currency` e `tool_name`. Todo parâmetro vai sempre presente (`null` quando vazio), para o GTM não herdar o valor do evento anterior.
