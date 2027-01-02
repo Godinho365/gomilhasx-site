@@ -17,7 +17,6 @@
 <link rel="icon" type="image/svg+xml" href="/assets/marca/icone.svg?v=f0828c4fad">
 <link rel="preload" as="font" type="font/woff2" href="/assets/stack-sans-headline-latin.woff2?v=b67788a116" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/inter-marca.woff2?v=6ccfb66915" crossorigin>
-<link rel="preload" as="image" href="/assets/fotos/noronha-dois-irmaos.webp?v=d07d53211f" imagesrcset="/assets/r/fotos-noronha-dois-irmaos-360.webp?v=12cc91eca7 360w, /assets/r/fotos-noronha-dois-irmaos-480.webp?v=71f2d3e50b 480w, /assets/r/fotos-noronha-dois-irmaos-640.webp?v=f20ff9fcab 640w, /assets/r/fotos-noronha-dois-irmaos-720.webp?v=113062b1cc 720w, /assets/r/fotos-noronha-dois-irmaos-960.webp?v=7d7409627c 960w, /assets/r/fotos-noronha-dois-irmaos-1440.webp?v=8fb327bc85 1440w, /assets/fotos/noronha-dois-irmaos.webp?v=d07d53211f 1920w" imagesizes="100vw" fetchpriority="high">
 <link rel="apple-touch-icon" href="/assets/apple-icon.png?v=3">
 <meta name="theme-color" content="#102442">
 <meta property="og:type" content="website">
@@ -112,6 +111,9 @@
 <main id="inicio">
 <style>
   .dor svg.pe,.etapa svg,.scene-svg,.trilha-svg{stroke:none}
+  .hero.rotas{isolation:isolate;background:radial-gradient(70% 45% at 50% 80%,#1d4a7d 0,transparent 70%),radial-gradient(45% 35% at 15% 20%,rgba(43,179,163,.28),transparent 70%),radial-gradient(40% 35% at 88% 25%,rgba(217,164,65,.2),transparent 70%),#0a1a33}
+  .hero.rotas::before{display:none}.hero.rotas h1{color:#fff}.hero.rotas p.sub,.hero.rotas .portas-nota,.hero.rotas .portas-nota a{color:#c9d6ea}
+  .rotas-cv{position:absolute;inset:0;width:100%;height:100%;z-index:-1;opacity:0;transition:opacity .8s;pointer-events:none}.rotas-cv.on{opacity:1}
   .hero .cta2b{margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
   .scene-slot{position:relative;margin-top:auto;width:100%;height:clamp(300px,40vw,440px);display:flex;justify-content:center}
   .scene-slot .scene-svg{height:100%;width:auto;max-width:100%;transition:opacity .6s}
@@ -145,8 +147,7 @@
       <symbol id="et-automatizar" viewBox="0 0 48 48"><rect x="10" y="14" width="28" height="24" rx="8" fill="#102442"/><circle cx="19" cy="26" r="3.5" fill="#2bb3a3"/><circle cx="29" cy="26" r="3.5" fill="#2bb3a3"/><path d="M24 14V7" stroke="#102442" stroke-width="3"/><circle cx="24" cy="6" r="3" fill="#d9a441"/><path d="M18 33h12" stroke="#d9a441" stroke-width="3" stroke-linecap="round"/></symbol>
     </defs>
   </svg>
-  <section class="hero" aria-labelledby="titulo">
-    <div class="bg"><img sizes="100vw" src="/assets/fotos/noronha-dois-irmaos.webp?v=d07d53211f" srcset="/assets/r/fotos-noronha-dois-irmaos-360.webp?v=12cc91eca7 360w, /assets/r/fotos-noronha-dois-irmaos-480.webp?v=71f2d3e50b 480w, /assets/r/fotos-noronha-dois-irmaos-640.webp?v=f20ff9fcab 640w, /assets/r/fotos-noronha-dois-irmaos-720.webp?v=113062b1cc 720w, /assets/r/fotos-noronha-dois-irmaos-960.webp?v=7d7409627c 960w, /assets/r/fotos-noronha-dois-irmaos-1440.webp?v=8fb327bc85 1440w, /assets/fotos/noronha-dois-irmaos.webp?v=d07d53211f 1920w" alt="Praia em Fernando de Noronha com o Morro Dois Irmãos ao fundo" width="1920" height="1280" fetchpriority="high"></div>
+  <section class="hero rotas" aria-labelledby="titulo">
     <h1 id="titulo" data-split="150">Você está deixando dinheiro parado nas suas milhas.</h1>
     <p class="sub gx-reveal" style="--gx-delay:500ms">Pontos sem uso, passagem paga no cartão, venda sem saber o lucro. A GONORTE mostra o que fazer com cada milha: viajar pagando menos ou lucrar vendendo.</p>
     <div class="cta2b gx-reveal" style="--gx-delay:650ms">
@@ -154,8 +155,9 @@
       <a class="btn btn-ghost" href="#agencia">Tenho agência ou vendo milhas</a>
     </div>
     <p class="portas-nota gx-reveal" style="--gx-delay:750ms">Prefere conversar? <a href="https://wa.me/556131993455?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20GONORTE." data-umami-event="clique_contato" data-umami-event-canal="whatsapp" target="_blank" rel="noopener noreferrer">Fale com a gente no WhatsApp</a>.</p>
-    <div class="scene-slot" id="cena3d"><svg class="scene-svg" viewBox="0 0 600 400" aria-hidden="true"><ellipse cx="300" cy="372" rx="170" ry="16" fill="#102442" opacity=".12"/><circle cx="300" cy="215" r="150" fill="#102442"/><path d="M212 150c30-20 60-8 70 10s-20 30-45 26-40-22-25-36zM330 120c35-10 70 10 62 35s-45 22-62 8-18-38 0-43zM250 270c25-15 70-5 72 18s-40 30-62 22-28-30-10-40zM370 235c22-6 40 8 34 24s-30 14-38 4-10-24 4-28z" fill="#d9a441"/><ellipse cx="300" cy="215" rx="205" ry="60" fill="none" stroke="#d9a441" stroke-width="2.5" opacity=".6" transform="rotate(-12 300 215)"/><g transform="translate(478 150) rotate(-18)"><rect x="-26" y="-7" width="52" height="14" rx="7" fill="#fff" stroke="#102442" stroke-width="2"/><rect x="-6" y="-26" width="12" height="52" rx="3" fill="#d9a441"/><path d="M-26 0l-8-12h8z" fill="#d9a441"/></g><g transform="translate(225 52)"><rect x="-15" y="18" width="30" height="36" rx="13" fill="#2bb3a3"/><circle cy="6" r="13" fill="#f2c6a0"/><rect x="18" y="28" width="18" height="22" rx="3" fill="#d9a441"/></g><g transform="translate(300 40)"><rect x="-15" y="18" width="30" height="36" rx="13" fill="#5a6b85"/><circle cy="6" r="13" fill="#9a6a48"/><rect x="-14" y="30" width="28" height="4" rx="2" fill="#dfe4ea"/></g><g transform="translate(375 52)"><rect x="-15" y="18" width="30" height="36" rx="13" fill="#f07a5f"/><circle cy="6" r="13" fill="#f2c6a0"/><circle cx="26" cy="30" r="9" fill="#d9a441" stroke="#9c7224" stroke-width="2"/></g></svg></div>
+    <div class="scene-slot" id="cena3d"><svg class="scene-svg" viewBox="0 0 600 400" aria-hidden="true"><ellipse cx="300" cy="372" rx="170" ry="16" fill="#102442" opacity=".12"/><circle cx="300" cy="215" r="150" fill="#2f5a96"/><path d="M212 150c30-20 60-8 70 10s-20 30-45 26-40-22-25-36zM330 120c35-10 70 10 62 35s-45 22-62 8-18-38 0-43zM250 270c25-15 70-5 72 18s-40 30-62 22-28-30-10-40zM370 235c22-6 40 8 34 24s-30 14-38 4-10-24 4-28z" fill="#d9a441"/><ellipse cx="300" cy="215" rx="205" ry="60" fill="none" stroke="#d9a441" stroke-width="2.5" opacity=".6" transform="rotate(-12 300 215)"/><g transform="translate(478 150) rotate(-18)"><rect x="-26" y="-7" width="52" height="14" rx="7" fill="#fff" stroke="#102442" stroke-width="2"/><rect x="-6" y="-26" width="12" height="52" rx="3" fill="#d9a441"/><path d="M-26 0l-8-12h8z" fill="#d9a441"/></g><g transform="translate(225 52)"><rect x="-15" y="18" width="30" height="36" rx="13" fill="#2bb3a3"/><circle cy="6" r="13" fill="#f2c6a0"/><rect x="18" y="28" width="18" height="22" rx="3" fill="#d9a441"/></g><g transform="translate(300 40)"><rect x="-15" y="18" width="30" height="36" rx="13" fill="#5a6b85"/><circle cy="6" r="13" fill="#9a6a48"/><rect x="-14" y="30" width="28" height="4" rx="2" fill="#dfe4ea"/></g><g transform="translate(375 52)"><rect x="-15" y="18" width="30" height="36" rx="13" fill="#f07a5f"/><circle cy="6" r="13" fill="#f2c6a0"/><circle cx="26" cy="30" r="9" fill="#d9a441" stroke="#9c7224" stroke-width="2"/></g></svg></div>
   </section>
+  <script src="/assets/rotas.js" defer></script>
   <script type="module">
   (function(){var h=document.getElementById("cena3d"),tr=document.getElementById("cena-trilha");if(!h&&!tr)return;
   var fraco=matchMedia("(prefers-reduced-motion: reduce)").matches||(navigator.deviceMemory&&navigator.deviceMemory<4)||(navigator.hardwareConcurrency&&navigator.hardwareConcurrency<4)||(navigator.connection&&navigator.connection.saveData);

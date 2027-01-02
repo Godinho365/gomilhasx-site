@@ -13,7 +13,7 @@ import {
   Scene, PerspectiveCamera, WebGLRenderer, Group, Mesh, IcosahedronGeometry, SphereGeometry, CapsuleGeometry,
   BoxGeometry, CylinderGeometry, TorusGeometry, ConeGeometry, PlaneGeometry, MeshStandardMaterial, MeshBasicMaterial,
   HemisphereLight, DirectionalLight, Vector3, Sprite, SpriteMaterial, CanvasTexture, Points, BufferGeometry,
-  Float32BufferAttribute, PointsMaterial, CatmullRomCurve3, TubeGeometry, AdditiveBlending,
+  Float32BufferAttribute, PointsMaterial, CatmullRomCurve3, TubeGeometry, AdditiveBlending, SRGBColorSpace,
 } from "three";
 
 const INK = 0x102442, GOLD = 0xd9a441, GOLD_D = 0x9c7224, TEAL = 0x2bb3a3, CORAL = 0xf07a5f, SLATE = 0x5a6b85,
@@ -34,7 +34,8 @@ function label(lines, { w = 256, h = 128, bg = "#fff", fg = "#102442", border = 
     g.fillText(t, w / 2, y);
     if (strike) { const m = g.measureText(t).width; g.strokeStyle = RED_HEX; g.lineWidth = 6; g.beginPath(); g.moveTo(w / 2 - m / 2, y); g.lineTo(w / 2 + m / 2, y); g.stroke(); }
   });
-  const s = new Sprite(new SpriteMaterial({ map: new CanvasTexture(c), transparent: true, depthWrite: false }));
+  const map = new CanvasTexture(c); map.colorSpace = SRGBColorSpace; // sem isto as cores saem lavadas
+  const s = new Sprite(new SpriteMaterial({ map, transparent: true, depthWrite: false }));
   s.scale.set(scale * w / h, scale, 1); return s;
 }
 const RED_HEX = "#c0392b";
@@ -131,7 +132,7 @@ export function start(slot) {
   });
   const { scene } = st;
   world = new Group(); world.position.y = -.75; scene.add(world);
-  world.add(new Mesh(new IcosahedronGeometry(R, 2), mat(INK)));
+  world.add(new Mesh(new IcosahedronGeometry(R, 2), mat(0x2f5a96)));
   [[.5, .3, .55], [-.2, 1.4, .45], [.15, 2.6, .5], [-.55, 3.7, .4], [.7, 4.6, .35], [-.1, 5.5, .42]].forEach(([la, lo, s]) => {
     const c = new Mesh(new IcosahedronGeometry(s, 0), mat(GOLD)); c.scale.set(1, .18, 1); onGlobe(c, R - .02, la, lo); world.add(c); });
   people = [person(TEAL, SKIN, "mala"), person(SLATE, SKIN2, "notebook"), person(CORAL, SKIN, "moeda", 0x5a3d2b), person(GOLD_D, SKIN, "capelo", 0x3b2a20)];
