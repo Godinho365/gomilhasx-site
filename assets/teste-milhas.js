@@ -58,7 +58,13 @@
   }
   function respostas() { var r = {}; ordem().forEach(function (q) { var k = P[q].k || q; if (a[k] != null) r[k] = a[k]; }); return r; }
   function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
-  function medir(ev, d) { try { if (window.gt) window.gt(ev, d); else (window.gtq = window.gtq || []).push([ev, d]); } catch (e) {} }
+  // GO Tracker: só nomes da lista fechada dele e sem nenhuma resposta (só qual pergunta apareceu)
+  var ja = {};
+  function medir(ev, cta) {
+    var k = ev + (cta || ""); if (ja[k]) return; ja[k] = 1;
+    var d = { form_id: "teste_milhas" }; if (cta) d.cta = cta;
+    try { if (window.gt) window.gt(ev, d); else (window.gtq = window.gtq || []).push([ev, d]); } catch (e) {}
+  }
 
   function pergunta(foco) {
     var o = ordem(), q = P[o[i]], k = q.k || o[i]; raiz.textContent = "";
@@ -81,10 +87,11 @@
     var nav = el("div", "q-nav");
     if (i > 0) { var v = el("button", "q-voltar", "← Voltar"); v.type = "button"; v.addEventListener("click", function () { i--; pergunta(true); }); nav.appendChild(v); }
     if (q.m) { var c = el("button", "btn btn-gold", "Continuar"); c.type = "button"; c.addEventListener("click", avancar); nav.appendChild(c); }
+    if (!dlg || dlg.open) medir("quiz_step", (i + 1) + "-" + k);
     raiz.appendChild(nav); if (dlg) raiz.scrollTop = 0; if (foco) h.focus({ preventScroll: true });
   }
   function avancar() {
-    if (i === 0) medir("form_start", { form_id: "teste_milhas" });
+    if (i === 0) medir("lead_form_start");
     i++; if (i >= ordem().length) resultado(); else pergunta(true);
   }
 
@@ -103,7 +110,7 @@
     var de = el("button", "q-voltar", "Refazer o teste"); de.type = "button"; de.addEventListener("click", function () { a = {}; i = 0; id = id.slice(0, 40) + "-" + Date.now().toString(36); pergunta(true); }); raiz.appendChild(de);
     h.focus({ preventScroll: true });
     if (dlg) raiz.scrollTop = 0; else raiz.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
-    medir("quiz_complete", { form_id: "teste_milhas" });
+    medir("quiz_result");
   }
 
   function formulario(k) {
@@ -135,7 +142,7 @@
           if (r.status === 400) return r.json().catch(function () { return {}; }).then(function (b) { falha(b.campo === "whatsapp" ? "Confira o WhatsApp: informe o DDD e o número." : "Confira os dados e tente de novo.", b.campo === "whatsapp" ? "whatsapp" : null); });
           if (r.status === 429) return falha("Muitos envios seguidos. Espere alguns minutos e tente de novo.");
           if (!r.ok) throw new Error("envio");
-          medir("generate_lead", { form_id: "teste_milhas" });
+          medir("lead_form_submit");
           var ok = el("div", "q-form q-fim"); ok.setAttribute("role", "status"); ok.appendChild(el("h3", null, "Recebemos, " + nome.split(/\s+/)[0] + "!")); ok.appendChild(el("p", null, "Vamos te chamar no WhatsApp para combinar o dia, sempre depois das 17h30. Se preferir, comece a conversa agora."));
           var l = el("a", "btn btn-primary", "Abrir o WhatsApp"); l.href = W + encodeURIComponent("Olá! Fiz o teste de milhas no site e quero marcar a minha aula grátis."); l.target = "_blank"; l.rel = "noopener noreferrer"; ok.appendChild(l); f.replaceWith(ok);
         })
@@ -151,7 +158,7 @@
   try { if (sessionStorage.getItem(VISTO)) auto = false; } catch (e) {}
   function abrir(como) {
     if (dlg.open) return; auto = false; try { sessionStorage.setItem(VISTO, "1"); } catch (e) {}
-    dlg.showModal(); document.documentElement.style.overflow = "hidden"; medir("aula_modal_open", { form_id: "teste_milhas", cta: como });
+    dlg.showModal(); document.documentElement.style.overflow = "hidden"; medir("lead_form_view", "modal-" + como); medir("quiz_step", "1-objetivo");
   }
   function sozinho(como) { // só depois de 15 s na página, uma vez por aba e sem outra janela aberta
     if (!auto || Date.now() - inicio < 15e3 || document.querySelector("dialog[open]")) return; abrir(como);
