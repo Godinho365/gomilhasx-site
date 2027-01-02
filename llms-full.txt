@@ -100,7 +100,7 @@ GO Whats: a IA atende o cliente no WhatsApp e passa o pedido para a equipe fecha
 
 As telas são do GO Manager de verdade, numa conta com dados de demonstração.
 
-GO Balcão · a partir de R$ 19,90 por 30 dias
+GO Balcão · a partir de R$ 14,90 por 30 dias
 
 ### Compre e venda milhas sabendo com quem está negociando
 
@@ -154,7 +154,7 @@ Planos
 
 ## Planos e preços: do controle dos seus pontos à agência com equipe
 
-O GO Manager tem 7 dias de teste sem cartão e planos a partir de R$ 9,90 por mês; o GO Balcão, a partir de R$ 19,90. Escolha no Balcão o módulo do seu objetivo: cada produto tem a própria assinatura.
+O GO Manager tem 7 dias de teste sem cartão e planos a partir de R$ 9,90 por mês; o GO Balcão, a partir de R$ 14,90. Escolha no Balcão o módulo do seu objetivo: cada produto tem a própria assinatura.
 
 Testar o Viajante grátis por 7 dias Comparar os planos
 
@@ -640,7 +640,7 @@ Plano | Preço | Para que serve | O que vem |
 
 GO Manager · Viajante | R$ 9,90/mês, com 7 dias de teste | Viajar mais com os pontos que você já tem | Até 5 contas em programas e 1 titular, buscador que compara milhas com dinheiro, economia de cada viagem, alertas de saldo e de promoções, custo do milheiro, extrato, relatórios, calculadoras e sugestores |
 
-GO Balcão · Módulo Viajante | A partir de R$ 19,90/mês | Comprar milhas para as suas viagens | Compra para um ou mais passageiros, intermediação em todas as compras e a reputação de cada vendedor |
+GO Balcão · Módulo Viajante | A partir de R$ 14,90/mês | Comprar milhas para as suas viagens | Compra para um ou mais passageiros, intermediação em todas as compras e a reputação de cada vendedor |
 
 Para os pontos de mais pessoas da família, o Milheiro do GO Manager tem contas e titulares ilimitados.
 
@@ -718,9 +718,9 @@ O que você paga no Módulo Milheiro
 
 Item | Valor | Como funciona |
 
-Módulo Milheiro, mensal | R$ 79,90 por mês | Renovação automática opcional no cartão, com 7 dias para desistir da assinatura |
+Módulo Milheiro, mensal | R$ 59,90 por mês | Renovação automática opcional no cartão, com 7 dias para desistir da assinatura |
 
-Módulo Milheiro, vitalício | R$ 1.497,00 em pagamento único | Também há a opção anual, em planos e preços |
+Módulo Milheiro, vitalício | R$ 1.097,00 em pagamento único | Também há a opção anual, em planos e preços |
 
 Taxa de intermediação | R$ 0,75 por milheiro | Só nas negociações intermediadas, somada ao valor que o comprador paga |
 
@@ -730,7 +730,7 @@ GO Manager · Viajante | R$ 9,90/mês, com 7 dias de teste | Saldos e o custo de
 
 Quanto custa o Módulo Milheiro?
 
-R$ 79,90 por mês, com opções anual e vitalícia (R$ 1.497,00 em pagamento único). A renovação automática é opcional, só no cartão, e você tem 7 dias para desistir da assinatura.
+R$ 59,90 por mês, com opções anual e vitalícia (R$ 1.097,00 em pagamento único). A renovação automática é opcional, só no cartão, e você tem 7 dias para desistir da assinatura.
 
 Tem taxa nas negociações?
 
@@ -920,7 +920,7 @@ Sim, pelo navegador, sem instalar.
 
 Quanto custa o Módulo Agentes do GO Balcão?
 
-R$ 49,90 por mês, com opções anual e vitalícia (R$ 997,00 em pagamento único). Ele é assinado à parte do GO Manager, com 7 dias para desistir da assinatura.
+R$ 39,90 por mês, com opções anual e vitalícia (R$ 797,00 em pagamento único). Ele é assinado à parte do GO Manager, com 7 dias para desistir da assinatura.
 
 Como funciona a emissão com milhas compradas?
 
@@ -1080,7 +1080,7 @@ Também conta o tempo: acompanhar promoções, controlar vencimentos e CPFs, ate
 
 - Leia os guias de entrada: o que é milheiro, como comprar milhas com segurança, golpes com milhas e quanto cobrar por uma passagem emitida com milhas.
 
-- Se quiser aprender o processo do zero, com exercícios e aulas ao vivo, o Método Norte, da GO Educação. Pré-venda: R$ 297 até 31/12/2026 (depois, R$ 497). Aulas a partir de 15/01/2027. Antes de pagar qualquer curso, veja se um curso de milhas vale a pena.
+- Se quiser aprender o processo do zero, com exercícios e aulas ao vivo, o Método Norte, da GO Educação. Aulas a partir de 15/01/2027. Antes de pagar qualquer curso, veja se um curso de milhas vale a pena.
 
 - Quando for negociar, use o GO Balcão: os vendedores têm identidade conferida e, com intermediação, o PIX fica retido até a emissão. Veja como funciona a segurança.
 
@@ -1106,7 +1106,7 @@ Não há um valor certo. Comece com os pontos que você já tem e descubra o seu
 
 Por onde começo?
 
-Organize os seus pontos no plano Viajante do GO Manager, com 7 dias de teste sem cartão, entenda o seu custo com a calculadora e o simulador, e leia os guias de entrada do blog. Se quiser aprender com aulas, conheça o Método Norte, da GO Educação. Pré-venda: R$ 297 até 31/12/2026 (depois, R$ 497). Aulas a partir de 15/01/2027.
+Organize os seus pontos no plano Viajante do GO Manager, com 7 dias de teste sem cartão, entenda o seu custo com a calculadora e o simulador, e leia os guias de entrada do blog. Se quiser aprender com aulas, conheça o Método Norte, da GO Educação. Aulas a partir de 15/01/2027.
 
 ---
 
@@ -6120,7 +6120,7 @@ Os golpes mais comuns estão em golpes com milhas: como reconhecer e se proteger
 
 ### Como comprar no GO Balcão
 
-- Assine o módulo. O Módulo Viajante, para as suas viagens, custa R$ 19,90 por mês; o Módulo Agentes é para agentes e agências que emitem para clientes. Preços em planos.
+- Assine o módulo. O Módulo Viajante, para as suas viagens, custa R$ 14,90 por mês; o Módulo Agentes é para agentes e agências que emitem para clientes. Preços em planos.
 
 - Faça a verificação única. Você pode entrar e ver as ofertas antes; ela é exigida só para a primeira negociação. Documento, selfie com o documento, vídeo curto e termo assinado com a conta GOV.BR, conferidos pela equipe.
 
@@ -6766,7 +6766,7 @@ Recuperação judicial não é falência. Ainda assim, quem vende a prazo para q
 
 A empresa que compra as suas milhas precisa revender com margem, e essa margem sai do preço que ela paga a você. No balcão, você negocia com quem vai usar as milhas e pode pedir mais. Em troca, cuida da conversa, da emissão e do pós-venda, e pode haver assinatura.
 
-Faça a conta com o custo fixo. O Módulo Milheiro do GO Balcão custa R$ 79,90 por mês. Se o balcão render R$ 1,00 a mais por milheiro, a assinatura só se paga a partir de 80.000 milhas vendidas no mês. Para uma venda única e pequena, a empresa que compra tende a ser mais prática. Veja como funciona um balcão de milhas.
+Faça a conta com o custo fixo. O Módulo Milheiro do GO Balcão custa R$ 59,90 por mês. Se o balcão render R$ 1,00 a mais por milheiro, a assinatura só se paga a partir de 60.000 milhas vendidas no mês. Para uma venda única e pequena, a empresa que compra tende a ser mais prática. Veja como funciona um balcão de milhas.
 
 ### O risco que nenhum site elimina
 
@@ -6948,7 +6948,7 @@ Preço de venda: R$ 18,50 o milheiro. Recebido: 500 × R$ 18,50 = R$ 9.250,00.
 
 Diferença: R$ 1.250,00.
 
-Ferramentas: R$ 79,90 do Módulo Milheiro do GO Balcão e R$ 39,90 do plano Milheiro do GO Manager.
+Ferramentas: R$ 59,90 do Módulo Milheiro do GO Balcão e R$ 39,90 do plano Milheiro do GO Manager.
 
 Sobra: R$ 1.130,20, antes de impostos e de taxas que ficarem com você.
 
@@ -9608,7 +9608,7 @@ Comece com um volume que você aguentaria perder sem apertar as contas da casa.
 
 ### Onde aprender e organizar
 
-Para controlar as contas, o GO Manager calcula o custo do milheiro de cada conta a partir do que você lança, com 7 dias de teste sem cartão. Para aprender do começo, com emissão, custo, preço e compra e venda com segurança, o Método Norte, da GO Educação. Pré-venda: R$ 297 até 31/12/2026 (depois, R$ 497). Aulas a partir de 15/01/2027. Antes de pagar qualquer curso, passe ele pelo checklist do guia curso de milhas vale a pena?
+Para controlar as contas, o GO Manager calcula o custo do milheiro de cada conta a partir do que você lança, com 7 dias de teste sem cartão. Para aprender do começo, com emissão, custo, preço e compra e venda com segurança, o Método Norte, da GO Educação. Aulas a partir de 15/01/2027. Antes de pagar qualquer curso, passe ele pelo checklist do guia curso de milhas vale a pena?
 
 ### Perguntas frequentes
 
@@ -9700,7 +9700,7 @@ O Método Norte é o curso de milhas da GO Educação, da GONORTE. No checklist:
 
 - Garantia: 30 dias contados do pagamento. Como é pré-venda, ela pode terminar antes da primeira aula, e isso está escrito na página.
 
-- Datas: Pré-venda: R$ 297 até 31/12/2026 (depois, R$ 497). Aulas a partir de 15/01/2027.
+- Datas: Aulas a partir de 15/01/2027.
 
 Se ele não for o curso certo para você, use o checklist com qualquer outro antes de pagar.
 
@@ -9892,7 +9892,7 @@ Quando emitir vale mais do que vender as milhas?
 
 Quando o preço ao cliente passa do valor de mercado das milhas mais as taxas. No exemplo, com o milheiro a R$ 30,00, esse valor é R$ 1.620,00.
 
-Quer aprender isso do zero, com exercícios e aulas ao vivo? O Método Norte é a formação da GO Educação em emissão de passagens com milhas, custo do milheiro e preço de venda. Pré-venda: R$ 297 até 31/12/2026 (depois, R$ 497). Aulas a partir de 15/01/2027.
+Quer aprender isso do zero, com exercícios e aulas ao vivo? O Método Norte é a formação da GO Educação em emissão de passagens com milhas, custo do milheiro e preço de venda. Aulas a partir de 15/01/2027.
 
 ---
 
@@ -10118,7 +10118,7 @@ Quando é melhor vender a tarifa em dinheiro em vez de emitir com milhas?
 
 Quando o valor que cada milheiro rende naquela passagem, (preço em dinheiro − taxas) ÷ milhas × 1.000, fica abaixo do custo do milheiro da conta. Nesse caso, emitir com milhas dá prejuízo.
 
-Quer aprender isso do zero, com exercícios e aulas ao vivo? O Método Norte é a formação da GO Educação em emissão de passagens com milhas e mercado de milhas. Pré-venda: R$ 297 até 31/12/2026 (depois, R$ 497). Aulas a partir de 15/01/2027.
+Quer aprender isso do zero, com exercícios e aulas ao vivo? O Método Norte é a formação da GO Educação em emissão de passagens com milhas e mercado de milhas. Aulas a partir de 15/01/2027.
 
 Cada programa de fidelidade tem o próprio regulamento, e as regras mudam. Leia o regulamento do programa antes de emitir: a responsabilidade pelo uso da conta é do titular.
 
@@ -10288,7 +10288,7 @@ Quanto cada milheiro economiza numa passagem, comparado ao preço em dinheiro. E
 
 Está começando com milhas? Veja por onde começar, com as regras dos programas e os riscos.
 
-Quer aprender isso do zero, com exercícios e aulas ao vivo? O Método Norte é a formação da GO Educação em programas de fidelidade, emissão de passagens com milhas e mercado de milhas. Pré-venda: R$ 297 até 31/12/2026 (depois, R$ 497). Aulas a partir de 15/01/2027.
+Quer aprender isso do zero, com exercícios e aulas ao vivo? O Método Norte é a formação da GO Educação em programas de fidelidade, emissão de passagens com milhas e mercado de milhas. Aulas a partir de 15/01/2027.
 
 As regras citadas variam entre programas e mudam com o tempo. Confira sempre o regulamento do programa de fidelidade.
 
@@ -10454,7 +10454,7 @@ Como calcular o custo dos pontos do cartão de crédito?
 
 Uma forma comum é considerar o que você pagou para ter os pontos, como a anuidade ou um clube de pontos. O importante é escolher um critério e mantê-lo, para que os números continuem comparáveis ao longo do tempo.
 
-Quer aprender isso do zero, com exercícios e aulas ao vivo? O Método Norte é a formação da GO Educação em custo do milheiro, preço de venda e emissão de passagens com milhas. Pré-venda: R$ 297 até 31/12/2026 (depois, R$ 497). Aulas a partir de 15/01/2027.
+Quer aprender isso do zero, com exercícios e aulas ao vivo? O Método Norte é a formação da GO Educação em custo do milheiro, preço de venda e emissão de passagens com milhas. Aulas a partir de 15/01/2027.
 
 Os valores deste artigo são exemplos ilustrativos para mostrar as contas. Preços de pontos, bônus e regras mudam conforme cada programa e campanha.
 
@@ -10610,7 +10610,7 @@ O que conferir antes de pagar por milhas?
 
 Se a identidade do vendedor foi verificada, se o pagamento é intermediado, se existe reputação pública, se as regras de cancelamento estão escritas e se os dados dos passageiros estão iguais aos documentos.
 
-Quer aprender isso do zero, com exercícios e aulas ao vivo? O Método Norte é a formação da GO Educação em compra e venda de milhas com segurança e emissão de passagens. Pré-venda: R$ 297 até 31/12/2026 (depois, R$ 497). Aulas a partir de 15/01/2027.
+Quer aprender isso do zero, com exercícios e aulas ao vivo? O Método Norte é a formação da GO Educação em compra e venda de milhas com segurança e emissão de passagens. Aulas a partir de 15/01/2027.
 
 Este artigo explica como funcionam as negociações de milhas entre pessoas e não substitui a leitura dos termos de cada programa de fidelidade e de cada plataforma.
 
@@ -10820,7 +10820,7 @@ Ou teste o Viajante grátis por 7 dias, sem cartão · Ver todos os planos
 
 [GO Balcão]
 
-A partir de R$ 19,90 por 30 dias · renovação automática opcional · + R$ 0,75 por milheiro nas negociações intermediadas
+A partir de R$ 14,90 por 30 dias · renovação automática opcional · + R$ 0,75 por milheiro nas negociações intermediadas
 
 - Módulos Viajante, Agentes e Milheiro, conforme o seu objetivo
 
@@ -10828,7 +10828,7 @@ A partir de R$ 19,90 por 30 dias · renovação automática opcional · + R$ 0,7
 
 Começar no GO Balcão Ver os planos
 
-[GO Educação]Método Norte, a formação da GO Educação em emissão de passagens com milhas e mercado de milhas. Pré-venda: R$ 297 até 31/12/2026 (depois, R$ 497). Aulas a partir de 15/01/2027. Ver a formação
+[GO Educação]Método Norte, a formação da GO Educação em emissão de passagens com milhas e mercado de milhas. Aulas a partir de 15/01/2027. Ver a formação
 
 Blog
 
@@ -10970,7 +10970,7 @@ A GONORTE é uma empresa de tecnologia para o mercado de viagens, com três fren
 
 A GONORTE tem cursos?
 
-Sim. A GO Educação oferece cursos e mentorias sobre o mercado de milhas. A primeira formação é o Método Norte, sobre emissão de passagens com milhas e o mercado de milhas. Pré-venda: R$ 297 até 31/12/2026 (depois, R$ 497). Aulas a partir de 15/01/2027.
+Sim. A GO Educação oferece cursos e mentorias sobre o mercado de milhas. A primeira formação é o Método Norte, sobre emissão de passagens com milhas e o mercado de milhas. Aulas a partir de 15/01/2027.
 
 Preciso assinar os dois?
 
