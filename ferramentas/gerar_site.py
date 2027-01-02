@@ -697,11 +697,12 @@ def principal() -> None:
         cartoes = cartao_post(posts[0], destaque=True) + "\n" + "\n".join(
             cartao_post(p).replace('class="post-card', f'data-cat="{html.escape(p["categoria"])}" data-busca="{palavras_busca(p)}" class="post-card') for p in posts[1:])
         cartoes = cartoes.replace('<a class="post-card destaque', f'<a data-cat="{html.escape(posts[0]["categoria"])}" data-busca="{palavras_busca(posts[0])}" class="post-card destaque', 1)
-        corpo = f'''<section class="page-hero" aria-labelledby="titulo">
-  <div class="wrap center"><span class="kicker">Blog</span><h1 id="titulo" data-split="100">Blog de milhas: guias de custo, compra e venda</h1>
-  <p class="lead-p gx-reveal">Guias práticos sobre milhas, custo do milheiro, transferências e negociação com segurança.</p>
+        corpo = f'''<section class="page-hero" data-tema aria-labelledby="titulo">
+  <div class="wrap center"><span class="kicker">Revista de bordo</span><h1 id="titulo" data-split="100">Blog de milhas: o que você precisa saber antes do embarque</h1>
+  <p class="lead-p gx-reveal">Custo do milheiro, transferência, compra, venda e golpe. Leia antes de gastar ponto à toa.</p>
   <nav class="blog-abas" aria-label="Seções do blog"><a href="/blog/" aria-current="page">Artigos</a><a href="/blog/promocoes/">Calendário de promoções</a><a href="/cartoes/">Comparador de cartões</a></nav></div>
 </section>
+<script src="/assets/rotas.js" defer></script>
 <section class="sec" style="padding-top:24px" aria-label="Artigos">
   <div class="wrap">
     <div class="blog-busca"><label for="blog-q" class="sr-only">Buscar no blog</label><input id="blog-q" type="search" placeholder="Buscar no blog: milheiro, Smiles, transferência..." autocomplete="off"></div>

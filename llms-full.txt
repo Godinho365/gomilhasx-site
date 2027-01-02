@@ -10,17 +10,29 @@ Endereço: https://gonorte.com.br/recursos/
 
 O que cada plano faz, com as telas de verdade: Viajante, Milheiro e Agência no GO Manager, e compra e venda com identidade conferida no GO Balcão.
 
-Recursos
+Recursos do GO Manager e do GO Balcão
 
-## O que cada plano faz por você, com as telas de verdade
+## Pare de voar no escuro. Este é o seu painel.
 
-Do viajante que quer pagar menos na passagem à agência com equipe e WhatsApp: veja o que vem em cada plano do GO Manager e como funciona a compra e venda no GO Balcão.
+Saldo, custo e lucro na sua frente, antes de decidir. Escolha o seu assento e veja as telas de verdade de cada plano.
 
 Viajante · R$ 9,90 Milheiro · R$ 39,90 Agência · R$ 149 GO Balcão
 
+MANAGER
+
+A partir de R$ 9,90/mês
+
+BALCÃO
+
+A partir de R$ 14,90
+
+TESTE
+
+7 dias do Viajante, sem cartão
+
 GO Manager · Viajante R$ 9,90 /mês · 7 dias de teste sem cartão
 
-### Pague menos nas passagens com os pontos que você já tem
+### Chega de pagar passagem cheia com ponto parado na conta
 
 - Seus pontos num painel só. Até 5 contas de programas, com o saldo e o valor em reais de cada uma.
 
@@ -46,7 +58,7 @@ Economia: quanto você deixou de pagar em cada viagem, já descontado o custo da
 
 GO Manager · Milheiro R$ 39,90 /mês · tudo do Viajante
 
-### Saiba o lucro antes de aceitar a oferta
+### Lucro que você só descobre depois não é lucro. É sorte.
 
 - Custo do milheiro de cada titular, recalculado a cada compra, transferência e bônus, com os CPFs livres de cada conta.
 
@@ -72,7 +84,7 @@ CRM Milhas: negociações por etapa, com o lucro de cada uma.
 
 GO Manager · Agência R$ 149 /mês · tudo do Milheiro · 3 logins da equipe
 
-### Pedidos, equipe e o WhatsApp da agência num lugar só
+### Planilha, caderno e grupo de WhatsApp não são sistema
 
 - CRM Passagens: pedidos, cotações e funil, do pedido que chega ao bilhete emitido.
 
@@ -102,7 +114,7 @@ As telas são do GO Manager de verdade, numa conta com dados de demonstração.
 
 GO Balcão · a partir de R$ 14,90 por 30 dias
 
-### Compre e venda milhas sabendo com quem está negociando
+### PIX para desconhecido não é negócio. É aposta.
 
 No Telegram, com vendedores de identidade conferida e o PIX intermediado até a emissão. Módulos Viajante, Agentes e Milheiro, conforme o seu objetivo.
 
@@ -122,7 +134,7 @@ Abrir o GO Balcão Ver os módulos
 
 Como começar
 
-### Comece em 3 passos
+### Três passos até a decolagem
 
 1
 
@@ -150,19 +162,29 @@ Endereço: https://gonorte.com.br/planos/
 
 Planos do GO Manager (Viajante, Milheiro e Agência, com 7 dias de teste) e do GO Balcão (Viajante, Agentes e Milheiro): preços mensais, anuais e vitalícios.
 
-Planos
+Planos e preços
 
-## Planos e preços: do controle dos seus pontos à agência com equipe
+## Escolha a sua classe. O destino é parar de perder dinheiro.
 
-O GO Manager tem 7 dias de teste sem cartão e planos a partir de R$ 9,90 por mês; o GO Balcão, a partir de R$ 14,90. Escolha no Balcão o módulo do seu objetivo: cada produto tem a própria assinatura.
+O GO Manager mostra a conta. O GO Balcão coloca você para negociar. Cada um tem a própria assinatura, e você só paga pelo que vai usar.
 
 Testar o Viajante grátis por 7 dias Comparar os planos
 
-Manager: 7 dias de teste do Viajante, sem cartão · Balcão: renovação automática opcional e 7 dias para desistir
+MANAGER
 
-### Escolha o plano que cabe no seu momento
+7 dias grátis do Viajante
 
-Comece simples e mude de plano quando a operação crescer.
+BALCÃO
+
+7 dias para desistir
+
+MULTA
+
+Nenhuma para cancelar
+
+### Qual é o seu assento?
+
+Comece na econômica e faça upgrade quando a operação pedir.
 
 Mensal
 
@@ -216,7 +238,7 @@ cobrado por mês
 
 Criar conta e assinar o Milheiro
 
-Para quem trabalha com milhas
+Mais completo
 
 #### Agência
 
@@ -248,9 +270,9 @@ Prefere conversar antes? Fale no WhatsApp
 
 7 dias de teste do Viajante, sem cartão de crédito. Depois, sem assinatura, a conta fica só para consulta e nada é apagado
 
-### Por que a Agência custa R$ 149
+### Por que a primeira classe custa R$ 149
 
-A Agência é o plano de quem trabalha para outras pessoas. Nela, a equipe, o financeiro e os clientes ficam no mesmo sistema em que você controla as milhas, sem plano “sob consulta”. O preço já inclui 3 logins da equipe, além do dono; cada login a mais custa R$ 19 por mês.
+A Agência é o plano de quem trabalha para outras pessoas e não pode errar a conta. Nela, a equipe, o financeiro e os clientes ficam no mesmo sistema em que você controla as milhas, sem plano “sob consulta”. O preço já inclui 3 logins da equipe, além do dono; cada login a mais custa R$ 19 por mês.
 
 E ela conversa com o mercado: você vê as ofertas do GO Balcão com o lucro calculado pelo seu custo do milheiro, propõe sem sair do app e, se quiser, pede ao Claude para preparar a proposta, que só sai com a sua confirmação.
 
@@ -284,9 +306,9 @@ Site, vitrine e tráfego da agência | Não | Incluído |
 
 Página do titular para o seu cliente | Não | Incluído |
 
-### Qual combinação é a sua?
+### Monte o seu roteiro
 
-Para viajantes Viajante no Manager para os pontos da família e o Módulo Viajante do Balcão para comprar milhas com PIX intermediado.
+Para viajantes Viajante no Manager para os seus pontos e o Módulo Viajante do Balcão para comprar milhas com PIX intermediado.
 
 Para milheiros Milheiro no Manager para o custo do milheiro e o lucro de cada venda, e o Módulo Milheiro do Balcão para vender.
 
@@ -294,7 +316,7 @@ Para agências Agência no Manager para contas de clientes e equipe, e o Módulo
 
 Incluído
 
-### O que vem em cada produto
+### Já vem na passagem
 
 A lista completa está em recursos do GO Manager e do GO Balcão.
 
@@ -318,7 +340,7 @@ Conexões criptografadas e dados tratados conforme a LGPD.
 
 Dúvidas
 
-### Perguntas sobre os planos
+### Leia antes de embarcar
 
 O que acontece quando o teste grátis do Manager acaba?
 
@@ -642,31 +664,43 @@ Endereço: https://gonorte.com.br/para-viajantes/
 
 Descubra quanto seus pontos valem em passagem, saiba se a milha compensa antes de emitir e veja quanto economizou em cada viagem. R$ 9,90 por mês.
 
-Para viajantes
+Milhas para viajantes
 
-## Seus pontos já valem uma viagem. Descubra qual.
+## Você paga a passagem. Seus pontos ficam olhando.
 
-O GO Manager junta os pontos do cartão, dos clubes e da família, compara a passagem em milhas com o preço em dinheiro e mostra quanto você economizou em cada viagem. Tudo por R$ 9,90 por mês, menos que um café no aeroporto.
+O GO Manager junta os pontos do cartão e dos clubes, compara a passagem em milhas com o preço em dinheiro e mostra quanto você economizou em cada viagem.
 
 Testar 7 dias sem cartão
 
 Comprar milhas no GO Balcão
 
-### Pare de deixar pontos parados no cartão
+DESTINO
 
-Muita gente junta pontos por anos e paga a passagem em dinheiro por não saber quanto eles valem. Com o Viajante, você descobre em minutos.
+A sua próxima viagem
 
-Todos os pontos num painel só Cartão, clubes e programas de fidelidade lado a lado, com o saldo, o extrato e a origem de cada milha. Sem abrir cinco aplicativos para saber quanto você tem.
+TARIFA
 
-Saiba se compensa antes de emitir O buscador compara a passagem em milhas com o menor preço em dinheiro do mesmo voo. Você só gasta pontos quando eles rendem mais. Quer testar antes? Use a calculadora grátis.
+R$ 9,90/mês
 
-Veja quanto você economizou Cada passagem que você registra mostra a economia em reais em relação ao preço em dinheiro do mesmo voo. Ao fim do ano, você sabe quanto os seus pontos colocaram no seu bolso.
+EMBARQUE
 
-Transfira na hora do bônus Alertas de promoções avisam quando sai transferência bonificada, e o simulador mostra quantas milhas chegam antes de você transferir. Uma transferência com bônus bem feita costuma pagar o plano do ano inteiro.
+7 dias grátis, sem cartão
 
-Comprar milhas com o pagamento intermediado No Módulo Viajante do GO Balcão, toda compra tem intermediação: você paga ao balcão por PIX e o vendedor recebe depois da emissão, quando você confirma ou em até 3 dias, se não houver reclamação. Taxa de R$ 0,75 por milheiro, somada ao valor que você paga.
+### Seus pontos não vão viajar sozinhos
 
-### Os planos que fazem sentido para você
+Tem gente que junta pontos por anos e paga a passagem em dinheiro, porque nunca fez a conta. Faça a sua.
+
+Cinco aplicativos para saber um saldo? Chega. Cartão, clubes e programas lado a lado, com o saldo, o extrato e a origem de cada milha que você lançou.
+
+Milhas ou dinheiro? Pare de chutar. O buscador compara a passagem em milhas com o menor preço em dinheiro do mesmo voo. Se o dinheiro ganhar, pague em dinheiro e guarde os pontos. Quer testar agora? Use a calculadora grátis.
+
+A economia aparece em reais Cada passagem que você registra mostra a economia em reais em relação ao preço em dinheiro do mesmo voo. No fim do ano, você sabe o que os pontos fizeram pelo seu bolso.
+
+Transferir sem bônus é deixar milha na mesa O alerta avisa quando sai transferência bonificada, e o simulador mostra quantas milhas chegam antes de você apertar o botão.
+
+Faltou milha? Compre sem PIX no escuro No Módulo Viajante do GO Balcão, toda compra tem intermediação: você paga ao balcão por PIX e o vendedor recebe depois da emissão, quando você confirma ou em até 3 dias, se não houver reclamação. Taxa de R$ 0,75 por milheiro, somada ao valor que você paga.
+
+### Escolha o seu assento
 
 Os dois planos de quem viaja com milhas
 
@@ -680,7 +714,7 @@ Para os pontos de mais pessoas da família, o Milheiro do GO Manager tem contas 
 
 Ver todos os planos e preços
 
-### Dúvidas de quem viaja com milhas
+### Antes de despachar a mala
 
 As milhas compradas no GO Balcão vão para a minha conta?
 
@@ -788,11 +822,11 @@ Endereço: https://gonorte.com.br/para-agencias/
 
 Veja quanto sobrou em cada passagem emitida com milhas. Pedidos, cotação, vendas, comissão e resultado da agência no GO Manager, por R$ 149 por mês.
 
-GO Manager para agências e agentes
+Sistema de milhas para agências de viagens
 
-## Saiba quanto sobrou em cada passagem emitida com milhas
+## Você vendeu a passagem. E sobrou quanto?
 
-O GO Manager junta milhas, pedidos, vendas, comissões e o resultado da agência. Você lança a venda e vê o lucro pelo custo real das milhas.
+Se a resposta demora mais que um clique, a sua agência está voando sem instrumentos. Com o GO Manager, você lança a venda e vê o lucro pelo custo real das milhas.
 
 Assinar o plano Agência
 
@@ -800,21 +834,33 @@ Ver a demonstração
 
 R$ 149 por mês, com 3 logins da equipe além do dono. Login extra: R$ 19 por mês.
 
+CLASSE
+
+Agência
+
+TARIFA
+
+R$ 149/mês
+
+TRIPULAÇÃO
+
+3 logins, além do dono
+
 [Tela de Vendas do GO Manager com lucro total de R$ 1.102,35, total de vendas de R$ 4.840,00 e custo total de R$ 3.737,65]
 
 Tela de Vendas de um mês com duas vendas. Dados de demonstração.
 
-### A sua agência emite. E a conta, quem faz?
+### Quatro sinais de turbulência na sua agência
 
-- O saldo está na planilha, e o pedido está no WhatsApp.
+- O saldo está na planilha. O pedido, no WhatsApp. A verdade, em nenhum dos dois.
 
-- A margem só aparece depois da emissão.
+- A margem só aparece depois da emissão. Aí já é tarde para mudar o preço.
 
-- A mesma milha é prometida a dois clientes.
+- A mesma milha é prometida a dois clientes. Um deles vai ficar no portão.
 
-- A comissão vira conversa no fim do mês.
+- A comissão vira discussão no fim do mês. Porque ninguém anotou a regra.
 
-### Uma venda, do pedido ao resultado
+### Um voo completo: do pedido ao lucro
 
 #### 1. Receba o pedido
 
@@ -854,7 +900,7 @@ R$ 867,80
 
 A mesma venda calcula a comissão de quem emitiu, pela regra que você criou, e entra no resultado do mês com o custo das milhas separado.
 
-### O que muda na rotina da agência
+### O que entra no seu radar
 
 Saldo livre, não só saldo As milhas prometidas numa negociação saem do que está disponível para a próxima venda.
 
@@ -880,7 +926,7 @@ Precisa comprar milhas para emitir? No Módulo Agentes do GO Balcão, você publ
 
 Conhecer o GO Balcão
 
-### Escolha o plano
+### A primeira classe da sua operação
 
 R$ 149 por mês no plano Agência
 
@@ -918,7 +964,7 @@ Site, vitrine e tráfego da agência | Não | Incluído |
 
 Página do titular para o seu cliente | Não | Incluído |
 
-### Dúvidas de agências e agentes
+### Perguntas antes da decolagem
 
 Preciso abandonar a planilha de uma vez?
 
@@ -1904,7 +1950,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -2008,7 +2054,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -2112,7 +2158,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -2214,7 +2260,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -2316,7 +2362,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -2418,7 +2464,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -2520,7 +2566,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -2622,7 +2668,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -2724,7 +2770,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -2826,7 +2872,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -2928,7 +2974,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -3030,7 +3076,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -3132,7 +3178,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -3234,7 +3280,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -3336,7 +3382,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -3438,7 +3484,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -3540,7 +3586,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -3642,7 +3688,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -3744,7 +3790,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -3846,7 +3892,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -3948,7 +3994,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -4050,7 +4096,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -4152,7 +4198,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -4254,7 +4300,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -4356,7 +4402,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -4458,7 +4504,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -4552,7 +4598,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -4646,7 +4692,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -4748,7 +4794,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -4850,7 +4896,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -4952,7 +4998,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -5054,7 +5100,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -5156,7 +5202,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -5258,7 +5304,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -5360,7 +5406,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -5454,7 +5500,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -5556,7 +5602,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -5658,7 +5704,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -5752,7 +5798,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -5854,7 +5900,7 @@ Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos
 
 Manager Balcão
 
-### Organize os pontos da família. Compre quando faltar.
+### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
@@ -10878,17 +10924,27 @@ Endereço: https://gonorte.com.br/sobre/
 
 A GONORTE é uma empresa brasileira de tecnologia para viagens, criadora do GO Manager e do GO Balcão. Conheça a missão, os valores e o fundador.
 
-Sobre
+Sobre a GONORTE · tecnologia brasileira para viagens
 
-## Tecnologia brasileira para quem viaja, emite e negocia com milhas
+## Criada por quem vende milhas, para acabar com a conta de cabeça
 
-Feita por quem vende milhas há mais de 3 anos, para trocar planilhas, grupos e conta de cabeça por números confiáveis e negociações mais seguras.
+Planilha desatualizada, grupo bagunçado e PIX para desconhecido: a gente conhece esse voo. E construiu a saída.
 
-Tecnologia para viagens · CNPJ 70.001.231/0001-03
+EMPRESA
+
+Brasileira
+
+CNPJ
+
+70.001.231/0001-03
+
+NO COMANDO
+
+Raphael Godinho
 
 Smiles LATAM Pass Azul Fidelidade Livelo Esfera TAP Miles&Go Flying Blue Iberia Plus
 
-### Um jeito mais simples de trabalhar com milhas
+### Milha não pode ser jogo de adivinhação
 
 A GONORTE desenvolve tecnologia para o mercado de viagens: pessoas que acumulam pontos e viajam, agentes e agências que emitem passagens para clientes e milheiros que vendem milhas.
 
@@ -10896,47 +10952,45 @@ Cada produto resolve uma parte do dia a dia: o GO Manager organiza a operação,
 
 Raphael Godinho Sócio fundador da GONORTE
 
-### No que acreditamos
+### Regras de bordo, sem letra miúda
 
-Os princípios que guiam como a GONORTE cria e melhora cada produto.
+Valem para todo produto que a gente coloca no ar.
 
 Fale com a gente
 
-#### Números confiáveis
+#### O número vem primeiro
 
 Custo do milheiro, saldo e lucro calculados a partir do que você lançou, sem conta de cabeça.
 
-#### Segurança na negociação
+#### Ninguém negocia no escuro
 
 Identidade conferida pela equipe e PIX intermediado: o vendedor recebe depois da emissão, quando o comprador confirma ou em até 3 dias, se não houver reclamação. Obrigatório no Módulo Viajante, opcional no Agentes e no Milheiro.
 
-#### Simplicidade primeiro
+#### Menos tela, mais voo
 
 Cada recurso existe para tirar trabalho do seu dia, não para adicionar mais uma tela.
 
-#### Transparência e privacidade
+#### Seu dado não é mercadoria
 
 Dados tratados conforme a LGPD, conexões criptografadas e nenhum dado vendido.
 
-Raphael Godinho Sócio fundador da GONORTE
+Quem está no comando
 
-Meu propósito é seguir desenvolvendo tecnologia para tornar o ecossistema de milhas cada vez mais simples, acessível e confiável.
-
-Quem faz
-
-### Quem está por trás da GONORTE
+### Ele construiu o painel porque precisava dele
 
 Raphael Godinho vende milhas há mais de 3 anos e é formado em Análise e Desenvolvimento de Sistemas. Criou o GO Manager e o GO Balcão para controlar a própria operação.
 
+“Meu propósito é seguir desenvolvendo tecnologia para tornar o ecossistema de milhas cada vez mais simples, acessível e confiável.”
+
 [Raphael Godinho, sócio fundador da GONORTE]
 
-Raphael Godinho Sócio fundador
+GONORTE · TRIPULAÇÃO Raphael Godinho Sócio fundador Vende milhas há mais de 3 anos
 
-### Simplicidade no centro
+### Menos ferramenta, menos turbulência
 
 Quem trabalha com milhas costuma juntar planilhas, aplicativos de banco, grupos de mensagem e anotações para saber quanto tem e quanto lucrou. Cada ferramenta resolve um pedaço e cria mais trabalho no meio do caminho.
 
-A GONORTE faz diferente: tudo foi pensado para funcionar junto. O objetivo não é só organizar a operação, mas deixar o dia a dia mais previsível e as negociações mais seguras.
+A GONORTE faz o contrário: as peças funcionam juntas, para o seu dia ficar previsível e a sua negociação, mais segura.
 
 ---
 
@@ -11050,11 +11104,23 @@ Endereço: https://gonorte.com.br/contato/
 
 Fale com a equipe da GONORTE pelo WhatsApp, Telegram ou Instagram: dúvidas sobre o GO Manager, o GO Balcão, planos e parcerias.
 
-Contato
+Contato: WhatsApp, Telegram e Instagram
 
-## Contato da GONORTE: WhatsApp, Telegram e Instagram
+## Torre de controle na escuta. Qual é a situação?
 
-Dúvidas sobre os produtos, planos ou parcerias: escreva aqui e a mensagem abre pronta no WhatsApp, ou chame no canal que preferir. Muitas respostas já estão nas dúvidas sobre o GO Manager e o GO Balcão.
+Dúvida, problema ou parceria: escreva sem enrolação e a mensagem abre pronta no WhatsApp. Ou chame no canal que preferir. Muitas respostas já estão nas dúvidas sobre o GO Manager e o GO Balcão.
+
+FREQUÊNCIA
+
+(61) 3199-3455
+
+TELEGRAM
+
+@gonorte
+
+INSTAGRAM
+
+@somosgonorte
 
 WhatsApp (61) 3199-3455
 
@@ -11070,4 +11136,4 @@ TikTok @gonorte
 
 Pinterest somosgonorte
 
-Já é membro do Balcão? Use Falar com Suporte no próprio bot: a equipe recebe na hora e acompanha até resolver.
+Já é membro do Balcão? Use Falar com Suporte no próprio bot: a equipe recebe e acompanha até resolver.
