@@ -58,6 +58,13 @@ jsonld: organizacao,faq-pagina
     </defs>
   </svg>
 
+  <link rel="stylesheet" href="/assets/teste-milhas.css">
+  <dialog id="aula-dlg" class="aula-dlg" aria-labelledby="aula-titulo">
+    <div class="aula-topo"><svg viewBox="0 0 24 24" width="20" height="20" fill="#ffd98a" aria-hidden="true"><path d="M2 10.5l8 1.2L6.5 4H9l6 8 5.2.3c1.2.1 1.8.7 1.8 1.2s-.6 1.100-1.800 1.200L15 15l-6 8H6.500L10 15.300l-8 1.200L.500 19H-1l1-5.500L-1 8H.500z" transform="translate(1 -1.500)"/></svg><strong id="aula-titulo">Sua primeira aula de milhas é grátis</strong><p>Individual, 20 minutos. Responda 6 perguntas rápidas para a aula ser sobre o seu caso.</p><button class="aula-x" type="button" aria-label="Fechar">×</button></div>
+    <div class="aula-corpo"></div>
+  </dialog>
+  <script src="/assets/teste-milhas.js" defer></script>
+
   <!-- 1. Abertura: a dor, não o produto -->
   <section class="hero rotas" aria-labelledby="titulo">
     <h1 id="titulo" data-split="150">Você está deixando dinheiro parado nas suas milhas.</h1>
@@ -66,7 +73,7 @@ jsonld: organizacao,faq-pagina
       <a class="btn btn-gold" href="#voce">Quero parar de perder dinheiro</a>
       <a class="btn btn-ghost" href="#agencia">Tenho agência ou vendo milhas</a>
     </div>
-    <p class="portas-nota gx-reveal" style="--gx-delay:700ms">Nunca usou milhas? <a href="#zero">Comece do zero por aqui</a>.</p>
+    <p class="portas-nota gx-reveal" style="--gx-delay:700ms">Nunca usou milhas? <a href="/teste-de-milhas/" data-aula>Agende sua primeira aula grátis</a>.</p>
     <p class="portas-nota gx-reveal" style="--gx-delay:750ms">Prefere conversar? <a href="https://wa.me/556131993455?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20GONORTE." target="_blank" rel="noopener noreferrer">Fale com a gente no WhatsApp</a>.</p>
     <div class="scene-slot" id="cena3d"><svg class="scene-svg" viewBox="0 0 600 400" aria-hidden="true"><ellipse cx="300" cy="372" rx="170" ry="16" fill="#102442" opacity=".12"/><circle cx="300" cy="215" r="150" fill="#2f5a96"/><path d="M212 150c30-20 60-8 70 10s-20 30-45 26-40-22-25-36zM330 120c35-10 70 10 62 35s-45 22-62 8-18-38 0-43zM250 270c25-15 70-5 72 18s-40 30-62 22-28-30-10-40zM370 235c22-6 40 8 34 24s-30 14-38 4-10-24 4-28z" fill="#d9a441"/><ellipse cx="300" cy="215" rx="205" ry="60" fill="none" stroke="#d9a441" stroke-width="2.5" opacity=".6" transform="rotate(-12 300 215)"/><g transform="translate(478 150) rotate(-18)"><rect x="-26" y="-7" width="52" height="14" rx="7" fill="#fff" stroke="#102442" stroke-width="2"/><rect x="-6" y="-26" width="12" height="52" rx="3" fill="#d9a441"/><path d="M-26 0l-8-12h8z" fill="#d9a441"/></g><g transform="translate(225 52)"><rect x="-15" y="18" width="30" height="36" rx="13" fill="#2bb3a3"/><circle cy="6" r="13" fill="#f2c6a0"/><rect x="18" y="28" width="18" height="22" rx="3" fill="#d9a441"/></g><g transform="translate(300 40)"><rect x="-15" y="18" width="30" height="36" rx="13" fill="#5a6b85"/><circle cy="6" r="13" fill="#9a6a48"/><rect x="-14" y="30" width="28" height="4" rx="2" fill="#dfe4ea"/></g><g transform="translate(375 52)"><rect x="-15" y="18" width="30" height="36" rx="13" fill="#f07a5f"/><circle cy="6" r="13" fill="#f2c6a0"/><circle cx="26" cy="30" r="9" fill="#d9a441" stroke="#9c7224" stroke-width="2"/></g></svg></div>
   </section>
@@ -117,7 +124,7 @@ jsonld: organizacao,faq-pagina
         <span class="kicker">Nunca mexeu com milhas?</span>
         <h2 id="zero-titulo" class="h2" data-split>Viajar não é só para rico. É para quem sabe usar o que já gasta.</h2>
         <p class="lead-p">Você pesquisa a passagem, vê o preço e fecha a aba. Enquanto isso, o mercado, a farmácia e a fatura que você paga todo mês podem estar deixando pontos para trás. E pontos viram passagem.</p>
-        <div class="under-ctas"><a class="btn btn-gold" href="/teste-de-milhas/">Descobrir meu caminho em 1 minuto</a><a class="btn btn-ghost" href="/comecar-com-milhas/">Ler o guia grátis</a></div>
+        <div class="under-ctas"><a class="btn btn-gold" href="/teste-de-milhas/" data-aula>Quero minha primeira aula grátis</a><a class="btn btn-ghost" href="/comecar-com-milhas/">Ler o guia grátis</a></div>
         <p class="verdade">Sem conversa de milagre: juntar pontos leva tempo, e nem toda passagem compensa em milhas. A gente mostra quando vale e quando é melhor pagar em dinheiro.</p>
       </div>
       <div class="mitos">
