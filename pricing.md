@@ -2,8 +2,6 @@
 
 Gerado a partir de https://gonorte.com.br/planos/. Valores em reais (BRL). Cada produto tem a própria assinatura.
 
-Manager: 7 dias de teste do Viajante, sem cartão · Balcão: renovação automática opcional e 7 dias para desistir.
-
 ## GO Manager
 
 Site: https://manager.gonorte.com.br/

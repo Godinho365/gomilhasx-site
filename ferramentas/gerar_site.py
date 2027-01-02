@@ -279,7 +279,9 @@ CTA = ler(FONTES / "cta-final.html").strip()
 # formulário de cotação do site de agência)
 AEROPORTOS_JSON = json.dumps(json.loads(ler(FONTES / "dados" / "aeroportos.json")), ensure_ascii=False, separators=(",", ":"))
 CTAS = {"{{aeroportos_json}}": AEROPORTOS_JSON, "{{depoimentos_balcao}}": ler(FONTES / "depoimentos-balcao.html").strip(), "{{depoimentos_manager}}": ler(FONTES / "depoimentos-manager.html").strip(), "{{cta_b2b}}": ler(FONTES / "cta-final-b2b.html").strip(), "{{cta_b2c}}": ler(FONTES / "cta-final-b2c.html").strip(),
-        "{{cta_iniciante}}": ler(FONTES / "cta-final-iniciante.html").strip(), "{{cta}}": CTA}
+        "{{cta_iniciante}}": ler(FONTES / "cta-final-iniciante.html").strip(), "{{cta}}": CTA,
+        "{{mapa}}": ler(FONTES / "mapa-aeroporto.html").strip(),
+        "{{automacoes}}": re.sub(r"<!--.*?-->\n?", "", ler(FONTES / "automacoes.html"), flags=re.S).strip("\n")}
 JSONLD_ARQ = {f.stem.removeprefix("jsonld-"): ler(f) for f in sorted(FONTES.glob("jsonld-*.json"))}
 
 
@@ -696,11 +698,12 @@ def principal() -> None:
         cartoes = cartao_post(posts[0], destaque=True) + "\n" + "\n".join(
             cartao_post(p).replace('class="post-card', f'data-cat="{html.escape(p["categoria"])}" data-busca="{palavras_busca(p)}" class="post-card') for p in posts[1:])
         cartoes = cartoes.replace('<a class="post-card destaque', f'<a data-cat="{html.escape(posts[0]["categoria"])}" data-busca="{palavras_busca(posts[0])}" class="post-card destaque', 1)
-        corpo = f'''<section class="page-hero" aria-labelledby="titulo">
-  <div class="wrap center"><span class="kicker">Blog</span><h1 id="titulo" data-split="100">Blog de milhas: guias de custo, compra e venda</h1>
-  <p class="lead-p gx-reveal">Guias práticos sobre milhas, custo do milheiro, transferências e negociação com segurança.</p>
+        corpo = f'''<section class="page-hero" data-tema aria-labelledby="titulo">
+  <div class="wrap center"><span class="kicker">Revista de bordo</span><h1 id="titulo" data-split="100">Blog de milhas: o que você precisa saber antes do embarque</h1>
+  <p class="lead-p gx-reveal">Custo do milheiro, transferência, compra, venda e golpe. Leia antes de gastar ponto à toa.</p>
   <nav class="blog-abas" aria-label="Seções do blog"><a href="/blog/" aria-current="page">Artigos</a><a href="/blog/promocoes/">Calendário de promoções</a><a href="/cartoes/">Comparador de cartões</a></nav></div>
 </section>
+<script src="/assets/rotas.js" defer></script>
 <section class="sec" style="padding-top:24px" aria-label="Artigos">
   <div class="wrap">
     <div class="blog-busca"><label for="blog-q" class="sr-only">Buscar no blog</label><input id="blog-q" type="search" placeholder="Buscar no blog: milheiro, Smiles, transferência..." autocomplete="off"></div>
@@ -713,6 +716,7 @@ def principal() -> None:
     <nav class="blog-pag" id="blog-pag" aria-label="Páginas do blog"></nav>
   </div>
 </section>
+{CTAS["{{mapa}}"]}
 {CTA}
 <script>
 // Blog: busca, filtro por assunto e paginação (todos os artigos ficam no HTML; o script só mostra a página atual)

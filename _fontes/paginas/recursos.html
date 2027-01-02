@@ -27,19 +27,20 @@ migalha: Recursos
 .saltos a{font-size:14px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);text-decoration:none}
 .nota-demo{margin-top:10px;font-size:13px;color:var(--muted)}
 </style>
-<section class="page-hero" aria-labelledby="titulo">
+<section class="page-hero" data-tema aria-labelledby="titulo">
   <div class="wrap center">
-    <span class="kicker">Recursos</span>
-    <h1 id="titulo" data-split="100">O que cada plano faz por você, com as telas de verdade</h1>
-    <p class="lead-p gx-reveal" style="--gx-delay:400ms">Do viajante que quer pagar menos na passagem à agência com equipe e WhatsApp: veja o que vem em cada plano do GO Manager e como funciona a compra e venda no GO Balcão.</p>
+    <span class="kicker">Recursos do GO Manager e do GO Balcão</span>
+    <h1 id="titulo" data-split="100">Pare de voar no escuro. Este é o seu painel.</h1>
+    <p class="lead-p gx-reveal" style="--gx-delay:400ms">Saldo, custo e lucro na sua frente, antes de decidir. Escolha o seu assento e veja as telas de verdade de cada plano.</p>
     <nav class="saltos gx-reveal" style="--gx-delay:550ms" aria-label="Ir para o plano"><a href="#viajante">Viajante · R$ 9,90</a><a href="#milheiro">Milheiro · R$ 39,90</a><a href="#agencia">Agência · R$ 149</a><a href="#balcao">GO Balcão</a></nav>
+    <dl class="voo-info"><div><dt>MANAGER</dt><dd>A partir de R$ 9,90/mês</dd></div><div><dt>BALCÃO</dt><dd>A partir de R$ 14,90</dd></div><div><dt>TESTE</dt><dd>7 dias do Viajante, sem cartão</dd></div></dl>
   </div>
 </section>
-
+<script src="/assets/rotas.js" defer></script>
 <section id="viajante" class="sec plano-sec" aria-labelledby="viajante-titulo">
   <div class="wrap">
     <div class="plano-head"><span class="kicker">GO Manager · Viajante</span><span class="preco"><b>R$ 9,90</b>/mês · 7 dias de teste sem cartão</span></div>
-    <h2 id="viajante-titulo" class="h2" data-split style="margin-top:12px">Pague menos nas passagens com os pontos que você já tem</h2>
+    <h2 id="viajante-titulo" class="h2" data-split style="margin-top:12px">Chega de pagar passagem cheia com ponto parado na conta</h2>
     <div class="plano-grid">
       <div>
         <ul class="plano-lista">
@@ -63,7 +64,7 @@ migalha: Recursos
 <section id="milheiro" class="sec off plano-sec" aria-labelledby="milheiro-titulo">
   <div class="wrap">
     <div class="plano-head"><span class="kicker">GO Manager · Milheiro</span><span class="preco"><b>R$ 39,90</b>/mês · tudo do Viajante</span></div>
-    <h2 id="milheiro-titulo" class="h2" data-split style="margin-top:12px">Saiba o lucro antes de aceitar a oferta</h2>
+    <h2 id="milheiro-titulo" class="h2" data-split style="margin-top:12px">Lucro que você só descobre depois não é lucro. É sorte.</h2>
     <div class="plano-grid">
       <div>
         <ul class="plano-lista">
@@ -87,7 +88,7 @@ migalha: Recursos
 <section id="agencia" class="sec plano-sec" aria-labelledby="agencia-titulo">
   <div class="wrap">
     <div class="plano-head"><span class="kicker">GO Manager · Agência</span><span class="preco"><b>R$ 149</b>/mês · tudo do Milheiro · 3 logins da equipe</span></div>
-    <h2 id="agencia-titulo" class="h2" data-split style="margin-top:12px">Pedidos, equipe e o WhatsApp da agência num lugar só</h2>
+    <h2 id="agencia-titulo" class="h2" data-split style="margin-top:12px">Planilha, caderno e grupo de WhatsApp não são sistema</h2>
     <div class="plano-grid">
       <div>
         <ul class="plano-lista">
@@ -112,7 +113,7 @@ migalha: Recursos
 
 <section id="balcao" class="sec off" aria-labelledby="balcao-titulo">
   <div class="wrap">
-    <div class="center"><span class="kicker">GO Balcão · a partir de R$ 14,90 por 30 dias</span><h2 id="balcao-titulo" class="h2" data-split style="margin-top:12px">Compre e venda milhas sabendo com quem está negociando</h2><p class="lead-p">No Telegram, com vendedores de identidade conferida e o PIX intermediado até a emissão. Módulos Viajante, Agentes e Milheiro, conforme o seu objetivo.</p></div>
+    <div class="center"><span class="kicker">GO Balcão · a partir de R$ 14,90 por 30 dias</span><h2 id="balcao-titulo" class="h2" data-split style="margin-top:12px">PIX para desconhecido não é negócio. É aposta.</h2><p class="lead-p">No Telegram, com vendedores de identidade conferida e o PIX intermediado até a emissão. Módulos Viajante, Agentes e Milheiro, conforme o seu objetivo.</p></div>
     <div class="split" style="margin-top:44px">
       <div class="acc" data-acc>
         <div class="acc-item open"><button type="button" aria-expanded="true"><span class="icon"><svg><use href="#p-broadcast"/></svg></span>Quem compra publica, quem vende responde</button><div class="body"><div><p>A oferta sai com programa, quantidade e preço do milheiro. Vendedores aceitam ou fazem contraproposta pelo bot, e a negociação fecha ali mesmo.</p><div class="bar"><i></i></div></div></div></div>
@@ -131,7 +132,7 @@ migalha: Recursos
 
 <section class="sec" aria-labelledby="como-titulo">
   <div class="wrap">
-    <div class="center"><span class="kicker">Como começar</span><h2 id="como-titulo" class="h2" data-split style="margin-top:12px">Comece em 3 passos</h2></div>
+    <div class="center"><span class="kicker">Como começar</span><h2 id="como-titulo" class="h2" data-split style="margin-top:12px">Três passos até a decolagem</h2></div>
     <div class="steps3">
       <div class="step3 gx-reveal"><span class="n">1</span><h3>Escolha o plano</h3><p>Viajante para pagar menos nas suas passagens, Milheiro para comprar e vender milhas, Agência para a operação com clientes e equipe.</p></div>
       <div class="step3 gx-reveal" style="--gx-delay:80ms"><span class="n">2</span><h3>Crie a conta</h3><p>Com e-mail ou Google. Toda conta começa com 7 dias do Viajante, sem cartão; o Milheiro e a Agência valem a partir da assinatura.</p></div>
@@ -139,4 +140,5 @@ migalha: Recursos
     </div>
   </div>
 </section>
+{{mapa}}
 {{cta}}

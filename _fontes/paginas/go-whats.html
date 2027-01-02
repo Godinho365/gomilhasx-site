@@ -91,7 +91,9 @@ migalha: GO Whats
   </div>
 </section>
 
-<section class="sec" style="padding-top:0" aria-labelledby="gratis-titulo">
+{{automacoes}}
+
+<section class="sec" aria-labelledby="gratis-titulo">
   <div class="wrap porque">
     <h2 id="gratis-titulo" class="h2 center" style="font-size:clamp(24px,3vw,32px)">GO Whats ou instalar por conta própria?</h2>
     <div class="gx-reveal">
@@ -131,4 +133,5 @@ migalha: GO Whats
 if(matchMedia("(prefers-reduced-motion: reduce)").matches||(navigator.deviceMemory&&navigator.deviceMemory<4)||(navigator.hardwareConcurrency&&navigator.hardwareConcurrency<4)||(navigator.connection&&navigator.connection.saveData))return;
 var io=new IntersectionObserver(function(e){if(!e[0].isIntersecting)return;io.disconnect();import("/assets/hero-3d.js").then(function(m){m.startWhats(s)}).catch(function(){})},{rootMargin:"250px 0px"});io.observe(s)})();
 </script>
+{{mapa}}
 {{cta_b2b}}

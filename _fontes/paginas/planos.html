@@ -5,26 +5,22 @@ caminho: /planos/
 atualizado: 2026-11-25
 menu: planos
 migalha: Planos
-preload: /assets/fotos/praia-viajante.webp
 jsonld: ofertas-pagina
 -->
 <!-- Preços copiados dos apps: Manager em src/domain/plans.ts (anual = preço do mês com 16% de desconto × 12, como em billing-pix.ts) e Balcão em DEFAULT_PRICES de bot/config.py. Ao mudar lá, mude aqui. -->
-<section class="page-hero" aria-labelledby="titulo">
+<section class="page-hero" data-tema aria-labelledby="titulo">
   <div class="wrap center">
-    <span class="kicker">Planos</span>
-    <h1 id="titulo" data-split="100">Planos e preços: do controle dos seus pontos à agência com equipe</h1>
-    <p class="lead-p gx-reveal" style="--gx-delay:400ms">O GO Manager tem 7 dias de teste sem cartão e planos a partir de R$ 9,90 por mês; o GO Balcão, a partir de R$ 14,90. Escolha no Balcão o módulo do seu objetivo: cada produto tem a própria assinatura.</p>
+    <span class="kicker">Planos e preços</span>
+    <h1 id="titulo" data-split="100">Escolha a sua classe. O destino é parar de perder dinheiro.</h1>
+    <p class="lead-p gx-reveal" style="--gx-delay:400ms">O GO Manager mostra a conta. O GO Balcão coloca você para negociar. Cada um tem a própria assinatura, e você só paga pelo que vai usar.</p>
     <div class="ctas gx-reveal" style="--gx-delay:550ms"><a class="btn btn-primary" href="https://manager.gonorte.com.br/register" data-utm="planos_hero_gestor">Testar o Viajante grátis por 7 dias</a><a class="btn btn-ghost" href="#escolha">Comparar os planos</a></div>
+    <dl class="voo-info"><div><dt>MANAGER</dt><dd>7 dias grátis do Viajante</dd></div><div><dt>BALCÃO</dt><dd>7 dias para desistir</dd></div><div><dt>MULTA</dt><dd>Nenhuma para cancelar</dd></div></dl>
   </div>
 </section>
-<div class="page-photo gx-reveal">
-  <div class="ph"><img src="/assets/fotos/praia-viajante.webp" alt="" fetchpriority="high" data-parallax="-50"></div>
-  <span class="pill2">Manager: 7 dias de teste do Viajante, sem cartão · Balcão: renovação automática opcional e 7 dias para desistir</span>
-</div>
-
-<section class="sec" id="escolha" aria-labelledby="escolha-titulo" data-precos>
+<script src="/assets/rotas.js" defer></script>
+<section class="sec" id="escolha" aria-labelledby="escolha-titulo" data-precos data-classes>
   <div class="wrap">
-    <div class="center"><h2 id="escolha-titulo" class="h2" data-split>Escolha o plano que cabe no seu momento</h2><p class="lead-p">Comece simples e mude de plano quando a operação crescer.</p></div>
+    <div class="center"><h2 id="escolha-titulo" class="h2" data-split>Qual é o seu assento?</h2><p class="lead-p">Comece na econômica e faça upgrade quando a operação pedir.</p></div>
     <div class="price-ctrl">
       <div class="seg light" role="tablist" aria-label="Produto">
         <button type="button" role="tab" aria-selected="true" data-prod="manager">GO Manager</button>
@@ -39,41 +35,41 @@ jsonld: ofertas-pagina
     </div>
 
     <div class="pgroup" data-grupo="manager">
-      <div class="pcard gx-reveal" style="--gx-delay:0ms">
+      <div class="pcard gx-reveal" data-classe="CLASSE ECONÔMICA" style="--gx-delay:0ms">
         <h3>Viajante</h3><p class="tag2">Para viajar mais com os pontos que você já tem</p>
         <p class="amt"><strong data-mensal="R$ 9,90" data-anual="R$ 99,84">R$ 9,90</strong><span data-mensal="/mês" data-anual="/ano">/mês</span></p><p class="sub2" data-mensal="cobrado por mês" data-anual="R$ 8,32 por mês · economize 16%">cobrado por mês</p>
         <ul><li><svg><use href="#i-selo"/></svg>Seus pontos num painel só (até 5 contas, 1 titular)</li><li><svg><use href="#i-selo"/></svg>Buscador que compara milhas com dinheiro</li><li><svg><use href="#i-selo"/></svg>Quanto você economizou em cada viagem</li><li><svg><use href="#i-selo"/></svg>Alertas de transferência bonificada e de saldo</li><li><svg><use href="#i-selo"/></svg>Custo do milheiro, extrato e relatórios</li><li><svg><use href="#i-selo"/></svg>Calculadoras e sugestores</li></ul>
         <a class="btn btn-ghost" href="https://manager.gonorte.com.br/register" data-utm="planos_pessoal">Testar o Viajante grátis por 7 dias</a>
       </div>
-      <div class="pcard gx-reveal" style="--gx-delay:80ms">
+      <div class="pcard gx-reveal" data-classe="CLASSE EXECUTIVA" style="--gx-delay:80ms">
         <h3>Milheiro</h3><p class="tag2">Para quem compra e vende milhas</p>
         <p class="amt"><strong data-mensal="R$ 39,90" data-anual="R$ 402,24">R$ 39,90</strong><span data-mensal="/mês" data-anual="/ano">/mês</span></p><p class="sub2" data-mensal="cobrado por mês" data-anual="R$ 33,52 por mês · economize 16%">cobrado por mês</p>
         <ul><li><svg><use href="#i-selo"/></svg>Tudo do Viajante</li><li><svg><use href="#i-selo"/></svg>Contas e titulares ilimitados</li><li><svg><use href="#i-selo"/></svg>Vendas, clientes e fornecedores</li><li><svg><use href="#i-selo"/></svg>CRM Milhas e Dropshipping</li><li><svg><use href="#i-selo"/></svg>Chat Balcões (1 conta do Telegram) e GO Balcão</li><li><svg><use href="#i-selo"/></svg>Conector do Claude</li><li><svg><use href="#i-selo"/></svg>Página pública com sua cor e banner</li></ul>
         <a class="btn btn-primary" href="https://manager.gonorte.com.br/register?plano=pro&amp;periodo=mensal" data-utm="planos_pro" data-plano-manager>Criar conta e assinar o Milheiro</a>
       </div>
-      <div class="pcard gx-reveal" style="--gx-delay:160ms">
-        <span class="pop">Para quem trabalha com milhas</span>
+      <div class="pcard gx-reveal" data-classe="PRIMEIRA CLASSE" style="--gx-delay:160ms">
+        <span class="pop">Mais completo</span>
         <h3>Agência</h3><p class="tag2">Para quem gerencia contas de terceiros e vende emissões</p>
         <p class="amt"><strong data-mensal="R$ 149,00" data-anual="R$ 1.501,92">R$ 149,00</strong><span data-mensal="/mês" data-anual="/ano">/mês</span></p><p class="sub2" data-mensal="cobrado por mês · 3 logins da equipe incluídos" data-anual="R$ 125,16 por mês · economize 16%">cobrado por mês · 3 logins da equipe incluídos</p>
-        <ul><li><svg><use href="#i-selo"/></svg>Tudo do Milheiro</li><li><svg><use href="#i-selo"/></svg>Até 5 contas do Telegram</li><li><svg><use href="#i-selo"/></svg>CRM Passagens: pedidos, cotações e funil</li><li><svg><use href="#i-selo"/></svg>Financeiro, metas e GO Parceiros</li><li><svg><use href="#i-selo"/></svg>Equipe com permissões: 3 logins incluídos (+R$ 19/mês por login a mais)</li><li><svg><use href="#i-selo"/></svg><a href="/go-whats/">GO Whats</a>: WhatsApp da agência com IA</li><li><svg><use href="#i-selo"/></svg>Site, vitrine e tráfego da agência</li><li><svg><use href="#i-selo"/></svg>Página do titular</li></ul>
+        <ul><li><svg><use href="#i-selo"/></svg>Tudo do Milheiro</li><li><svg><use href="#i-selo"/></svg>Até 5 contas do Telegram</li><li><svg><use href="#i-selo"/></svg>CRM Passagens: pedidos, cotações e funil</li><li><svg><use href="#i-selo"/></svg>Financeiro, metas e GO Parceiros</li><li><svg><use href="#i-selo"/></svg>Equipe com permissões: 3 logins incluídos (+R$ 19/mês por login a mais)</li><li><svg><use href="#i-selo"/></svg><span><a href="/go-whats/">GO Whats</a>: WhatsApp da agência com IA</span></li><li><svg><use href="#i-selo"/></svg>Site, vitrine e tráfego da agência</li><li><svg><use href="#i-selo"/></svg>Página do titular</li></ul>
         <a class="btn btn-gold" href="https://manager.gonorte.com.br/register?plano=gestor&amp;periodo=mensal" data-utm="planos_gestor" data-plano-manager>Criar conta e assinar a Agência</a>
         <p class="sub2" style="margin-top:.6rem;text-align:center">Prefere conversar antes? <a href="https://wa.me/556131993455?text=Ol%C3%A1!%20Quero%20ver%20o%20plano%20Ag%C3%AAncia%20do%20GO%20Manager." target="_blank" rel="noopener noreferrer">Fale no WhatsApp</a></p>
       </div>
     </div>
     <div class="pgroup" data-grupo="balcao" hidden>
-      <div class="pcard gx-reveal" style="--gx-delay:0ms">
+      <div class="pcard gx-reveal" data-classe="PORTÃO DO VIAJANTE" style="--gx-delay:0ms">
         <h3>Módulo Viajante</h3><p class="tag2">Para quem quer viajar gastando menos</p>
         <p class="amt"><strong data-mensal="R$ 14,90" data-anual="R$ 149,00">R$ 14,90</strong><span data-mensal="" data-anual="/ano"></span></p><p class="sub2" data-mensal="por 30 dias · renovação automática opcional" data-anual="R$ 12,41 por mês · renovação automática opcional">por 30 dias · renovação automática opcional</p>
         <ul><li><svg><use href="#i-selo"/></svg>Comprar milhas para as suas viagens</li><li><svg><use href="#i-selo"/></svg>Um ou mais passageiros</li><li><svg><use href="#i-selo"/></svg>PIX intermediado em todas as compras (R$ 0,75 por milheiro)</li><li><svg><use href="#i-selo"/></svg>Reputação dos vendedores</li><li><svg><use href="#i-selo"/></svg>Histórico das negociações</li></ul><p class="vit">Vitalício: <b>R$ 297,00</b> em pagamento único</p>
         <a class="btn btn-ghost" data-plano="viajante" data-utm="planos_viajante" href="https://balcao.gonorte.com.br/assinar?plano=viajante&amp;periodo=monthly">Assinar o Viajante</a>
       </div>
-      <div class="pcard gx-reveal" style="--gx-delay:80ms">
+      <div class="pcard gx-reveal" data-classe="PORTÃO DA AGÊNCIA" style="--gx-delay:80ms">
         <h3>Módulo Agentes</h3><p class="tag2">Para agências e agentes autônomos que emitem para clientes</p>
         <p class="amt"><strong data-mensal="R$ 39,90" data-anual="R$ 399,00">R$ 39,90</strong><span data-mensal="" data-anual="/ano"></span></p><p class="sub2" data-mensal="por 30 dias · renovação automática opcional" data-anual="R$ 33,25 por mês · renovação automática opcional">por 30 dias · renovação automática opcional</p>
         <ul><li><svg><use href="#i-selo"/></svg>Comprar milhas para vários CPFs</li><li><svg><use href="#i-selo"/></svg>CNPJ conferido no perfil</li><li><svg><use href="#i-selo"/></svg>PIX intermediado opcional (R$ 0,75 por milheiro quando usado)</li><li><svg><use href="#i-selo"/></svg>Reputação dos vendedores</li><li><svg><use href="#i-selo"/></svg>Histórico das negociações</li></ul><p class="vit">Vitalício: <b>R$ 797,00</b> em pagamento único</p>
         <a class="btn btn-primary" data-plano="agente" data-utm="planos_agentes" href="https://balcao.gonorte.com.br/assinar?plano=agente&amp;periodo=monthly">Assinar o Agentes</a>
       </div>
-      <div class="pcard gx-reveal" style="--gx-delay:160ms"><span class="pop">Mais completo</span>
+      <div class="pcard gx-reveal" data-classe="PORTÃO DO MILHEIRO" style="--gx-delay:160ms"><span class="pop">Mais completo</span>
         <h3>Módulo Milheiro</h3><p class="tag2">Para quem tem milhas e quer vender</p>
         <p class="amt"><strong data-mensal="R$ 59,90" data-anual="R$ 599,00">R$ 59,90</strong><span data-mensal="" data-anual="/ano"></span></p><p class="sub2" data-mensal="por 30 dias · renovação automática opcional" data-anual="R$ 49,91 por mês · renovação automática opcional">por 30 dias · renovação automática opcional</p>
         <ul><li><svg><use href="#i-selo"/></svg>Comprar e vender milhas</li><li><svg><use href="#i-selo"/></svg>Contrapropostas nas ofertas</li><li><svg><use href="#i-selo"/></svg>Alertas por programa</li><li><svg><use href="#i-selo"/></svg>Recebimento via PIX</li><li><svg><use href="#i-selo"/></svg>Intermediação opcional</li><li><svg><use href="#i-selo"/></svg>Histórico das negociações</li></ul><p class="vit">Vitalício: <b>R$ 1.097,00</b> em pagamento único</p>
@@ -93,9 +89,9 @@ jsonld: ofertas-pagina
 
 <section class="sec" style="padding-top:0" aria-labelledby="gestor-preco-titulo">
   <div class="wrap porque">
-    <h2 id="gestor-preco-titulo" class="h2 center" style="font-size:clamp(24px,3vw,32px)">Por que a Agência custa R$ 149</h2>
+    <h2 id="gestor-preco-titulo" class="h2 center" style="font-size:clamp(24px,3vw,32px)">Por que a primeira classe custa R$ 149</h2>
     <div class="gx-reveal">
-      <p>A Agência é o plano de quem trabalha para outras pessoas. Nela, a equipe, o financeiro e os clientes ficam no mesmo sistema em que você controla as milhas, sem plano “sob consulta”. O preço já inclui 3 logins da equipe, além do dono; cada login a mais custa R$ 19 por mês.</p>
+      <p>A Agência é o plano de quem trabalha para outras pessoas e não pode errar a conta. Nela, a equipe, o financeiro e os clientes ficam no mesmo sistema em que você controla as milhas, sem plano “sob consulta”. O preço já inclui 3 logins da equipe, além do dono; cada login a mais custa R$ 19 por mês.</p>
       <p>E ela conversa com o mercado: você vê as ofertas do GO Balcão com o lucro calculado pelo seu custo do milheiro, propõe sem sair do app e, se quiser, pede ao Claude para preparar a proposta, que só sai com a sua confirmação.</p>
       <p>Se você trabalha sozinho, com as suas milhas e as de quantos titulares quiser, o Milheiro (R$ 39,90) resolve. Toda conta nova começa com 7 dias de teste do Viajante, sem cartão de crédito.</p>
     </div>
@@ -122,9 +118,9 @@ jsonld: ofertas-pagina
 
 <section class="sec" style="padding-top:0" aria-labelledby="perfil-titulo">
   <div class="wrap" style="max-width:1040px">
-    <h2 id="perfil-titulo" class="h2 center" style="font-size:clamp(24px,3vw,32px)">Qual combinação é a sua?</h2>
-    <div class="channels" style="margin-top:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))">
-      <a class="contact gx-card" href="/para-viajantes/"><span><b>Para viajantes</b><small>Viajante no Manager para os pontos da família e o Módulo Viajante do Balcão para comprar milhas com PIX intermediado.</small></span></a>
+    <h2 id="perfil-titulo" class="h2 center" style="font-size:clamp(24px,3vw,32px)">Monte o seu roteiro</h2>
+    <div data-rota class="etiq channels" style="margin-top:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))">
+      <a class="contact gx-card" href="/para-viajantes/"><span><b>Para viajantes</b><small>Viajante no Manager para os seus pontos e o Módulo Viajante do Balcão para comprar milhas com PIX intermediado.</small></span></a>
       <a class="contact gx-card" href="/para-milheiros/"><span><b>Para milheiros</b><small>Milheiro no Manager para o custo do milheiro e o lucro de cada venda, e o Módulo Milheiro do Balcão para vender.</small></span></a>
       <a class="contact gx-card" href="/para-agencias/"><span><b>Para agências</b><small>Agência no Manager para contas de clientes e equipe, e o Módulo Agentes do Balcão para comprar para vários CPFs.</small></span></a>
     </div>
@@ -133,7 +129,7 @@ jsonld: ofertas-pagina
 
 <section class="sec dark" aria-labelledby="tudo-titulo">
   <div class="wrap">
-    <div class="center"><span class="kicker">Incluído</span><h2 id="tudo-titulo" class="h2" data-split style="margin-top:12px">O que vem em cada produto</h2><p class="lead-p">A lista completa está em <a href="/recursos/">recursos do GO Manager e do GO Balcão</a>.</p></div>
+    <div class="center"><span class="kicker">Incluído</span><h2 id="tudo-titulo" class="h2" data-split style="margin-top:12px">Já vem na passagem</h2><p class="lead-p">A lista completa está em <a href="/recursos/">recursos do GO Manager e do GO Balcão</a>.</p></div>
     <div class="dgrid">
       <div class="tile big gx-reveal"><img sizes="(max-width: 767px) 100vw, 400px" src="/assets/fotos/rio-noite.webp" alt="" loading="lazy" decoding="async"><div class="over"><strong>7 dias</strong><span>de teste grátis no Manager com os recursos do plano Viajante, sem cartão de crédito</span></div></div>
       <div class="tile gx-reveal"><span class="icon"><svg><use href="#p-fingerprint"/></svg></span><h3>Identidade conferida</h3><p>Documento, selfie, vídeo curto e termo assinado com a conta GOV.BR, conferidos pela equipe. Quem já passou tem o selo de verificação no perfil.</p></div>
@@ -147,7 +143,7 @@ jsonld: ofertas-pagina
 {{depoimentos_manager}}
 <section class="sec off" aria-labelledby="duvidas-titulo">
   <div class="wrap">
-    <div class="center"><span class="kicker">Dúvidas</span><h2 id="duvidas-titulo" class="h2" data-split style="margin-top:12px">Perguntas sobre os planos</h2></div>
+    <div class="center"><span class="kicker">Dúvidas</span><h2 id="duvidas-titulo" class="h2" data-split style="margin-top:12px">Leia antes de embarcar</h2></div>
     <div class="faq">
       <details class="gx-faq"><summary>O que acontece quando o teste grátis do Manager acaba?</summary><p>Depois dos 7 dias, se você não assinar um plano, a conta fica só para consulta: você continua vendo o que lançou, mas não lança nada novo. Nada é apagado, e é só assinar o Viajante, o Milheiro ou a Agência para voltar a lançar.</p></details>
       <details class="gx-faq"><summary>Preciso assinar os dois produtos?</summary><p>Não. Cada produto tem a própria conta e os próprios planos. Use só o que fizer sentido: o Manager para controle e gestão, o Balcão para negociar milhas, ou os dois juntos.</p></details>
@@ -158,6 +154,7 @@ jsonld: ofertas-pagina
     <p class="center" style="margin-top:22px">Outras respostas sobre a GONORTE, o GO Manager e o GO Balcão estão nas <a href="/duvidas/">perguntas frequentes</a>.</p>
   </div>
 </section>
+{{mapa}}
 {{cta}}
 <script>
 // Planos: troca de produto (Manager/Balcão) e interruptor mensal/anual
