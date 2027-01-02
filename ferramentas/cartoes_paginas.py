@@ -110,6 +110,9 @@ def pagina_cartao(c: dict, todos: list[dict], site: str, trilha) -> tuple[dict, 
         a, b = o["anuidade_ano"], c["anuidade_ano"]
         return (0 if o["programa"] == c["programa"] else 1, abs(a - b) if a is not None and b is not None else 10 ** 6)
     parecidos = sorted((o for o in todos if o["id"] != c["id"]), key=distancia)[:4]
+    i = next(k for k, o in enumerate(todos) if o["id"] == c["id"])
+    anel = (todos[(i + 1) % len(todos)], todos[(i - 1) % len(todos)])
+    parecidos += [o for o in anel if o not in parecidos]
     cards = "\n".join(
         f'      <a class="contact gx-card" href="/cartoes/{o["id"]}/"><span><b>{e(nome_curto(o))}</b>'
         f'<small>{e(o["banco"])} · {e(o["programa"] or "")} · {pts(o["pontos_nacional"])} por US$ no Brasil · {anuidade(o, curta=True)}</small></span></a>'
@@ -182,7 +185,7 @@ def pagina_cartao(c: dict, todos: list[dict], site: str, trilha) -> tuple[dict, 
 </section>{simulador}
 <section class="sec" style="padding-top:0" aria-labelledby="parecidos-titulo">
   <div class="wrap" style="max-width:1040px">
-    <h2 id="parecidos-titulo" class="h2 center" style="font-size:clamp(22px,3vw,30px)">Cartões parecidos</h2>
+    <h2 id="parecidos-titulo" class="h2 center" style="font-size:clamp(22px,3vw,30px)">Compare com outros cartões</h2>
     <div class="channels" style="margin-top:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))">
 {cards}
     </div>

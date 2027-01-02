@@ -23,6 +23,9 @@ import subprocess
 from datetime import date, datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
+
+from cenas import cena
+from equipe import com_equipe
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 
@@ -383,7 +386,18 @@ def aplicativo_da_pagina(meta: dict[str, str]) -> dict:
             "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}, "publisher": {"@id": SITE + "/#organization"}}
 
 
+def com_cena(conteudo: str, nome: str) -> str:
+    """Põe a cena da página (ferramentas/cenas.py) no fim do topo."""
+    m = re.search(r'<section class="page-hero"([^>]*)>(.*?)</section>', conteudo, re.S) if nome else None
+    if not m:
+        return conteudo
+    attrs = re.sub(r' data-tema| style="[^"]*"', "", m.group(1))
+    return conteudo[:m.start()] + f'<section class="page-hero" data-tema data-cena="{nome}"{attrs}>{m.group(2)}{cena(nome)}</section>' + conteudo[m.end():]
+
+
 def montar(meta: dict[str, str], conteudo: str, extra_jsonld: list[dict] | None = None, utm_padrao: str = "") -> str:
+    conteudo = com_cena(conteudo, meta.get("cena", ""))
+    conteudo = com_equipe(conteudo, meta["caminho"])
     ld: list[dict | str] = []
     for n in filter(None, (x.strip() for x in meta.get("jsonld", "").split(","))):
         if n == "faq-pagina":
@@ -765,7 +779,7 @@ def principal() -> None:
                 "caminho": "/blog/", "menu": "blog", "migalha": "Blog"}
         if (RAIZ / "assets" / "og" / "blog.jpg").exists():
             meta["imagem"] = com_versao("/assets/og/blog.jpg")
-        gravar("/blog/", montar(meta, corpo, [lista]), gerados)
+        gravar("/blog/", montar({**meta, "cena": "banca"}, corpo, [lista]), gerados)
         urls.append(("/blog/", max(p["modificado"] for p in posts)))
         paginas_llms["/blog/"] = (meta["titulo"], meta["descricao"], "")
 
