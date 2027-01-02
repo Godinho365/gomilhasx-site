@@ -48,6 +48,8 @@ GO Manager · Viajante R$ 9,90 /mês · 7 dias de teste sem cartão
 
 Testar o Viajante grátis por 7 dias Ver para viajantes
 
+7 dias grátis, sem cartão. Nada é cobrado sozinho.
+
 [Painel do GO Manager com saldo total, valor em reais e custo do milheiro por programa]
 
 Painel: saldo, valor em reais e custo do milheiro de cada programa.
@@ -74,6 +76,8 @@ GO Manager · Milheiro R$ 39,90 /mês · tudo do Viajante
 
 Criar conta e assinar o Milheiro Ver para milheiros
 
+Sem multa. Cancele quando quiser.
+
 [GO Balcão dentro do GO Manager com ofertas de compra, reputação do comprador e o lucro estimado pelo custo das suas milhas]
 
 GO Balcão no app: as ofertas de compra com o lucro estimado pelo custo das suas milhas.
@@ -99,6 +103,8 @@ GO Manager · Agência R$ 149 /mês · tudo do Milheiro · 3 logins da equipe
 - Site, vitrine e tráfego da agência, e a página do titular para o cliente ver os próprios saldos.
 
 Criar conta e assinar a Agência Ver para agências
+
+Sem multa. Cancele quando quiser.
 
 Prefere conversar antes? Fale no WhatsApp
 
@@ -132,6 +138,8 @@ As ofertas de compra do GO Balcão, vistas de dentro do GO Manager.
 
 Abrir o GO Balcão Ver os módulos
 
+7 dias para desistir da assinatura.
+
 Como começar
 
 ### Três passos até a decolagem
@@ -153,6 +161,8 @@ Com e-mail ou Google. Toda conta começa com 7 dias do Viajante, sem cartão; o 
 #### Lance o que você já tem
 
 Saldos e quanto pagou em cada conta. A partir daí, o custo do milheiro e o lucro se atualizam sozinhos.
+
+Testar 7 dias sem cartão
 
 ---
 
@@ -214,6 +224,8 @@ cobrado por mês
 
 Testar o Viajante grátis por 7 dias
 
+Sem cartão. Nada é cobrado sozinho.
+
 #### Milheiro
 
 Para quem compra e vende milhas
@@ -237,6 +249,8 @@ cobrado por mês
 - Página pública com sua cor e banner
 
 Criar conta e assinar o Milheiro
+
+Sem multa. Cancele quando quiser.
 
 Mais completo
 
@@ -265,6 +279,8 @@ cobrado por mês · 3 logins da equipe incluídos
 - Página do titular
 
 Criar conta e assinar a Agência
+
+Sem multa. Cancele quando quiser.
 
 Prefere conversar antes? Fale no WhatsApp
 
@@ -314,25 +330,37 @@ Para milheiros Milheiro no Manager para o custo do milheiro e o lucro de cada ve
 
 Para agências Agência no Manager para contas de clientes e equipe, e o Módulo Agentes do Balcão para comprar para vários CPFs.
 
-Incluído
+Bagagem inclusa
 
 ### Já vem na passagem
 
 A lista completa está em recursos do GO Manager e do GO Balcão.
 
-7 dias de teste grátis no Manager com os recursos do plano Viajante, sem cartão de crédito
+Sala de embarque 7 dias grátis
+
+Entre, sente na janela e teste o GO Manager com os recursos do Viajante. Sem cartão de crédito.
+
+Entrar na sala
+
+Imigração
 
 #### Identidade conferida
 
-Documento, selfie, vídeo curto e termo assinado com a conta GOV.BR, conferidos pela equipe. Quem já passou tem o selo de verificação no perfil.
+Quem vende no Balcão passa por documento, selfie, vídeo curto e termo na conta GOV.BR.
+
+Cofre de bordo
 
 #### PIX com intermediação
 
-Com intermediação, o comprador paga ao balcão por PIX e o vendedor recebe depois da emissão: quando o comprador confirma ou em até 3 dias, se não houver reclamação. Obrigatória no Viajante, opcional no Agentes e no Milheiro.
+O vendedor recebe depois da emissão: quando você confirma ou em até 3 dias, sem reclamação. Obrigatória no Viajante, opcional no Agentes e no Milheiro.
+
+Balança
 
 #### Custo do milheiro
 
-Recalculado a cada compra, transferência e bônus.
+Recalculado a cada compra, transferência e bônus. Sem excesso na conta.
+
+Raio-x
 
 #### Dados protegidos
 
@@ -363,6 +391,8 @@ Posso cancelar a assinatura do GO Manager?
 Sim, sem multa. No cartão, a cobrança se renova sozinha todo mês ou todo ano, e você cancela quando quiser no próprio GO Manager, em Configurações › Assinatura. O plano continua liberado até o fim do período pago. No PIX, o plano vale pelo período pago, sem renovação automática.
 
 Outras respostas sobre a GONORTE, o GO Manager e o GO Balcão estão nas perguntas frequentes.
+
+Testar 7 dias sem cartão
 
 ---
 
@@ -514,6 +544,8 @@ E se eu cancelar a Agência?
 
 O GO Whats fica suspenso: o WhatsApp sai do ar e o acesso é bloqueado, mas nada é apagado. Assinando de novo, a agência volta como estava.
 
+Quero a IA no meu WhatsApp
+
 ---
 
 # Como o GO Balcão protege a compra de milhas
@@ -658,11 +690,11 @@ Criar conta no GO Manager
 
 ---
 
-# Milhas para viajantes: viaje mais com seus pontos
+# Passagem aérea mais barata: milhas ou dinheiro?
 
 Endereço: https://gonorte.com.br/para-viajantes/
 
-Descubra quanto seus pontos valem em passagem, saiba se a milha compensa antes de emitir e veja quanto economizou em cada viagem. R$ 9,90 por mês.
+Como achar passagem aérea mais barata: a estratégia certa em 5 passos, a conta entre milhas e dinheiro e a ferramenta que compara. 7 dias grátis, sem cartão.
 
 Milhas para viajantes
 
@@ -692,13 +724,51 @@ Tem gente que junta pontos por anos e paga a passagem em dinheiro, porque nunca 
 
 Cinco aplicativos para saber um saldo? Chega. Cartão, clubes e programas lado a lado, com o saldo, o extrato e a origem de cada milha que você lançou.
 
-Milhas ou dinheiro? Pare de chutar. O buscador compara a passagem em milhas com o menor preço em dinheiro do mesmo voo. Se o dinheiro ganhar, pague em dinheiro e guarde os pontos. Quer testar agora? Use a calculadora grátis.
+Milhas ou dinheiro? Pare de chutar. Anote a cotação em milhas e em dinheiro, e o buscador mostra qual sai mais barata. Se o dinheiro ganhar, pague em dinheiro e guarde os pontos. Quer testar agora? Use a calculadora grátis.
 
 A economia aparece em reais Cada passagem que você registra mostra a economia em reais em relação ao preço em dinheiro do mesmo voo. No fim do ano, você sabe o que os pontos fizeram pelo seu bolso.
 
 Transferir sem bônus é deixar milha na mesa O alerta avisa quando sai transferência bonificada, e o simulador mostra quantas milhas chegam antes de você apertar o botão.
 
 Faltou milha? Compre sem PIX no escuro No Módulo Viajante do GO Balcão, toda compra tem intermediação: você paga ao balcão por PIX e o vendedor recebe depois da emissão, quando você confirma ou em até 3 dias, se não houver reclamação. Taxa de R$ 0,75 por milheiro, somada ao valor que você paga.
+
+Plano de voo
+
+### Como achar passagem aérea mais barata? Com estratégia, não com sorte.
+
+Quem compra no primeiro site que abre paga o preço da pressa. Siga a rota de quem emite todo dia.
+
+- Comece pelo preço em dinheiro Ele é o número a ser batido. Sem ele, qualquer resgate parece bom negócio.
+
+- Veja o mesmo voo em milhas Compare mais de um programa. O mesmo trecho pode custar bem diferente em cada um, e as taxas também contam.
+
+- Mexa na data e no aeroporto Um dia antes, um dia depois ou o aeroporto vizinho. Se a sua agenda deixa, teste antes de pagar.
+
+- Ache o voo antes de transferir Ponto transferido não volta para o cartão. Primeiro confirme a passagem, depois procure o bônus.
+
+- Faça a conta e escolha sem dó Se o dinheiro ganhar, pague em dinheiro e guarde as milhas para um voo melhor.
+
+A conta na prática
+
+#### Passagem de R$ 900 ou 30.000 milhas + R$ 60 de taxas?
+
+Tire as taxas do preço e divida pelos milheiros: (900 − 60) ÷ 30 = R$ 28 por milheiro. Esse é o limite.
+
+Seu milheiro custou R$ 20
+
+R$ 660Vá de milhas: R$ 240 a menos
+
+Seu milheiro custou R$ 35
+
+R$ 1.110Pague em dinheiro: R$ 210 a menos
+
+Valores de exemplo.
+
+No GO Manager, isso vira rotina. O Buscador abre os sites que você escolher de uma vez. Cole o resultado, ele lê os valores, soma as taxas, usa o custo das suas milhas e marca a opção mais barata.
+
+Comparar minha próxima passagem Fazer a conta grátis agora
+
+7 dias grátis, sem cartão. Nada é cobrado sozinho.
 
 Cartões-postais
 
@@ -740,6 +810,14 @@ Ver todos os planos e preços
 
 ### Antes de despachar a mala
 
+O GO Manager acha a passagem mais barata para mim?
+
+Ele ajuda você a achar. O Buscador abre de uma vez os sites que você escolher, lê os valores que você cola e marca a cotação mais barata entre milhas e dinheiro. A busca e a compra são feitas por você, no site de cada companhia ou programa. Nenhuma ferramenta garante o menor preço do mercado, porque as tarifas mudam o tempo todo.
+
+Passagem com milhas é sempre mais barata?
+
+Não. Depende de quanto a sua milha custou, das taxas e do preço em dinheiro do mesmo voo naquele dia. Por isso a conta vem antes da emissão.
+
 As milhas compradas no GO Balcão vão para a minha conta?
 
 Não. Os programas de fidelidade não permitem transferir milhas entre contas de pessoas diferentes. O vendedor emite a passagem com as milhas dele, em nome dos passageiros que você informar.
@@ -757,6 +835,8 @@ Preciso pagar para organizar meus pontos?
 No GO Manager, sim: o plano Viajante custa R$ 9,90 por mês, e toda conta nova começa com 7 dias de teste, sem cartão de crédito. A planilha de milhas e as calculadoras do site são grátis.
 
 Leia também: como viajar pagando menos, em dinheiro, com pontos ou com milhas compradas.
+
+Testar 7 dias sem cartão
 
 ---
 
@@ -838,6 +918,8 @@ Sim. Cada programa de fidelidade tem as próprias regras. Leia o regulamento do 
 
 Leia também: trabalhar como milheiro: a rotina, a conta e os limites e as regras de cada programa para vender milhas.
 
+Testar 7 dias sem cartão
+
 ---
 
 # Sistema de milhas para agências de viagens
@@ -883,6 +965,12 @@ Tela de Vendas de um mês com duas vendas. Dados de demonstração.
 - A mesma milha é prometida a dois clientes. Um deles vai ficar no portão.
 
 - A comissão vira discussão no fim do mês. Porque ninguém anotou a regra.
+
+Caixa-preta da sua última venda
+
+### Quanto ficou na mesa?
+
+Pegue a última passagem que você vendeu. Dois números bastam para começar.
 
 ### Um voo completo: do pedido ao lucro
 
@@ -957,6 +1045,8 @@ R$ 149 por mês no plano Agência
 Ou R$ 125,16 por mês no plano anual (R$ 1.501,92 por ano). Trabalha sem equipe e só compra e vende milhas? O Milheiro resolve.
 
 Assinar o plano Agência Comparar todos os planos
+
+Sem multa. Cancele quando quiser.
 
 Milheiro × Agência
 
@@ -1035,6 +1125,8 @@ Vai cotar uma emissão agora? Use a calculadora de preço de passagem com milhas
 ### Pegue a última passagem que você vendeu e descubra quanto sobrou
 
 Assinar o plano Agência Tirar dúvidas no WhatsApp
+
+Quanto ficou na mesa?
 
 ---
 
@@ -1211,6 +1303,8 @@ Não há um valor certo. Comece com os pontos que você já tem e descubra o seu
 Por onde começo?
 
 Organize os seus pontos no plano Viajante do GO Manager, com 7 dias de teste sem cartão, entenda o seu custo com a calculadora e o simulador, e leia os guias de entrada do blog. Se quiser aprender com aulas, conheça o Método Norte, da GO Educação. Aulas a partir de 15/01/2027.
+
+Fazer o teste de 1 minuto
 
 ---
 
@@ -10738,7 +10832,7 @@ Este artigo explica como funcionam as negociações de milhas entre pessoas e n�
 
 Endereço: https://gonorte.com.br/
 
-Nunca usou milhas, tem pontos parados ou trabalha com isso? Veja por onde começar, mesmo sem cartão de crédito, e agende sua primeira aula grátis.
+Ache passagens mais baratas, em milhas ou dinheiro, com a estratégia certa. Para quem está começando, viaja ou trabalha com milhas. Primeira aula grátis.
 
 Sua primeira aula de milhas é grátis
 
@@ -10746,7 +10840,7 @@ Individual, 20 minutos. Responda 6 perguntas rápidas para a aula ser sobre o se
 
 ## Todo mês você gasta. Quanto disso vira viagem?
 
-Mercado, farmácia e fatura do cartão podem render pontos. E quem já tem milhas nem sempre sabe o que elas valem. A GONORTE mostra o caminho, do primeiro ponto ao lucro de cada venda.
+Mercado, farmácia e fatura do cartão podem render pontos. A GONORTE ajuda você a achar a passagem mais barata, em milhas ou dinheiro, e a usar a estratégia certa, do primeiro ponto ao lucro de cada venda.
 
 Quero minha primeira aula grátis
 
@@ -10828,7 +10922,7 @@ Método Norte →
 
 #### Organizar
 
-Saldo e custo de cada programa num painel só, sem planilha. A partir de R$ 9,90/mês, com 7 dias grátis.
+Saldo e custo de cada programa num painel só, para saber qual passagem sai mais barata. A partir de R$ 9,90/mês, com 7 dias grátis.
 
 GO Manager →
 
@@ -10940,6 +11034,8 @@ Você conta a sua situação, a gente mostra o primeiro passo. É grátis, e voc
 
 Quero minha aula grátis Tenho agência Sou milheiro
 
+Quero minha aula grátis
+
 ---
 
 # Sobre a GONORTE: tecnologia brasileira para viagens
@@ -11015,6 +11111,8 @@ GONORTE · TRIPULAÇÃO Raphael Godinho Sócio fundador Vende milhas há mais de
 Quem trabalha com milhas costuma juntar planilhas, aplicativos de banco, grupos de mensagem e anotações para saber quanto tem e quanto lucrou. Cada ferramenta resolve um pedaço e cria mais trabalho no meio do caminho.
 
 A GONORTE faz o contrário: as peças funcionam juntas, para o seu dia ficar previsível e a sua negociação, mais segura.
+
+Quero minha aula grátis
 
 ---
 

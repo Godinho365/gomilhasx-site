@@ -457,7 +457,7 @@ def gravar(caminho: str, conteudo: str, gerados: list[str]) -> None:
 
 # "Leia também" no fim de cada artigo: metadado "leia:" com páginas do site (por público, ferramentas) e/ou produtos
 LEIA = {
-    "/para-viajantes/": ("Para viajantes", "Organize os pontos da família e compre milhas com o pagamento intermediado."),
+    "/para-viajantes/": ("Para viajantes", "Ache passagens mais baratas: compare milhas com dinheiro e organize os seus pontos."),
     "/para-milheiros/": ("Para milheiros", "Custo do milheiro, lucro por venda e o Módulo Milheiro do GO Balcão."),
     "/comecar-com-milhas/": ("Começar com milhas", "Como funciona, o que os programas proíbem, os riscos e os primeiros passos."),
     "/para-agencias/": ("Para agências", "Contas de clientes, equipe e emissões com fornecedores, num lugar só."),

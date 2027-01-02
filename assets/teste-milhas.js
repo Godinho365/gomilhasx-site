@@ -106,7 +106,10 @@
       ol.appendChild(el("li", null, x === 1 ? CTRL[a.controle] || CTRL.planilha : x)); });
     corpo.appendChild(ol); if (TRAVA[a.trava]) corpo.appendChild(el("p", "passe-dica", TRAVA[a.trava]));
     var bs = el("div", "passe-bts"); r.b.forEach(function (x, n) { var l = el("a", n ? "btn btn-ghost" : "btn btn-primary", x[0]); l.href = x[1]; bs.appendChild(l); }); corpo.appendChild(bs);
-    c.appendChild(corpo); raiz.appendChild(c); raiz.appendChild(formulario(k));
+    var f = formulario(k), tocou = false; f.elements.nome.addEventListener("input", function () { tocou = true; });
+    // o nome do cartão já preenche o pedido da aula (até a pessoa mexer no campo)
+    if (window.gnCartao) corpo.insertBefore(window.gnCartao(k, r.d, function (n) { if (!tocou) f.elements.nome.value = n; }), h);
+    c.appendChild(corpo); raiz.appendChild(c); raiz.appendChild(f);
     var de = el("button", "q-voltar", "Refazer o teste"); de.type = "button"; de.addEventListener("click", function () { a = {}; i = 0; id = id.slice(0, 40) + "-" + Date.now().toString(36); pergunta(true); }); raiz.appendChild(de);
     h.focus({ preventScroll: true });
     if (dlg) raiz.scrollTop = 0; else raiz.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
