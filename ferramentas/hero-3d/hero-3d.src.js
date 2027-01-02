@@ -1,6 +1,7 @@
-// Cenas 3D da GONORTE (estilo "brinquedo", cores da marca). Duas cenas no mesmo arquivo:
+// Cenas 3D da GONORTE (estilo "brinquedo", cores da marca). Três cenas no mesmo arquivo:
 //   start(slot)        topo: globo com viajante, agente e milheiro, avião com rastro, etiqueta de preço caindo,
 //                      robô de automação, capelo de aprendizado, nuvens e brilhos.
+//   startWhats(slot)   GO Whats: robô com fone atrás do balcão; mensagens chegam voando, viram pedido e vão para a equipe.
 //   startTrilha(slot)  "caminho GONORTE": um personagem anda pela trilha e para em 4 estações
 //                      (Aprender, Organizar, Negociar, Automatizar), cada uma com a sua animação.
 // Gerar assets/hero-3d.js (só o que as cenas usam do Three.js entra no arquivo):
@@ -48,13 +49,17 @@ function person(shirt, skin, prop, hair = INK) {
   [-.05, .05].forEach(x => { const e = new Mesh(new SphereGeometry(.018, 6, 6), mat(INK)); e.position.set(x, .65, .14); g.add(e); });
   const legs = new Mesh(new CylinderGeometry(.12, .1, .14, 8), mat(INK)); legs.position.y = .07; g.add(legs);
   const arm = new Group(); arm.position.set(-.19, .42, 0); const a = new Mesh(new CapsuleGeometry(.045, .16, 3, 6), mat(shirt)); a.position.y = .1; arm.add(a); g.add(arm);
+  const hand = y => { const h = new Mesh(new SphereGeometry(.048, 8, 8), mat(skin)); h.position.y = y; return h; }; arm.add(hand(.24));
+  // o outro braço segura o que a pessoa leva (mala, moeda, notebook) ou fica solto ao lado do corpo
+  const arm2 = new Group(); arm2.position.set(.19, .42, 0); const a2 = new Mesh(new CapsuleGeometry(.045, .16, 3, 6), mat(shirt)); a2.position.y = -.1; arm2.add(a2, hand(-.22));
+  arm2.rotation.z = { mala: .38, moeda: 1.5, notebook: -.35 }[prop] ?? .28; if (prop === "notebook") arm2.rotation.x = -1.15; g.add(arm2); g.userData.arm2 = arm2;
   g.userData.arm = arm; g.userData.head = head;
   if (prop === "mala") { const m = new Mesh(new BoxGeometry(.2, .24, .1), mat(GOLD)); m.position.set(.27, .17, 0); g.add(m);
     const h = new Mesh(new TorusGeometry(.05, .015, 6, 12, Math.PI), mat(INK)); h.position.set(.27, .3, 0); g.add(h); }
   if (prop === "notebook") { const t = new Mesh(new BoxGeometry(.28, .02, .2), mat(0xdfe4ea)); t.position.set(0, .34, .2); g.add(t);
     const s = new Mesh(new BoxGeometry(.28, .18, .02), mat(INK, { emissive: 0x1c3d6e, emissiveIntensity: .6 })); s.position.set(0, .43, .3); s.rotation.x = -.35; g.add(s); }
   if (prop === "moeda") { const c = new Mesh(new CylinderGeometry(.11, .11, .03, 18), mat(GOLD, { metalness: .5, roughness: .3 }));
-    c.rotation.z = Math.PI / 2; c.position.set(.27, .42, 0); g.add(c); g.userData.coin = c; }
+    c.rotation.z = Math.PI / 2; c.position.set(.47, .44, 0); g.add(c); g.userData.coin = c; }
   if (prop === "capelo") { const b = new Mesh(new BoxGeometry(.3, .02, .3), mat(INK)); b.position.y = .82; b.rotation.y = .5; g.add(b);
     const t = new Mesh(new CylinderGeometry(.09, .1, .07, 10), mat(INK)); t.position.y = .77; g.add(t);
     const f = new Mesh(new SphereGeometry(.025, 6, 6), mat(GOLD)); f.position.set(.13, .78, .08); g.add(f); }
@@ -124,7 +129,7 @@ export function start(slot) {
     trail.forEach((d, i) => { const b = a - (i + 1) * .07; d.position.set(Math.cos(b) * rr, Math.sin(b * 2) * .12, Math.sin(b) * rr); d.scale.setScalar(1 - i / trail.length); });
     // preço "caindo": a etiqueta antiga sobe e some, a nova pula
     const k = (t % 5) / 5; tagOld.material.opacity = k < .45 ? 1 : Math.max(0, 1 - (k - .45) * 6); tagOld.position.y = tagY + (k > .45 ? (k - .45) * 1.2 : 0);
-    tag.material.opacity = k < .5 ? 0 : 1; const pk = clamp01((k - .5) * 6); tag.scale.set(1.35 * easeBack(pk) + .001, .62 * easeBack(pk) + .001, 1);
+    tag.material.opacity = k < .5 ? 0 : 1; const pk = clamp01((k - .5) * 6); tag.scale.set(.97 * easeBack(pk) + .001, .62 * easeBack(pk) + .001, 1);
     rb.position.y = -.35 + Math.sin(t * 1.6) * .08; rb.rotation.y = Math.sin(t * .8) * .5; rb.userData.gear.rotation.z = t * 2.5;
     const blink = (t % 3.2) < .12 ? .1 : 1; rb.userData.eyes.forEach(e => e.scale.y = blink); rb.userData.bulb.material.color.setHex(Math.sin(t * 6) > 0 ? GOLD : 0xffe08a);
     clouds.forEach(c => { const u = c.userData; u.a += .0025; c.position.set(Math.cos(u.a) * u.r, u.y + Math.sin(t + u.a) * .05, Math.sin(u.a) * u.r * .5 - .4); });
@@ -141,8 +146,8 @@ export function start(slot) {
   const ring = new Mesh(new TorusGeometry(R + .6, .008, 6, 120), mat(GOLD, { transparent: true, opacity: .5 })); ring.rotation.x = Math.PI / 2; orbit.add(ring);
   jet = plane(); orbit.add(jet);
   trail = Array.from({ length: 14 }, () => { const d = new Mesh(new SphereGeometry(.035, 6, 6), new MeshBasicMaterial({ color: WHITE, transparent: true, opacity: .7 })); orbit.add(d); return d; });
-  tagOld = label([["exemplo", 24, "#6b6b6b"], ["R$ 1.250", 50, "#6b6b6b", true]], { border: "#c9ccd2" }); tagOld.position.set(2.5, 1.3, .6); tagOld.scale.set(1.35, .62, 1); scene.add(tagOld);
-  tag = label([["exemplo", 24, "#1f7a45"], ["R$ 960", 54, "#1f7a45"]], { border: "#1f7a45", bg: "#eafaf0" }); tag.position.set(2.5, .9, .6); scene.add(tag);
+  tagOld = label([["$$$$", 66, "#6b6b6b", true]], { w: 320, border: "#c9ccd2" }); tagOld.position.set(2.5, 1.3, .6); tagOld.scale.set(1.55, .62, 1); scene.add(tagOld);
+  tag = label([["$", 78, "#1f7a45"]], { w: 200, border: "#1f7a45", bg: "#eafaf0" }); tag.position.set(2.5, .9, .6); scene.add(tag);
   rb = robot(); rb.position.set(-2.15, -1.05, .5); scene.add(rb);
   clouds = [];
   for (let i = 0; i < 5; i++) { const c = new Group();
@@ -165,6 +170,7 @@ export function startTrilha(slot) {
     walker.position.set(x, pathY, .9); walker.position.y = pathY + (moving ? Math.abs(Math.sin(m * Math.PI * 4)) * .08 : 0);
     walker.rotation.y = moving ? (to > from || i === 3 ? (i === 3 ? -Math.PI / 2 : Math.PI / 2) : -Math.PI / 2) : 0;
     walker.userData.arm.rotation.z = moving ? Math.sin(t * 12) * .6 : .3 + Math.sin(t * 6) * .4;
+    walker.userData.arm2.rotation.x = moving ? Math.sin(t * 12) * .35 : 0;
     glow.position.x = stations[i]; glow.material.opacity = moving ? .15 : .35 + Math.sin(t * 6) * .1;
     book.rotation.y = Math.sin(t * 1.5) * .3; book.position.y = .55 + Math.sin(t * 2) * .05;
     bars.forEach((b, j) => { const v = .25 + (Math.sin(t * 1.8 + j) * .5 + .5) * (.35 + j * .18); b.scale.y = v; b.position.y = .38 + v * .25; });
@@ -195,5 +201,52 @@ export function startTrilha(slot) {
   walker = person(GOLD, SKIN, "mala"); scene.add(walker);
   const sp = sparkles(40, 9, GOLD, .04); sp.position.y = 1; scene.add(sp);
   st.onResize = () => { const z = Math.min(14, Math.max(5.6, 9.2 / (2 * Math.tan(15 * Math.PI / 180) * st.camera.aspect))); st.camera.position.z = z; st.camera.position.y = z * .36; };
+  st.mount();
+}
+
+export function startWhats(slot) {
+  let msgs, tickets, rb, people, jet, trail, moon, spark, bell;
+  const DESK = 0, st = stage(slot, 30, new Vector3(0, 2, 9), t => {
+    st.camera.position.x = st.mx * .8; st.camera.lookAt(0, 1, 0);
+    // mensagens dos clientes: chegam da esquerda, em arco, e somem no balcão
+    msgs.forEach((m, i) => { const k = (t * .2 + i / msgs.length) % 1, e = k * k * (3 - 2 * k);
+      m.position.set(-4 + e * (DESK + 3.6), 1.15 + Math.sin(k * Math.PI) * 1.1 + (i % 2) * .15, .5); m.rotation.z = Math.sin(t * 2 + i) * .12;
+      m.scale.setScalar(k > .9 ? Math.max(.001, (1 - k) / .1) : Math.min(1, k * 9 + .001)); });
+    // pedidos prontos: saem do balcão e pousam na equipe
+    tickets.forEach((m, i) => { const k = (t * .2 + i / tickets.length + .12) % 1, e = k * k * (3 - 2 * k);
+      m.position.set(DESK + .5 + e * 2.3, 1.2 + Math.sin(k * Math.PI) * .9 - e * .35, .55); m.rotation.y = Math.sin(t * 1.5 + i) * .5;
+      m.scale.setScalar(k > .9 ? Math.max(.001, (1 - k) / .1) : Math.min(1, k * 9 + .001)); });
+    rb.position.y = .98 + Math.sin(t * 1.8) * .04; rb.rotation.y = Math.sin(t * .9) * .55; rb.userData.gear.rotation.z = t * 2.5;
+    const blink = (t % 3) < .12 ? .1 : 1; rb.userData.eyes.forEach(e => { e.scale.y = blink; }); rb.userData.bulb.material.color.setHex(Math.sin(t * 6) > 0 ? GREEN : 0xbff5d0);
+    bell.rotation.z = Math.sin(t * 14) * .25 * Math.max(0, Math.sin(t * 1.2));
+    people.forEach((p, i) => { p.userData.head.position.y = .64 + Math.sin(t * 2.4 + i) * .02; p.userData.arm.rotation.z = .4 + Math.sin(t * 5 + i * 2) * .5; });
+    const a = (t * .09) % 1; jet.position.set(-5.5 + a * 11, 2.7 + Math.sin(a * Math.PI) * .3, -1.2); trail.forEach((d, i) => { const b = a - (i + 1) * .012; d.visible = b > 0; d.position.set(-5.5 + b * 11, 2.7 + Math.sin(b * Math.PI) * .3, -1.2); });
+    moon.position.y = 2.55 + Math.sin(t * .5) * .05; spark.material.opacity = .5 + Math.sin(t * 2.5) * .35;
+  });
+  const { scene } = st, add = m => { scene.add(m); return m; };
+  const floor = add(new Mesh(new CylinderGeometry(4.3, 4.4, .12, 48), mat(0x1f4470))); floor.position.y = -.08; floor.scale.z = .42;
+  // balcão de atendimento com placa
+  const desk = add(new Mesh(new BoxGeometry(1.9, .75, .55), mat(GOLD))); desk.position.set(DESK, .36, .3);
+  const top = add(new Mesh(new BoxGeometry(2.1, .08, .7), mat(WHITE))); top.position.set(DESK, .77, .3);
+  const sign = add(label([["ATENDIMENTO 24H", 36, "#fff"]], { w: 420, h: 90, bg: "#1aa851", border: "#25d366", scale: .36 })); sign.position.set(DESK, .36, .62);
+  bell = add(new Group()); const bm = new Mesh(new SphereGeometry(.09, 12, 8, 0, Math.PI * 2, 0, Math.PI / 2), mat(GOLD_D, { metalness: .5, roughness: .3 })); bell.add(bm); bell.position.set(DESK + .72, .82, .4);
+  rb = add(robot()); rb.scale.setScalar(1.75); rb.position.set(DESK, .98, 0); rb.userData.gear.visible = false;
+  // fone de ouvido com microfone
+  const arc = new Mesh(new TorusGeometry(.2, .018, 8, 20, Math.PI), mat(INK)); arc.position.y = .2; rb.add(arc);
+  [-.19, .19].forEach(x => { const e = new Mesh(new CylinderGeometry(.055, .055, .04, 12), mat(GREEN)); e.rotation.z = Math.PI / 2; e.position.set(x, .18, 0); rb.add(e); });
+  const mic = new Mesh(new SphereGeometry(.025, 8, 8), mat(GREEN)); mic.position.set(.1, .08, .17); rb.add(mic);
+  const balao = (cor, linhas) => { const g = new Group(); g.add(new Mesh(new BoxGeometry(.56, .34, .08), mat(cor))); const r = new Mesh(new ConeGeometry(.08, .14, 4), mat(cor)); r.position.set(-.2, -.22, 0); r.rotation.z = Math.PI; g.add(r);
+    linhas.forEach((w, i) => { const l = new Mesh(new BoxGeometry(w, .035, .02), mat(cor === WHITE ? SLATE : WHITE)); l.position.set((w - .42) / 2, .07 - i * .09, .05); g.add(l); }); return g; };
+  msgs = [[WHITE, [.42, .3]], [GREEN, [.42, .2, .34]], [WHITE, [.3, .42]], [GREEN, [.42, .36]]].map(x => add(balao(...x)));
+  const bilhete = () => { const g = new Group(); g.add(new Mesh(new BoxGeometry(.62, .28, .03), mat(WHITE))); const f = new Mesh(new BoxGeometry(.16, .28, .035), mat(GOLD)); f.position.x = .23; g.add(f);
+    [.05, -.05].forEach((y, i) => { const l = new Mesh(new BoxGeometry(i ? .2 : .32, .035, .035), mat(INK)); l.position.set(i ? -.17 : -.11, y, .002); g.add(l); }); return g; };
+  tickets = [0, 1, 2].map(() => add(bilhete()));
+  people = [person(CORAL, SKIN2, "mala"), person(TEAL, SKIN, null, 0x5a3d2b), person(WHITE, SKIN, "notebook", 0x3b2a20), person(GOLD_D, SKIN2, null)];
+  people.forEach((p, i) => { p.scale.setScalar(1.25); p.position.set([-3.15, -2.3, 2.5, 3.3][i], 0, [.5, .85, .7, .4][i]); p.rotation.y = [.7, .5, -.5, -.7][i]; add(p); });
+  jet = add(plane()); jet.scale.setScalar(1.1);
+  trail = Array.from({ length: 12 }, (_, i) => add(new Mesh(new SphereGeometry(.03, 6, 6), new MeshBasicMaterial({ color: WHITE, transparent: true, opacity: .7 * (1 - i / 12) }))));
+  moon = add(new Mesh(new SphereGeometry(.26, 18, 14), new MeshBasicMaterial({ color: 0xffe9b0 }))); moon.position.set(3.1, 2.55, -1.4);
+  spark = add(sparkles(90, 10, WHITE, .035)); spark.position.y = 1.6;
+  st.onResize = () => { const z = Math.min(20, Math.max(7.4, 9.4 / (2 * Math.tan(15 * Math.PI / 180) * st.camera.aspect))); st.camera.position.z = z; st.camera.position.y = 1 + z * .1; };
   st.mount();
 }
