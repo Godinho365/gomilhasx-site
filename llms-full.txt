@@ -350,49 +350,85 @@ Endereço: https://gonorte.com.br/go-whats/
 
 A IA atende o WhatsApp da agência, pergunta trecho, datas e passageiros e passa o pedido para a equipe. Incluído no plano Agência do GO Manager, por R$ 149/mês.
 
-GO Whats · incluído no plano Agência
+WhatsApp com IA para agências de viagens
 
-## O WhatsApp da sua agência atendido por IA, a qualquer hora
+## Seu cliente chamou às 22h47. Quem respondeu?
 
-O cliente chama no WhatsApp da agência e a IA responde na hora, em nome da agência. Ela pergunta o que falta para cotar, como trecho, datas e passageiros, e passa a conversa para a sua equipe fechar a venda.
+Se ninguém respondeu, ele pode ter chamado outra agência. O GO Whats atende o WhatsApp da sua agência com IA a qualquer hora, pergunta trecho, datas e passageiros e deixa o pedido pronto para a sua equipe fechar.
 
-Assinar a Agência e ganhar o GO Whats
+Quero a IA no meu WhatsApp Ver funcionando
 
-Ver funcionando
+Incluído no plano Agência do GO Manager, por R$ 149/mês, com 3 logins da equipe. Não é vendido separado.
 
-R$ 149/mês no plano Agência do GO Manager, com 3 logins da equipe. O GO Whats não é vendido separado.
+Exemplo de conversa, com agência e cliente fictícios.
 
-### Como o atendimento funciona
+Como funciona
 
-1. O cliente chama no WhatsApp Você conecta o número da agência pelo QR Code, como no WhatsApp Web, e as conversas passam a chegar no GO Whats.
+### Um balcão de atendimento que não fecha
 
-2. A IA responde na hora Ela atende em nome da agência, com um nome de atendente, e pergunta o que falta para a cotação: trecho, datas e passageiros. Se o cliente mandar várias mensagens seguidas, ela espera e responde tudo de uma vez.
+1 · CHECK-IN O cliente chama
 
-3. A equipe assume Quando alguém da agência responde, a IA para naquele contato. O botão Pausar IA / Devolver para IA fica no topo da conversa. Preço e emissão continuam com a agência.
+Você conecta o número da agência pelo QR Code, como no WhatsApp Web. As conversas passam a chegar no GO Whats.
+
+2 · EM VOO A IA responde e pergunta
+
+Ela atende em nome da agência e pede o que falta para cotar. Se o cliente manda várias mensagens seguidas, ela espera e responde tudo de uma vez.
+
+3 · POUSO A sua equipe fecha
+
+Quando alguém da agência responde, a IA para naquele contato. Preço e emissão continuam com você.
+
+Enquanto a agência dorme
+
+### Você abre de manhã e o trabalho já andou
+
+Em vez de uma fila de “oi, tem alguém aí?”, você encontra pedidos com as informações para cotar.
+
+ATENDIMENTOS DA NOITE · EXEMPLO
+
+HORA | PEDIDO | STATUS |
+
+22:47 | Cotação São Paulo para Salvador | DADOS COLETADOS |
+
+23:15 | “Vocês atendem agora?” | RESPONDIDO |
+
+06:02 | Troca de data da viagem | COM A EQUIPE |
+
+A bordo
 
 ### O que vem no GO Whats
 
-[GO Whats com a caixa de conversas da agência e a IA respondendo o cliente no WhatsApp]
+#### IA já incluída
 
-A caixa de conversas da agência, com a IA respondendo o cliente.
+Você não contrata nem configura uma IA: ela vem no plano, com um limite de uso por mês.
 
-IA já incluída Você não precisa contratar nem configurar uma IA: ela vem no plano, com um limite de uso por mês.
+#### Fala do seu jeito
 
-Do seu jeito Você escreve o horário de atendimento, o tom de voz e as regras da agência, e a IA segue. Respostas automáticas de boas-vindas, fora do horário e por palavra-chave.
+Você escreve o horário, o tom de voz e as regras da agência, e a IA segue. Também há respostas automáticas de boas-vindas, fora do horário e por palavra-chave.
 
-Funil das conversas Cada cliente numa etapa do funil, com a ficha, o histórico e as propostas da agência.
+#### Funil das conversas
 
-Pedido no CRM Passagens Ligando a integração em Configurações › WhatsApp, a mensagem de quem pede passagem vira pedido no CRM Passagens, com o trecho, as datas e os passageiros que a mensagem trouxer, e você recebe o aviso no bot.
+Cada cliente numa etapa, com a ficha, o histórico e as propostas da agência.
 
-Entra pelo GO Manager Sem outra senha: o botão Abrir o GO Whats, dentro do Manager, leva você direto para a sua agência.
+#### Pedido no CRM Passagens
 
-Só a sua agência Os dados da sua agência ficam separados. Nenhuma outra agência vê as suas conversas nem os seus clientes.
+Com a integração ligada em Configurações › WhatsApp, a mensagem de quem pede passagem vira pedido, com o trecho, as datas e os passageiros que ela trouxer. Você recebe o aviso no bot.
 
-### Por que o GO Whats vem com a Agência
+#### Entra pelo GO Manager
 
-O WhatsApp é por onde o pedido chega, mas a venda acontece depois: cotação, milhas, emissão e lucro. Por isso o GO Whats faz parte do plano Agência do GO Manager, junto com o CRM Passagens, a equipe e o financeiro. O cliente é atendido no WhatsApp e o pedido segue no mesmo sistema em que você controla as milhas.
+Sem outra senha: o botão Abrir o GO Whats leva você direto para a sua agência.
 
-Com a Agência, por R$ 149 por mês, você tem:
+#### Só a sua agência vê
+
+Os dados ficam separados. Nenhuma outra agência vê as suas conversas nem os seus clientes.
+
+Uma passagem, tudo incluído
+
+### O WhatsApp traz o pedido. O plano Agência cuida do resto
+
+A venda acontece depois da conversa: cotação, milhas, emissão e lucro. Por isso o GO Whats vem junto com o GO Manager Agência.
+
+CARTÃO DE EMBARQUE · PLANO AGÊNCIA
 
 - GO Whats: o WhatsApp da agência com IA.
 
@@ -406,9 +442,7 @@ Com a Agência, por R$ 149 por mês, você tem:
 
 - Tudo do Milheiro: vendas, clientes, fornecedores e o GO Balcão dentro do app.
 
-Criar conta e assinar a Agência
-
-Ver todos os planos
+R$ 149 por mês, com 3 logins da equipe Assinar a Agência Ver todos os planos
 
 ### GO Whats ou instalar por conta própria?
 
@@ -10649,26 +10683,6 @@ Quero minha primeira aula grátis
 Tenho agência ou vendo milhas
 
 Individual, 20 minutos. Serve também para quem nunca usou milhas.
-
-[Logo Smiles]Smiles
-
-[Logo LATAM Pass]LATAM Pass
-
-[Logo Azul Fidelidade]Azul Fidelidade
-
-[Logo Livelo]Livelo
-
-[Logo Esfera]Esfera
-
-[Logo TAP Miles&Go]TAP Miles&Go
-
-[Logo Flying Blue]Flying Blue
-
-[Logo Iberia Plus]Iberia Plus
-
-[Logo ConnectMiles]ConnectMiles
-
-[Logo ALL Accor]ALL Accor
 
 Nunca mexeu com milhas?
 

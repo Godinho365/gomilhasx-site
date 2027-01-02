@@ -8,64 +8,86 @@ migalha: GO Whats
 <!-- O GO Whats não é vendido separado: ele vem com a Agência paga (services/gowhats.ts no Manager). Não prometer equipe
      dentro do GO Whats (só o dono da conta entra), valor do teto de IA, nem a cotação virando pedido sem a integração
      ligada em Configurações › WhatsApp. -->
-<section class="page-hero" aria-labelledby="titulo">
-  <div class="wrap center">
-    <span class="kicker">GO Whats · incluído no plano Agência</span>
-    <h1 id="titulo" data-split="100">O WhatsApp da sua agência atendido por IA, a qualquer hora</h1>
-    <p class="lead-p gx-reveal" style="--gx-delay:400ms">O cliente chama no WhatsApp da agência e a IA responde na hora, em nome da agência. Ela pergunta o que falta para cotar, como trecho, datas e passageiros, e passa a conversa para a sua equipe fechar a venda.</p>
-    <p class="gx-reveal" style="--gx-delay:550ms;margin-top:24px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
-      <a class="btn btn-gold" href="https://manager.gonorte.com.br/register?plano=gestor&amp;periodo=mensal" data-utm="gowhats_hero_agencia">Assinar a Agência e ganhar o GO Whats</a>
-      <a class="btn btn-ghost" href="https://wa.me/556131993455?text=Ol%C3%A1!%20Quero%20ver%20o%20GO%20Whats%20funcionando." target="_blank" rel="noopener noreferrer">Ver funcionando</a>
-    </p>
-    <p class="gx-reveal" style="--gx-delay:650ms;margin-top:12px;color:var(--muted);font-size:.95rem">R$ 149/mês no plano Agência do GO Manager, com 3 logins da equipe. O GO Whats não é vendido separado.</p>
-  </div>
-</section>
-
-<section class="sec" style="padding-top:24px" aria-labelledby="como-titulo">
-  <div class="wrap" style="max-width:1040px">
-    <h2 id="como-titulo" class="h2 center" style="font-size:clamp(24px,3vw,32px)">Como o atendimento funciona</h2>
-    <div class="channels" style="margin-top:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))">
-      <div class="contact gx-card"><span><b>1. O cliente chama no WhatsApp</b><small>Você conecta o número da agência pelo QR Code, como no WhatsApp Web, e as conversas passam a chegar no GO Whats.</small></span></div>
-      <div class="contact gx-card"><span><b>2. A IA responde na hora</b><small>Ela atende em nome da agência, com um nome de atendente, e pergunta o que falta para a cotação: trecho, datas e passageiros. Se o cliente mandar várias mensagens seguidas, ela espera e responde tudo de uma vez.</small></span></div>
-      <div class="contact gx-card"><span><b>3. A equipe assume</b><small>Quando alguém da agência responde, a IA para naquele contato. O botão Pausar IA / Devolver para IA fica no topo da conversa. Preço e emissão continuam com a agência.</small></span></div>
+<style>
+.gw-topo{position:relative;overflow:hidden;isolation:isolate;padding:132px 0 76px;background:radial-gradient(55% 55% at 78% 55%,rgba(37,211,102,.2),transparent 70%),radial-gradient(45% 40% at 12% 15%,rgba(43,179,163,.26),transparent 70%),#0a1a33;color:#c9d6ea}
+.rotas-cv{position:absolute;inset:0;width:100%;height:100%;z-index:-1;opacity:0;transition:opacity .8s;pointer-events:none}.rotas-cv.on{opacity:.75}
+.gw-g{display:grid;gap:44px;align-items:center}@media (min-width:940px){.gw-g{grid-template-columns:1.1fr .9fr}}
+.gw-topo .kicker{color:#7ff0ab}.gw-topo h1{margin-top:14px;color:#fff;font-size:clamp(36px,5.4vw,62px);line-height:1.03;letter-spacing:-.045em;font-weight:500}.gw-topo h1 em{font-style:normal;color:#5fe592}
+.gw-topo .lp{margin-top:18px;max-width:520px;font-size:17.5px;line-height:1.55}.gw-topo .acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.gw-topo .nota{margin-top:14px;font-size:14px;color:#9fb2cd}
+.fone{position:relative;width:min(340px,100%);margin:0 auto;padding:10px;border-radius:44px;background:#050d1c;box-shadow:0 50px 110px -30px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.12) inset}
+.fone-t{display:flex;flex-direction:column;height:600px;border-radius:35px;overflow:hidden;background:#efe7dd}.fone-c{display:flex;align-items:center;gap:10px;padding:16px 16px 12px;background:#0b6b57;color:#fff}.fone-c .av{width:36px;height:36px;display:grid;place-items:center;border-radius:50%;background:#d9a441;color:#102442;font-weight:700;font-size:13px}.fone-c b{display:block;font-size:15px;line-height:1.2}.fone-c small{font-size:12px;color:#c8efe2}
+.fone-m{flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:7px;padding:12px 12px 66px}.bl{max-width:84%;padding:8px 11px 6px;border-radius:14px;color:#14263f;font-size:14px;line-height:1.38;box-shadow:0 1px 1px rgba(0,0,0,.12);animation:bl .4s var(--d) both}.bl.c{align-self:flex-start;background:#fff;border-top-left-radius:4px}.bl.a{align-self:flex-end;background:#d5f8c8;border-top-right-radius:4px}.bl small{display:block;text-align:right;color:#5d6f67;font-size:10.5px}
+@keyframes bl{from{opacity:0;transform:translateY(12px) scale(.96);max-height:0;padding-block:0;margin-top:-7px}to{max-height:200px}}
+.bl.dg{display:flex;gap:4px;padding:12px;animation:dg 1.2s var(--d) both}.bl.dg i{width:7px;height:7px;border-radius:50%;background:#5b8f76;animation:pt .6s infinite alternate}.bl.dg i:nth-child(2){animation-delay:.2s}.bl.dg i:nth-child(3){animation-delay:.4s}@keyframes pt{to{opacity:.25;transform:translateY(-3px)}}@keyframes dg{0%{opacity:0;max-height:0;padding-block:0;margin-top:-7px}12%,90%{opacity:1;max-height:40px;padding-block:12px;margin-top:0}100%{opacity:0;max-height:0;padding-block:0;margin-top:-7px}}
+.pedido{position:absolute;right:-14px;bottom:-34px;width:250px;border-radius:18px;background:#fff;color:#102442;overflow:hidden;box-shadow:0 26px 60px -18px rgba(0,0,0,.65);animation:ped .6s 13.2s cubic-bezier(.2,.9,.3,1.25) both}.pedido span{display:block;padding:8px 14px;background:#102442;color:#ffd98a;font-size:11px;letter-spacing:.07em}.pedido b{display:block;padding:10px 14px 0;font-size:20px}.pedido small{display:block;padding:2px 14px 12px;color:#4d5563;font-size:13px}@keyframes ped{from{opacity:0;transform:translateY(30px) rotate(5deg) scale(.9)}}
+.fone-leg{margin:46px 0 0;text-align:center;font-size:13px;color:#9fb2cd}@media (max-width:600px){.pedido{right:0}}
+.cena-w{background:#0a1a33;color:#c9d6ea}.cena-w .h2{color:#fff}.cena-w .kicker{color:#7ff0ab}.w-slot{position:relative;height:clamp(210px,36vw,420px);margin-top:8px;display:flex;justify-content:center}.w-slot svg{height:100%;width:auto;max-width:100%;stroke:none;transition:opacity .6s}.w-slot canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .8s}.w-slot.is-3d canvas{opacity:1}.w-slot.is-3d svg{opacity:0}
+.w-passos{display:grid;gap:14px;margin-top:18px}@media (min-width:820px){.w-passos{grid-template-columns:repeat(3,1fr)}}.w-passos div{padding:22px;border-radius:22px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.13)}.w-passos small{color:#ffd98a;letter-spacing:.08em;font-size:11.5px}.w-passos b{display:block;margin:6px 0;color:#fff;font-size:18px}.w-passos p{line-height:1.5;font-size:15px}
+.partidas{margin-top:28px;padding:18px clamp(14px,3vw,28px) 10px;border-radius:24px;background:#0b1526;color:#ffe3a3;box-shadow:0 30px 70px -34px rgba(8,20,42,.8)}.partidas table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}.partidas caption{padding-bottom:12px;text-align:left;color:#fff;letter-spacing:.1em;font-size:13px}.partidas thead th{padding:6px 8px;text-align:left;color:#8397b5;font-size:11.5px;font-weight:500;letter-spacing:.08em}.partidas tbody td,.partidas tbody th{padding:15px 8px;border-top:1px solid rgba(255,255,255,.1);text-align:left;font-weight:500;font-size:clamp(14px,1.7vw,18px)}.partidas tbody b{font-size:clamp(11.5px,1.4vw,14px);letter-spacing:.05em}.partidas .ok{color:#5fe592}.partidas .eq{color:#8fd0ff}
+.bilhete{display:grid;border-radius:26px;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 34px 80px -44px rgba(16,36,66,.6)}@media (min-width:820px){.bilhete{grid-template-columns:1fr 270px}}.bilhete .bi{padding:0 clamp(20px,3vw,34px) 30px}.bilhete .fx{margin:0 calc(-1*clamp(20px,3vw,34px)) 24px;padding:13px clamp(20px,3vw,34px);background:var(--ink);color:#ffd98a;font-size:12.5px;letter-spacing:.09em}.bilhete ul{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:11px}.bilhete li{position:relative;padding-left:30px;line-height:1.5;color:#3a3d44}.bilhete li::before{content:"";position:absolute;left:2px;top:5px;width:14px;height:8px;border:solid #1aa851;border-width:0 0 3px 3px;transform:rotate(-45deg)}
+.bilhete .ca{display:flex;flex-direction:column;justify-content:center;gap:10px;padding:28px 24px;border-top:2px dashed #cfd6df;background:#f6f6f3;text-align:center}@media (min-width:820px){.bilhete .ca{border-top:0;border-left:2px dashed #cfd6df}}.bilhete .ca strong{font-size:42px;letter-spacing:-.03em;color:var(--ink);line-height:1}.bilhete .ca small{color:var(--muted);line-height:1.45}.bilhete .ca .btn{width:100%}
+@media (prefers-reduced-motion:reduce){.bl,.pedido{animation:none}.bl.dg{display:none}}
+</style>
+<section class="gw-topo topo-rotas" aria-labelledby="titulo">
+  <div class="wrap gw-g">
+    <div data-sem-rota>
+      <span class="kicker">WhatsApp com IA para agências de viagens</span>
+      <h1 id="titulo">Seu cliente chamou às 22h47. <em>Quem respondeu?</em></h1>
+      <p class="lp">Se ninguém respondeu, ele pode ter chamado outra agência. O GO Whats atende o WhatsApp da sua agência com IA a qualquer hora, pergunta trecho, datas e passageiros e deixa o pedido pronto para a sua equipe fechar.</p>
+      <div class="acoes"><a class="btn btn-gold" href="https://manager.gonorte.com.br/register?plano=gestor&amp;periodo=mensal" data-utm="gowhats_hero_agencia">Quero a IA no meu WhatsApp</a><a class="btn btn-ghost" href="https://wa.me/556131993455?text=Ol%C3%A1!%20Quero%20ver%20o%20GO%20Whats%20funcionando." target="_blank" rel="noopener noreferrer">Ver funcionando</a></div>
+      <p class="nota">Incluído no plano Agência do GO Manager, por R$ 149/mês, com 3 logins da equipe. Não é vendido separado.</p>
+    </div>
+    <div>
+      <div class="fone" role="img" aria-label="Exemplo de conversa: às 22h47 a cliente pede passagem para Salvador, a IA pergunta cidade, datas e passageiros e passa o pedido para a equipe.">
+        <div class="fone-t" aria-hidden="true"><div class="fone-c"><span class="av">RS</span><span><b>Agência Rota Sul</b><small>online</small></span></div><div class="fone-m"><div class="bl c" style="--d:0.6s">Oi! Queria ver passagem pra Salvador em janeiro 🙏<small>22:47</small></div><div class="bl a dg" style="--d:2.1s"><i></i><i></i><i></i></div><div class="bl a" style="--d:3.3s">Oi, Carla! Aqui é a Júlia, da Rota Sul. De qual cidade vocês saem e em quais datas?<small>22:47</small></div><div class="bl c" style="--d:4.8s">De São Paulo. Ida 23/01 e volta 30/01<small>22:48</small></div><div class="bl a dg" style="--d:6.3s"><i></i><i></i><i></i></div><div class="bl a" style="--d:7.5s">Anotado! Quantos adultos e quantas crianças?<small>22:48</small></div><div class="bl c" style="--d:9.0s">2 adultos e 1 criança<small>22:49</small></div><div class="bl a dg" style="--d:10.5s"><i></i><i></i><i></i></div><div class="bl a" style="--d:11.7s">Perfeito. Já passei tudo para a equipe, que volta com as opções. 😊<small>22:49</small></div></div></div>
+        <div class="pedido" aria-hidden="true"><span>NOVO PEDIDO · CARLA</span><b>GRU&nbsp;→&nbsp;SSA</b><small>23/01 a 30/01 · 2 adultos, 1 criança</small></div>
+      </div>
+      <p class="fone-leg">Exemplo de conversa, com agência e cliente fictícios.</p>
     </div>
   </div>
 </section>
 
-<section class="sec" style="padding-top:0" aria-labelledby="recursos-titulo">
-  <div class="wrap" style="max-width:1040px">
-    <h2 id="recursos-titulo" class="h2 center" style="font-size:clamp(24px,3vw,32px)">O que vem no GO Whats</h2>
-    <figure class="tela-pc gx-reveal" style="max-width:820px;margin:28px auto 0"><img sizes="(max-width: 959px) 100vw, 820px" src="/assets/telas-pc/agencia-go-whats.webp" alt="GO Whats com a caixa de conversas da agência e a IA respondendo o cliente no WhatsApp" width="1440" height="900" loading="lazy" decoding="async"><figcaption>A caixa de conversas da agência, com a IA respondendo o cliente.</figcaption></figure>
-    <div class="channels" style="margin-top:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))">
-      <div class="contact gx-card"><span><b>IA já incluída</b><small>Você não precisa contratar nem configurar uma IA: ela vem no plano, com um limite de uso por mês.</small></span></div>
-      <div class="contact gx-card"><span><b>Do seu jeito</b><small>Você escreve o horário de atendimento, o tom de voz e as regras da agência, e a IA segue. Respostas automáticas de boas-vindas, fora do horário e por palavra-chave.</small></span></div>
-      <div class="contact gx-card"><span><b>Funil das conversas</b><small>Cada cliente numa etapa do funil, com a ficha, o histórico e as propostas da agência.</small></span></div>
-      <div class="contact gx-card"><span><b>Pedido no CRM Passagens</b><small>Ligando a integração em Configurações › WhatsApp, a mensagem de quem pede passagem vira pedido no CRM Passagens, com o trecho, as datas e os passageiros que a mensagem trouxer, e você recebe o aviso no bot.</small></span></div>
-      <div class="contact gx-card"><span><b>Entra pelo GO Manager</b><small>Sem outra senha: o botão Abrir o GO Whats, dentro do Manager, leva você direto para a sua agência.</small></span></div>
-      <div class="contact gx-card"><span><b>Só a sua agência</b><small>Os dados da sua agência ficam separados. Nenhuma outra agência vê as suas conversas nem os seus clientes.</small></span></div>
+<section class="sec cena-w" aria-labelledby="como-titulo">
+  <div class="wrap">
+    <div class="center"><span class="kicker">Como funciona</span><h2 id="como-titulo" class="h2" style="margin-top:12px">Um balcão de atendimento que não fecha</h2></div>
+    <div class="w-slot" id="cena-whats" aria-hidden="true"><svg viewBox="0 0 800 300"><ellipse cx="400" cy="262" rx="350" ry="26" fill="#1f4470"/><rect x="310" y="170" width="180" height="84" rx="8" fill="#d9a441"/><rect x="298" y="158" width="204" height="14" rx="5" fill="#fff"/><rect x="340" y="196" width="120" height="28" rx="7" fill="#1aa851"/><rect x="352" y="76" width="96" height="76" rx="14" fill="#5a6b85"/><circle cx="380" cy="112" r="9" fill="#2bb3a3"/><circle cx="420" cy="112" r="9" fill="#2bb3a3"/><path d="M346 112a54 54 0 01108 0" fill="none" stroke="#25d366" stroke-width="8"/><g><rect x="150" y="90" width="84" height="48" rx="12" fill="#fff"/><path d="M168 136l-6 18 24-18z" fill="#fff"/><rect x="164" y="104" width="54" height="6" rx="3" fill="#5a6b85"/><rect x="164" y="117" width="36" height="6" rx="3" fill="#5a6b85"/></g><g><rect x="570" y="96" width="96" height="44" rx="6" fill="#fff"/><rect x="640" y="96" width="26" height="44" fill="#d9a441"/><rect x="582" y="108" width="44" height="6" fill="#102442"/><rect x="582" y="121" width="28" height="6" fill="#102442"/></g><rect x="180" y="186" width="34" height="62" rx="16" fill="#f07a5f"/><circle cx="197" cy="172" r="16" fill="#9a6a48"/><rect x="600" y="186" width="34" height="62" rx="16" fill="#fff"/><circle cx="617" cy="172" r="16" fill="#f2c6a0"/></svg></div>
+    <div class="w-passos">
+      <div class="gx-reveal"><small>1 · CHECK-IN</small><b>O cliente chama</b><p>Você conecta o número da agência pelo QR Code, como no WhatsApp Web. As conversas passam a chegar no GO Whats.</p></div>
+      <div class="gx-reveal" style="--gx-delay:80ms"><small>2 · EM VOO</small><b>A IA responde e pergunta</b><p>Ela atende em nome da agência e pede o que falta para cotar. Se o cliente manda várias mensagens seguidas, ela espera e responde tudo de uma vez.</p></div>
+      <div class="gx-reveal" style="--gx-delay:160ms"><small>3 · POUSO</small><b>A sua equipe fecha</b><p>Quando alguém da agência responde, a IA para naquele contato. Preço e emissão continuam com você.</p></div>
     </div>
   </div>
 </section>
 
-<section class="sec" style="padding-top:0" aria-labelledby="agencia-titulo">
-  <div class="wrap porque">
-    <h2 id="agencia-titulo" class="h2 center" style="font-size:clamp(24px,3vw,32px)">Por que o GO Whats vem com a Agência</h2>
-    <div class="gx-reveal">
-      <p>O WhatsApp é por onde o pedido chega, mas a venda acontece depois: cotação, milhas, emissão e lucro. Por isso o GO Whats faz parte do plano Agência do GO Manager, junto com o <a href="/para-agencias/">CRM Passagens, a equipe e o financeiro</a>. O cliente é atendido no WhatsApp e o pedido segue no mesmo sistema em que você controla as milhas.</p>
-      <p>Com a Agência, por R$ 149 por mês, você tem:</p>
+<section class="sec" aria-labelledby="noite-titulo">
+  <div class="wrap" style="max-width:980px">
+    <div class="center"><span class="kicker">Enquanto a agência dorme</span><h2 id="noite-titulo" class="h2" style="margin-top:12px">Você abre de manhã e o trabalho já andou</h2><p class="lead-p">Em vez de uma fila de “oi, tem alguém aí?”, você encontra pedidos com as informações para cotar.</p></div>
+    <div class="partidas"><table><caption>ATENDIMENTOS DA NOITE · EXEMPLO</caption><thead><tr><th scope="col">HORA</th><th scope="col">PEDIDO</th><th scope="col">STATUS</th></tr></thead><tbody><tr class="gx-reveal" style="--gx-delay:0ms"><td>22:47</td><th scope="row">Cotação São Paulo para Salvador</th><td><b class="ok">DADOS COLETADOS</b></td></tr><tr class="gx-reveal" style="--gx-delay:90ms"><td>23:15</td><th scope="row">“Vocês atendem agora?”</th><td><b class="ok">RESPONDIDO</b></td></tr><tr class="gx-reveal" style="--gx-delay:180ms"><td>06:02</td><th scope="row">Troca de data da viagem</th><td><b class="eq">COM A EQUIPE</b></td></tr></tbody></table></div>
+  </div>
+</section>
+
+<section class="sec off" aria-labelledby="recursos-titulo">
+  <div class="wrap">
+    <div class="center"><span class="kicker">A bordo</span><h2 id="recursos-titulo" class="h2" style="margin-top:12px">O que vem no GO Whats</h2></div>
+    <div class="facts3" style="margin-top:32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))"><div class="fact gx-card gx-reveal" style="--gx-delay:0ms"><span class="icon"><svg><use href="#p-check-bold"/></svg></span><h3>IA já incluída</h3><p>Você não contrata nem configura uma IA: ela vem no plano, com um limite de uso por mês.</p></div><div class="fact gx-card gx-reveal" style="--gx-delay:70ms"><span class="icon"><svg><use href="#i-chat"/></svg></span><h3>Fala do seu jeito</h3><p>Você escreve o horário, o tom de voz e as regras da agência, e a IA segue. Também há respostas automáticas de boas-vindas, fora do horário e por palavra-chave.</p></div><div class="fact gx-card gx-reveal" style="--gx-delay:140ms"><span class="icon"><svg><use href="#i-bars"/></svg></span><h3>Funil das conversas</h3><p>Cada cliente numa etapa, com a ficha, o histórico e as propostas da agência.</p></div><div class="fact gx-card gx-reveal" style="--gx-delay:0ms"><span class="icon"><svg><use href="#i-plane"/></svg></span><h3>Pedido no CRM Passagens</h3><p>Com a integração ligada em Configurações › WhatsApp, a mensagem de quem pede passagem vira pedido, com o trecho, as datas e os passageiros que ela trouxer. Você recebe o aviso no bot.</p></div><div class="fact gx-card gx-reveal" style="--gx-delay:70ms"><span class="icon"><svg><use href="#i-lock"/></svg></span><h3>Entra pelo GO Manager</h3><p>Sem outra senha: o botão Abrir o GO Whats leva você direto para a sua agência.</p></div><div class="fact gx-card gx-reveal" style="--gx-delay:140ms"><span class="icon"><svg><use href="#i-shield"/></svg></span><h3>Só a sua agência vê</h3><p>Os dados ficam separados. Nenhuma outra agência vê as suas conversas nem os seus clientes.</p></div></div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="agencia-titulo">
+  <div class="wrap" style="max-width:1020px">
+    <div class="center"><span class="kicker">Uma passagem, tudo incluído</span><h2 id="agencia-titulo" class="h2" style="margin-top:12px">O WhatsApp traz o pedido. O plano Agência cuida do resto</h2><p class="lead-p">A venda acontece depois da conversa: cotação, milhas, emissão e lucro. Por isso o GO Whats vem junto com o <a href="/para-agencias/">GO Manager Agência</a>.</p></div>
+    <div class="bilhete gx-reveal" style="margin-top:32px">
+      <div class="bi"><div class="fx">CARTÃO DE EMBARQUE · PLANO AGÊNCIA</div>
+        <ul>
+          <li><b>GO Whats:</b> o WhatsApp da agência com IA.</li>
+          <li><b>CRM Passagens:</b> pedidos, cotações e funil, do pedido que chega ao bilhete emitido.</li>
+          <li><b>Equipe com permissões:</b> 3 logins incluídos, além do dono; cada login a mais custa R$ 19/mês.</li>
+          <li><b>Financeiro, metas e GO Parceiros,</b> titulares ilimitados e até 5 contas do Telegram.</li>
+          <li><b>Site, vitrine e tráfego da agência,</b> e a página do titular.</li>
+          <li><b>Tudo do Milheiro:</b> vendas, clientes, fornecedores e o GO Balcão dentro do app.</li>
+        </ul></div>
+      <div class="ca"><strong>R$ 149</strong><small>por mês, com 3 logins da equipe</small><a class="btn btn-gold" href="https://manager.gonorte.com.br/register?plano=gestor&amp;periodo=mensal" data-utm="gowhats_meio_agencia">Assinar a Agência</a><a class="btn btn-ghost" href="/planos/">Ver todos os planos</a></div>
     </div>
-    <ul class="gx-reveal" style="max-width:640px;margin:12px auto 0;padding-left:20px;display:grid;gap:8px;line-height:1.5">
-      <li><span><b>GO Whats:</b> o WhatsApp da agência com IA.</span></li>
-      <li><span><b>CRM Passagens:</b> pedidos, cotações e funil, do pedido que chega ao bilhete emitido.</span></li>
-      <li><span><b>Equipe com permissões:</b> 3 logins incluídos, além do dono; cada login a mais custa R$ 19/mês.</span></li>
-      <li><span><b>Financeiro, metas e GO Parceiros,</b> titulares ilimitados e até 5 contas do Telegram.</span></li>
-      <li><span><b>Site, vitrine e tráfego da agência,</b> e a página do titular.</span></li>
-      <li><span><b>Tudo do Milheiro:</b> vendas, clientes, fornecedores e o GO Balcão dentro do app.</span></li>
-    </ul>
-    <p class="center gx-reveal" style="margin-top:24px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
-      <a class="btn btn-gold" href="https://manager.gonorte.com.br/register?plano=gestor&amp;periodo=mensal" data-utm="gowhats_meio_agencia">Criar conta e assinar a Agência</a>
-      <a class="btn btn-ghost" href="/planos/">Ver todos os planos</a>
-    </p>
   </div>
 </section>
 
@@ -103,4 +125,10 @@ migalha: GO Whats
     </div>
   </div>
 </section>
+<script src="/assets/rotas.js" defer></script>
+<script type="module">
+(function(){var s=document.getElementById("cena-whats");if(!s||!("IntersectionObserver" in window))return;
+if(matchMedia("(prefers-reduced-motion: reduce)").matches||(navigator.deviceMemory&&navigator.deviceMemory<4)||(navigator.hardwareConcurrency&&navigator.hardwareConcurrency<4)||(navigator.connection&&navigator.connection.saveData))return;
+var io=new IntersectionObserver(function(e){if(!e[0].isIntersecting)return;io.disconnect();import("/assets/hero-3d.js").then(function(m){m.startWhats(s)}).catch(function(){})},{rootMargin:"250px 0px"});io.observe(s)})();
+</script>
 {{cta_b2b}}

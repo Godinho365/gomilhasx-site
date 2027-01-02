@@ -2,7 +2,7 @@
 // Malha de pontos + arcos dourados entre "cidades", com pulsos de luz correndo e leve reação ao mouse.
 // Não passa atrás do texto (área apagada com borda suave). Com "reduzir movimento" desenha uma vez e para.
 (function () {
-  var hero = document.querySelector(".hero.rotas"); if (!hero) return;
+  var hero = document.querySelector(".hero.rotas, .topo-rotas"); if (!hero) return;
   var cv = document.createElement("canvas"); cv.className = "rotas-cv"; cv.setAttribute("aria-hidden", "true");
   var g = cv.getContext("2d"); if (!g) return;
   hero.insertBefore(cv, hero.firstChild);
@@ -23,7 +23,7 @@
       var v = Math.sin(x / 130) * Math.cos(y / 105) + Math.sin((x + y) / 190); if (v < .1) continue;
       k.fillStyle = "rgba(140,175,225," + (.1 + .17 * Math.min(1, v)) + ")"; k.beginPath(); k.arc(x, y, 1.4, 0, 7); k.fill(); }
     texto = null;
-    hero.querySelectorAll("h1,.sub,.cta2b,.portas-nota").forEach(function (e) { var q = e.getBoundingClientRect(), l = q.left - b.left, t = q.top - b.top;
+    hero.querySelectorAll("h1,.sub,.cta2b,.portas-nota,[data-sem-rota]").forEach(function (e) { var q = e.getBoundingClientRect(), l = q.left - b.left, t = q.top - b.top;
       var r = { l: l, t: t, r: l + q.width, b: t + q.height };
       texto = texto ? { l: Math.min(texto.l, r.l), t: Math.min(texto.t, r.t), r: Math.max(texto.r, r.r), b: Math.max(texto.b, r.b) } : r; });
   }
