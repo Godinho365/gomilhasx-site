@@ -779,3 +779,54 @@ footer .ck-pref:hover { color: var(--text); }
 .page-hero[data-tema] .blog-abas a[aria-current] { background: #ffd98a; color: #102442; }
 .tabela thead th { background: var(--ink); color: #ffd98a; }
 .ag-sec + .hangar { margin-top: 72px; }
+
+/* Mapa do aeroporto (_fontes/mapa-aeroporto.html) */
+.mapa-f { padding: clamp(22px, 4vw, 44px); border-radius: 30px; background: radial-gradient(rgba(16,36,66,.1) 1.2px, transparent 1.3px) 0 0 / 20px 20px, #fbf6ea; border: 1px solid #eadfc6; }
+.mapa-c { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+.mapa-c .h2 { margin-top: 10px; text-align: left; font-size: clamp(26px, 3.6vw, 40px); }
+.placa { padding: 12px 20px; border-radius: 10px; background: #ffc83d; color: #102442; font-weight: 800; letter-spacing: .06em; transform: rotate(-3deg); box-shadow: 0 12px 24px -14px rgba(16,36,66,.7); }
+.mapa ol { margin: 28px 0 0; padding: 0; list-style: none; display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); }
+.mapa a { position: relative; display: block; height: 100%; padding: 15px 17px 17px; border-radius: 16px; background: #fff; border: 1px solid #eadfc6; color: var(--ink); text-decoration: none; transition: transform .2s, border-color .2s; }
+.mapa a:hover { transform: translateY(-3px); border-color: var(--gold); }
+.mapa a:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.mapa small { display: inline-block; padding: 4px 9px; border-radius: 6px; background: var(--ink); color: #ffc83d; font-size: 11px; font-weight: 700; letter-spacing: .07em; }
+.mapa b { display: block; margin-top: 10px; font-size: 17px; }
+.mapa a span { display: block; margin-top: 3px; color: #4d5563; font-size: 14px; line-height: 1.45; }
+.mapa a[aria-current] { background: #fff3d1; border: 2px solid var(--gold); }
+.mapa a[aria-current]::after { content: "VOCÊ ESTÁ AQUI"; position: absolute; top: -10px; right: 12px; padding: 4px 10px; border-radius: 99px; background: #c0392b; color: #fff; font-size: 10.5px; font-weight: 700; letter-spacing: .05em; }
+
+/* Cartões-postais (viajantes) */
+.postais { background: linear-gradient(180deg, #fff, #e3f0fa 45%, #fbeccd); }
+.mural { display: grid; gap: clamp(18px, 2.6vw, 30px); margin: 40px 0 34px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr)); }
+.postal { position: relative; margin: 0; padding: 12px 12px 18px; border-radius: 6px; background: #fff; box-shadow: 0 26px 50px -26px rgba(16,36,66,.6); transform: rotate(var(--r)); transition: transform .35s; }
+.postal:hover { transform: rotate(0) scale(1.04); z-index: 1; }
+.postal img { display: block; width: 100%; height: 210px; object-fit: cover; border-radius: 3px; }
+.postal figcaption { padding: 14px 4px 0; color: var(--ink); }
+.postal q { display: block; font-size: 17px; font-style: italic; line-height: 1.35; quotes: "“" "”"; }
+.postal figcaption span { display: block; margin-top: 6px; color: #5d6b80; font-size: 13px; }
+.postal i { position: absolute; top: 20px; right: 20px; width: 58px; height: 58px; display: grid; place-content: center; border: 2px solid #fff; border-radius: 50%; color: #fff; font-size: 10.5px; font-weight: 800; font-style: normal; line-height: 1.15; text-align: center; transform: rotate(14deg); background: rgba(16,36,66,.35); }
+@media (max-width: 560px) { .mural { padding: 0 10px; } .postal { --r: 0deg; } }
+@media (prefers-reduced-motion: reduce) { .postal, .mapa a { transition: none; } }
+.placa { display: inline-flex; align-items: center; gap: 9px; }
+.placa svg { fill: #102442; stroke: none; animation: taxia 2.6s ease-in-out infinite; }
+@keyframes taxia { 50% { transform: translateX(5px) rotate(-12deg); } }
+
+/* Movimentos da identidade (assets/aeroporto.js põe .aero no html e .chega/.chegou nos itens) */
+.aero .chega:not(.chegou) { opacity: 0; }
+.aero .chegou { animation: pousa .6s calc(var(--k) * 70ms) cubic-bezier(.2,.9,.3,1.15) both; }
+@keyframes pousa { from { opacity: 0; transform: translateY(34px); } }
+.aero .postal.chegou { animation: postal .75s calc(var(--k) * 130ms) cubic-bezier(.2,.8,.3,1.2) backwards; }
+@keyframes postal { from { opacity: 0; transform: translateY(-90px) rotate(22deg) scale(1.15); } }
+.aero .etiq .contact.chegou { transform-origin: calc(100% - 23px) 17px; animation: balanca 1.3s calc(var(--k) * 90ms) ease-out backwards; }
+@keyframes balanca { 0% { opacity: 0; transform: rotate(-9deg); } 25% { opacity: 1; transform: rotate(5deg); } 50% { transform: rotate(-3deg); } 75% { transform: rotate(1.4deg); } 100% { transform: none; } }
+.aero .carimbo.chegou { animation: carimba .45s .35s cubic-bezier(.3,1.6,.5,1) backwards; }
+@keyframes carimba { from { opacity: 0; transform: rotate(-34deg) scale(2.6); } }
+.aero .cracha.chegou { transform-origin: 50% -90px; animation: cracha 2s ease-out backwards; }
+@keyframes cracha { 0% { opacity: 0; transform: rotate(10deg); } 25% { opacity: 1; transform: rotate(-6deg); } 50% { transform: rotate(3.5deg); } 75% { transform: rotate(-1.5deg); } 100% { transform: none; } }
+.voo-info dd, .partidas tbody b { font-variant-numeric: tabular-nums; }
+.rumo { position: fixed; z-index: 60; inset: 0 0 auto; height: 3px; pointer-events: none; opacity: 0; transition: opacity .3s; }
+.rumo.on { opacity: 1; }
+.rumo i { display: block; height: 3px; background: linear-gradient(90deg, rgba(217,164,65,.15), #d9a441); transform: scaleX(0); transform-origin: 0 50%; }
+.rumo svg { position: absolute; left: 0; top: -9px; fill: #d9a441; stroke: none; filter: drop-shadow(0 1px 1px rgba(16,36,66,.5)); }
+@media print { .rumo { display: none; } .aero .chega:not(.chegou) { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .placa svg { animation: none; } }

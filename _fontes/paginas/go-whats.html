@@ -133,4 +133,5 @@ migalha: GO Whats
 if(matchMedia("(prefers-reduced-motion: reduce)").matches||(navigator.deviceMemory&&navigator.deviceMemory<4)||(navigator.hardwareConcurrency&&navigator.hardwareConcurrency<4)||(navigator.connection&&navigator.connection.saveData))return;
 var io=new IntersectionObserver(function(e){if(!e[0].isIntersecting)return;io.disconnect();import("/assets/hero-3d.js").then(function(m){m.startWhats(s)}).catch(function(){})},{rootMargin:"250px 0px"});io.observe(s)})();
 </script>
+{{mapa}}
 {{cta_b2b}}
