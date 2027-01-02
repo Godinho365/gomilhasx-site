@@ -135,6 +135,22 @@ def data_br(iso: str) -> str:
     return f"{d.day} de {MESES[d.month - 1]} de {d.year}"
 
 
+PRODUTOS = [("icone-p.svg", "GONORTE", "A empresa, guias e calculadoras grátis", ""), ("p-manager.webp", "GO Manager", "Controle de milhas, vendas e lucro", "https://manager.gonorte.com.br/"),
+            ("p-balcao.webp", "GO Balcão", "Compra e venda de milhas", "https://balcao.gonorte.com.br/"), ("p-educacao.webp", "GO Educação", "Cursos e mentorias", "https://educacao.gonorte.com.br/")]
+
+
+def produtos_html() -> str:
+    """Botão ao lado do logo com todos os produtos; o mesmo existe no GO Manager, no GO Balcão e na GO Educação."""
+    def item(icone: str, nome: str, oque: str, url: str) -> str:
+        v = hashlib.sha256((RAIZ / "assets/marca" / icone).read_bytes()).hexdigest()[:10]
+        dentro = f'<img src="/assets/marca/{icone}?v={v}" alt="" width="40" height="40" loading="lazy"><div><b>{nome}</b><span>{oque}</span></div>'
+        if not url:
+            return f'<a href="/" aria-current="true">{dentro}<i>Você está aqui</i></a>'
+        return f'<a href="{url}" data-utm="menu_produtos_{nome.split()[1].lower().replace("ã", "a").replace("ç", "c")}">{dentro}</a>'
+    return ('<details class="gnp"><summary aria-label="Produtos da GONORTE" title="Produtos da GONORTE"><svg viewBox="0 0 18 18" aria-hidden="true"><rect x="0" y="0" width="4" height="4" rx="1.3"/><rect x="7" y="0" width="4" height="4" rx="1.3"/><rect x="14" y="0" width="4" height="4" rx="1.3"/><rect x="0" y="7" width="4" height="4" rx="1.3"/><rect x="7" y="7" width="4" height="4" rx="1.3"/><rect x="14" y="7" width="4" height="4" rx="1.3"/><rect x="0" y="14" width="4" height="4" rx="1.3"/><rect x="7" y="14" width="4" height="4" rx="1.3"/><rect x="14" y="14" width="4" height="4" rx="1.3"/></svg></summary>'
+            '<nav class="gnp-p" aria-label="Produtos da GONORTE"><p>Produtos da GONORTE</p>' + "".join(item(*x) for x in PRODUTOS) + "</nav></details>")
+
+
 def menu_html(ativo: str) -> str:
     return "".join(
         f'<a href="{href}"' + (' aria-current="page" class="on"' if chave == ativo else "") + f">{nome}</a>"
@@ -444,6 +460,7 @@ def montar(meta: dict[str, str], conteudo: str, extra_jsonld: list[dict] | None 
         "jsonld": jsonld(ld),
         "classe": meta.get("classe", "pagina"),
         "menu": menu_html(meta.get("menu", "")),
+        "produtos": produtos_html(),
         "conteudo": conteudo.rstrip(),
     }
     saida = BASE
