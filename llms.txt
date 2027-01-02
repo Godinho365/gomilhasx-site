@@ -24,7 +24,7 @@
 
 ## Por público
 
-- [Milhas para viajantes: viaje mais com seus pontos](https://gonorte.com.br/para-viajantes/): Descubra quanto seus pontos valem em passagem, saiba se a milha compensa antes de emitir e veja quanto economizou em cada viagem. R$ 9,90 por mês.
+- [Passagem aérea mais barata: milhas ou dinheiro?](https://gonorte.com.br/para-viajantes/): Como achar passagem aérea mais barata: a estratégia certa em 5 passos, a conta entre milhas e dinheiro e a ferramenta que compara. 7 dias grátis, sem cartão.
 - [Sistema para milheiros: custo e venda de milhas](https://gonorte.com.br/para-milheiros/): Para quem compra e vende milhas: custo médio e CPFs livres de cada titular no GO Manager, e venda com contrapropostas e alertas por programa no GO Balcão.
 - [Sistema de milhas para agências de viagens](https://gonorte.com.br/para-agencias/): Veja quanto sobrou em cada passagem emitida com milhas. Pedidos, cotação, vendas, comissão e resultado da agência no GO Manager, por R$ 149 por mês.
 - [Passagens para grupos e instituições](https://gonorte.com.br/viagens-em-grupo/): Igreja, escola, empresa, associação ou grupo de amigos? Conte quantas pessoas, de onde e para onde: a equipe da GONORTE responde com a cotação.
@@ -35,7 +35,7 @@
 - [Calculadora de custo do milheiro grátis (com bônus)](https://gonorte.com.br/calculadora-custo-do-milheiro/): Como calcular o custo do milheiro: valor pago ÷ milhas × 1.000. Calculadora com bônus de transferência, tabela de exemplos e lucro se vender. Grátis.
 - [Quanto vale 1 milha em reais? Calculadora de milhas](https://gonorte.com.br/calculadora-valor-da-milha/): Quanto valem 1 milha, 10 mil, 26 mil, 120 mil ou 235 mil milhas em reais: calculadora e tabela pelo preço do milheiro. Grátis e sem cadastro.
 - [Comparador de cartões de crédito para milhas e pontos](https://gonorte.com.br/cartoes/): Compare cartões de crédito para milhas (Visa Infinite, Black e outros): pontos por dólar, anuidade e sala VIP, com dados dos sites oficiais.
-- [Quanto cobrar por passagem com milhas? Calculadora grátis](https://gonorte.com.br/calculadora-preco-passagem-milhas/): Quanto cobrar por uma passagem emitida com milhas: custo da emissão, taxas em reais ou dólar com IOF, preço com a sua margem e lucro. Tabela e calculadora grátis.
+- [Quanto cobrar por passagem com milhas? Calculadora grátis](https://gonorte.com.br/calculadora-preco-passagem-milhas/): Quanto cobrar por uma passagem emitida com milhas: custo da emissão, taxas em reais ou dólar com IOF, preço com a sua margem e lucro. Calculadora grátis.
 - [Simulador de transferência bonificada de pontos grátis](https://gonorte.com.br/simulador-transferencia-bonificada/): Simule a transferência bonificada de pontos (Livelo, Esfera etc.) para LATAM Pass, Smiles ou Azul: milhas recebidas, novo custo do milheiro e lucro se vender.
 - [Planilha de milhas grátis: controle de pontos no Excel](https://gonorte.com.br/planilha-de-milhas/): Planilha de milhas e pontos grátis para Excel e Google Planilhas: saldo por titular e programa, custo do milheiro, bônus e lucro das vendas.
 - [Conversor de moedas com IOF: dólar e euro para real](https://gonorte.com.br/conversor-de-moedas/): Converta dólar, euro e outras moedas para real com o IOF de 3,5% e a taxa do banco. Veja quanto fica uma compra no cartão ou a taxa de uma emissão. Grátis.
@@ -142,7 +142,7 @@
 
 ## Institucional
 
-- [GONORTE: aprenda, viaje e trabalhe com milhas](https://gonorte.com.br/): Nunca usou milhas, tem pontos parados ou trabalha com isso? Veja por onde começar, mesmo sem cartão de crédito, e agende sua primeira aula grátis.
+- [GONORTE: aprenda, viaje e trabalhe com milhas](https://gonorte.com.br/): Ache passagens mais baratas, em milhas ou dinheiro, com a estratégia certa. Para quem está começando, viaja ou trabalha com milhas. Primeira aula grátis.
 - [Sobre a GONORTE: tecnologia brasileira para viagens](https://gonorte.com.br/sobre/): A GONORTE é uma empresa brasileira de tecnologia para viagens, criadora do GO Manager e do GO Balcão. Conheça a missão, os valores e o fundador.
 - [Dúvidas sobre o GO Manager e o GO Balcão](https://gonorte.com.br/duvidas/): Respostas sobre a GONORTE, o GO Manager (custo do milheiro, teste grátis, titulares) e o GO Balcão (verificação, intermediação, cancelamento e planos).
 - [Contato: WhatsApp, Telegram e Instagram](https://gonorte.com.br/contato/): Fale com a equipe da GONORTE pelo WhatsApp, Telegram ou Instagram: dúvidas sobre o GO Manager, o GO Balcão, planos e parcerias.

@@ -202,3 +202,15 @@
  * (os utm_* da chegada trocam os que o gerador pôs, e o glr vai junto), agora também para o Balcão e a GO Educação e,
  * com permissão no aviso de cookies, valendo em visitas futuras.
  */
+
+/* Recibo das calculadoras: quando o resultado muda, o papel sai da impressora de novo */
+(function () {
+  if (!window.MutationObserver) return;
+  document.querySelectorAll('.recibo').forEach(function (r) {
+    var t;
+    new MutationObserver(function () {
+      clearTimeout(t);
+      t = setTimeout(function () { r.classList.remove('imprime'); void r.offsetWidth; r.classList.add('imprime'); }, 30);
+    }).observe(r, { subtree: true, childList: true, characterData: true });
+  });
+})();

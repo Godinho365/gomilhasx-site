@@ -1,6 +1,6 @@
 <!--
 titulo: GONORTE: aprenda, viaje e trabalhe com milhas
-descricao: Nunca usou milhas, tem pontos parados ou trabalha com isso? Veja por onde começar, mesmo sem cartão de crédito, e agende sua primeira aula grátis.
+descricao: Ache passagens mais baratas, em milhas ou dinheiro, com a estratégia certa. Para quem está começando, viaja ou trabalha com milhas. Primeira aula grátis.
 caminho: /
 atualizado: 2027-01-02
 menu: inicio
@@ -30,7 +30,7 @@ jsonld: organizacao,faq-pagina
   .scene-slot .scene-svg{height:100%;width:auto;max-width:100%;transition:opacity .6s}
   .scene-slot canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .8s}
   .scene-slot.is-3d canvas{opacity:1}.scene-slot.is-3d .scene-svg{opacity:0}
-  .dores{display:grid;gap:16px;margin-top:32px}@media (min-width:860px){.dores{grid-template-columns:repeat(2,1fr)}}
+  .dores{gap:16px;margin-top:32px}@media (min-width:640px){.dores{display:grid}}@media (min-width:860px){.dores{display:grid;grid-template-columns:repeat(2,1fr)}}
   .dor{display:grid;grid-template-columns:96px 1fr;gap:18px;align-items:start;padding:24px;border-radius:24px;background:#fff;border:1px solid var(--line)}
   .dor svg.pe{width:96px;height:96px}.dor q{display:block;font-size:19px;font-weight:600;color:var(--ink);quotes:"“" "”";line-height:1.3}
   .dor p{margin:8px 0 0;color:#3a3d44;line-height:1.5}.dor .sol{margin-top:12px;padding:12px 14px;border-radius:14px;background:#f6f6f3;font-size:14.5px}
@@ -64,12 +64,13 @@ jsonld: organizacao,faq-pagina
     <div class="aula-topo"><svg viewBox="0 0 24 24" width="20" height="20" fill="#ffd98a" aria-hidden="true"><path d="M2 10.5l8 1.2L6.5 4H9l6 8 5.2.3c1.2.1 1.8.7 1.8 1.2s-.6 1.100-1.800 1.200L15 15l-6 8H6.500L10 15.300l-8 1.200L.500 19H-1l1-5.500L-1 8H.500z" transform="translate(1 -1.500)"/></svg><strong id="aula-titulo">Sua primeira aula de milhas é grátis</strong><p>Individual, 20 minutos. Responda 6 perguntas rápidas para a aula ser sobre o seu caso.</p><button class="aula-x" type="button" aria-label="Fechar">×</button></div>
     <div class="aula-corpo"></div>
   </dialog>
+  <script src="/assets/cartao-embarque.js" defer></script>
   <script src="/assets/teste-milhas.js" defer></script>
 
   <!-- 1. Abertura: a dor, não o produto -->
   <section class="hero rotas" aria-labelledby="titulo">
     <h1 id="titulo" data-split="150">Todo mês você gasta. Quanto disso vira viagem?</h1>
-    <p class="sub gx-reveal" style="--gx-delay:500ms">Mercado, farmácia e fatura do cartão podem render pontos. E quem já tem milhas nem sempre sabe o que elas valem. A GONORTE mostra o caminho, do primeiro ponto ao lucro de cada venda.</p>
+    <p class="sub gx-reveal" style="--gx-delay:500ms">Mercado, farmácia e fatura do cartão podem render pontos. A GONORTE ajuda você a achar a passagem mais barata, em milhas ou dinheiro, e a usar a estratégia certa, do primeiro ponto ao lucro de cada venda.</p>
     <div class="cta2b gx-reveal" style="--gx-delay:650ms">
       <a class="btn btn-gold" href="/teste-de-milhas/" data-aula>Quero minha primeira aula grátis</a>
       <a class="btn btn-ghost" href="#agencia">Tenho agência ou vendo milhas</a>
@@ -143,7 +144,7 @@ jsonld: organizacao,faq-pagina
       <div class="trilha-slot" id="cena-trilha"><svg class="trilha-svg" viewBox="0 0 800 200" aria-hidden="true"><path d="M40 150 C200 120 300 175 400 150 S620 120 760 150" stroke="#e8e2d2" stroke-width="14" fill="none" stroke-linecap="round"/><use href="#et-aprender" x="90" y="70" width="70" height="70"/><use href="#et-organizar" x="270" y="70" width="70" height="70"/><use href="#et-negociar" x="460" y="70" width="70" height="70"/><use href="#et-automatizar" x="640" y="70" width="70" height="70"/></svg></div>
       <div class="trilha">
         <div class="etapa gx-card gx-reveal"><svg><use href="#et-aprender"/></svg><h3>Aprender</h3><p>Quanto vale um ponto, quando emitir e como fugir de golpe.</p><a href="https://educacao.gonorte.com.br/cursos/metodo-norte/" data-utm="home_trilha_aprender">Método Norte →</a></div>
-        <div class="etapa gx-card gx-reveal" style="--gx-delay:60ms"><svg><use href="#et-organizar"/></svg><h3>Organizar</h3><p>Saldo e custo de cada programa num painel só, sem planilha. A partir de R$ 9,90/mês, com 7 dias grátis.</p><a href="https://manager.gonorte.com.br/register" data-utm="home_trilha_organizar">GO Manager →</a></div>
+        <div class="etapa gx-card gx-reveal" style="--gx-delay:60ms"><svg><use href="#et-organizar"/></svg><h3>Organizar</h3><p>Saldo e custo de cada programa num painel só, para saber qual <a href="/para-viajantes/#passagem-mais-barata">passagem sai mais barata</a>. A partir de R$ 9,90/mês, com 7 dias grátis.</p><a href="https://manager.gonorte.com.br/register" data-utm="home_trilha_organizar">GO Manager →</a></div>
         <div class="etapa gx-card gx-reveal" style="--gx-delay:120ms"><svg><use href="#et-negociar"/></svg><h3>Negociar</h3><p>Compre e venda com a reputação à vista. Quem vende tem identidade conferida.</p><a href="https://balcao.gonorte.com.br/" data-lead="balcao" data-utm="home_trilha_negociar">GO Balcão →</a></div>
         <div class="etapa gx-card gx-reveal" style="--gx-delay:180ms"><svg><use href="#et-automatizar"/></svg><h3>Automatizar</h3><p>A IA atende o WhatsApp da agência enquanto você cuida da viagem do cliente.</p><a href="/go-whats/">GO Whats →</a></div>
       </div>
@@ -245,3 +246,5 @@ jsonld: organizacao,faq-pagina
     <span class="nuvem n1" aria-hidden="true"></span><span class="nuvem n2" aria-hidden="true"></span>
     <div class="wrap"><div class="final gx-reveal"><div class="fx"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M2 10.5l8 1.2L6.5 4H9l6 8 5.2.3c1.2.1 1.8.7 1.8 1.2s-.6 1.100-1.800 1.200L15 15l-6 8H6.500L10 15.300l-8 1.200L.500 19H-1l1-5.500L-1 8H.500z" transform="translate(1 -1.500)"/></svg><span>CHAMADA PARA EMBARQUE</span><span class="pt">PORTÃO ABERTO</span></div><div class="fc"><div><h2 id="final-titulo" class="h2">A sua próxima viagem começa com uma conversa de 20 minutos.</h2><p>Você conta a sua situação, a gente mostra o primeiro passo. É grátis, e você decide depois se quer continuar.</p></div><div class="fa"><a class="btn btn-gold" href="/teste-de-milhas/" data-aula>Quero minha aula grátis</a><a href="/para-agencias/">Tenho agência</a><a href="/para-milheiros/">Sou milheiro</a></div></div></div></div>
   </section>
+<div class="prox"><a class="btn btn-gold" href="/teste-de-milhas/" data-aula>Quero minha aula grátis</a></div>
+<script src="/assets/proximo.js" defer></script>

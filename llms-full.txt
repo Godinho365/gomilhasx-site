@@ -48,6 +48,8 @@ GO Manager · Viajante R$ 9,90 /mês · 7 dias de teste sem cartão
 
 Testar o Viajante grátis por 7 dias Ver para viajantes
 
+7 dias grátis, sem cartão. Nada é cobrado sozinho.
+
 [Painel do GO Manager com saldo total, valor em reais e custo do milheiro por programa]
 
 Painel: saldo, valor em reais e custo do milheiro de cada programa.
@@ -74,6 +76,8 @@ GO Manager · Milheiro R$ 39,90 /mês · tudo do Viajante
 
 Criar conta e assinar o Milheiro Ver para milheiros
 
+Sem multa. Cancele quando quiser.
+
 [GO Balcão dentro do GO Manager com ofertas de compra, reputação do comprador e o lucro estimado pelo custo das suas milhas]
 
 GO Balcão no app: as ofertas de compra com o lucro estimado pelo custo das suas milhas.
@@ -99,6 +103,8 @@ GO Manager · Agência R$ 149 /mês · tudo do Milheiro · 3 logins da equipe
 - Site, vitrine e tráfego da agência, e a página do titular para o cliente ver os próprios saldos.
 
 Criar conta e assinar a Agência Ver para agências
+
+Sem multa. Cancele quando quiser.
 
 Prefere conversar antes? Fale no WhatsApp
 
@@ -132,6 +138,8 @@ As ofertas de compra do GO Balcão, vistas de dentro do GO Manager.
 
 Abrir o GO Balcão Ver os módulos
 
+7 dias para desistir da assinatura.
+
 Como começar
 
 ### Três passos até a decolagem
@@ -153,6 +161,8 @@ Com e-mail ou Google. Toda conta começa com 7 dias do Viajante, sem cartão; o 
 #### Lance o que você já tem
 
 Saldos e quanto pagou em cada conta. A partir daí, o custo do milheiro e o lucro se atualizam sozinhos.
+
+Testar 7 dias sem cartão
 
 ---
 
@@ -214,6 +224,8 @@ cobrado por mês
 
 Testar o Viajante grátis por 7 dias
 
+Sem cartão. Nada é cobrado sozinho.
+
 #### Milheiro
 
 Para quem compra e vende milhas
@@ -237,6 +249,8 @@ cobrado por mês
 - Página pública com sua cor e banner
 
 Criar conta e assinar o Milheiro
+
+Sem multa. Cancele quando quiser.
 
 Mais completo
 
@@ -265,6 +279,8 @@ cobrado por mês · 3 logins da equipe incluídos
 - Página do titular
 
 Criar conta e assinar a Agência
+
+Sem multa. Cancele quando quiser.
 
 Prefere conversar antes? Fale no WhatsApp
 
@@ -314,25 +330,37 @@ Para milheiros Milheiro no Manager para o custo do milheiro e o lucro de cada ve
 
 Para agências Agência no Manager para contas de clientes e equipe, e o Módulo Agentes do Balcão para comprar para vários CPFs.
 
-Incluído
+Bagagem inclusa
 
 ### Já vem na passagem
 
 A lista completa está em recursos do GO Manager e do GO Balcão.
 
-7 dias de teste grátis no Manager com os recursos do plano Viajante, sem cartão de crédito
+Sala de embarque 7 dias grátis
+
+Entre, sente na janela e teste o GO Manager com os recursos do Viajante. Sem cartão de crédito.
+
+Entrar na sala
+
+Imigração
 
 #### Identidade conferida
 
-Documento, selfie, vídeo curto e termo assinado com a conta GOV.BR, conferidos pela equipe. Quem já passou tem o selo de verificação no perfil.
+Quem vende no Balcão passa por documento, selfie, vídeo curto e termo na conta GOV.BR.
+
+Cofre de bordo
 
 #### PIX com intermediação
 
-Com intermediação, o comprador paga ao balcão por PIX e o vendedor recebe depois da emissão: quando o comprador confirma ou em até 3 dias, se não houver reclamação. Obrigatória no Viajante, opcional no Agentes e no Milheiro.
+O vendedor recebe depois da emissão: quando você confirma ou em até 3 dias, sem reclamação. Obrigatória no Viajante, opcional no Agentes e no Milheiro.
+
+Balança
 
 #### Custo do milheiro
 
-Recalculado a cada compra, transferência e bônus.
+Recalculado a cada compra, transferência e bônus. Sem excesso na conta.
+
+Raio-x
 
 #### Dados protegidos
 
@@ -363,6 +391,8 @@ Posso cancelar a assinatura do GO Manager?
 Sim, sem multa. No cartão, a cobrança se renova sozinha todo mês ou todo ano, e você cancela quando quiser no próprio GO Manager, em Configurações › Assinatura. O plano continua liberado até o fim do período pago. No PIX, o plano vale pelo período pago, sem renovação automática.
 
 Outras respostas sobre a GONORTE, o GO Manager e o GO Balcão estão nas perguntas frequentes.
+
+Testar 7 dias sem cartão
 
 ---
 
@@ -466,13 +496,13 @@ CARTÃO DE EMBARQUE · PLANO AGÊNCIA
 
 R$ 149 por mês, com 3 logins da equipe Assinar a Agência Ver todos os planos
 
-### GO Whats ou instalar por conta própria?
+### GO Whats ou instalar por conta própria: embarcar ou montar o avião?
 
 O GO Whats roda sobre o ZapFlow OS, um projeto aberto (licença MIT) que qualquer pessoa pode instalar de graça no próprio computador ou num servidor. Se você gosta de cuidar disso, é um bom caminho. A diferença está no trabalho que fica com você:
 
 Instalar por conta própria × GO Whats
 
-O que muda | Por conta própria | GO Whats |
+O que muda | Por conta própria Você monta o avião | GO Whats Você só embarca |
 
 Instalação | No seu PC ou servidor, que precisa ficar ligado | Na nuvem, sem instalar nada |
 
@@ -513,6 +543,8 @@ A conexão pelo QR Code funciona como o WhatsApp Web e não é oficial da Meta. 
 E se eu cancelar a Agência?
 
 O GO Whats fica suspenso: o WhatsApp sai do ar e o acesso é bloqueado, mas nada é apagado. Assinando de novo, a agência volta como estava.
+
+Quero a IA no meu WhatsApp
 
 ---
 
@@ -658,11 +690,11 @@ Criar conta no GO Manager
 
 ---
 
-# Milhas para viajantes: viaje mais com seus pontos
+# Passagem aérea mais barata: milhas ou dinheiro?
 
 Endereço: https://gonorte.com.br/para-viajantes/
 
-Descubra quanto seus pontos valem em passagem, saiba se a milha compensa antes de emitir e veja quanto economizou em cada viagem. R$ 9,90 por mês.
+Como achar passagem aérea mais barata: a estratégia certa em 5 passos, a conta entre milhas e dinheiro e a ferramenta que compara. 7 dias grátis, sem cartão.
 
 Milhas para viajantes
 
@@ -692,13 +724,51 @@ Tem gente que junta pontos por anos e paga a passagem em dinheiro, porque nunca 
 
 Cinco aplicativos para saber um saldo? Chega. Cartão, clubes e programas lado a lado, com o saldo, o extrato e a origem de cada milha que você lançou.
 
-Milhas ou dinheiro? Pare de chutar. O buscador compara a passagem em milhas com o menor preço em dinheiro do mesmo voo. Se o dinheiro ganhar, pague em dinheiro e guarde os pontos. Quer testar agora? Use a calculadora grátis.
+Milhas ou dinheiro? Pare de chutar. Anote a cotação em milhas e em dinheiro, e o buscador mostra qual sai mais barata. Se o dinheiro ganhar, pague em dinheiro e guarde os pontos. Quer testar agora? Use a calculadora grátis.
 
 A economia aparece em reais Cada passagem que você registra mostra a economia em reais em relação ao preço em dinheiro do mesmo voo. No fim do ano, você sabe o que os pontos fizeram pelo seu bolso.
 
 Transferir sem bônus é deixar milha na mesa O alerta avisa quando sai transferência bonificada, e o simulador mostra quantas milhas chegam antes de você apertar o botão.
 
 Faltou milha? Compre sem PIX no escuro No Módulo Viajante do GO Balcão, toda compra tem intermediação: você paga ao balcão por PIX e o vendedor recebe depois da emissão, quando você confirma ou em até 3 dias, se não houver reclamação. Taxa de R$ 0,75 por milheiro, somada ao valor que você paga.
+
+Plano de voo
+
+### Como achar passagem aérea mais barata? Com estratégia, não com sorte.
+
+Quem compra no primeiro site que abre paga o preço da pressa. Siga a rota de quem emite todo dia.
+
+- Comece pelo preço em dinheiro Ele é o número a ser batido. Sem ele, qualquer resgate parece bom negócio.
+
+- Veja o mesmo voo em milhas Compare mais de um programa. O mesmo trecho pode custar bem diferente em cada um, e as taxas também contam.
+
+- Mexa na data e no aeroporto Um dia antes, um dia depois ou o aeroporto vizinho. Se a sua agenda deixa, teste antes de pagar.
+
+- Ache o voo antes de transferir Ponto transferido não volta para o cartão. Primeiro confirme a passagem, depois procure o bônus.
+
+- Faça a conta e escolha sem dó Se o dinheiro ganhar, pague em dinheiro e guarde as milhas para um voo melhor.
+
+A conta na prática
+
+#### Passagem de R$ 900 ou 30.000 milhas + R$ 60 de taxas?
+
+Tire as taxas do preço e divida pelos milheiros: (900 − 60) ÷ 30 = R$ 28 por milheiro. Esse é o limite.
+
+Seu milheiro custou R$ 20
+
+R$ 660Vá de milhas: R$ 240 a menos
+
+Seu milheiro custou R$ 35
+
+R$ 1.110Pague em dinheiro: R$ 210 a menos
+
+Valores de exemplo.
+
+No GO Manager, isso vira rotina. O Buscador abre os sites que você escolher de uma vez. Cole o resultado, ele lê os valores, soma as taxas, usa o custo das suas milhas e marca a opção mais barata.
+
+Comparar minha próxima passagem Fazer a conta grátis agora
+
+7 dias grátis, sem cartão. Nada é cobrado sozinho.
 
 Cartões-postais
 
@@ -740,6 +810,14 @@ Ver todos os planos e preços
 
 ### Antes de despachar a mala
 
+O GO Manager acha a passagem mais barata para mim?
+
+Ele ajuda você a achar. O Buscador abre de uma vez os sites que você escolher, lê os valores que você cola e marca a cotação mais barata entre milhas e dinheiro. A busca e a compra são feitas por você, no site de cada companhia ou programa. Nenhuma ferramenta garante o menor preço do mercado, porque as tarifas mudam o tempo todo.
+
+Passagem com milhas é sempre mais barata?
+
+Não. Depende de quanto a sua milha custou, das taxas e do preço em dinheiro do mesmo voo naquele dia. Por isso a conta vem antes da emissão.
+
 As milhas compradas no GO Balcão vão para a minha conta?
 
 Não. Os programas de fidelidade não permitem transferir milhas entre contas de pessoas diferentes. O vendedor emite a passagem com as milhas dele, em nome dos passageiros que você informar.
@@ -757,6 +835,8 @@ Preciso pagar para organizar meus pontos?
 No GO Manager, sim: o plano Viajante custa R$ 9,90 por mês, e toda conta nova começa com 7 dias de teste, sem cartão de crédito. A planilha de milhas e as calculadoras do site são grátis.
 
 Leia também: como viajar pagando menos, em dinheiro, com pontos ou com milhas compradas.
+
+Testar 7 dias sem cartão
 
 ---
 
@@ -838,6 +918,8 @@ Sim. Cada programa de fidelidade tem as próprias regras. Leia o regulamento do 
 
 Leia também: trabalhar como milheiro: a rotina, a conta e os limites e as regras de cada programa para vender milhas.
 
+Testar 7 dias sem cartão
+
 ---
 
 # Sistema de milhas para agências de viagens
@@ -883,6 +965,12 @@ Tela de Vendas de um mês com duas vendas. Dados de demonstração.
 - A mesma milha é prometida a dois clientes. Um deles vai ficar no portão.
 
 - A comissão vira discussão no fim do mês. Porque ninguém anotou a regra.
+
+Caixa-preta da sua última venda
+
+### Quanto ficou na mesa?
+
+Pegue a última passagem que você vendeu. Dois números bastam para começar.
 
 ### Um voo completo: do pedido ao lucro
 
@@ -957,6 +1045,8 @@ R$ 149 por mês no plano Agência
 Ou R$ 125,16 por mês no plano anual (R$ 1.501,92 por ano). Trabalha sem equipe e só compra e vende milhas? O Milheiro resolve.
 
 Assinar o plano Agência Comparar todos os planos
+
+Sem multa. Cancele quando quiser.
 
 Milheiro × Agência
 
@@ -1035,6 +1125,8 @@ Vai cotar uma emissão agora? Use a calculadora de preço de passagem com milhas
 ### Pegue a última passagem que você vendeu e descubra quanto sobrou
 
 Assinar o plano Agência Tirar dúvidas no WhatsApp
+
+Quanto ficou na mesa?
 
 ---
 
@@ -1211,6 +1303,8 @@ Não há um valor certo. Comece com os pontos que você já tem e descubra o seu
 Por onde começo?
 
 Organize os seus pontos no plano Viajante do GO Manager, com 7 dias de teste sem cartão, entenda o seu custo com a calculadora e o simulador, e leia os guias de entrada do blog. Se quiser aprender com aulas, conheça o Método Norte, da GO Educação. Aulas a partir de 15/01/2027.
+
+Fazer o teste de 1 minuto
 
 ---
 
@@ -1482,7 +1576,7 @@ Já tem cartão? Na Central de Cartões do GO Manager você vê quantos pontos c
 
 Endereço: https://gonorte.com.br/calculadora-preco-passagem-milhas/
 
-Quanto cobrar por uma passagem emitida com milhas: custo da emissão, taxas em reais ou dólar com IOF, preço com a sua margem e lucro. Tabela e calculadora grátis.
+Quanto cobrar por uma passagem emitida com milhas: custo da emissão, taxas em reais ou dólar com IOF, preço com a sua margem e lucro. Calculadora grátis.
 
 Ferramenta grátis
 
@@ -1880,6 +1974,12 @@ Teste grátis · 1 minuto
 
 Responda 6 perguntas e veja por onde começar, mesmo sem cartão de crédito. O resultado aparece na hora, sem cadastro. No fim, você pode marcar uma aula grátis de 20 minutos.
 
+### O que o teste olha antes de indicar o seu caminho
+
+Não existe um jeito único de começar com milhas. Quem gasta muito no cartão parte dos pontos que já ganha. Quem não tem cartão pode começar por compras em sites parceiros, clubes de pontos ou milhas compradas para uma viagem específica. E quem quer renda extra precisa aprender a calcular o custo antes de comprar o primeiro lote.
+
+O resultado é um ponto de partida, não uma promessa de ganho. Para se aprofundar, leia como começar com milhas, descubra quanto valem as suas milhas em reais ou compare cartões que pontuam.
+
 ---
 
 # LATAM Pass Itaú Mastercard Black: anuidade e pontos
@@ -1940,7 +2040,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 LATAM Pass Itaú Visa Infinite Itaú · LATAM Pass · 2,5 pontos por US$ no Brasil · R$ 1.356/ano
 
@@ -1949,6 +2049,8 @@ LATAM Pass Itaú Mastercard Platinum Itaú · LATAM Pass · 2 pontos por US$ no 
 Azul Itaú Visa Infinite Itaú · Azul Fidelidade · 3 pontos por US$ no Brasil · R$ 1.356/ano
 
 Azul Itaú Mastercard Skyline Itaú · Azul Fidelidade · 3 pontos por US$ no Brasil · R$ 1.356/ano
+
+Bradesco Elo Nanquim Bradesco · Livelo · 1,8 pontos por US$ no Brasil · R$ 1.428/ano
 
 Ver os 40 cartões no comparador
 
@@ -1972,17 +2074,13 @@ Para o programa LATAM Pass.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -2044,7 +2142,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 LATAM Pass Itaú Mastercard Black Itaú · LATAM Pass · 2,5 pontos por US$ no Brasil · R$ 1.356/ano
 
@@ -2076,17 +2174,13 @@ Para o programa LATAM Pass.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -2148,7 +2242,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 LATAM Pass Itaú Mastercard Black Itaú · LATAM Pass · 2,5 pontos por US$ no Brasil · R$ 1.356/ano
 
@@ -2157,6 +2251,8 @@ LATAM Pass Itaú Visa Infinite Itaú · LATAM Pass · 2,5 pontos por US$ no Bras
 Azul Itaú Visa Platinum Itaú · Azul Fidelidade · 2,2 pontos por US$ no Brasil · R$ 798/ano
 
 American Express Gold Card Bradesco · Livelo · 1,2 pontos por US$ no Brasil · R$ 816/ano
+
+Azul Itaú Visa Infinite Itaú · Azul Fidelidade · 3 pontos por US$ no Brasil · R$ 1.356/ano
 
 Ver os 40 cartões no comparador
 
@@ -2180,17 +2276,13 @@ Para o programa LATAM Pass.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -2250,7 +2342,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Azul Itaú Mastercard Skyline Itaú · Azul Fidelidade · 3 pontos por US$ no Brasil · R$ 1.356/ano
 
@@ -2259,6 +2351,8 @@ Azul Itaú Visa Platinum Itaú · Azul Fidelidade · 2,2 pontos por US$ no Brasi
 LATAM Pass Itaú Mastercard Black Itaú · LATAM Pass · 2,5 pontos por US$ no Brasil · R$ 1.356/ano
 
 LATAM Pass Itaú Visa Infinite Itaú · LATAM Pass · 2,5 pontos por US$ no Brasil · R$ 1.356/ano
+
+LATAM Pass Itaú Mastercard Platinum Itaú · LATAM Pass · 2 pontos por US$ no Brasil · R$ 798/ano
 
 Ver os 40 cartões no comparador
 
@@ -2282,17 +2376,13 @@ Para o programa Azul Fidelidade.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -2352,7 +2442,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Azul Itaú Visa Infinite Itaú · Azul Fidelidade · 3 pontos por US$ no Brasil · R$ 1.356/ano
 
@@ -2384,17 +2474,13 @@ Para o programa Azul Fidelidade.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -2454,7 +2540,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Azul Itaú Visa Infinite Itaú · Azul Fidelidade · 3 pontos por US$ no Brasil · R$ 1.356/ano
 
@@ -2463,6 +2549,8 @@ Azul Itaú Mastercard Skyline Itaú · Azul Fidelidade · 3 pontos por US$ no Br
 LATAM Pass Itaú Mastercard Platinum Itaú · LATAM Pass · 2 pontos por US$ no Brasil · R$ 798/ano
 
 American Express Gold Card Bradesco · Livelo · 1,2 pontos por US$ no Brasil · R$ 816/ano
+
+Itaú Personnalité The Essential Mastercard Itaú · Pontos Itaú Personnalité · 2,6 pontos por US$ no Brasil · R$ 960/ano
 
 Ver os 40 cartões no comparador
 
@@ -2486,17 +2574,13 @@ Para o programa Azul Fidelidade.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -2556,7 +2640,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Itaú Personnalité The One Mastercard Itaú · Pontos Itaú Personnalité · 3 pontos por US$ no Brasil · R$ 4.000/ano
 
@@ -2565,6 +2649,8 @@ Cartão de Crédito BTG Pactual Black BTG Pactual · Pontos BTG · 2,2 pontos po
 Ourocard Visa Infinite Banco do Brasil · Livelo · 2 pontos por US$ no Brasil · R$ 996/ano
 
 Nubank Ultravioleta Mastercard Black Nubank · Pontos Ultravioleta · 2,2 pontos por US$ no Brasil · R$ 1.068/ano
+
+Azul Itaú Visa Platinum Itaú · Azul Fidelidade · 2,2 pontos por US$ no Brasil · R$ 798/ano
 
 Ver os 40 cartões no comparador
 
@@ -2588,17 +2674,13 @@ Para o programa Pontos Itaú Personnalité.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -2658,7 +2740,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Itaú Personnalité The Essential Mastercard Itaú · Pontos Itaú Personnalité · 2,6 pontos por US$ no Brasil · R$ 960/ano
 
@@ -2667,6 +2749,8 @@ Ourocard Altus Visa Infinite Banco do Brasil · Livelo · 4 pontos por US$ no Br
 C6 Graphene Mastercard World Legend C6 Bank · Átomos · 5 pontos por US$ no Brasil · R$ 3.960/ano
 
 Cartão XP Legacy XP · Pontos XP · 3 pontos por US$ no Brasil · R$ 4.200/ano
+
+Itaú Uniclass Mastercard Black Itaú · Pontos Itaú Uniclass · 2,5 pontos por US$ no Brasil · anuidade não informada
 
 Ver os 40 cartões no comparador
 
@@ -2690,17 +2774,13 @@ Para o programa Pontos Itaú Personnalité.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -2760,7 +2840,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Itaú Uniclass Visa Signature Pontos Itaú · Pontos Itaú Uniclass · 1,5 pontos por US$ no Brasil · anuidade não informada
 
@@ -2769,6 +2849,8 @@ LATAM Pass Itaú Mastercard Black Itaú · LATAM Pass · 2,5 pontos por US$ no B
 LATAM Pass Itaú Visa Infinite Itaú · LATAM Pass · 2,5 pontos por US$ no Brasil · R$ 1.356/ano
 
 LATAM Pass Itaú Mastercard Platinum Itaú · LATAM Pass · 2 pontos por US$ no Brasil · R$ 798/ano
+
+Itaú Personnalité The One Mastercard Itaú · Pontos Itaú Personnalité · 3 pontos por US$ no Brasil · R$ 4.000/ano
 
 Ver os 40 cartões no comparador
 
@@ -2792,17 +2874,13 @@ Para o programa Pontos Itaú Uniclass.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -2862,7 +2940,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Itaú Uniclass Mastercard Black Itaú · Pontos Itaú Uniclass · 2,5 pontos por US$ no Brasil · anuidade não informada
 
@@ -2871,6 +2949,8 @@ LATAM Pass Itaú Mastercard Black Itaú · LATAM Pass · 2,5 pontos por US$ no B
 LATAM Pass Itaú Visa Infinite Itaú · LATAM Pass · 2,5 pontos por US$ no Brasil · R$ 1.356/ano
 
 LATAM Pass Itaú Mastercard Platinum Itaú · LATAM Pass · 2 pontos por US$ no Brasil · R$ 798/ano
+
+The Platinum Card American Express Bradesco · Livelo · 2,2 pontos por US$ no Brasil · R$ 1.992/ano
 
 Ver os 40 cartões no comparador
 
@@ -2894,17 +2974,13 @@ Para o programa Pontos Itaú Uniclass.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -2964,7 +3040,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Bradesco Visa Aeternum Bradesco · Livelo · 4 pontos por US$ no Brasil · R$ 2.112/ano
 
@@ -2973,6 +3049,10 @@ Bradesco Elo Nanquim Bradesco · Livelo · 1,8 pontos por US$ no Brasil · R$ 1.
 Bradesco Visa Infinite Bradesco · Livelo · 2 pontos por US$ no Brasil · R$ 1.260/ano
 
 Ourocard Visa Infinite Banco do Brasil · Livelo · 2 pontos por US$ no Brasil · R$ 996/ano
+
+American Express Green Card Bradesco · Livelo · 1 ponto por US$ no Brasil · R$ 648/ano
+
+Itaú Uniclass Visa Signature Pontos Itaú · Pontos Itaú Uniclass · 1,5 pontos por US$ no Brasil · anuidade não informada
 
 Ver os 40 cartões no comparador
 
@@ -2996,17 +3076,13 @@ Para o programa Livelo.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -3066,7 +3142,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 American Express Gold Card Bradesco · Livelo · 1,2 pontos por US$ no Brasil · R$ 816/ano
 
@@ -3075,6 +3151,8 @@ Ourocard Visa Infinite Banco do Brasil · Livelo · 2 pontos por US$ no Brasil �
 Bradesco Visa Infinite Bradesco · Livelo · 2 pontos por US$ no Brasil · R$ 1.260/ano
 
 Bradesco Elo Nanquim Bradesco · Livelo · 1,8 pontos por US$ no Brasil · R$ 1.428/ano
+
+The Platinum Card American Express Bradesco · Livelo · 2,2 pontos por US$ no Brasil · R$ 1.992/ano
 
 Ver os 40 cartões no comparador
 
@@ -3098,17 +3176,13 @@ Para o programa Livelo.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -3168,7 +3242,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 American Express Green Card Bradesco · Livelo · 1 ponto por US$ no Brasil · R$ 648/ano
 
@@ -3200,17 +3274,13 @@ Para o programa Livelo.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -3270,7 +3340,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Bradesco Elo Nanquim Bradesco · Livelo · 1,8 pontos por US$ no Brasil · R$ 1.428/ano
 
@@ -3279,6 +3349,8 @@ Ourocard Visa Infinite Banco do Brasil · Livelo · 2 pontos por US$ no Brasil �
 American Express Gold Card Bradesco · Livelo · 1,2 pontos por US$ no Brasil · R$ 816/ano
 
 American Express Green Card Bradesco · Livelo · 1 ponto por US$ no Brasil · R$ 648/ano
+
+Bradesco Visa Aeternum Bradesco · Livelo · 4 pontos por US$ no Brasil · R$ 2.112/ano
 
 Ver os 40 cartões no comparador
 
@@ -3302,17 +3374,13 @@ Para o programa Livelo.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -3372,7 +3440,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 The Platinum Card American Express Bradesco · Livelo · 2,2 pontos por US$ no Brasil · R$ 1.992/ano
 
@@ -3381,6 +3449,8 @@ Bradesco Elo Nanquim Bradesco · Livelo · 1,8 pontos por US$ no Brasil · R$ 1.
 Bradesco Visa Infinite Bradesco · Livelo · 2 pontos por US$ no Brasil · R$ 1.260/ano
 
 Ourocard Visa Infinite Banco do Brasil · Livelo · 2 pontos por US$ no Brasil · R$ 996/ano
+
+Bradesco GOL Smiles Visa Infinite Bradesco · Smiles · 3 pontos por US$ no Brasil · R$ 1.500/ano
 
 Ver os 40 cartões no comparador
 
@@ -3404,17 +3474,13 @@ Para o programa Livelo.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -3474,7 +3540,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Cartão GOL Smiles Visa Infinite Banco do Brasil · Smiles · 3 pontos por US$ no Brasil · R$ 1.188/ano
 
@@ -3483,6 +3549,10 @@ Cartão GOL Smiles Platinum Banco do Brasil · Smiles · 2,3 pontos por US$ no B
 Bradesco Elo Nanquim Bradesco · Livelo · 1,8 pontos por US$ no Brasil · R$ 1.428/ano
 
 Santander / AAdvantage Mastercard Black Santander · AAdvantage · 2 pontos por US$ no Brasil · R$ 1.632/ano
+
+Santander Unlimited Visa Infinite Santander · Esfera · 2,6 pontos por US$ no Brasil · R$ 2.200/ano
+
+Bradesco Visa Aeternum Bradesco · Livelo · 4 pontos por US$ no Brasil · R$ 2.112/ano
 
 Ver os 40 cartões no comparador
 
@@ -3506,17 +3576,13 @@ Para o programa Smiles.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -3576,7 +3642,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Santander Unique Mastercard Black Santander · Esfera · 2 pontos por US$ no Brasil · R$ 1.155/ano
 
@@ -3585,6 +3651,8 @@ Santander Elite Pontos Visa Platinum Santander · Esfera · 1,5 pontos por US$ n
 Bradesco Visa Aeternum Bradesco · Livelo · 4 pontos por US$ no Brasil · R$ 2.112/ano
 
 The Platinum Card American Express Bradesco · Livelo · 2,2 pontos por US$ no Brasil · R$ 1.992/ano
+
+Bradesco GOL Smiles Visa Infinite Bradesco · Smiles · 3 pontos por US$ no Brasil · R$ 1.500/ano
 
 Ver os 40 cartões no comparador
 
@@ -3608,17 +3676,13 @@ Para o programa Esfera.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -3678,7 +3742,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Santander Elite Pontos Visa Platinum Santander · Esfera · 1,5 pontos por US$ no Brasil · R$ 660/ano
 
@@ -3687,6 +3751,8 @@ Santander Unlimited Visa Infinite Santander · Esfera · 2,6 pontos por US$ no B
 C6 Carbon Mastercard Black C6 Bank · Átomos · 2,5 pontos por US$ no Brasil · R$ 1.176/ano
 
 Cartão GOL Smiles Visa Infinite Banco do Brasil · Smiles · 3 pontos por US$ no Brasil · R$ 1.188/ano
+
+Santander / AAdvantage Mastercard Black Santander · AAdvantage · 2 pontos por US$ no Brasil · R$ 1.632/ano
 
 Ver os 40 cartões no comparador
 
@@ -3710,17 +3776,13 @@ Para o programa Esfera.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -3780,7 +3842,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Bradesco GOL Smiles Visa Infinite Bradesco · Smiles · 3 pontos por US$ no Brasil · R$ 1.500/ano
 
@@ -3789,6 +3851,10 @@ Bradesco Elo Nanquim Bradesco · Livelo · 1,8 pontos por US$ no Brasil · R$ 1.
 LATAM Pass Itaú Mastercard Black Itaú · LATAM Pass · 2,5 pontos por US$ no Brasil · R$ 1.356/ano
 
 LATAM Pass Itaú Visa Infinite Itaú · LATAM Pass · 2,5 pontos por US$ no Brasil · R$ 1.356/ano
+
+Santander Elite Pontos Visa Platinum Santander · Esfera · 1,5 pontos por US$ no Brasil · R$ 660/ano
+
+Santander Unique Mastercard Black Santander · Esfera · 2 pontos por US$ no Brasil · R$ 1.155/ano
 
 Ver os 40 cartões no comparador
 
@@ -3812,17 +3878,13 @@ Para o programa AAdvantage.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -3882,7 +3944,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Santander Unique Mastercard Black Santander · Esfera · 2 pontos por US$ no Brasil · R$ 1.155/ano
 
@@ -3891,6 +3953,10 @@ Santander Unlimited Visa Infinite Santander · Esfera · 2,6 pontos por US$ no B
 American Express Green Card Bradesco · Livelo · 1 ponto por US$ no Brasil · R$ 648/ano
 
 Cartão GOL Smiles Platinum Banco do Brasil · Smiles · 2,3 pontos por US$ no Brasil · R$ 576/ano
+
+Ourocard Visa Infinite Banco do Brasil · Livelo · 2 pontos por US$ no Brasil · R$ 996/ano
+
+Santander / AAdvantage Mastercard Black Santander · AAdvantage · 2 pontos por US$ no Brasil · R$ 1.632/ano
 
 Ver os 40 cartões no comparador
 
@@ -3914,17 +3980,13 @@ Para o programa Esfera.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -3984,7 +4046,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 American Express Gold Card Bradesco · Livelo · 1,2 pontos por US$ no Brasil · R$ 816/ano
 
@@ -3993,6 +4055,10 @@ Bradesco Visa Infinite Bradesco · Livelo · 2 pontos por US$ no Brasil · R$ 1.
 American Express Green Card Bradesco · Livelo · 1 ponto por US$ no Brasil · R$ 648/ano
 
 Bradesco Elo Nanquim Bradesco · Livelo · 1,8 pontos por US$ no Brasil · R$ 1.428/ano
+
+Ourocard Altus Visa Infinite Banco do Brasil · Livelo · 4 pontos por US$ no Brasil · R$ 4.000/ano
+
+Santander Elite Pontos Visa Platinum Santander · Esfera · 1,5 pontos por US$ no Brasil · R$ 660/ano
 
 Ver os 40 cartões no comparador
 
@@ -4016,17 +4082,13 @@ Para o programa Livelo.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -4086,7 +4148,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Bradesco Visa Aeternum Bradesco · Livelo · 4 pontos por US$ no Brasil · R$ 2.112/ano
 
@@ -4095,6 +4157,10 @@ The Platinum Card American Express Bradesco · Livelo · 2,2 pontos por US$ no B
 Bradesco Elo Nanquim Bradesco · Livelo · 1,8 pontos por US$ no Brasil · R$ 1.428/ano
 
 Bradesco Visa Infinite Bradesco · Livelo · 2 pontos por US$ no Brasil · R$ 1.260/ano
+
+Cartão GOL Smiles Visa Infinite Banco do Brasil · Smiles · 3 pontos por US$ no Brasil · R$ 1.188/ano
+
+Ourocard Visa Infinite Banco do Brasil · Livelo · 2 pontos por US$ no Brasil · R$ 996/ano
 
 Ver os 40 cartões no comparador
 
@@ -4118,17 +4184,13 @@ Para o programa Livelo.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -4188,7 +4250,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Bradesco GOL Smiles Visa Infinite Bradesco · Smiles · 3 pontos por US$ no Brasil · R$ 1.500/ano
 
@@ -4197,6 +4259,8 @@ Cartão GOL Smiles Platinum Banco do Brasil · Smiles · 2,3 pontos por US$ no B
 C6 Carbon Mastercard Black C6 Bank · Átomos · 2,5 pontos por US$ no Brasil · R$ 1.176/ano
 
 Santander Unique Mastercard Black Santander · Esfera · 2 pontos por US$ no Brasil · R$ 1.155/ano
+
+Ourocard Altus Visa Infinite Banco do Brasil · Livelo · 4 pontos por US$ no Brasil · R$ 4.000/ano
 
 Ver os 40 cartões no comparador
 
@@ -4220,17 +4284,13 @@ Para o programa Smiles.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -4290,7 +4350,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Cartão GOL Smiles Visa Infinite Banco do Brasil · Smiles · 3 pontos por US$ no Brasil · R$ 1.188/ano
 
@@ -4299,6 +4359,8 @@ Bradesco GOL Smiles Visa Infinite Bradesco · Smiles · 3 pontos por US$ no Bras
 American Express Green Card Bradesco · Livelo · 1 ponto por US$ no Brasil · R$ 648/ano
 
 Santander Elite Pontos Visa Platinum Santander · Esfera · 1,5 pontos por US$ no Brasil · R$ 660/ano
+
+Cartão CAIXA Visa Infinite Caixa · Pontos Caixa · 2,3 pontos por US$ no Brasil · R$ 828/ano
 
 Ver os 40 cartões no comparador
 
@@ -4322,17 +4384,13 @@ Para o programa Smiles.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -4392,7 +4450,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Cartão CAIXA Elo Nanquim Caixa · Pontos Caixa · 2,3 pontos por US$ no Brasil · R$ 828/ano
 
@@ -4401,6 +4459,8 @@ American Express Gold Card Bradesco · Livelo · 1,2 pontos por US$ no Brasil ·
 LATAM Pass Itaú Mastercard Platinum Itaú · LATAM Pass · 2 pontos por US$ no Brasil · R$ 798/ano
 
 Azul Itaú Visa Platinum Itaú · Azul Fidelidade · 2,2 pontos por US$ no Brasil · R$ 798/ano
+
+Cartão GOL Smiles Platinum Banco do Brasil · Smiles · 2,3 pontos por US$ no Brasil · R$ 576/ano
 
 Ver os 40 cartões no comparador
 
@@ -4424,17 +4484,13 @@ Para o programa Pontos Caixa.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -4494,7 +4550,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Cartão CAIXA Visa Infinite Caixa · Pontos Caixa · 2,3 pontos por US$ no Brasil · R$ 828/ano
 
@@ -4503,6 +4559,8 @@ American Express Gold Card Bradesco · Livelo · 1,2 pontos por US$ no Brasil ·
 LATAM Pass Itaú Mastercard Platinum Itaú · LATAM Pass · 2 pontos por US$ no Brasil · R$ 798/ano
 
 Azul Itaú Visa Platinum Itaú · Azul Fidelidade · 2,2 pontos por US$ no Brasil · R$ 798/ano
+
+Inter Prime Mastercard Black Inter · Inter Loop · não informado por US$ no Brasil · sem anuidade
 
 Ver os 40 cartões no comparador
 
@@ -4526,17 +4584,13 @@ Para o programa Pontos Caixa.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -4588,7 +4642,7 @@ Fontes oficiais: fonte 1 · fonte 2 · fonte 3
 
 É um dos 5 cartões sem anuidade da lista. Outro cartão do comparador também leva pontos para o Inter Loop: Inter Win Mastercard.
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Inter Win Mastercard Inter · Inter Loop · não informado por US$ no Brasil · sem anuidade
 
@@ -4597,6 +4651,8 @@ Cartão XP Visa Infinite XP · Pontos XP · 2,2 pontos por US$ no Brasil · sem 
 Nubank Mastercard Gold Nubank · Sem pontos · não informado por US$ no Brasil · sem anuidade
 
 Cartão de Crédito Mercado Pago Mercado Pago · Cashback (Meli Dólar) · não informado por US$ no Brasil · sem anuidade
+
+Cartão CAIXA Elo Nanquim Caixa · Pontos Caixa · 2,3 pontos por US$ no Brasil · R$ 828/ano
 
 Ver os 40 cartões no comparador
 
@@ -4620,17 +4676,13 @@ Para o programa Inter Loop.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -4682,7 +4734,7 @@ Fontes oficiais: fonte 1 · fonte 2 · fonte 3
 
 É um dos 5 cartões sem anuidade da lista. Outro cartão do comparador também leva pontos para o Inter Loop: Inter Prime Mastercard Black.
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Inter Prime Mastercard Black Inter · Inter Loop · não informado por US$ no Brasil · sem anuidade
 
@@ -4691,6 +4743,8 @@ Cartão XP Visa Infinite XP · Pontos XP · 2,2 pontos por US$ no Brasil · sem 
 Nubank Mastercard Gold Nubank · Sem pontos · não informado por US$ no Brasil · sem anuidade
 
 Cartão de Crédito Mercado Pago Mercado Pago · Cashback (Meli Dólar) · não informado por US$ no Brasil · sem anuidade
+
+C6 Carbon Mastercard Black C6 Bank · Átomos · 2,5 pontos por US$ no Brasil · R$ 1.176/ano
 
 Ver os 40 cartões no comparador
 
@@ -4714,17 +4768,13 @@ Para o programa Inter Loop.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -4784,7 +4834,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 C6 Graphene Mastercard World Legend C6 Bank · Átomos · 5 pontos por US$ no Brasil · R$ 3.960/ano
 
@@ -4793,6 +4843,8 @@ Cartão GOL Smiles Visa Infinite Banco do Brasil · Smiles · 3 pontos por US$ n
 Santander Unique Mastercard Black Santander · Esfera · 2 pontos por US$ no Brasil · R$ 1.155/ano
 
 Bradesco Visa Infinite Bradesco · Livelo · 2 pontos por US$ no Brasil · R$ 1.260/ano
+
+Inter Win Mastercard Inter · Inter Loop · não informado por US$ no Brasil · sem anuidade
 
 Ver os 40 cartões no comparador
 
@@ -4816,17 +4868,13 @@ Para o programa Átomos.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -4886,7 +4934,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 C6 Carbon Mastercard Black C6 Bank · Átomos · 2,5 pontos por US$ no Brasil · R$ 1.176/ano
 
@@ -4895,6 +4943,8 @@ Itaú Personnalité The One Mastercard Itaú · Pontos Itaú Personnalité · 3 
 Ourocard Altus Visa Infinite Banco do Brasil · Livelo · 4 pontos por US$ no Brasil · R$ 4.000/ano
 
 Cartão XP Legacy XP · Pontos XP · 3 pontos por US$ no Brasil · R$ 4.200/ano
+
+Cartão XP Visa Infinite XP · Pontos XP · 2,2 pontos por US$ no Brasil · sem anuidade
 
 Ver os 40 cartões no comparador
 
@@ -4918,17 +4968,13 @@ Para o programa Átomos.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -4988,7 +5034,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Cartão XP Legacy XP · Pontos XP · 3 pontos por US$ no Brasil · R$ 4.200/ano
 
@@ -4997,6 +5043,8 @@ Inter Prime Mastercard Black Inter · Inter Loop · não informado por US$ no Br
 Inter Win Mastercard Inter · Inter Loop · não informado por US$ no Brasil · sem anuidade
 
 Nubank Mastercard Gold Nubank · Sem pontos · não informado por US$ no Brasil · sem anuidade
+
+C6 Graphene Mastercard World Legend C6 Bank · Átomos · 5 pontos por US$ no Brasil · R$ 3.960/ano
 
 Ver os 40 cartões no comparador
 
@@ -5020,17 +5068,13 @@ Para o programa Pontos XP.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -5090,7 +5134,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Cartão XP Visa Infinite XP · Pontos XP · 2,2 pontos por US$ no Brasil · sem anuidade
 
@@ -5099,6 +5143,8 @@ Itaú Personnalité The One Mastercard Itaú · Pontos Itaú Personnalité · 3 
 Ourocard Altus Visa Infinite Banco do Brasil · Livelo · 4 pontos por US$ no Brasil · R$ 4.000/ano
 
 C6 Graphene Mastercard World Legend C6 Bank · Átomos · 5 pontos por US$ no Brasil · R$ 3.960/ano
+
+Cartão de Crédito BTG Pactual Black BTG Pactual · Pontos BTG · 2,2 pontos por US$ no Brasil · R$ 960/ano
 
 Ver os 40 cartões no comparador
 
@@ -5122,17 +5168,13 @@ Para o programa Pontos XP.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -5192,7 +5234,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Cartão Ultrablue BTG Pactual BTG Pactual · Pontos BTG · 3 pontos por US$ no Brasil · R$ 4.800/ano
 
@@ -5201,6 +5243,8 @@ Itaú Personnalité The Essential Mastercard Itaú · Pontos Itaú Personnalité
 Ourocard Visa Infinite Banco do Brasil · Livelo · 2 pontos por US$ no Brasil · R$ 996/ano
 
 Nubank Ultravioleta Mastercard Black Nubank · Pontos Ultravioleta · 2,2 pontos por US$ no Brasil · R$ 1.068/ano
+
+Cartão XP Legacy XP · Pontos XP · 3 pontos por US$ no Brasil · R$ 4.200/ano
 
 Ver os 40 cartões no comparador
 
@@ -5224,17 +5268,13 @@ Para o programa Pontos BTG.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -5294,7 +5334,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Cartão de Crédito BTG Pactual Black BTG Pactual · Pontos BTG · 2,2 pontos por US$ no Brasil · R$ 960/ano
 
@@ -5303,6 +5343,8 @@ Cartão XP Legacy XP · Pontos XP · 3 pontos por US$ no Brasil · R$ 4.200/ano
 Itaú Personnalité The One Mastercard Itaú · Pontos Itaú Personnalité · 3 pontos por US$ no Brasil · R$ 4.000/ano
 
 Ourocard Altus Visa Infinite Banco do Brasil · Livelo · 4 pontos por US$ no Brasil · R$ 4.000/ano
+
+Nubank Ultravioleta Mastercard Black Nubank · Pontos Ultravioleta · 2,2 pontos por US$ no Brasil · R$ 1.068/ano
 
 Ver os 40 cartões no comparador
 
@@ -5326,17 +5368,13 @@ Para o programa Pontos BTG.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -5396,7 +5434,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Porto Bank Visa Infinite Porto Bank · PortoPlus · 2,5 pontos por US$ no Brasil · R$ 1.068/ano
 
@@ -5405,6 +5443,10 @@ Ourocard Visa Infinite Banco do Brasil · Livelo · 2 pontos por US$ no Brasil �
 Santander Unique Mastercard Black Santander · Esfera · 2 pontos por US$ no Brasil · R$ 1.155/ano
 
 Itaú Personnalité The Essential Mastercard Itaú · Pontos Itaú Personnalité · 2,6 pontos por US$ no Brasil · R$ 960/ano
+
+Nubank Mastercard Gold Nubank · Sem pontos · não informado por US$ no Brasil · sem anuidade
+
+Cartão Ultrablue BTG Pactual BTG Pactual · Pontos BTG · 3 pontos por US$ no Brasil · R$ 4.800/ano
 
 Ver os 40 cartões no comparador
 
@@ -5428,17 +5470,13 @@ Para o programa Pontos Ultravioleta.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -5490,7 +5528,7 @@ Fontes oficiais: fonte 1 · fonte 2
 
 É um dos 5 cartões sem anuidade da lista.
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Inter Prime Mastercard Black Inter · Inter Loop · não informado por US$ no Brasil · sem anuidade
 
@@ -5499,6 +5537,10 @@ Inter Win Mastercard Inter · Inter Loop · não informado por US$ no Brasil · 
 Cartão XP Visa Infinite XP · Pontos XP · 2,2 pontos por US$ no Brasil · sem anuidade
 
 Cartão de Crédito Mercado Pago Mercado Pago · Cashback (Meli Dólar) · não informado por US$ no Brasil · sem anuidade
+
+Porto Bank Visa Infinite Porto Bank · PortoPlus · 2,5 pontos por US$ no Brasil · R$ 1.068/ano
+
+Nubank Ultravioleta Mastercard Black Nubank · Pontos Ultravioleta · 2,2 pontos por US$ no Brasil · R$ 1.068/ano
 
 Ver os 40 cartões no comparador
 
@@ -5522,17 +5564,13 @@ Este cartão não acumula pontos nem milhas.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -5592,7 +5630,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Nubank Ultravioleta Mastercard Black Nubank · Pontos Ultravioleta · 2,2 pontos por US$ no Brasil · R$ 1.068/ano
 
@@ -5601,6 +5639,10 @@ Ourocard Visa Infinite Banco do Brasil · Livelo · 2 pontos por US$ no Brasil �
 Santander Unique Mastercard Black Santander · Esfera · 2 pontos por US$ no Brasil · R$ 1.155/ano
 
 Itaú Personnalité The Essential Mastercard Itaú · Pontos Itaú Personnalité · 2,6 pontos por US$ no Brasil · R$ 960/ano
+
+Cartão Sicredi Visa Infinite Sicredi · Recompensas Sicredi · 3 pontos por US$ no Brasil · anuidade não informada
+
+Nubank Mastercard Gold Nubank · Sem pontos · não informado por US$ no Brasil · sem anuidade
 
 Ver os 40 cartões no comparador
 
@@ -5624,17 +5666,13 @@ Para o programa PortoPlus.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -5694,7 +5732,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 LATAM Pass Itaú Mastercard Black Itaú · LATAM Pass · 2,5 pontos por US$ no Brasil · R$ 1.356/ano
 
@@ -5703,6 +5741,10 @@ LATAM Pass Itaú Visa Infinite Itaú · LATAM Pass · 2,5 pontos por US$ no Bras
 LATAM Pass Itaú Mastercard Platinum Itaú · LATAM Pass · 2 pontos por US$ no Brasil · R$ 798/ano
 
 Azul Itaú Visa Infinite Itaú · Azul Fidelidade · 3 pontos por US$ no Brasil · R$ 1.356/ano
+
+Cartão de Crédito Mercado Pago Mercado Pago · Cashback (Meli Dólar) · não informado por US$ no Brasil · sem anuidade
+
+Porto Bank Visa Infinite Porto Bank · PortoPlus · 2,5 pontos por US$ no Brasil · R$ 1.068/ano
 
 Ver os 40 cartões no comparador
 
@@ -5726,17 +5768,13 @@ Para o programa Recompensas Sicredi.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -5788,7 +5826,7 @@ Fontes oficiais: fonte 1 · fonte 2
 
 É um dos 5 cartões sem anuidade da lista.
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Inter Prime Mastercard Black Inter · Inter Loop · não informado por US$ no Brasil · sem anuidade
 
@@ -5797,6 +5835,10 @@ Inter Win Mastercard Inter · Inter Loop · não informado por US$ no Brasil · 
 Cartão XP Visa Infinite XP · Pontos XP · 2,2 pontos por US$ no Brasil · sem anuidade
 
 Nubank Mastercard Gold Nubank · Sem pontos · não informado por US$ no Brasil · sem anuidade
+
+Bradesco Elo Nanquim Bradesco · Livelo · 1,8 pontos por US$ no Brasil · R$ 1.428/ano
+
+Cartão Sicredi Visa Infinite Sicredi · Recompensas Sicredi · 3 pontos por US$ no Brasil · anuidade não informada
 
 Ver os 40 cartões no comparador
 
@@ -5820,17 +5862,13 @@ Para o programa Cashback (Meli Dólar).
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -5890,7 +5928,7 @@ Cotação do dólar (R$)
 
 — pontos por ano em compras no Brasil
 
-### Cartões parecidos
+### Compare com outros cartões
 
 Bradesco Visa Infinite Bradesco · Livelo · 2 pontos por US$ no Brasil · R$ 1.260/ano
 
@@ -5899,6 +5937,10 @@ Ourocard Visa Infinite Banco do Brasil · Livelo · 2 pontos por US$ no Brasil �
 The Platinum Card American Express Bradesco · Livelo · 2,2 pontos por US$ no Brasil · R$ 1.992/ano
 
 American Express Gold Card Bradesco · Livelo · 1,2 pontos por US$ no Brasil · R$ 816/ano
+
+LATAM Pass Itaú Mastercard Black Itaú · LATAM Pass · 2,5 pontos por US$ no Brasil · R$ 1.356/ano
+
+Cartão de Crédito Mercado Pago Mercado Pago · Cashback (Meli Dólar) · não informado por US$ no Brasil · sem anuidade
 
 Ver os 40 cartões no comparador
 
@@ -5922,17 +5964,13 @@ Para o programa Livelo.
 
 Já tem o cartão? Na Central de Cartões do GO Manager você vê quantos pontos cada fatura vai render. Para saber quanto valem as milhas, use a calculadora de milhas.
 
-Manager Balcão
+Embarque imediato
 
 ### Seus pontos já esperaram demais. Hora de embarcar.
 
 O plano Viajante do GO Manager sai por R$ 9,90 por mês, com 7 dias de teste sem cartão. No Módulo Viajante do GO Balcão, toda compra tem PIX intermediado até a emissão.
 
 Organizar meus pontos Ver o Módulo Viajante
-
-7 dias de teste PIX intermediado
-
-[Central de Cartões do GO Manager no celular]
 
 ---
 
@@ -10738,7 +10776,7 @@ Este artigo explica como funcionam as negociações de milhas entre pessoas e n�
 
 Endereço: https://gonorte.com.br/
 
-Nunca usou milhas, tem pontos parados ou trabalha com isso? Veja por onde começar, mesmo sem cartão de crédito, e agende sua primeira aula grátis.
+Ache passagens mais baratas, em milhas ou dinheiro, com a estratégia certa. Para quem está começando, viaja ou trabalha com milhas. Primeira aula grátis.
 
 Sua primeira aula de milhas é grátis
 
@@ -10746,7 +10784,7 @@ Individual, 20 minutos. Responda 6 perguntas rápidas para a aula ser sobre o se
 
 ## Todo mês você gasta. Quanto disso vira viagem?
 
-Mercado, farmácia e fatura do cartão podem render pontos. E quem já tem milhas nem sempre sabe o que elas valem. A GONORTE mostra o caminho, do primeiro ponto ao lucro de cada venda.
+Mercado, farmácia e fatura do cartão podem render pontos. A GONORTE ajuda você a achar a passagem mais barata, em milhas ou dinheiro, e a usar a estratégia certa, do primeiro ponto ao lucro de cada venda.
 
 Quero minha primeira aula grátis
 
@@ -10828,7 +10866,7 @@ Método Norte →
 
 #### Organizar
 
-Saldo e custo de cada programa num painel só, sem planilha. A partir de R$ 9,90/mês, com 7 dias grátis.
+Saldo e custo de cada programa num painel só, para saber qual passagem sai mais barata. A partir de R$ 9,90/mês, com 7 dias grátis.
 
 GO Manager →
 
@@ -10940,6 +10978,8 @@ Você conta a sua situação, a gente mostra o primeiro passo. É grátis, e voc
 
 Quero minha aula grátis Tenho agência Sou milheiro
 
+Quero minha aula grátis
+
 ---
 
 # Sobre a GONORTE: tecnologia brasileira para viagens
@@ -11015,6 +11055,8 @@ GONORTE · TRIPULAÇÃO Raphael Godinho Sócio fundador Vende milhas há mais de
 Quem trabalha com milhas costuma juntar planilhas, aplicativos de banco, grupos de mensagem e anotações para saber quanto tem e quanto lucrou. Cada ferramenta resolve um pedaço e cria mais trabalho no meio do caminho.
 
 A GONORTE faz o contrário: as peças funcionam juntas, para o seu dia ficar previsível e a sua negociação, mais segura.
+
+Quero minha aula grátis
 
 ---
 
