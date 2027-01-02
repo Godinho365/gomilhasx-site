@@ -12,6 +12,11 @@ jsonld: organizacao,faq-pagina
   .hero.rotas{isolation:isolate;background:radial-gradient(70% 45% at 50% 80%,#1d4a7d 0,transparent 70%),radial-gradient(45% 35% at 15% 20%,rgba(43,179,163,.28),transparent 70%),radial-gradient(40% 35% at 88% 25%,rgba(217,164,65,.2),transparent 70%),#0a1a33}
   .hero.rotas::before{display:none}.hero.rotas h1{color:#fff}.hero.rotas p.sub,.hero.rotas .portas-nota,.hero.rotas .portas-nota a{color:#c9d6ea}
   .rotas-cv{position:absolute;inset:0;width:100%;height:100%;z-index:-1;opacity:0;transition:opacity .8s;pointer-events:none}.rotas-cv.on{opacity:1}
+  .zero{display:grid;gap:28px;align-items:center}@media (min-width:920px){.zero{grid-template-columns:1.05fr 1fr;gap:48px}}
+  .zero .h2{text-align:left;margin-top:12px}.zero .lead-p{margin:14px 0 0;text-align:left;max-width:none}.zero .under-ctas{justify-content:flex-start;margin-top:22px}
+  .zero .verdade{margin-top:16px;font-size:14.5px;color:var(--muted);line-height:1.5}
+  .mitos{display:grid;gap:12px}.mito{padding:18px 20px;border-radius:20px;background:#fff;border:1px solid var(--line)}
+  .mito s{display:block;color:#8a6a63;font-size:15px;text-decoration-color:#c0392b;text-decoration-thickness:2px}.mito b{display:block;margin-top:6px;color:var(--ink);font-size:17px}.mito p{margin:4px 0 0;color:#3a3d44;font-size:15px;line-height:1.5}
   .hero .cta2b{margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
   .scene-slot{position:relative;margin-top:auto;width:100%;height:clamp(300px,40vw,440px);display:flex;justify-content:center}
   .scene-slot .scene-svg{height:100%;width:auto;max-width:100%;transition:opacity .6s}
@@ -54,6 +59,7 @@ jsonld: organizacao,faq-pagina
       <a class="btn btn-gold" href="#voce">Quero parar de perder dinheiro</a>
       <a class="btn btn-ghost" href="#agencia">Tenho agência ou vendo milhas</a>
     </div>
+    <p class="portas-nota gx-reveal" style="--gx-delay:700ms">Nunca usou milhas? <a href="#zero">Comece do zero por aqui</a>.</p>
     <p class="portas-nota gx-reveal" style="--gx-delay:750ms">Prefere conversar? <a href="https://wa.me/556131993455?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20GONORTE." target="_blank" rel="noopener noreferrer">Fale com a gente no WhatsApp</a>.</p>
     <div class="scene-slot" id="cena3d"><svg class="scene-svg" viewBox="0 0 600 400" aria-hidden="true"><ellipse cx="300" cy="372" rx="170" ry="16" fill="#102442" opacity=".12"/><circle cx="300" cy="215" r="150" fill="#2f5a96"/><path d="M212 150c30-20 60-8 70 10s-20 30-45 26-40-22-25-36zM330 120c35-10 70 10 62 35s-45 22-62 8-18-38 0-43zM250 270c25-15 70-5 72 18s-40 30-62 22-28-30-10-40zM370 235c22-6 40 8 34 24s-30 14-38 4-10-24 4-28z" fill="#d9a441"/><ellipse cx="300" cy="215" rx="205" ry="60" fill="none" stroke="#d9a441" stroke-width="2.5" opacity=".6" transform="rotate(-12 300 215)"/><g transform="translate(478 150) rotate(-18)"><rect x="-26" y="-7" width="52" height="14" rx="7" fill="#fff" stroke="#102442" stroke-width="2"/><rect x="-6" y="-26" width="12" height="52" rx="3" fill="#d9a441"/><path d="M-26 0l-8-12h8z" fill="#d9a441"/></g><g transform="translate(225 52)"><rect x="-15" y="18" width="30" height="36" rx="13" fill="#2bb3a3"/><circle cy="6" r="13" fill="#f2c6a0"/><rect x="18" y="28" width="18" height="22" rx="3" fill="#d9a441"/></g><g transform="translate(300 40)"><rect x="-15" y="18" width="30" height="36" rx="13" fill="#5a6b85"/><circle cy="6" r="13" fill="#9a6a48"/><rect x="-14" y="30" width="28" height="4" rx="2" fill="#dfe4ea"/></g><g transform="translate(375 52)"><rect x="-15" y="18" width="30" height="36" rx="13" fill="#f07a5f"/><circle cy="6" r="13" fill="#f2c6a0"/><circle cx="26" cy="30" r="9" fill="#d9a441" stroke="#9c7224" stroke-width="2"/></g></svg></div>
   </section>
@@ -95,10 +101,28 @@ jsonld: organizacao,faq-pagina
 
 
 
+  <!-- 2. Quem nunca começou: derruba as três desculpas mais comuns -->
+  <section id="zero" class="sec" aria-labelledby="zero-titulo" style="scroll-margin-top:72px">
+    <div class="wrap zero">
+      <div>
+        <span class="kicker">Nunca mexeu com milhas?</span>
+        <h2 id="zero-titulo" class="h2" data-split>Viajar não é só para rico. É para quem sabe usar o que já gasta.</h2>
+        <p class="lead-p">Você pesquisa a passagem, vê o preço e fecha a aba. Enquanto isso, o mercado, a farmácia e a fatura que você paga todo mês podem estar deixando pontos para trás. E pontos viram passagem.</p>
+        <div class="under-ctas"><a class="btn btn-gold" href="/comecar-com-milhas/">Quero começar do zero</a><a class="btn btn-ghost" href="https://educacao.gonorte.com.br/cursos/metodo-norte/" data-utm="home_zero_metodo_norte">Aprender com aulas</a></div>
+        <p class="verdade">Sem conversa de milagre: juntar pontos leva tempo, e nem toda passagem compensa em milhas. A gente mostra quando vale e quando é melhor pagar em dinheiro.</p>
+      </div>
+      <div class="mitos">
+        <div class="mito gx-card gx-reveal"><s>“Milhas são para quem tem cartão black.”</s><b>Você começa sem cartão nenhum.</b><p>O cadastro nos principais programas é grátis, e há lojas parceiras que dão pontos pelo CPF ou na compra feita pelo site do programa.</p></div>
+        <div class="mito gx-card gx-reveal" style="--gx-delay:60ms"><s>“Vou ter que gastar mais para juntar.”</s><b>A regra é pontuar no que você já ia comprar.</b><p>Comprar a mais ou pagar juros do cartão só para ganhar pontos pode sair mais caro do que a economia.</p></div>
+        <div class="mito gx-card gx-reveal" style="--gx-delay:120ms"><s>“Isso é complicado demais para mim.”</s><b>Você só precisa do próximo passo.</b><p>O guia é grátis, começa pelo básico e avisa dos riscos antes de você gastar o primeiro real.</p></div>
+      </div>
+    </div>
+  </section>
+
   <!-- 2. Qual dessas é você? (dor primeiro, produto como resposta) -->
   <section id="voce" class="sec off" aria-labelledby="voce-titulo">
     <div class="wrap">
-      <div class="center"><span class="kicker">Qual dessas é você?</span><h2 id="voce-titulo" class="h2" data-split style="margin-top:12px">Milhas fazem perder dinheiro de quatro jeitos. Qual é o seu?</h2><p class="lead-p">Escolha a sua situação. A gente mostra o caminho mais curto para resolver.</p></div>
+      <div class="center"><span class="kicker">Qual dessas é você?</span><h2 id="voce-titulo" class="h2" data-split style="margin-top:12px">Já tem pontos ou trabalha com milhas? Veja onde o dinheiro está escapando</h2><p class="lead-p">Escolha a sua situação. A gente mostra o caminho mais curto para resolver.</p></div>
       <div class="dores">
         <div class="dor gx-card gx-reveal"><svg class="pe"><use href="#pe-viajante"/></svg><div>
           <q>Tenho pontos, mas nunca emiti uma passagem.</q>
@@ -205,7 +229,7 @@ jsonld: organizacao,faq-pagina
       <div class="center"><span class="kicker">Dúvidas</span><h2 id="duvidas-titulo" class="h2" data-split style="margin-top:12px">Perguntas frequentes</h2></div>
       <div class="faq">
         <details class="gx-faq"><summary>O que é a GONORTE?</summary><p>A GONORTE é uma empresa de tecnologia e educação para o mercado de milhas. Para quem viaja, tem o curso Método Norte, o GO Manager Viajante para acompanhar os pontos e o GO Balcão para comprar as milhas que faltam. Para quem trabalha com milhas, tem a gestão do GO Manager, o GO Balcão com vendedores de identidade conferida, o GO Whats para atender o WhatsApp com IA e o GO Educação para lançar cursos em coprodução.</p></details>
-        <details class="gx-faq"><summary>Sou viajante, por onde começo?</summary><p>Se está começando, pelo <a href="/comecar-com-milhas/">guia para começar com milhas</a> e pelo curso <a href="https://educacao.gonorte.com.br/cursos/metodo-norte/" data-utm="home_faq_metodo_norte">Método Norte</a>. Para acompanhar seus pontos, o plano Viajante do GO Manager custa R$ 9,90 por mês e tem 7 dias grátis. Quando faltar milha para uma emissão, no GO Balcão você compra de quem tem identidade conferida, com o PIX intermediado até a emissão.</p></details>
+        <details class="gx-faq"><summary>Nunca usei milhas. Por onde começo?</summary><p>Se está começando, pelo <a href="/comecar-com-milhas/">guia para começar com milhas</a> e pelo curso <a href="https://educacao.gonorte.com.br/cursos/metodo-norte/" data-utm="home_faq_metodo_norte">Método Norte</a>. Para acompanhar seus pontos, o plano Viajante do GO Manager custa R$ 9,90 por mês e tem 7 dias grátis. Quando faltar milha para uma emissão, no GO Balcão você compra de quem tem identidade conferida, com o PIX intermediado até a emissão.</p></details>
         <details class="gx-faq"><summary>Trabalho com milhas. Qual produto é para mim?</summary><p>Para controlar o custo de cada CPF e o lucro de cada emissão, o GO Manager (Milheiro ou Agência). Para comprar emissões ou vender milhas com quem tem identidade conferida, o GO Balcão. Para atender o WhatsApp da agência com IA, o GO Whats, incluído no plano Agência. Veja as páginas <a href="/para-agencias/">para agências</a> e <a href="/para-milheiros/">para milheiros</a>.</p></details>
         <details class="gx-faq"><summary>Ensino milhas. Como funciona a coprodução no GO Educação?</summary><p>Você traz o seu conhecimento e o seu público, e a GONORTE lança o curso com você em coprodução. Cada caso começa por uma conversa sobre o público, o formato e a divisão. <a href="https://wa.me/556131993455?text=Ol%C3%A1!%20Ensino%20milhas%20e%20quero%20conversar%20sobre%20coprodu%C3%A7%C3%A3o%20no%20GO%20Educa%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">Fale com a gente no WhatsApp</a>.</p></details>
         <details class="gx-faq"><summary>Preciso assinar tudo?</summary><p>Não. Cada produto tem a própria conta e os próprios planos. Use só o que fizer sentido para você, ou combine os que se completam.</p></details>
