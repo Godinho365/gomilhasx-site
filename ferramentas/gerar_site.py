@@ -24,6 +24,7 @@ from datetime import date, datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 
+from enxugar import enxugar
 from cenas import cena
 from equipe import com_equipe
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
@@ -265,7 +266,7 @@ COMUM = {
     "css": re.sub(r'url\("(/assets/[^"?]+)"\)', lambda m: f'url("{com_versao(m.group(1))}")',
                   css_minimo(ler(RAIZ / "assets/site.css") + ler(RAIZ / "assets/motion/gomilhasx-motion.css"))),
     "fonte_titulo": com_versao("/assets/stack-sans-headline-latin.woff2"),
-    "icone": com_versao("/assets/marca/icone.svg"),
+    "icone": com_versao("/assets/marca/icone-p.svg"),  # 7 KB; o icone.svg original (21 KB) fica para peças e impressos
     # fonte do nome no logo (3 KB): pré-carregada para não esperar o CSS pedir (cadeia de rede do PageSpeed)
     "fonte_marca": com_versao("/assets/inter-marca.woff2"),
     "motion_js": com_versao("/assets/motion/gomilhasx-motion.js"),
@@ -426,6 +427,8 @@ def montar(meta: dict[str, str], conteudo: str, extra_jsonld: list[dict] | None 
         nome = meta.get("migalha", meta["titulo"].split(" | ")[0])
         conteudo = re.sub(r'(<section class="page-hero"[^>]*>\s*<div class="wrap center">)', lambda m: m.group(1) + trilha([("Início", "/"), (nome, caminho)]), conteudo, count=1)
     conteudo = imagens_responsivas(conteudo)
+    # scripts da própria página: endereço com versão (cache de 1 ano e, quando mudam, quem já visitou recebe o novo na hora)
+    conteudo = re.sub(r'((?:<script src=|import\()")(/assets/[\w-]+\.js)(?=")', lambda m: m.group(1) + com_versao(m.group(2)), conteudo)
     imagem = meta.get("imagem", "/og-image.png?v=6")
     valores = {
         **COMUM,
@@ -465,7 +468,7 @@ def gravar(caminho: str, conteudo: str, gerados: list[str]) -> None:
     # "/404.html" (endereço terminado em .html) vira o próprio arquivo; os demais, <caminho>/index.html
     destino = RAIZ / ("index.html" if caminho == "/" else caminho.strip("/") if caminho.endswith(".html") else caminho.strip("/") + "/index.html")
     destino.parent.mkdir(parents=True, exist_ok=True)
-    destino.write_text(conteudo, encoding="utf-8")
+    destino.write_text(enxugar(conteudo), encoding="utf-8")
     gerados.append(str(destino.relative_to(RAIZ)))
 
 
