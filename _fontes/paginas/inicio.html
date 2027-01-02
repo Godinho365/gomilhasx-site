@@ -85,7 +85,8 @@ jsonld: organizacao,faq-pagina
   if(fraco)return;var mod=null,carregar=function(){return mod||(mod=import("/assets/hero-3d.js"))};
   var go=function(){if(h)carregar().then(function(m){m.start(h)}).catch(function(){});
    if(tr&&"IntersectionObserver" in window){var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();carregar().then(function(m){m.startTrilha(tr)}).catch(function(){})}},{rootMargin:"200px 0px"});io.observe(tr)}};
-  if(document.readyState==="complete")setTimeout(go,300);else addEventListener("load",function(){setTimeout(go,300)},{once:true});})();
+  var espera=function(){window.requestIdleCallback?requestIdleCallback(go,{timeout:2500}):setTimeout(go,500)};
+  if(document.readyState==="complete")espera();else addEventListener("load",espera,{once:true});})();
   </script>
 
   <!-- 2. Quem nunca começou: derruba as três desculpas mais comuns -->
