@@ -51,7 +51,10 @@
 {{icones}}
 <header>
   <div class="bar">
-    <a class="brand" href="/" aria-label="GONORTE, início"><img class="mark" src="{{icone}}" alt="" width="34" height="34"><span class="wm" aria-hidden="true"><b class="go">GO</b><b class="x">NORTE</b></span></a>
+    <div class="marca-g">
+      <a class="brand" href="/" aria-label="GONORTE, início"><img class="mark" src="{{icone}}" alt="" width="34" height="34"><span class="wm" aria-hidden="true"><b class="go">GO</b><b class="x">NORTE</b></span></a>
+      {{produtos}}
+    </div>
     <nav class="nav" aria-label="Páginas">
       {{menu}}
     </nav>
@@ -134,6 +137,12 @@
   btn.addEventListener("click", function () { set(panel.hidden); });
   panel.addEventListener("click", function (e) { if (e.target.closest("a")) set(false); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") set(false); });
+})();
+// Menu de produtos: fecha no clique fora e no Esc
+(function () {
+  var d = document.querySelector(".gnp");
+  document.addEventListener("click", function (e) { if (d.open && !d.contains(e.target)) d.open = false; });
+  d.addEventListener("keydown", function (e) { if (e.key === "Escape" && d.open) { d.open = false; d.querySelector("summary").focus(); } });
 })();
 document.getElementById("ano").textContent = String(new Date().getFullYear());
 </script>

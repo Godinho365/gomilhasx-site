@@ -62,6 +62,22 @@ header .bar { position: relative; max-width: 1040px; margin: 0 auto; display: fl
 .wm .mi { color: #6b6b6b; font-weight: 700; }
 .wm .x { color: #A47520; font-weight: 900; } /* dourado mais fechado no texto do logo: contraste 4,1 no branco (o --gold dá 2,2) */
 @media (max-width: 380px) { .wm { font-size: 19px; } .brand img.mark { width: 28px; height: 28px; } }
+/* Menu de produtos da GONORTE: o mesmo botão em gonorte.com.br, GO Manager, GO Balcão e GO Educação */
+.marca-g { display: flex; align-items: center; gap: 8px; flex: none; }
+.gnp { position: relative; }
+.gnp summary { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; cursor: pointer; list-style: none; color: var(--text); }
+.gnp summary::-webkit-details-marker { display: none; }
+.gnp summary:hover, .gnp[open] summary { background: var(--off); }
+.gnp summary svg { width: 18px; height: 18px; fill: currentColor; stroke: none; }
+.gnp-p { position: absolute; top: calc(100% + 12px); left: -12px; width: 340px; padding: 10px; border-radius: 22px; background: #fff; border: 1px solid var(--line); box-shadow: 0 30px 60px -24px rgba(16,36,66,.5); text-align: left; }
+.gnp-p > p { margin: 0; padding: 8px 12px 6px; font-size: 13px; color: var(--muted); }
+.gnp-p a { display: grid; grid-template-columns: 40px 1fr auto; gap: 12px; align-items: center; padding: 10px 12px; border-radius: 14px; text-decoration: none; color: var(--text); }
+.gnp-p a:hover, .gnp-p [aria-current] { background: var(--off); }
+.gnp-p img { width: 40px; height: 40px; border-radius: 10px; }
+.gnp-p b { display: block; font-weight: 600; font-size: 15px; line-height: 1.3; }
+.gnp-p span { display: block; font-size: 13px; line-height: 1.35; color: var(--muted); }
+.gnp-p i { font-style: normal; font-size: 12px; font-weight: 600; color: #17806f; }
+@media (max-width: 479px) { .gnp-p { position: fixed; top: 78px; left: 16px; right: 16px; width: auto; } }
 .nav { display: none; gap: 2px; font-size: 14px; font-weight: 500; }
 .nav a { white-space: nowrap; padding: 8px 12px; border-radius: 999px; color: var(--muted); text-decoration: none; transition: color .2s, background .2s; }
 .nav a:hover { color: var(--text); }
@@ -77,6 +93,7 @@ header .bar { position: relative; max-width: 1040px; margin: 0 auto; display: fl
 .head-cta .entrar:hover { color: var(--text); }
 /* celular: o "Testar grátis" fica no topo, menor; o "Entrar" vai para o menu */
 @media (max-width: 479px) { .head-cta .entrar { display: none; } .head-cta .btn { height: 36px; padding: 0 12px; font-size: 13.5px; } }
+@media (max-width: 359px) { .head-cta .btn { display: none; } }
 .menu-panel { position: absolute; left: 0; right: 0; top: calc(100% + 8px); background: #fff; border: 1px solid var(--line); border-radius: 22px; box-shadow: 0 24px 48px -20px rgba(0,0,0,.35); padding: 10px; }
 .menu-panel a { display: block; padding: 12px 14px; border-radius: 14px; color: var(--text); text-decoration: none; font-weight: 500; }
 .menu-panel a:hover, .menu-panel a.on { background: var(--off); }
