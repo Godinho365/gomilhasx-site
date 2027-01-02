@@ -536,7 +536,7 @@ LLMS_GRUPOS = [
     ("Páginas dos produtos", ["/recursos/", "/planos/", "/go-whats/", "/seguranca/", "/claude/"]),
     ("Por público", ["/para-viajantes/", "/para-milheiros/", "/para-agencias/", "/viagens-em-grupo/", "/comecar-com-milhas/"]),
     ("Ferramentas grátis (sem cadastro)", ["/calculadora-custo-do-milheiro/", "/calculadora-valor-da-milha/", "/cartoes/", "/calculadora-preco-passagem-milhas/",
-                                           "/simulador-transferencia-bonificada/", "/planilha-de-milhas/", "/conversor-de-moedas/", "/carteira-de-milhas/"]),
+                                           "/simulador-transferencia-bonificada/", "/planilha-de-milhas/", "/conversor-de-moedas/", "/carteira-de-milhas/", "/teste-de-milhas/"]),
     ("Guias", ["/gestao-de-milhas/", "/controle-de-milhas/", "/comprar-milhas/", "/vender-milhas/", "/golpes-de-milhas/"]),
     ("Blog", ["/blog/"]),  # + cada artigo, do mais novo ao mais antigo
     ("Institucional", ["/", "/sobre/", "/duvidas/", "/contato/"]),
