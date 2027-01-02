@@ -48,18 +48,23 @@ function person(shirt, skin, prop, hair = INK) {
   const hairM = new Mesh(new SphereGeometry(.155, 14, 8, 0, Math.PI * 2, 0, Math.PI / 2.2), mat(hair)); hairM.position.y = .66; g.add(hairM);
   [-.05, .05].forEach(x => { const e = new Mesh(new SphereGeometry(.018, 6, 6), mat(INK)); e.position.set(x, .65, .14); g.add(e); });
   const legs = new Mesh(new CylinderGeometry(.12, .1, .14, 8), mat(INK)); legs.position.y = .07; g.add(legs);
-  const arm = new Group(); arm.position.set(-.19, .42, 0); const a = new Mesh(new CapsuleGeometry(.045, .16, 3, 6), mat(shirt)); a.position.y = .1; arm.add(a); g.add(arm);
-  const hand = y => { const h = new Mesh(new SphereGeometry(.048, 8, 8), mat(skin)); h.position.y = y; return h; }; arm.add(hand(.24));
-  // o outro braço segura o que a pessoa leva (mala, moeda, notebook) ou fica solto ao lado do corpo
-  const arm2 = new Group(); arm2.position.set(.19, .42, 0); const a2 = new Mesh(new CapsuleGeometry(.045, .16, 3, 6), mat(shirt)); a2.position.y = -.1; arm2.add(a2, hand(-.22));
-  arm2.rotation.z = { mala: .38, moeda: 1.5, notebook: -.35 }[prop] ?? .28; if (prop === "notebook") arm2.rotation.x = -1.15; g.add(arm2); g.userData.arm2 = arm2;
-  g.userData.arm = arm; g.userData.head = head;
-  if (prop === "mala") { const m = new Mesh(new BoxGeometry(.2, .24, .1), mat(GOLD)); m.position.set(.27, .17, 0); g.add(m);
-    const h = new Mesh(new TorusGeometry(.05, .015, 6, 12, Math.PI), mat(INK)); h.position.set(.27, .3, 0); g.add(h); }
-  if (prop === "notebook") { const t = new Mesh(new BoxGeometry(.28, .02, .2), mat(0xdfe4ea)); t.position.set(0, .34, .2); g.add(t);
-    const s = new Mesh(new BoxGeometry(.28, .18, .02), mat(INK, { emissive: 0x1c3d6e, emissiveIntensity: .6 })); s.position.set(0, .43, .3); s.rotation.x = -.35; g.add(s); }
-  if (prop === "moeda") { const c = new Mesh(new CylinderGeometry(.11, .11, .03, 18), mat(GOLD, { metalness: .5, roughness: .3 }));
-    c.rotation.z = Math.PI / 2; c.position.set(.47, .44, 0); g.add(c); g.userData.coin = c; }
+  // dois braços compridos e abertos, com mão grande: precisam aparecer de frente, de lado e de costas (o globo gira)
+  const limb = dir => { const l = new Group(); const m = new Mesh(new CapsuleGeometry(.05, .17, 3, 8), mat(shirt)); m.position.y = dir * .12;
+    const h = new Mesh(new SphereGeometry(.07, 10, 10), mat(skin)); h.position.y = dir * .28; l.add(m, h); return l; };
+  const arm = limb(1); arm.position.set(-.18, .42, 0); g.add(arm); // este acena
+  const ang = { mala: .9, moeda: 1.75, notebook: 1.35, capelo: 1.1 }[prop] ?? .6; // este segura o que a pessoa leva
+  const arm2 = limb(-1); arm2.position.set(.18, .42, 0); arm2.rotation.z = ang; g.add(arm2);
+  const hx = .18 + Math.sin(ang) * .28, hy = .42 - Math.cos(ang) * .28; // onde fica a mão
+  g.userData.arm = arm; g.userData.arm2 = arm2; g.userData.head = head;
+  if (prop === "mala") { const m = new Mesh(new BoxGeometry(.22, .2, .1), mat(GOLD)); m.position.set(hx + .02, hy - .17, 0); g.add(m);
+    const h = new Mesh(new TorusGeometry(.05, .015, 6, 12, Math.PI), mat(INK)); h.position.set(hx + .02, hy - .07, 0); g.add(h); }
+  if (prop === "notebook") { const t = new Mesh(new BoxGeometry(.3, .02, .2), mat(0xdfe4ea)); t.position.set(hx + .06, hy + .08, .02); g.add(t);
+    const s = new Mesh(new BoxGeometry(.3, .2, .02), mat(0xdfe4ea)); s.position.set(hx + .06, hy + .18, -.08); s.rotation.x = -.2; g.add(s);
+    const v = new Mesh(new BoxGeometry(.25, .15, .025), mat(TEAL, { emissive: TEAL, emissiveIntensity: .35 })); v.position.set(hx + .06, hy + .18, -.077); v.rotation.x = -.2; g.add(v); }
+  if (prop === "moeda") { const c = new Mesh(new CylinderGeometry(.12, .12, .03, 18), mat(GOLD, { metalness: .5, roughness: .3 }));
+    c.rotation.z = Math.PI / 2; c.position.set(hx + .02, hy + .19, 0); g.add(c); g.userData.coin = c; }
+  if (prop === "capelo") { const d = new Mesh(new CylinderGeometry(.035, .035, .26, 10), mat(WHITE)); d.rotation.z = .5; d.position.set(hx + .02, hy + .04, .05); g.add(d);
+    const l = new Mesh(new CylinderGeometry(.038, .038, .05, 10), mat(CORAL)); l.rotation.z = .5; l.position.copy(d.position); g.add(l); }
   if (prop === "capelo") { const b = new Mesh(new BoxGeometry(.3, .02, .3), mat(INK)); b.position.y = .82; b.rotation.y = .5; g.add(b);
     const t = new Mesh(new CylinderGeometry(.09, .1, .07, 10), mat(INK)); t.position.y = .77; g.add(t);
     const f = new Mesh(new SphereGeometry(.025, 6, 6), mat(GOLD)); f.position.set(.13, .78, .08); g.add(f); }
@@ -242,7 +247,7 @@ export function startWhats(slot) {
     [.05, -.05].forEach((y, i) => { const l = new Mesh(new BoxGeometry(i ? .2 : .32, .035, .035), mat(INK)); l.position.set(i ? -.17 : -.11, y, .002); g.add(l); }); return g; };
   tickets = [0, 1, 2].map(() => add(bilhete()));
   people = [person(CORAL, SKIN2, "mala"), person(TEAL, SKIN, null, 0x5a3d2b), person(WHITE, SKIN, "notebook", 0x3b2a20), person(GOLD_D, SKIN2, null)];
-  people.forEach((p, i) => { p.scale.setScalar(1.25); p.position.set([-3.15, -2.3, 2.5, 3.3][i], 0, [.5, .85, .7, .4][i]); p.rotation.y = [.7, .5, -.5, -.7][i]; add(p); });
+  people.forEach((p, i) => { p.scale.setScalar(1.25); p.position.set([-3.3, -2.3, 2.35, 3.45][i], 0, [.5, .85, .7, .4][i]); p.rotation.y = [.7, .5, -.5, -.7][i]; add(p); });
   jet = add(plane()); jet.scale.setScalar(1.1);
   trail = Array.from({ length: 12 }, (_, i) => add(new Mesh(new SphereGeometry(.03, 6, 6), new MeshBasicMaterial({ color: WHITE, transparent: true, opacity: .7 * (1 - i / 12) }))));
   moon = add(new Mesh(new SphereGeometry(.26, 18, 14), new MeshBasicMaterial({ color: 0xffe9b0 }))); moon.position.set(3.1, 2.55, -1.4);
