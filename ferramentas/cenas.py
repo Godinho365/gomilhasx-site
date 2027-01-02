@@ -18,7 +18,7 @@ def nuvem(x, y, e=1, o=.5): return f'<path class="cn-nuvem" transform="translate
 
 def gente(x, cor, pele=CLARA, cab="#102442", esq="M-13-62L-25-40", dir="M13-62L25-40", chapeu="", mao="", e=1.0, y=CHAO):
     """Pessoa de pé em (x, y): dois braços (esq, dir), chapéu opcional e algo na mão (coordenadas da pessoa)."""
-    ch = {"quepe": '<path d="M-17-94h34l-3-9h-28z" fill="#102442"/><path d="M-15-94h30v4h-30z" fill="#ffd98a"/>', "palha": '<ellipse cy="-97" rx="23" ry="5" fill="#f3d9a4"/><path d="M-13-98c0-14 26-14 26 0z" fill="#e6c27a"/>',
+    ch = {"quepe": '<path d="M-17-94h34l-3-9h-28z" fill="#4f86c6"/><path d="M-15-94h30v4h-30z" fill="#ffd98a"/>', "palha": '<ellipse cy="-97" rx="23" ry="5" fill="#f3d9a4"/><path d="M-13-98c0-14 26-14 26 0z" fill="#e6c27a"/>',
           "fone": '<path d="M-16-88a16 16 0 0 1 32 0" stroke="#102442" stroke-width="4" fill="none"/><rect x="-20" y="-92" width="8" height="12" rx="4" fill="#ffc83d"/><rect x="12" y="-92" width="8" height="12" rx="4" fill="#ffc83d"/>',
           "capacete": '<path d="M-17-91c0-20 34-20 34 0z" fill="#ffc83d"/><path d="M-20-92h40v4h-40z" fill="#e0a82a"/>'}.get(chapeu, "")
     bracos = "".join(f'<path d="{d}" stroke="{cor}" stroke-width="9" fill="none"/>' for d in (esq, dir))
