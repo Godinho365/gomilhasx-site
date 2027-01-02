@@ -1,6 +1,6 @@
 <!--
-titulo: GONORTE: cursos, gestão e negociação de milhas
-descricao: Aprenda, organize e negocie milhas num só lugar: o curso Método Norte, a gestão do GO Manager, o GO Balcão com vendedores verificados e automação em cada etapa.
+titulo: GONORTE: pare de perder dinheiro com as suas milhas
+descricao: Pontos parados, passagem paga cheia, venda sem saber o lucro. A GONORTE mostra o que fazer com cada milha: curso, gestão, um balcão com vendedores verificados e automação.
 caminho: /
 atualizado: 2027-01-02
 menu: inicio
@@ -9,29 +9,61 @@ jsonld: organizacao,faq-pagina
 preload: /assets/fotos/noronha-dois-irmaos.webp
 -->
   <style>
-  .portas2{display:grid;gap:12px;margin-top:6px;width:min(100%,640px)}@media (min-width:640px){.portas2{grid-template-columns:1fr 1fr}}
-  .portas2 a{display:flex;flex-direction:column;gap:4px;padding:16px 18px;border-radius:18px;background:rgba(255,255,255,.92);color:var(--ink);text-decoration:none;text-align:left;box-shadow:0 18px 40px -24px rgba(16,36,66,.5)}
-  .portas2 a b{font-size:16px}.portas2 a small{color:var(--muted);font-size:13.5px;line-height:1.4}.portas2 a:hover{outline:2px solid var(--gold)}
-  .prods{display:grid;gap:16px;margin-top:32px}@media (min-width:760px){.prods{grid-template-columns:repeat(2,1fr)}}@media (min-width:1080px){.prods.p3{grid-template-columns:repeat(3,1fr)}}
-  .prod{display:flex;flex-direction:column;gap:10px;padding:24px;border-radius:22px;background:#fff;border:1px solid var(--line)}
-  .sec.off .prod{background:#fff}.prod .plogo{height:30px;width:auto;align-self:flex-start}.prod h3{margin:4px 0 0;font-size:20px}
-  .prod p{margin:0;color:#3a3d44;line-height:1.5}.prod .preco{font-size:14px;color:var(--muted)}.prod .preco b{color:var(--ink);font-size:16px}
-  .prod .acoes{margin-top:auto;padding-top:8px;display:flex;flex-wrap:wrap;gap:8px}.prod .acoes .btn{height:44px;font-size:14px}
+  .dor svg.pe,.etapa svg,.scene-svg,.trilha-svg{stroke:none}
+  .hero .cta2b{margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+  .scene-slot{position:relative;margin-top:auto;width:100%;height:clamp(300px,40vw,440px);display:flex;justify-content:center}
+  .scene-slot .scene-svg{height:100%;width:auto;max-width:100%;transition:opacity .6s}
+  .scene-slot canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .8s}
+  .scene-slot.is-3d canvas{opacity:1}.scene-slot.is-3d .scene-svg{opacity:0}
+  .dores{display:grid;gap:16px;margin-top:32px}@media (min-width:860px){.dores{grid-template-columns:repeat(2,1fr)}}
+  .dor{display:grid;grid-template-columns:96px 1fr;gap:18px;align-items:start;padding:24px;border-radius:24px;background:#fff;border:1px solid var(--line)}
+  .dor svg.pe{width:96px;height:96px}.dor q{display:block;font-size:19px;font-weight:600;color:var(--ink);quotes:"“" "”";line-height:1.3}
+  .dor p{margin:8px 0 0;color:#3a3d44;line-height:1.5}.dor .sol{margin-top:12px;padding:12px 14px;border-radius:14px;background:#f6f6f3;font-size:14.5px}
+  .dor .sol b{color:var(--ink)}.dor .acoes{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px}.dor .acoes .btn{height:44px;font-size:14px}
+  @media (max-width:520px){.dor{grid-template-columns:1fr}.dor svg.pe{width:80px;height:80px}}
+  .trilha-slot{position:relative;height:clamp(200px,26vw,300px);margin-top:24px;display:flex;justify-content:center}.trilha-slot .trilha-svg{height:100%;width:auto;max-width:100%;transition:opacity .6s}.trilha-slot canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .8s}.trilha-slot.is-3d canvas{opacity:1}.trilha-slot.is-3d .trilha-svg{opacity:0}
+  .trilha{display:grid;gap:12px;margin-top:32px;counter-reset:et}@media (min-width:860px){.trilha{grid-template-columns:repeat(4,1fr)}}
+  .etapa{position:relative;padding:22px;border-radius:22px;background:#fff;border:1px solid var(--line)}.etapa svg{width:44px;height:44px}
+  .etapa h3{margin:10px 0 4px;font-size:18px}.etapa h3::before{counter-increment:et;content:counter(et) ". ";color:var(--gold-dark)}
+  .etapa p{margin:0;color:#3a3d44;font-size:14.5px;line-height:1.5}.etapa a{display:inline-block;margin-top:10px;font-weight:600;font-size:14.5px}
   .auto{display:grid;gap:12px;margin-top:28px}@media (min-width:760px){.auto{grid-template-columns:repeat(2,1fr)}}
   .auto div{padding:18px 20px;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}.auto b{display:block;color:#fff;margin-bottom:4px}.auto span{color:#c4cfdf;font-size:14.5px;line-height:1.5}
+  .edu-band{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:24px 28px;border-radius:24px;background:#fbf3e2}
+  .edu-band b{font-size:19px;color:var(--ink)}.edu-band p{margin:4px 0 0;color:#3a3d44}
   </style>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="pe-viajante" viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="#eaf6f4"/><rect x="44" y="52" width="32" height="40" rx="14" fill="#2bb3a3"/><circle cx="60" cy="38" r="14" fill="#f2c6a0"/><path d="M47 34c2-10 24-12 27 0-6-3-21-4-27 0z" fill="#102442"/><rect x="78" y="66" width="20" height="26" rx="4" fill="#d9a441"/><path d="M83 66v-5h10v5" stroke="#102442" stroke-width="3" fill="none"/><rect x="49" y="90" width="9" height="14" rx="3" fill="#102442"/><rect x="62" y="90" width="9" height="14" rx="3" fill="#102442"/><text x="22" y="40" font-size="20">?</text></symbol>
+      <symbol id="pe-passagem" viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="#fdeee9"/><rect x="40" y="54" width="32" height="40" rx="14" fill="#f07a5f"/><circle cx="56" cy="40" r="14" fill="#9a6a48"/><path d="M43 36c3-11 24-11 27 0z" fill="#102442"/><g transform="rotate(-12 86 56)"><rect x="70" y="44" width="36" height="22" rx="4" fill="#fff" stroke="#102442" stroke-width="2.5"/><path d="M78 52h20M78 58h12" stroke="#102442" stroke-width="2.5"/></g><text x="74" y="96" font-size="15" font-weight="700" fill="#c0392b">R$$$</text><rect x="45" y="92" width="9" height="12" rx="3" fill="#102442"/><rect x="58" y="92" width="9" height="12" rx="3" fill="#102442"/></symbol>
+      <symbol id="pe-milheiro" viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="#fbf3e2"/><rect x="44" y="54" width="32" height="40" rx="14" fill="#102442"/><circle cx="60" cy="40" r="14" fill="#f2c6a0"/><path d="M46 37c1-12 27-12 28 0-5-5-23-5-28 0z" fill="#5a3d2b"/><circle cx="90" cy="60" r="11" fill="#d9a441" stroke="#9c7224" stroke-width="2.5"/><text x="85.5" y="65" font-size="13" font-weight="700" fill="#9c7224">$</text><path d="M18 88l12-10 10 6 14-16" stroke="#c0392b" stroke-width="4" fill="none" stroke-linecap="round"/><text x="22" y="40" font-size="20">?</text><rect x="49" y="92" width="9" height="12" rx="3" fill="#5a6b85"/><rect x="62" y="92" width="9" height="12" rx="3" fill="#5a6b85"/></symbol>
+      <symbol id="pe-agencia" viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="#e9eef6"/><rect x="26" y="74" width="68" height="26" rx="6" fill="#d9a441"/><rect x="42" y="44" width="32" height="34" rx="14" fill="#5a6b85"/><circle cx="58" cy="32" r="13" fill="#f2c6a0"/><path d="M45 29c2-10 24-11 26 0z" fill="#102442"/><rect x="74" y="26" width="30" height="22" rx="8" fill="#25d366"/><path d="M80 48l-2 7 8-7" fill="#25d366"/><text x="80" y="42" font-size="12" font-weight="700" fill="#fff">+9</text></symbol>
+      <symbol id="et-aprender" viewBox="0 0 48 48"><path d="M6 14l18-8 18 8-18 8z" fill="#102442"/><path d="M14 18v10c6 5 14 5 20 0V18" fill="#d9a441"/><path d="M42 14v12" stroke="#102442" stroke-width="3"/></symbol>
+      <symbol id="et-organizar" viewBox="0 0 48 48"><rect x="6" y="8" width="36" height="28" rx="4" fill="#102442"/><rect x="12" y="24" width="5" height="8" fill="#d9a441"/><rect x="21" y="18" width="5" height="14" fill="#d9a441"/><rect x="30" y="13" width="5" height="19" fill="#2bb3a3"/><rect x="18" y="38" width="12" height="4" rx="2" fill="#102442"/></symbol>
+      <symbol id="et-negociar" viewBox="0 0 48 48"><path d="M4 22l10-8 8 4 6-3 16 7-6 8-10 6-8-6z" fill="#d9a441"/><path d="M14 14l8 4M28 15l-6 9 6 4" stroke="#102442" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="38" cy="10" r="6" fill="#2bb3a3"/><path d="M35 10l2 2 4-4" stroke="#fff" stroke-width="2" fill="none"/></symbol>
+      <symbol id="et-automatizar" viewBox="0 0 48 48"><rect x="10" y="14" width="28" height="24" rx="8" fill="#102442"/><circle cx="19" cy="26" r="3.5" fill="#2bb3a3"/><circle cx="29" cy="26" r="3.5" fill="#2bb3a3"/><path d="M24 14V7" stroke="#102442" stroke-width="3"/><circle cx="24" cy="6" r="3" fill="#d9a441"/><path d="M18 33h12" stroke="#d9a441" stroke-width="3" stroke-linecap="round"/></symbol>
+    </defs>
+  </svg>
 
-  <!-- 1. Abertura: quem é a GONORTE e duas portas -->
+  <!-- 1. Abertura: a dor, não o produto -->
   <section class="hero" aria-labelledby="titulo">
     <div class="bg"><img src="/assets/fotos/noronha-dois-irmaos.webp" alt="Praia em Fernando de Noronha com o Morro Dois Irmãos ao fundo" width="1920" height="1280" fetchpriority="high"></div>
-    <h1 id="titulo" data-split="150">Aprenda, organize e negocie milhas num só lugar.</h1>
-    <p class="sub gx-reveal" style="--gx-delay:500ms">A GONORTE junta curso, gestão e um balcão com vendedores verificados, com automação em cada etapa. Para quem quer viajar pagando menos e para quem vive de milhas.</p>
-    <div class="portas2 gx-reveal" style="--gx-delay:650ms">
-      <a href="#pessoa"><b>Quero viajar e aprender</b><small>Curso, controle dos seus pontos e as milhas que faltam para a passagem.</small></a>
-      <a href="#profissional"><b>Trabalho com milhas</b><small>Agências, agentes e milheiros: lucro de cada emissão, fornecedores e atendimento com IA.</small></a>
+    <h1 id="titulo" data-split="150">Você está deixando dinheiro parado nas suas milhas.</h1>
+    <p class="sub gx-reveal" style="--gx-delay:500ms">Pontos sem uso, passagem paga no cartão, venda sem saber o lucro. A GONORTE mostra o que fazer com cada milha: viajar pagando menos ou lucrar vendendo.</p>
+    <div class="cta2b gx-reveal" style="--gx-delay:650ms">
+      <a class="btn btn-gold" href="#voce">Quero parar de perder dinheiro</a>
+      <a class="btn btn-ghost" href="#agencia">Tenho agência ou vendo milhas</a>
     </div>
     <p class="portas-nota gx-reveal" style="--gx-delay:750ms">Prefere conversar? <a href="https://wa.me/556131993455?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20GONORTE." target="_blank" rel="noopener noreferrer">Fale com a gente no WhatsApp</a>.</p>
+    <div class="scene-slot" id="cena3d"><svg class="scene-svg" viewBox="0 0 600 400" aria-hidden="true"><ellipse cx="300" cy="372" rx="170" ry="16" fill="#102442" opacity=".12"/><circle cx="300" cy="215" r="150" fill="#102442"/><path d="M212 150c30-20 60-8 70 10s-20 30-45 26-40-22-25-36zM330 120c35-10 70 10 62 35s-45 22-62 8-18-38 0-43zM250 270c25-15 70-5 72 18s-40 30-62 22-28-30-10-40zM370 235c22-6 40 8 34 24s-30 14-38 4-10-24 4-28z" fill="#d9a441"/><ellipse cx="300" cy="215" rx="205" ry="60" fill="none" stroke="#d9a441" stroke-width="2.5" opacity=".6" transform="rotate(-12 300 215)"/><g transform="translate(478 150) rotate(-18)"><rect x="-26" y="-7" width="52" height="14" rx="7" fill="#fff" stroke="#102442" stroke-width="2"/><rect x="-6" y="-26" width="12" height="52" rx="3" fill="#d9a441"/><path d="M-26 0l-8-12h8z" fill="#d9a441"/></g><g transform="translate(225 52)"><rect x="-15" y="18" width="30" height="36" rx="13" fill="#2bb3a3"/><circle cy="6" r="13" fill="#f2c6a0"/><rect x="18" y="28" width="18" height="22" rx="3" fill="#d9a441"/></g><g transform="translate(300 40)"><rect x="-15" y="18" width="30" height="36" rx="13" fill="#5a6b85"/><circle cy="6" r="13" fill="#9a6a48"/><rect x="-14" y="30" width="28" height="4" rx="2" fill="#dfe4ea"/></g><g transform="translate(375 52)"><rect x="-15" y="18" width="30" height="36" rx="13" fill="#f07a5f"/><circle cy="6" r="13" fill="#f2c6a0"/><circle cx="26" cy="30" r="9" fill="#d9a441" stroke="#9c7224" stroke-width="2"/></g></svg></div>
   </section>
+  <script type="module">
+  (function(){var h=document.getElementById("cena3d"),tr=document.getElementById("cena-trilha");if(!h&&!tr)return;
+  var fraco=matchMedia("(prefers-reduced-motion: reduce)").matches||(navigator.deviceMemory&&navigator.deviceMemory<4)||(navigator.hardwareConcurrency&&navigator.hardwareConcurrency<4)||(navigator.connection&&navigator.connection.saveData);
+  if(fraco)return;var mod=null,carregar=function(){return mod||(mod=import("/assets/hero-3d.js"))};
+  var go=function(){if(h)carregar().then(function(m){m.start(h)}).catch(function(){});
+   if(tr&&"IntersectionObserver" in window){var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();carregar().then(function(m){m.startTrilha(tr)}).catch(function(){})}},{rootMargin:"200px 0px"});io.observe(tr)}};
+  if(document.readyState==="complete")setTimeout(go,300);else addEventListener("load",function(){setTimeout(go,300)},{once:true});})();
+  </script>
 
   <!-- 2. Programas -->
   <div class="logos" aria-label="Programas de fidelidade">
@@ -60,69 +92,46 @@ preload: /assets/fotos/noronha-dois-irmaos.webp
   </div>
 
 
-  <!-- 2. Para quem viaja e quer aprender (B2C) -->
-  <section id="pessoa" class="sec off" aria-labelledby="pessoa-titulo">
+
+  <!-- 2. Qual dessas é você? (dor primeiro, produto como resposta) -->
+  <section id="voce" class="sec off" aria-labelledby="voce-titulo">
     <div class="wrap">
-      <div class="center"><span class="kicker">Para você</span><h2 id="pessoa-titulo" class="h2" data-split style="margin-top:12px">Viaje mais com as milhas que você já tem</h2><p class="lead-p">Comece aprendendo, acompanhe seus pontos e, quando faltar milha, compre de quem tem identidade conferida.</p></div>
-      <div class="prods p3">
-        <div class="prod gx-card gx-reveal">
-          <img class="plogo" src="/assets/marca/produtos/go-educacao-horizontal-64.png" alt="" height="30" width="166" loading="lazy">
-          <h3>Método Norte</h3>
-          <p>A formação em emissão de passagens com milhas e mercado de milhas: do custo do milheiro à compra e venda com segurança.</p>
-          <p class="preco">{{metodo_norte_oferta}}</p>
-          <div class="acoes"><a class="btn btn-primary" href="https://educacao.gonorte.com.br/cursos/metodo-norte/" data-utm="home_pessoa_metodo_norte">Ver a formação</a></div>
-        </div>
-        <div class="prod gx-card gx-reveal" style="--gx-delay:60ms">
-          <img class="plogo" src="/assets/marca/produtos/go-manager-horizontal-64.png" alt="" height="30" width="151" loading="lazy">
-          <h3>GO Manager Viajante</h3>
-          <p>Até 5 contas de programas num painel só, com o valor em reais, alertas de transferência bonificada e quanto você economizou em cada viagem.</p>
-          <p class="preco"><b>R$ 9,90/mês</b> · 7 dias grátis, sem cartão</p>
-          <div class="acoes"><a class="btn btn-primary" href="https://manager.gonorte.com.br/register" data-utm="home_pessoa_manager">Testar grátis</a><a class="btn btn-ghost" href="/para-viajantes/">Saiba mais</a></div>
-        </div>
-        <div class="prod gx-card gx-reveal" style="--gx-delay:120ms">
-          <img class="plogo" src="/assets/marca/produtos/go-balcao-horizontal-64.png" alt="" height="30" width="135" loading="lazy">
-          <h3>GO Balcão Viajante</h3>
-          <p>Faltou milha? Publique a passagem e receba propostas de vendedores com identidade conferida. O PIX fica com o balcão até a emissão.</p>
-          <p class="preco">A partir de <b>R$ 14,90</b> por 30 dias</p>
-          <div class="acoes"><a class="btn btn-primary" href="https://balcao.gonorte.com.br/?para=viajantes" data-lead="balcao" data-utm="home_pessoa_balcao">Ver o Balcão</a></div>
-        </div>
+      <div class="center"><span class="kicker">Qual dessas é você?</span><h2 id="voce-titulo" class="h2" data-split style="margin-top:12px">Milhas fazem perder dinheiro de quatro jeitos. Qual é o seu?</h2><p class="lead-p">Escolha a sua situação. A gente mostra o caminho mais curto para resolver.</p></div>
+      <div class="dores">
+        <div class="dor gx-card gx-reveal"><svg class="pe"><use href="#pe-viajante"/></svg><div>
+          <q>Tenho pontos, mas nunca emiti uma passagem.</q>
+          <p>Ponto parado não vira viagem. E quem não sabe o que os pontos valem acaba trocando por produto ou transferindo na hora errada.</p>
+          <p class="sol"><b>Comece por:</b> o curso <b>Método Norte</b>, que ensina do zero a emitir com milhas, e a calculadora grátis que mostra quanto seus pontos valem em reais.</p>
+          <div class="acoes"><a class="btn btn-primary" href="https://educacao.gonorte.com.br/cursos/metodo-norte/" data-utm="home_dor_pontos_curso">Ver o Método Norte</a><a class="btn btn-ghost" href="/calculadora-valor-da-milha/">Quanto valem meus pontos?</a></div></div></div>
+        <div class="dor gx-card gx-reveal" style="--gx-delay:60ms"><svg class="pe"><use href="#pe-passagem"/></svg><div>
+          <q>Sempre pago a passagem cheia.</q>
+          <p>Exemplo: R$ 1.250 em dinheiro, ou 40 mil milhas + R$ 50 de taxas. Comprando essas milhas a R$ 22 o milheiro, ela sai por R$ 960, já com as taxas: R$ 290 a menos, sem contar a assinatura. A conta muda a cada passagem.</p>
+          <p class="sol"><b>Comece por:</b> o <b>GO Balcão Viajante</b>, a partir de R$ 14,90. Você compra as milhas de vendedores com identidade conferida, e o PIX fica com o balcão até a passagem sair.</p>
+          <div class="acoes"><a class="btn btn-primary" href="https://balcao.gonorte.com.br/?para=viajantes" data-lead="balcao" data-utm="home_dor_passagem_balcao">Quero pagar menos</a><a class="btn btn-ghost" href="/calculadora-preco-passagem-milhas/">Fazer a conta da minha passagem</a></div></div></div>
+        <div class="dor gx-card gx-reveal" style="--gx-delay:120ms"><svg class="pe"><use href="#pe-milheiro"/></svg><div>
+          <q>Vendo milhas, mas não sei se estou lucrando.</q>
+          <p>Custo médio feito de cabeça engana. Um bônus de transferência muda o custo do milheiro e você vende no prejuízo sem perceber.</p>
+          <p class="sol"><b>Comece por:</b> o <b>GO Manager Milheiro</b> (R$ 39,90/mês), que recalcula o custo de cada CPF a cada compra, transferência e bônus, e o <b>GO Balcão Milheiro</b>, que avisa no Telegram quem quer comprar o seu programa.</p>
+          <div class="acoes"><a class="btn btn-primary" href="/para-milheiros/">Ver para milheiros</a><a class="btn btn-ghost" href="/calculadora-custo-do-milheiro/">Calcular meu custo</a></div></div></div>
+        <div id="agencia" class="dor gx-card gx-reveal" style="--gx-delay:180ms;scroll-margin-top:96px"><svg class="pe"><use href="#pe-agencia"/></svg><div>
+          <q>Minha agência perde cliente no WhatsApp.</q>
+          <p>Cliente que espera resposta fecha com a concorrência. E emissão sem o lucro calculado pode ser trabalho de graça.</p>
+          <p class="sol"><b>Comece por:</b> o <b>GO Manager Agência</b> (R$ 149/mês, com 3 logins), que mostra o lucro de cada emissão e já inclui o <b>GO Whats</b>: a IA responde o cliente na hora e entrega o pedido pronto para a sua equipe.</p>
+          <div class="acoes"><a class="btn btn-primary" href="/para-agencias/">Ver para agências</a><a class="btn btn-ghost" href="/go-whats/">Conhecer o GO Whats</a></div></div></div>
       </div>
-      <p class="center" style="margin-top:24px">Grátis, sem cadastro: <a href="/checklist-passagem/">checklist da passagem com milhas</a>, <a href="/calculadora-valor-da-milha/">calculadora de milhas em reais</a>, <a href="/simulador-transferencia-bonificada/">simulador de transferência bonificada</a> e <a href="/comecar-com-milhas/">guia para começar com milhas</a>.</p>
     </div>
   </section>
 
-  <!-- 3. Para quem trabalha com milhas (B2B) -->
-  <section id="profissional" class="sec" aria-labelledby="pro-titulo">
+  <!-- 3. O caminho GONORTE -->
+  <section class="sec" aria-labelledby="trilha-titulo">
     <div class="wrap">
-      <div class="center"><span class="kicker">Para quem trabalha com milhas</span><h2 id="pro-titulo" class="h2" data-split style="margin-top:12px">Mais lucro por emissão e menos tempo no operacional</h2><p class="lead-p">Agências, agentes e milheiros: gestão com o custo de cada CPF, fornecedores verificados e o WhatsApp atendido por IA.</p></div>
-      <div class="prods">
-        <div class="prod gx-card gx-reveal">
-          <img class="plogo" src="/assets/marca/produtos/go-manager-horizontal-64.png" alt="" height="30" width="151" loading="lazy">
-          <h3>GO Manager Milheiro e Agência</h3>
-          <p>O custo do milheiro de cada CPF recalculado a cada compra, transferência e bônus. Você cota a emissão e vê a margem antes de fechar. Na Agência, equipe, CRM de passagens e financeiro.</p>
-          <p class="preco">Milheiro <b>R$ 39,90/mês</b> · Agência <b>R$ 149/mês</b>, com 3 logins</p>
-          <div class="acoes"><a class="btn btn-primary" href="/para-agencias/">Ver para agências</a><a class="btn btn-ghost" href="/para-milheiros/">Ver para milheiros</a></div>
-        </div>
-        <div class="prod gx-card gx-reveal" style="--gx-delay:60ms">
-          <img class="plogo" src="/assets/marca/produtos/go-balcao-horizontal-64.png" alt="" height="30" width="135" loading="lazy">
-          <h3>GO Balcão Agentes e Milheiro</h3>
-          <p>Compre emissões de milheiros com identidade conferida e reputação pública, ou receba no Telegram o alerta de quem quer comprar o seu programa.</p>
-          <p class="preco">Agentes <b>R$ 39,90</b> · Milheiro <b>R$ 59,90</b> por 30 dias</p>
-          <div class="acoes"><a class="btn btn-primary" href="https://balcao.gonorte.com.br/?para=agencias" data-lead="balcao" data-utm="home_pro_balcao_agentes">Para quem emite</a><a class="btn btn-ghost" href="https://balcao.gonorte.com.br/?para=milheiros" data-utm="home_pro_balcao_milheiro">Para quem vende</a></div>
-        </div>
-        <div class="prod gx-card gx-reveal" style="--gx-delay:120ms">
-          <h3>GO Whats</h3>
-          <p>O WhatsApp da agência atendido por IA a qualquer hora: ela pergunta trecho, datas e passageiros e passa o pedido pronto para a equipe fechar.</p>
-          <p class="preco">Incluído no plano <b>Agência</b> do GO Manager</p>
-          <div class="acoes"><a class="btn btn-primary" href="/go-whats/">Conhecer o GO Whats</a></div>
-        </div>
-        <div class="prod gx-card gx-reveal" style="--gx-delay:180ms">
-          <img class="plogo" src="/assets/marca/produtos/go-educacao-horizontal-64.png" alt="" height="30" width="166" loading="lazy">
-          <h3>GO Educação: lance seu curso em coprodução</h3>
-          <p>Ensina milhas? Lance o seu curso em coprodução com a GONORTE. A gente conversa sobre o seu público e o formato antes de qualquer compromisso.</p>
-          <p class="preco">Para educadores e criadores de conteúdo de milhas</p>
-          <div class="acoes"><a class="btn btn-primary" href="https://wa.me/556131993455?text=Ol%C3%A1!%20Ensino%20milhas%20e%20quero%20conversar%20sobre%20coprodu%C3%A7%C3%A3o%20no%20GO%20Educa%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">Quero conversar</a></div>
-        </div>
+      <div class="center"><span class="kicker">O caminho GONORTE</span><h2 id="trilha-titulo" class="h2" data-split style="margin-top:12px">Do primeiro ponto ao negócio no automático</h2><p class="lead-p">Você entra na etapa em que está. A gente acompanha as próximas.</p></div>
+      <div class="trilha-slot" id="cena-trilha"><svg class="trilha-svg" viewBox="0 0 800 200" aria-hidden="true"><path d="M40 150 C200 120 300 175 400 150 S620 120 760 150" stroke="#e8e2d2" stroke-width="14" fill="none" stroke-linecap="round"/><use href="#et-aprender" x="90" y="70" width="70" height="70"/><use href="#et-organizar" x="270" y="70" width="70" height="70"/><use href="#et-negociar" x="460" y="70" width="70" height="70"/><use href="#et-automatizar" x="640" y="70" width="70" height="70"/></svg></div>
+      <div class="trilha">
+        <div class="etapa gx-card gx-reveal"><svg><use href="#et-aprender"/></svg><h3>Aprender</h3><p>Entenda o que seus pontos valem e como emitir, comprar e vender com segurança.</p><a href="https://educacao.gonorte.com.br/cursos/metodo-norte/" data-utm="home_trilha_aprender">Método Norte →</a></div>
+        <div class="etapa gx-card gx-reveal" style="--gx-delay:60ms"><svg><use href="#et-organizar"/></svg><h3>Organizar</h3><p>Saldo, custo e lucro de cada CPF num painel, sem planilha. A partir de R$ 9,90/mês, com 7 dias grátis.</p><a href="https://manager.gonorte.com.br/register" data-utm="home_trilha_organizar">GO Manager →</a></div>
+        <div class="etapa gx-card gx-reveal" style="--gx-delay:120ms"><svg><use href="#et-negociar"/></svg><h3>Negociar</h3><p>Compre e venda milhas com quem tem identidade conferida e reputação pública.</p><a href="https://balcao.gonorte.com.br/" data-lead="balcao" data-utm="home_trilha_negociar">GO Balcão →</a></div>
+        <div class="etapa gx-card gx-reveal" style="--gx-delay:180ms"><svg><use href="#et-automatizar"/></svg><h3>Automatizar</h3><p>Atendimento com IA no WhatsApp e alertas que trabalham enquanto você cuida do resto.</p><a href="/go-whats/">GO Whats →</a></div>
       </div>
     </div>
   </section>
@@ -130,7 +139,7 @@ preload: /assets/fotos/noronha-dois-irmaos.webp
   <!-- 4. Automação em tudo -->
   <section class="sec dark" aria-labelledby="auto-titulo">
     <div class="wrap">
-      <div class="center"><span class="kicker" style="color:var(--gold)">Automação em cada etapa</span><h2 id="auto-titulo" class="h2" data-split style="margin-top:12px;color:#fff">O que antes era planilha e mensagem agora acontece sozinho</h2></div>
+      <div class="center"><span class="kicker" style="color:var(--gold)">Automação em cada etapa</span><h2 id="auto-titulo" class="h2" data-split style="margin-top:12px;color:#fff">Pare de fazer na mão o que pode acontecer sozinho</h2></div>
       <div class="auto">
         <div class="gx-reveal"><b>Custo do milheiro atualizado sozinho</b><span>No GO Manager, cada compra, transferência, bônus e venda recalcula o custo e o lucro na hora.</span></div>
         <div class="gx-reveal" style="--gx-delay:60ms"><b>Alertas de transferência bonificada</b><span>Aviso quando a promoção aparece, para não mandar pontos do cartão sem bônus.</span></div>
@@ -138,6 +147,11 @@ preload: /assets/fotos/noronha-dois-irmaos.webp
         <div class="gx-reveal" style="--gx-delay:180ms"><b>Atendimento com IA no WhatsApp</b><span>O GO Whats responde o cliente da agência na hora e entrega o pedido organizado para a equipe.</span></div>
       </div>
     </div>
+  </section>
+
+  <!-- 5. Educadores: GO Educação -->
+  <section class="sec" style="padding-bottom:0" aria-label="Para quem ensina milhas">
+    <div class="wrap"><div class="edu-band gx-reveal"><div><b>Você ensina milhas?</b><p>Lance o seu curso em coprodução com a GONORTE, no GO Educação. A conversa começa pelo seu público e pelo formato, antes de qualquer compromisso.</p></div><a class="btn btn-primary" href="https://wa.me/556131993455?text=Ol%C3%A1!%20Ensino%20milhas%20e%20quero%20conversar%20sobre%20coprodu%C3%A7%C3%A3o%20no%20GO%20Educa%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">Quero conversar</a></div></div>
   </section>
 
 {{depoimentos_balcao}}
