@@ -26,7 +26,7 @@
     "lead_form_view lead_form_start lead_form_submit lead_created lead_qualified " +
     "balcao_interest manager_interest manager_signup supplier_interest milheiro_interest consultation_interest " +
     "ticket_quote_request course_interest product_interest " +
-    "checkout_started purchase subscription_started booking_completed engaged_minute video_play").split(" ");
+    "checkout_started purchase subscription_started booking_completed engaged_minute video_play quiz_step quiz_result").split(" ");
   // Parâmetros extras aceitos além dos comuns (o resto é descartado)
   var EXTRAS = ["form_id", "cta", "link_url", "link_domain", "link_type", "percent_scrolled", "value", "currency", "tool_name"];
   // Pixel da Meta: só os eventos de negócio (o PageView já sai do aviso de cookies)
