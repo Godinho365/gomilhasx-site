@@ -691,3 +691,30 @@ footer .ck-pref:hover { color: var(--text); }
 .tela-pc img { display: block; width: 100%; height: auto; }
 .tela-pc figcaption { padding: 10px 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13.5px; }
 .tela-pc figcaption b { color: var(--ink); font-weight: 600; }
+
+/* Hangar: soluções e automações personalizadas (_fontes/automacoes.html) */
+.hangar { position: relative; overflow: hidden; background: radial-gradient(50% 60% at 85% 20%, rgba(43,179,163,.22), transparent 70%), #0d2444; color: #c9d6ea; }
+.hangar .hg { display: grid; gap: 44px; align-items: center; }
+@media (min-width: 940px) { .hangar .hg { grid-template-columns: 1fr 1fr; gap: 64px; } }
+.hangar .kicker { color: #ffd98a; }
+.hangar .h2 { margin-top: 12px; color: #fff; text-align: left; }
+.hangar .hl { margin-top: 16px; font-size: 17.5px; line-height: 1.55; }
+.hangar .hp { margin: 22px 0 0; padding: 0; list-style: none; counter-reset: h; display: grid; gap: 10px; }
+.hangar .hp li { position: relative; padding: 4px 0 4px 44px; line-height: 1.5; }
+.hangar .hp li::before { counter-increment: h; content: counter(h); position: absolute; left: 0; top: 0; width: 31px; height: 31px; display: grid; place-items: center; border-radius: 50%; border: 1.5px solid #ffd98a; color: #ffd98a; font-weight: 600; }
+.hangar .hp b { color: #fff; }
+.hangar .acoes { margin-top: 26px; }
+.hangar .hn { margin-top: 12px; font-size: 13.5px; color: #9fb2cd; }
+.planta { position: relative; overflow: hidden; padding: 20px clamp(18px, 3vw, 30px) 26px; border-radius: 26px; border: 1.5px solid rgba(143,208,255,.5); background: linear-gradient(rgba(143,208,255,.09) 1px, transparent 1px) 0 0 / 100% 24px, linear-gradient(90deg, rgba(143,208,255,.09) 1px, transparent 1px) 0 0 / 24px 100%, #11305a; }
+.planta .pt-c { display: flex; justify-content: space-between; padding-bottom: 14px; border-bottom: 1.5px dashed rgba(143,208,255,.45); color: #8fd0ff; font-size: 11.5px; letter-spacing: .1em; }
+.planta .eng { position: absolute; right: -14px; bottom: -18px; width: 180px; stroke: rgba(143,208,255,.22); fill: none; }
+.planta .eng g { transform-box: fill-box; transform-origin: center; animation: eng 16s linear infinite; }
+.planta .eng .g2 { animation-duration: 9s; animation-direction: reverse; }
+@keyframes eng { to { transform: rotate(360deg); } }
+.planta ul { position: relative; margin: 6px 0 0; padding: 0; list-style: none; }
+.planta li { padding: 13px 0 13px 34px; border-bottom: 1px solid rgba(143,208,255,.2); position: relative; }
+.planta li:last-child { border: 0; }
+.planta li::before { content: ""; position: absolute; left: 2px; top: 19px; width: 14px; height: 14px; border: 2px solid #ffd98a; border-radius: 4px; transform: rotate(45deg); }
+.planta li b { display: block; color: #fff; font-size: 16.5px; }
+.planta li span { font-size: 14.5px; line-height: 1.45; }
+@media (prefers-reduced-motion: reduce) { .planta .eng g { animation: none; } }

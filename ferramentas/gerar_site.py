@@ -279,7 +279,8 @@ CTA = ler(FONTES / "cta-final.html").strip()
 # formulário de cotação do site de agência)
 AEROPORTOS_JSON = json.dumps(json.loads(ler(FONTES / "dados" / "aeroportos.json")), ensure_ascii=False, separators=(",", ":"))
 CTAS = {"{{aeroportos_json}}": AEROPORTOS_JSON, "{{depoimentos_balcao}}": ler(FONTES / "depoimentos-balcao.html").strip(), "{{depoimentos_manager}}": ler(FONTES / "depoimentos-manager.html").strip(), "{{cta_b2b}}": ler(FONTES / "cta-final-b2b.html").strip(), "{{cta_b2c}}": ler(FONTES / "cta-final-b2c.html").strip(),
-        "{{cta_iniciante}}": ler(FONTES / "cta-final-iniciante.html").strip(), "{{cta}}": CTA}
+        "{{cta_iniciante}}": ler(FONTES / "cta-final-iniciante.html").strip(), "{{cta}}": CTA,
+        "{{automacoes}}": re.sub(r"<!--.*?-->\n?", "", ler(FONTES / "automacoes.html"), flags=re.S).strip("\n")}
 JSONLD_ARQ = {f.stem.removeprefix("jsonld-"): ler(f) for f in sorted(FONTES.glob("jsonld-*.json"))}
 
 
